@@ -60,16 +60,16 @@
           "right_sub": "夜中でも気軽に買い物"
         },
         {
-          "left": "無人の野菜売り場",
-          "right": "お金は箱に入れるだけ",
-          "icon": "a small wooden roadside vegetable stand with a coin box",
-          "right_sub": "店の人はいない"
+          "left": "傘立ての傘",
+          "right": "店の外に置いても戻ってくる",
+          "icon": "a metal umbrella stand with several umbrellas in front of a shop",
+          "right_sub": "海外では持っていかれがち"
         },
         {
-          "left": "外の自販機",
-          "right": "道ばたに、こわされずに並ぶ",
-          "icon": "a glowing Japanese drink vending machine on a street",
-          "right_sub": "海外では建物の中が多い"
+          "left": "夜道のひとり歩き",
+          "right": "深夜でも歩く人が多い",
+          "icon": "a quiet lit residential street in Japan at night",
+          "right_sub": "海外では避ける人が多い"
         },
         {
           "left": "置き配",
