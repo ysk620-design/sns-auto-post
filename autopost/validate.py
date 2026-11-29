@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from datetime import date
 from pathlib import Path
@@ -522,6 +523,63 @@ def validate_post(data, accounts: dict, folder: Path | None = None) -> list[str]
     return errors
 
 
+REPEAT_LAYOUTS = ("tiles", "tier")
+# 国の名前を並べる回（世界の〇〇）は国がかぶって当然なので、国名のマスは中身（a）まで含めて比べる
+COUNTRIES = set("""日本 韓国 中国 台湾 香港 米国 アメリカ 英国 イギリス スコットランド ドイツ フランス イタリア スペイン ポルトガル オランダ ベルギー スイス
+オーストリア スウェーデン ノルウェー デンマーク フィンランド アイスランド ロシア ポーランド ギリシャ トルコ インド タイ ベトナム フィリピン
+インドネシア マレーシア シンガポール ネパール カナダ メキシコ ブラジル アルゼンチン オーストラリア 豪州 ニュージーランド エジプト""".split())
+
+
+def _labels(data: dict) -> set[str]:
+    """tiles・tier のマス（並べたもの）の名前。前の回とのかぶりを見るのに使う"""
+    out = set()
+    for s in data.get("slides") or []:
+        if not isinstance(s, dict) or s.get("layout") not in REPEAT_LAYOUTS:
+            continue
+        for t in s.get("tiles") or []:
+            if isinstance(t, dict) and t.get("label"):
+                key = _norm(t["label"])
+                out.add(f"{key}（{_norm(t.get('a', ''))}）" if key in COUNTRIES else key)
+        for r in s.get("tiers") or []:
+            for it in (r.get("items") or []) if isinstance(r, dict) else []:
+                if isinstance(it, dict) and it.get("name"):
+                    out.add(_norm(it["name"]))
+    return out
+
+
+def _norm(text) -> str:
+    return re.sub(r"\s|<[^>]+>|[、。！？!?「」]", "", str(text))
+
+
+def _title(data: dict) -> str:
+    slides = data.get("slides") or []
+    first = slides[0] if slides and isinstance(slides[0], dict) else {}
+    return _norm(first.get("title") or data.get("title") or "")
+
+
+def _check_repeats(folder: Path, data: dict, errors: list[str]) -> None:
+    """同じアカウントの前の回（投稿済みと、日付が前のキュー）と、題名やマスの中身が同じでないか。
+    続編は切り口を変える決まり（accounts/kaigai_hokkori.md）。同じものを並べると「また同じ」と思われてフォローされない"""
+    account, date = data.get("account"), str(data.get("date", ""))
+    title, labels = _title(data), _labels(data)
+    if not account or (not title and not labels):
+        return
+    olds = list((config.ROOT / "posted" / account).glob("*/post.json"))
+    olds += [p for p in (config.ROOT / "queue" / account).glob("*/post.json")
+             if p.parent.name < folder.name and p.parent != folder]
+    for path in olds:
+        try:
+            old = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        name = path.parent.name
+        if title and len(title) >= 8 and title == _title(old):
+            errors.append(f"題名が前の回（{name}）とまったく同じです。続編は切り口がわかる題にしてください")
+        same = labels & _labels(old)
+        if same:
+            errors.append(f"前の回（{name}）と同じものが入っています：{'・'.join(sorted(same))}。別のものに差し替えてください")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="投稿データをチェックする")
     ap.add_argument("--examples", action="store_true", help="見本（examples）もチェックする")
@@ -540,6 +598,8 @@ def main(argv=None) -> int:
             total_errors += 1
             continue
         errors = validate_post(data, accounts, folder if in_queue else None)
+        if in_queue:
+            _check_repeats(folder, data, errors)
         if errors:
             total_errors += len(errors)
             print(f"❌ {rel}")
