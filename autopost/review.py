@@ -55,8 +55,36 @@ def target_text(post: posts.Post, cfg: dict) -> str:
     return "\n".join(lines)
 
 
+def history_text(post: posts.Post, limit: int = 40) -> str:
+    """同じアカウントの前の回（投稿済みとキュー）の題名と、並べたものの一覧。前と同じでないかを見てもらう"""
+    import re
+    account = post.data.get("account", "")
+    rows = []
+    for base in ("posted", "queue"):
+        for path in sorted((config.ROOT / base / account).glob("*/post.json"), reverse=True):
+            if path.parent == post.folder:
+                continue
+            try:
+                d = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            s = (d.get("slides") or [{}])[0] if isinstance((d.get("slides") or [{}])[0], dict) else {}
+            names = [t.get("label") or t.get("left") or t.get("name") for t in (s.get("tiles") or s.get("items") or [])
+                     if isinstance(t, dict)]
+            names += [i.get("name") for r in s.get("tiers") or [] for i in r.get("items") or []]
+            title = re.sub(r"<[^>]+>", "", str(s.get("title") or d.get("title") or ""))
+            mark = "投稿済み" if base == "posted" else "予定"
+            rows.append(f"- {path.parent.name[:10]}（{mark}）{title}：{'・'.join(str(n) for n in names if n)}")
+    return "\n".join(rows[:limit])
+
+
 def review_post(post: posts.Post, cfg: dict, key: str) -> tuple[str, str]:
     parts = [{"text": RUBRIC.read_text(encoding="utf-8")}, {"text": "## 対象\n" + target_text(post, cfg)}]
+    history = history_text(post)
+    if history:
+        parts.append({"text": "## このアカウントの前の回（新しい順）\n「新しさ」は、これと比べて見てください。"
+                              "題名が同じ・並べたものが同じかほぼ同じ（言い方を変えただけ。例：お冷やと蛇口の水）なら、"
+                              "その組み合わせを名指しして点を下げ、差し替え案を出してください。\n" + history})
     for f in post.slide_files()[:10]:
         parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(f.read_bytes()).decode()}})
     reel = post.folder / "reel.mp4"
