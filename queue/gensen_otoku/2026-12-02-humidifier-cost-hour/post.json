@@ -1,0 +1,81 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-02",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "加湿器と部屋干し家電、1時間の電気代（浴室乾燥と気化式で約125倍）",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "冬の電気代｜第2弾",
+      "bubble": "選び方で\n大ちがい！",
+      "title": "加湿器と部屋干し<br>1時間<span class=\"hl\">いくら</span>？",
+      "big_label": "浴室乾燥機と気化式加湿器、1時間の差は",
+      "big": "約125<small>倍</small>",
+      "sub": "暖房の次に効いてくる「冬の湿気家電」",
+      "items": [
+        {
+          "name": "浴室乾燥機",
+          "value": "約38.8円",
+          "num": 38.75,
+          "note": "1,250Wの例",
+          "icon": "a bathroom with a ceiling dryer and hanging laundry"
+        },
+        {
+          "name": "除湿機",
+          "value": "約18.6円",
+          "num": 18.6,
+          "note": "デシカント式600W",
+          "icon": "a compact desiccant dehumidifier"
+        },
+        {
+          "name": "スチーム式",
+          "value": "約9.3円",
+          "num": 9.3,
+          "note": "加湿器300W",
+          "icon": "a steam humidifier with warm white vapor"
+        },
+        {
+          "name": "除湿機",
+          "value": "約6.2円",
+          "num": 6.2,
+          "note": "コンプレッサー式200W",
+          "icon": "a tall compressor dehumidifier"
+        },
+        {
+          "name": "ハイブリッド",
+          "value": "約4.6円",
+          "num": 4.65,
+          "note": "加湿器150W",
+          "icon": "a modern hybrid humidifier with mist"
+        },
+        {
+          "name": "超音波式",
+          "value": "約0.9円",
+          "num": 0.93,
+          "note": "加湿器30W",
+          "icon": "a small ultrasonic humidifier with cool mist"
+        },
+        {
+          "name": "気化式",
+          "value": "約0.3円",
+          "num": 0.31,
+          "note": "加湿器10W",
+          "icon": "an evaporative humidifier with a filter"
+        }
+      ],
+      "note": "※2026年12月時点の目安。電気代は31円/kWh×消費電力で計算。製品・運転モードで変わります",
+      "bg": "A bright Japanese living room in winter with a humidifier and laundry drying indoors",
+      "ask": "うちの加湿器はどれ？"
+    }
+  ],
+  "caption": "暖房の電気代、たくさん見てもらえたので第2弾。今度は加湿器と部屋干しの家電です。\n浴室乾燥機（1,250W）は1時間約38.8円、気化式の加湿器（10W）なら約0.3円。同じ冬の家電でも約125倍の差です。\n\n✅ 加湿器は方式で30倍ちがう：スチーム式約9.3円、気化式約0.3円\n✅ 部屋干しは浴室乾燥より除湿機（コンプレッサー式）のほうが1時間あたり約6分の1\n\n⚠️ 消費電力は製品の例です。おうちの家電の「消費電力（W）」×31円÷1000で、1時間の目安が出せます。スチーム式は加湿が早い、気化式はゆっくり、など得意なことも違います。\n\n📌 保存して、あとで見返してね\n👤 フォローすると、損しないお金が毎日わかる → @gensen_otoku",
+  "hashtags": [
+    "#電気代節約",
+    "#加湿器",
+    "#部屋干し",
+    "#冬の節約",
+    "#子育て家計"
+  ],
+  "review_notes": "【続編】11/29の「暖房1時間の電気代」が大きく伸びたので、2〜3日以内の続編ルールで差し込み（12/2 22時。もとの22時の「毎日のちょっと18年」は12/6 22時へ移動）。切り口は暖房ではなく加湿器・部屋干し家電に変えた。確認日 2026-11-30。【計算】1時間の電気代＝消費電力(kW)×31円（全国家庭電気製品公正取引協議会の目安単価31円/kWh・税込）。浴室乾燥1.25kW＝38.75円、デシカント0.6kW＝18.6円、スチーム0.3kW＝9.3円、コンプレッサー0.2kW＝6.2円、ハイブリッド0.15kW＝4.65円、超音波0.03kW＝0.93円、気化式0.01kW＝0.31円。38.75÷0.31≒125倍、9.3÷0.31＝30倍、6.2÷38.75≒1/6。消費電力は代表的な製品の例（特定の製品ではない）。ここに実体験を一言（わが家の加湿器・部屋干しなど）"
+}
