@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-06",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ソファノミコミ（リモコンがすぐ消えるのはソファが食べてるから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "015",
+      "name": "ソファノミコミ",
+      "latin": "Pulvinar vorax",
+      "group": "家具に棲むすきま獣のなかま",
+      "hook_top": "リモコンが<br>すぐ消えるのは",
+      "hook_bottom": "ソファが食べてる。",
+      "feature": "ソファのすき間に住み<br><b>リモコンだけ</b>丸のみする",
+      "ochi": "探すのをやめた瞬間<br>そっと吐き出す。",
+      "ask": "今リモコン探してる人は🙋",
+      "voice": [
+        "リモコンがすぐ消えるのは、ソファが食べてる。",
+        "ソファノミコミ。ソファのすき間に住み、リモコンだけ、丸のみする。",
+        "探すのをやめた瞬間、そっと吐き出す。"
+      ],
+      "plate": "a soft gray furry creature with big round eyes and a wide mouth, peeking out of the gap between sofa cushions, holding a TV remote",
+      "scene": "a cozy Japanese living room in the evening, a soft gray creature with big eyes swallowing a TV remote between sofa cushions"
+    }
+  ],
+  "caption": "リモコンをいつも探してる家族に送ってあげて。\n\n虚構図鑑 No.015「ソファノミコミ」\nソファのすき間に住み、リモコンだけ丸のみする。探すのをやめた瞬間、そっと吐き出す。\n\n🙋 今リモコン探してる人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#リモコン",
+    "#虚構図鑑"
+  ],
+  "review_notes": "【動画】本人のGemini動画つき（12/1）。来週（12/6〜）の21時用に先に作った回。図鑑番号は12/6 7時を014として015にしてある（週次の投稿づくりで7時の分を作るとき、番号がずれたら直す）"
+}
