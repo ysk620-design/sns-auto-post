@@ -1,0 +1,87 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-03",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本の学校では当たり前、海外では驚かれること 第2弾（行事と持ち物）",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前｜学校編 第2弾",
+      "bubble": "上履きって\n日本だけ？",
+      "title": "日本の<span class=\"hl\">学校</span>では当たり前<br>海外では驚かれること②",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "修学旅行",
+          "icon": "a group of students in uniforms in front of a temple in Kyoto",
+          "a": "日本：学年全員で泊まりがけ",
+          "b": "海外：ない国が多い"
+        },
+        {
+          "label": "プールの授業",
+          "icon": "an outdoor school swimming pool with lane ropes",
+          "a": "日本：小学校の多くにプール",
+          "b": "海外：学校にない国が多い"
+        },
+        {
+          "label": "部活",
+          "icon": "students practicing in a school gym after class",
+          "a": "日本：放課後に学校で毎日",
+          "b": "海外：地域のクラブが多い"
+        },
+        {
+          "label": "黄色い帽子",
+          "icon": "a bright yellow children's school hat",
+          "a": "日本：低学年は目立つ帽子",
+          "b": "海外：ほぼ見かけない"
+        },
+        {
+          "label": "防災ずきん",
+          "icon": "a padded disaster hood hanging on a school chair",
+          "a": "日本：いすにかけて常備",
+          "b": "海外：ほとんど知られていない"
+        },
+        {
+          "label": "書道の授業",
+          "icon": "a calligraphy brush, ink stone and paper on a desk",
+          "a": "日本：筆と墨で授業",
+          "b": "海外：習う国はわずか"
+        },
+        {
+          "label": "連絡帳",
+          "icon": "a small notebook for messages between teacher and parents",
+          "a": "日本：先生と親が毎日やりとり",
+          "b": "海外：アプリやメールが多い"
+        },
+        {
+          "label": "卒業式の合唱",
+          "icon": "students singing together at a graduation ceremony",
+          "a": "日本：みんなで歌って涙",
+          "b": "海外：ガウンと帽子が定番"
+        },
+        {
+          "label": "家庭訪問",
+          "icon": "a teacher visiting a family at the front door of a house",
+          "a": "日本：先生が家に来る",
+          "b": "海外：ほぼない"
+        }
+      ],
+      "summary": {
+        "label": "海外の人いわく",
+        "big": "アニメの世界"
+      },
+      "note": "※国・学校によって違います。アメリカの数字は米国教育統計センター・全米の調査（2017年・2021〜22年度）",
+      "ask": "なつかしいのはどれ？"
+    }
+  ],
+  "caption": "日本の学校では当たり前なのに、海外では驚かれること、第2弾。今回は行事と持ち物です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n修学旅行で学年全員が泊まりがけで出かける、いすに防災ずきん、先生が家に来る家庭訪問…どれも海外の人にはびっくりされることが多いんです。\n\n💬 あなたの学校だけの「当たり前」は？\n\n※国や学校によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本の学校",
+    "#学校あるある",
+    "#カルチャーショック",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【続編】11/30の「学校の当たり前」が大きく伸びたので、2〜3日以内の続編ルールで12/3 7時に差し込み（もとの12/3 7時の買い物ランキングは12/7 7時へ）。切り口は「行事と持ち物」に変え、前の回・給食・掃除の回と重ならないものだけにした。数字は使わず「多い／ほぼない」の言い方にとどめた"
+}
