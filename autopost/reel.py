@@ -277,10 +277,12 @@ def follow_banner(text: str, theme: dict | None, out: Path) -> Path:
     return out
 
 
-HOOK_SECONDS = 1.5
+HOOK_SECONDS = 2.2  # 問い 0.7秒 → 数字がドンと出て 1.5秒（最後の0.25秒で表へ溶ける）
+HOOK_ASK = 0.7
 
 
-def still_hook(slide: dict, title: str, theme: dict, out: Path, background: Path | None = None) -> Path:
+def still_hook(slide: dict, title: str, theme: dict, out: Path, background: Path | None = None,
+               with_number: bool = True) -> Path:
     """1枚まとめの前に出すつかみ画面（12/1 お金で試す）。
     広告や動画づくりの調べ（12/1）から：無地のタイトル画面は「広告っぽい」と思われて飛ばされやすいので、
     後ろに本編の表をぼかして見せ（中身があると分かる）、太い白文字＋黒ふちで大きな数字を出し、少しずつ寄る動きを付ける。
@@ -300,10 +302,9 @@ def still_hook(slide: dict, title: str, theme: dict, out: Path, background: Path
     if slide.get("kicker"):
         parts.append((_plain(slide["kicker"]), 58, soft))
     parts.append((_plain(slide.get("title") or title), 104, "#ffffff"))
+    # 読む文字を減らす（1秒に読めるのは8文字ほど）。問いを先に見せ、答えの数字はあとから出す
     if slide.get("big"):
-        if slide.get("big_label"):
-            parts.append((_plain(slide["big_label"]), 50, "#ffffff"))
-        parts.append((_plain(slide["big"]).replace("\n", ""), 250, soft))
+        parts.append((_plain(slide["big"]).replace("\n", ""), 250, soft if with_number else None))  # 位置をそろえるため、数字の場所は空けておく
     y = 330
     for text, size, color in parts:
         lines = [ln for ln in text.split("\n") if ln.strip()] or [""]
@@ -315,8 +316,9 @@ def still_hook(slide: dict, title: str, theme: dict, out: Path, background: Path
             px -= 4
         lh = int(px * 1.25)
         for ln in lines:
-            d.text((W // 2 - 40, y + lh // 2), ln, font=font, fill=color, anchor="mm",
-                   stroke_width=max(4, px // 14), stroke_fill="#000000")
+            if color:
+                d.text((W // 2 - 40, y + lh // 2), ln, font=font, fill=color, anchor="mm",
+                       stroke_width=max(4, px // 14), stroke_fill="#000000")
             y += lh
         y += 26
     bg.save(out)
@@ -355,12 +357,16 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
             chain.append(f"[{n}:v]format=rgba[f];[{last}][f]overlay=0:0:enable='gte(t,{start:.2f})'[b1]")
             last, n = "b1", n + 1
         if hook:
+            still_hook(hook, title, theme or {}, tmp / "ask.png", background=image, with_number=False)
             still_hook(hook, title, theme or {}, tmp / "hook.png", background=image)
-            inputs += ["-i", str(tmp / "hook.png")]
-            frames = int(HOOK_SECONDS * 30)
-            # 少しずつ寄る（動きがある方が止まる）。1.5秒で 1.06倍 → 1.0倍
-            chain.append(f"[{n}:v]scale=2160:3840,zoompan=z='max(1.06-{0.06 / frames:.5f}*on,1)':d={frames}:"
-                         f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,setpts=PTS-STARTPTS[h];"
+            inputs += ["-i", str(tmp / "ask.png"), "-i", str(tmp / "hook.png")]
+            fa, fb = int(HOOK_ASK * 30), int((HOOK_SECONDS - HOOK_ASK) * 30)
+            step = 0.06 / (fa + fb)
+            zoom = "scale=2160:3840,zoompan=z='max({z0:.4f}-{st:.5f}*on,1)':d={d}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30"
+            # 少しずつ寄る動きはそのまま続け、数字が出る瞬間だけ少し大きく弾ませる
+            chain.append(f"[{n}:v]{zoom.format(z0=1.06, st=step, d=fa)},setpts=PTS-STARTPTS[ha];"
+                         f"[{n + 1}:v]{zoom.format(z0=1.06 - step * fa + 0.03, st=step + 0.03 / 6, d=fb)},setpts=PTS-STARTPTS[hb];"
+                         f"[ha][hb]concat=n=2:v=1,format=rgba,fade=t=out:st={HOOK_SECONDS - 0.25:.2f}:d=0.25:alpha=1[h];"
                          f"[{last}][h]overlay=0:0:eof_action=pass[b2]")
             last, n = "b2", n + 1
         if len(chain) > 1:
