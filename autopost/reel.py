@@ -277,8 +277,7 @@ def follow_banner(text: str, theme: dict | None, out: Path) -> Path:
     return out
 
 
-HOOK_SECONDS = 2.2  # 問い 0.7秒 → 数字がドンと出て 1.5秒（最後の0.25秒で表へ溶ける）
-HOOK_ASK = 0.7
+HOOK_SECONDS = 2.0  # 問いと数字を最初から一緒に出す（12/1 本人：数字をあとから出すのは違和感）。最後の0.25秒で表へ溶ける
 
 
 def still_hook(slide: dict, title: str, theme: dict, out: Path, background: Path | None = None,
@@ -357,16 +356,13 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
             chain.append(f"[{n}:v]format=rgba[f];[{last}][f]overlay=0:0:enable='gte(t,{start:.2f})'[b1]")
             last, n = "b1", n + 1
         if hook:
-            still_hook(hook, title, theme or {}, tmp / "ask.png", background=image, with_number=False)
             still_hook(hook, title, theme or {}, tmp / "hook.png", background=image)
-            inputs += ["-i", str(tmp / "ask.png"), "-i", str(tmp / "hook.png")]
-            fa, fb = int(HOOK_ASK * 30), int((HOOK_SECONDS - HOOK_ASK) * 30)
-            step = 0.06 / (fa + fb)
-            zoom = "scale=2160:3840,zoompan=z='max({z0:.4f}-{st:.5f}*on,1)':d={d}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30"
-            # 少しずつ寄る動きはそのまま続け、数字が出る瞬間だけ少し大きく弾ませる
-            chain.append(f"[{n}:v]{zoom.format(z0=1.06, st=step, d=fa)},setpts=PTS-STARTPTS[ha];"
-                         f"[{n + 1}:v]{zoom.format(z0=1.06 - step * fa + 0.03, st=step + 0.03 / 6, d=fb)},setpts=PTS-STARTPTS[hb];"
-                         f"[ha][hb]concat=n=2:v=1,format=rgba,fade=t=out:st={HOOK_SECONDS - 0.25:.2f}:d=0.25:alpha=1[h];"
+            inputs += ["-i", str(tmp / "hook.png")]
+            frames = int(HOOK_SECONDS * 30)
+            # 少しずつ寄る（1.04倍 → 1.0倍）。最後は表へ溶けるように切りかえる
+            chain.append(f"[{n}:v]scale=2160:3840,zoompan=z='max(1.04-{0.04 / frames:.5f}*on,1)':d={frames}:"
+                         f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,setpts=PTS-STARTPTS,"
+                         f"format=rgba,fade=t=out:st={HOOK_SECONDS - 0.25:.2f}:d=0.25:alpha=1[h];"
                          f"[{last}][h]overlay=0:0:eof_action=pass[b2]")
             last, n = "b2", n + 1
         if len(chain) > 1:
