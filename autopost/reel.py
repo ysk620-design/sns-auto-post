@@ -310,13 +310,13 @@ def still_hook(slide: dict, title: str, theme: dict, out: Path, background: Path
         px = size
         while px > 30:
             font = ImageFont.truetype(font_path, px, index=0)
-            if max(d.textlength(ln, font=font) for ln in lines) <= W - 280:
+            if max(d.textlength(ln, font=font) for ln in lines) <= W - 160:
                 break
             px -= 4
         lh = int(px * 1.25)
         for ln in lines:
             if color:
-                d.text((W // 2 - 40, y + lh // 2), ln, font=font, fill=color, anchor="mm",
+                d.text((W // 2, y + lh // 2), ln, font=font, fill=color, anchor="mm",
                        stroke_width=max(4, px // 14), stroke_fill="#000000")
             y += lh
         y += 26
