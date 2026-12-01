@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-07",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ケツロボウズ（冬の朝、窓がびしょびしょなのはこいつが息をはいたから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "017",
+      "name": "ケツロボウズ",
+      "latin": "Halitus fenestrae",
+      "group": "窓辺に棲む霧の精のなかま",
+      "hook_top": "冬の朝、窓が<br>びしょびしょなのは",
+      "hook_bottom": "こいつの息。",
+      "feature": "夜のうちに窓にはりつき<br>ひと晩じゅう<b>息をはく</b>",
+      "ochi": "ふいても、ふいても<br>ニコちゃんを描きに来る。",
+      "ask": "今朝、窓ふいた人は🙋",
+      "voice": [
+        "冬の朝、窓がびしょびしょなのは、こいつの息。",
+        "ケツロボウズ。夜のうちに窓にはりつき、ひと晩じゅう、息をはく。",
+        "ふいても、ふいても、ニコちゃんを描きに来る。"
+      ],
+      "plate": "a small round translucent fluffy white creature like a ball of mist, with rosy cheeks, clinging to a foggy window",
+      "scene": "a Japanese apartment window on a cold winter morning, a small translucent mist creature blowing white breath onto the glass"
+    }
+  ],
+  "caption": "毎朝窓をふいてる家族に送ってあげて。\n\n虚構図鑑 No.017「ケツロボウズ」\n夜のうちに窓にはりつき、ひと晩じゅう息をはく。ふいても、ふいても、ニコちゃんを描きに来る。\n\n🙋 今朝、窓ふいた人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#結露",
+    "#虚構図鑑"
+  ],
+  "review_notes": "【動画】本人のGemini動画つき（12/1）。来週（12/6〜）の21時用に先に作った回。図鑑番号は12/6 7時=014、12/6 21時ソファノミコミ=015、12/7 7時=016として017にしてある（週次の投稿づくりで番号がずれたら直す）"
+}
