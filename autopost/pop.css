@@ -1,5 +1,5 @@
 /* ---------- にぎやかな1枚まとめ（pop / tiles / tier・縦長 1080×1920）----------
-   上 150px・下 420px・右 120px はリールの画面の文字（キャプション・名前）やボタン（いいね・コメント・送信）に重なるので、中身は ppwrap の中だけに置く。
+   上 150px・下 420px はリールの画面の文字（キャプション・名前）に重なるので（右のいいね等のボタンは重なっても読めるので、左右は真ん中にそろえる。12/1 本人）、中身は ppwrap の中だけに置く。
    プロフィールの一覧（3:4）では上下が切れるので、タイトルは 230px より下から始める。
    --k（中身）と --tk（タイトル）は、はみ出すときに render.py が小さくする倍率 */
 .s.pp{height:1920px;padding:0;display:block;--k:1;--tk:1;background:linear-gradient(170deg,var(--accent-soft) 0%,var(--base) 48%,#ffffff 100%)}
@@ -7,7 +7,7 @@
 .ppbg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.10) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 72%,rgba(0,0,0,.22) 100%)}
 .ppbg.none{background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.7) 0 120px,transparent 121px),radial-gradient(circle at 85% 40%,rgba(255,255,255,.45) 0 160px,transparent 161px)}
 .ppbg.none::after{display:none}
-.ppwrap{position:absolute;left:40px;right:120px;top:150px;bottom:420px;display:flex;flex-direction:column;gap:calc(14px*var(--k))}
+.ppwrap{position:absolute;left:40px;right:40px;top:150px;bottom:420px;display:flex;flex-direction:column;gap:calc(14px*var(--k))}
 
 /* 見出し */
 .pphead{position:relative;display:flex;flex-direction:column;align-items:center;gap:calc(10px*var(--tk))}

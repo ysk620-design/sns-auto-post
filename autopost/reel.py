@@ -266,7 +266,7 @@ def follow_banner(text: str, theme: dict | None, out: Path) -> Path:
     img = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     font_path = find_font()
-    x0, y0, x1, y1 = 50, 1060, 950, 1330  # 下のキャプションと右のボタンに重ならない位置
+    x0, y0, x1, y1 = 60, 1060, 1020, 1330  # 下のキャプションに重ならない位置（左右は真ん中）
     d.rounded_rectangle((x0 + 8, y0 + 12, x1 + 8, y1 + 12), 40, fill=(0, 0, 0, 90))
     d.rounded_rectangle((x0, y0, x1, y1), 40, fill=main, outline=soft, width=8)
     small = ImageFont.truetype(font_path, 50)
