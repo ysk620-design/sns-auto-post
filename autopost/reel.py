@@ -277,9 +277,57 @@ def follow_banner(text: str, theme: dict | None, out: Path) -> Path:
     return out
 
 
+HOOK_SECONDS = 2.0  # 問いと数字を最初から一緒に出す（12/1 本人：数字をあとから出すのは違和感）。最後の0.25秒で表へ溶ける
+
+
+def still_hook(slide: dict, title: str, theme: dict, out: Path, background: Path | None = None,
+               with_number: bool = True) -> Path:
+    """1枚まとめの前に出すつかみ画面（12/1 お金で試す）。
+    広告や動画づくりの調べ（12/1）から：無地のタイトル画面は「広告っぽい」と思われて飛ばされやすいので、
+    後ろに本編の表をぼかして見せ（中身があると分かる）、太い白文字＋黒ふちで大きな数字を出し、少しずつ寄る動きを付ける。
+    文字は画面の上から真ん中（下のキャプションと右のボタンに隠れない位置）に置く"""
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+    font_path = find_font()
+    if background and Path(background).exists():
+        bg = Image.open(background).convert("RGB").resize((W, H))
+        bg = bg.filter(ImageFilter.GaussianBlur(10))
+        bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.55)
+    else:
+        bg = Image.new("RGB", (W, H), theme.get("main", "#1f2a44"))
+    d = ImageDraw.Draw(bg)
+    soft = theme.get("accent_soft", "#ffd23f")
+    parts = []  # (文字, 大きさ, 色)
+    if slide.get("kicker"):
+        parts.append((_plain(slide["kicker"]), 58, soft))
+    parts.append((_plain(slide.get("title") or title), 104, "#ffffff"))
+    # 読む文字を減らす（1秒に読めるのは8文字ほど）。問いを先に見せ、答えの数字はあとから出す
+    if slide.get("big"):
+        parts.append((_plain(slide["big"]).replace("\n", ""), 250, soft if with_number else None))  # 位置をそろえるため、数字の場所は空けておく
+    y = 330
+    for text, size, color in parts:
+        lines = [ln for ln in text.split("\n") if ln.strip()] or [""]
+        px = size
+        while px > 30:
+            font = ImageFont.truetype(font_path, px, index=0)
+            if max(d.textlength(ln, font=font) for ln in lines) <= W - 280:
+                break
+            px -= 4
+        lh = int(px * 1.25)
+        for ln in lines:
+            if color:
+                d.text((W // 2 - 40, y + lh // 2), ln, font=font, fill=color, anchor="mm",
+                       stroke_width=max(4, px // 14), stroke_fill="#000000")
+            y += lh
+        y += 26
+    bg.save(out)
+    return out
+
+
 def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS, follow: str = "",
-                    theme: dict | None = None) -> Path:
-    """縦長の1枚画像（1080×1920）をBGM付きのリールにする。follow があれば、最後に「フォローすると〇〇」の帯を重ねる。"""
+                    theme: dict | None = None, hook: dict | None = None, title: str = "") -> Path:
+    """縦長の1枚画像（1080×1920）をBGM付きのリールにする。follow があれば、最後に「フォローすると〇〇」の帯を重ねる。
+    hook（1枚目のスライド）があれば、最初の1.5秒に大きな数字のつかみ画面を出してから表に切りかえる（表を見せる時間は変えない）"""
     import numpy as np
     from scipy.io import wavfile
 
@@ -287,6 +335,8 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
 
     from . import music
 
+    if hook:
+        seconds += HOOK_SECONDS
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         bgm = music.bgm_array(Path(image).parent.name, seconds, 1.0, mood="bright")
@@ -298,13 +348,25 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
         wavfile.write(tmp / "bgm.wav", SR, (np.clip(bgm, -1, 1) * 32767).astype(np.int16))
         base = "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2"
         inputs = ["-loop", "1", "-i", str(image), "-i", str(tmp / "bgm.wav")]
+        chain, last, n = [f"[0:v]{base}[b0]"], "b0", 2
         if follow:
             follow_banner(follow, theme, tmp / "follow.png")
             inputs += ["-loop", "1", "-i", str(tmp / "follow.png")]
             start = max(0.0, seconds - FOLLOW_SECONDS)
-            vf = ["-filter_complex",
-                  f"[0:v]{base}[b];[2:v]format=rgba[f];[b][f]overlay=0:0:enable='gte(t,{start:.2f})',format=yuv420p[v]",
-                  "-map", "[v]", "-map", "1:a"]
+            chain.append(f"[{n}:v]format=rgba[f];[{last}][f]overlay=0:0:enable='gte(t,{start:.2f})'[b1]")
+            last, n = "b1", n + 1
+        if hook:
+            still_hook(hook, title, theme or {}, tmp / "hook.png", background=image)
+            inputs += ["-i", str(tmp / "hook.png")]
+            frames = int(HOOK_SECONDS * 30)
+            # 少しずつ寄る（1.04倍 → 1.0倍）。最後は表へ溶けるように切りかえる
+            chain.append(f"[{n}:v]scale=2160:3840,zoompan=z='max(1.04-{0.04 / frames:.5f}*on,1)':d={frames}:"
+                         f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,setpts=PTS-STARTPTS,"
+                         f"format=rgba,fade=t=out:st={HOOK_SECONDS - 0.25:.2f}:d=0.25:alpha=1[h];"
+                         f"[{last}][h]overlay=0:0:eof_action=pass[b2]")
+            last, n = "b2", n + 1
+        if len(chain) > 1:
+            vf = ["-filter_complex", ";".join(chain) + f";[{last}]format=yuv420p[v]", "-map", "[v]", "-map", "1:a"]
         else:
             vf = ["-vf", base + ",format=yuv420p"]
         subprocess.run(
