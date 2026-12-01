@@ -277,9 +277,21 @@ def follow_banner(text: str, theme: dict | None, out: Path) -> Path:
     return out
 
 
+HOOK_SECONDS = 1.5
+
+
+def still_hook(slide: dict, title: str, theme: dict, out: Path) -> Path:
+    """1枚まとめの前に出すつかみ画面。表を見せる前に、大きな数字1つと短い言葉で止める（12/1 お金で試す）"""
+    cover = {"layout": "cover", "kicker": slide.get("kicker", ""), "top": slide.get("title") or title,
+             "bottom": slide.get("big_label", ""), "big": slide.get("big", "")}
+    hook_frame({"slides": [cover]}, _plain(title), theme, find_font(), out)
+    return out
+
+
 def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS, follow: str = "",
-                    theme: dict | None = None) -> Path:
-    """縦長の1枚画像（1080×1920）をBGM付きのリールにする。follow があれば、最後に「フォローすると〇〇」の帯を重ねる。"""
+                    theme: dict | None = None, hook: dict | None = None, title: str = "") -> Path:
+    """縦長の1枚画像（1080×1920）をBGM付きのリールにする。follow があれば、最後に「フォローすると〇〇」の帯を重ねる。
+    hook（1枚目のスライド）があれば、最初の1.5秒に大きな数字のつかみ画面を出してから表に切りかえる（表を見せる時間は変えない）"""
     import numpy as np
     from scipy.io import wavfile
 
@@ -287,6 +299,8 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
 
     from . import music
 
+    if hook:
+        seconds += HOOK_SECONDS
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         bgm = music.bgm_array(Path(image).parent.name, seconds, 1.0, mood="bright")
@@ -298,13 +312,20 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
         wavfile.write(tmp / "bgm.wav", SR, (np.clip(bgm, -1, 1) * 32767).astype(np.int16))
         base = "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2"
         inputs = ["-loop", "1", "-i", str(image), "-i", str(tmp / "bgm.wav")]
+        chain, last, n = [f"[0:v]{base}[b0]"], "b0", 2
         if follow:
             follow_banner(follow, theme, tmp / "follow.png")
             inputs += ["-loop", "1", "-i", str(tmp / "follow.png")]
             start = max(0.0, seconds - FOLLOW_SECONDS)
-            vf = ["-filter_complex",
-                  f"[0:v]{base}[b];[2:v]format=rgba[f];[b][f]overlay=0:0:enable='gte(t,{start:.2f})',format=yuv420p[v]",
-                  "-map", "[v]", "-map", "1:a"]
+            chain.append(f"[{n}:v]format=rgba[f];[{last}][f]overlay=0:0:enable='gte(t,{start:.2f})'[b1]")
+            last, n = "b1", n + 1
+        if hook:
+            still_hook(hook, title, theme or {}, tmp / "hook.png")
+            inputs += ["-loop", "1", "-i", str(tmp / "hook.png")]
+            chain.append(f"[{n}:v]scale=1080:1920[h];[{last}][h]overlay=0:0:enable='lt(t,{HOOK_SECONDS})'[b2]")
+            last, n = "b2", n + 1
+        if len(chain) > 1:
+            vf = ["-filter_complex", ";".join(chain) + f";[{last}]format=yuv420p[v]", "-map", "[v]", "-map", "1:a"]
         else:
             vf = ["-vf", base + ",format=yuv420p"]
         subprocess.run(
