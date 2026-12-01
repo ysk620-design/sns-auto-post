@@ -280,11 +280,46 @@ def follow_banner(text: str, theme: dict | None, out: Path) -> Path:
 HOOK_SECONDS = 1.5
 
 
-def still_hook(slide: dict, title: str, theme: dict, out: Path) -> Path:
-    """1枚まとめの前に出すつかみ画面。表を見せる前に、大きな数字1つと短い言葉で止める（12/1 お金で試す）"""
-    cover = {"layout": "cover", "kicker": slide.get("kicker", ""), "top": slide.get("title") or title,
-             "bottom": slide.get("big_label", ""), "big": slide.get("big", "")}
-    hook_frame({"slides": [cover]}, _plain(title), theme, find_font(), out)
+def still_hook(slide: dict, title: str, theme: dict, out: Path, background: Path | None = None) -> Path:
+    """1枚まとめの前に出すつかみ画面（12/1 お金で試す）。
+    広告や動画づくりの調べ（12/1）から：無地のタイトル画面は「広告っぽい」と思われて飛ばされやすいので、
+    後ろに本編の表をぼかして見せ（中身があると分かる）、太い白文字＋黒ふちで大きな数字を出し、少しずつ寄る動きを付ける。
+    文字は画面の上から真ん中（下のキャプションと右のボタンに隠れない位置）に置く"""
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+    font_path = find_font()
+    if background and Path(background).exists():
+        bg = Image.open(background).convert("RGB").resize((W, H))
+        bg = bg.filter(ImageFilter.GaussianBlur(10))
+        bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.55)
+    else:
+        bg = Image.new("RGB", (W, H), theme.get("main", "#1f2a44"))
+    d = ImageDraw.Draw(bg)
+    soft = theme.get("accent_soft", "#ffd23f")
+    parts = []  # (文字, 大きさ, 色)
+    if slide.get("kicker"):
+        parts.append((_plain(slide["kicker"]), 58, soft))
+    parts.append((_plain(slide.get("title") or title), 104, "#ffffff"))
+    if slide.get("big"):
+        if slide.get("big_label"):
+            parts.append((_plain(slide["big_label"]), 50, "#ffffff"))
+        parts.append((_plain(slide["big"]).replace("\n", ""), 250, soft))
+    y = 330
+    for text, size, color in parts:
+        lines = [ln for ln in text.split("\n") if ln.strip()] or [""]
+        px = size
+        while px > 30:
+            font = ImageFont.truetype(font_path, px, index=0)
+            if max(d.textlength(ln, font=font) for ln in lines) <= W - 280:
+                break
+            px -= 4
+        lh = int(px * 1.25)
+        for ln in lines:
+            d.text((W // 2 - 40, y + lh // 2), ln, font=font, fill=color, anchor="mm",
+                   stroke_width=max(4, px // 14), stroke_fill="#000000")
+            y += lh
+        y += 26
+    bg.save(out)
     return out
 
 
@@ -320,9 +355,13 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
             chain.append(f"[{n}:v]format=rgba[f];[{last}][f]overlay=0:0:enable='gte(t,{start:.2f})'[b1]")
             last, n = "b1", n + 1
         if hook:
-            still_hook(hook, title, theme or {}, tmp / "hook.png")
-            inputs += ["-loop", "1", "-i", str(tmp / "hook.png")]
-            chain.append(f"[{n}:v]scale=1080:1920[h];[{last}][h]overlay=0:0:enable='lt(t,{HOOK_SECONDS})'[b2]")
+            still_hook(hook, title, theme or {}, tmp / "hook.png", background=image)
+            inputs += ["-i", str(tmp / "hook.png")]
+            frames = int(HOOK_SECONDS * 30)
+            # 少しずつ寄る（動きがある方が止まる）。1.5秒で 1.06倍 → 1.0倍
+            chain.append(f"[{n}:v]scale=2160:3840,zoompan=z='max(1.06-{0.06 / frames:.5f}*on,1)':d={frames}:"
+                         f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,setpts=PTS-STARTPTS[h];"
+                         f"[{last}][h]overlay=0:0:eof_action=pass[b2]")
             last, n = "b2", n + 1
         if len(chain) > 1:
             vf = ["-filter_complex", ";".join(chain) + f";[{last}]format=yuv420p[v]", "-map", "[v]", "-map", "1:a"]
