@@ -14,14 +14,18 @@
     "post_hour_jst": 12,
     "post_window_hours": 3,
     "share_to_feed": false,
-    "credit": "ナレーション　VOICEVOX:冥鳴ひまり",
-    "caption_suffix": "ナレーション：VOICEVOX:冥鳴ひまり",
+    "credit": "ナレーション　VOICEVOX:春日部つむぎ・玄野武宏・青山龍星",
+    "caption_suffix": "ナレーション：VOICEVOX:春日部つむぎ・玄野武宏・青山龍星",
     "voice": {
-      "style_id": 14,
-      "speed": 1.0,
+      "style_id": 8,
+      "speed": 1.1,
       "pause": 1.5,
       "gap": 0.6,
-      "bgm_volume": 0.15
+      "bgm_volume": 0.15,
+      "cast": [
+        11,
+        13
+      ]
     }
   },
   "theme": {

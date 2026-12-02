@@ -76,6 +76,29 @@ def _wav_to_float(raw: bytes):
     return w.astype(np.float32) / 32768
 
 
+def speak_line(text: str, voice: dict, turn: int = 0):
+    """1行を読み上げる。「」の中（海外の人の声）は cast の声、外はナレーションの声で読む（12/3 本人と決めた）。
+    cast が無ければ全部ナレーションの声。turn で、行ごとに cast の声を順番に変える。"""
+    import re
+
+    import numpy as np
+
+    cast = [int(c) for c in voice.get("cast") or []]
+    if not cast or "「" not in text:
+        return _wav_to_float(tts.speak(text, voice))
+    parts = [p for p in re.split(r"(「[^」]*」)", text) if p.strip()]
+    gap = np.zeros(int(SR * 0.12), np.float32)
+    out = []
+    for part in parts:
+        if part.startswith("「"):
+            v = {**voice, "style_id": cast[turn % len(cast)], "speed": float(voice.get("cast_speed", voice["speed"]))}
+            out.append(_wav_to_float(tts.speak(part.strip("「」"), v)))
+        else:
+            out.append(_wav_to_float(tts.speak(part, voice)))
+        out.append(gap)
+    return np.concatenate(out[:-1])
+
+
 def make_reel_video(png_dir: Path, lines: list[str], voice: dict, out: Path, motion: list[bool] | None = None,
                     opener: Path | None = None) -> float:
     """画面PNG（01..NN）と台本から、読み上げ＋BGM付きの mp4 を作る。長さ（秒）を返す。
@@ -89,7 +112,10 @@ def make_reel_video(png_dir: Path, lines: list[str], voice: dict, out: Path, mot
     pngs = sorted(png_dir.glob("*.png"))
     if len(pngs) != len(lines):
         raise RuntimeError(f"リールの画面数（{len(pngs)}）と台本の行数（{len(lines)}）が合いません")
-    voices = [_wav_to_float(tts.speak(text, voice)) for text in lines]
+    voices, turn = [], 0
+    for text in lines:
+        voices.append(speak_line(text, voice, turn))
+        turn += "「" in text
     durs = [round(LEAD + len(w) / SR + float(voice["gap"]), 2) for w in voices]
     durs[-1] += 1.0  # 最後は少し余韻
     total = sum(durs)

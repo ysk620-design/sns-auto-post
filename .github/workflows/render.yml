@@ -69,7 +69,7 @@ jobs:
         if: steps.voice.outputs.needs_voice == 'true'
         with:
           path: ~/.cache/voicevox
-          key: voicevox-0.16.2-v1
+          key: voicevox-0.16.2-v2
 
       - name: 読み上げ音声（VOICEVOX）を用意
         if: steps.voice.outputs.needs_voice == 'true'

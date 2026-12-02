@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # リールの読み上げ音声に使う VOICEVOX（音声合成）を用意する。
-# 使う声は「冥鳴ひまり」（1.vvm）。音声を使うときは「VOICEVOX:冥鳴ひまり」のクレジット表記が必要。
+# 使う声は 冥鳴ひまり・春日部つむぎ・玄野武宏・青山龍星。音声を使うときは「VOICEVOX:〇〇」のクレジット表記が必要。
 # 利用規約：https://github.com/VOICEVOX/voicevox_vvm/blob/main/TERMS.txt
 set -euo pipefail
 
@@ -23,7 +23,10 @@ if [ ! -d "$dir/open_jtalk_dic_utf_8-1.11" ]; then
     | tar -xz -C "$dir"
 fi
 
-[ -s "$dir/models/1.vvm" ] || curl -fsSL --retry 3 -o "$dir/models/1.vvm" \
-  "https://github.com/VOICEVOX/voicevox_vvm/releases/download/${core}/1.vvm"
+# 0.vvm＝春日部つむぎ（海外反応のナレーション）、1.vvm＝冥鳴ひまり（虚構図鑑）、4.vvm＝玄野武宏・15.vvm＝青山龍星（海外反応のセリフ）
+for m in 0 1 4 15; do
+  [ -s "$dir/models/$m.vvm" ] || curl -fsSL --retry 3 -o "$dir/models/$m.vvm" \
+    "https://github.com/VOICEVOX/voicevox_vvm/releases/download/${core}/$m.vvm"
+done
 
 python -c "from autopost.story import tts; assert tts.available(); print('VOICEVOX の準備ができました')"
