@@ -46,7 +46,7 @@ class StoryTest(unittest.TestCase):
 
     def test_reel_caption_gets_voice_credit(self):
         caption = posts.compose_reel_caption(self.data, self.cfg)
-        self.assertTrue(caption.endswith("VOICEVOX:冥鳴ひまり"))
+        self.assertTrue(caption.endswith("VOICEVOX:春日部つむぎ・玄野武宏・青山龍星"))
         self.assertEqual(posts.compose_reel_caption(self.data, self.accounts["eigo_1phrase"]),
                          posts.compose_caption(self.data))
 
