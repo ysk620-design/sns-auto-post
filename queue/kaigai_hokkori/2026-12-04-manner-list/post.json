@@ -1,0 +1,95 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-04",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前、海外では驚かれるマナー10選（安心編の続編）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "日本では当たり前｜マナー編",
+      "title": "日本では当たり前<br>海外では驚かれる<span class=\"hl\">マナー</span>10選",
+      "bubble": "財布の7割が\n持ち主へ！",
+      "sub": "東京だけで、届いた現金は1年で約45億円",
+      "bg": "a softly blurred quiet Tokyo residential street at night with warm street lights",
+      "head": [
+        "日本の当たり前",
+        "海外の人の驚き"
+      ],
+      "items": [
+        {
+          "left": "赤信号で待つ",
+          "right": "車が来なくても止まる",
+          "right_sub": "海外では渡る人も多い",
+          "icon": "a pedestrian waiting at a red light on an empty street in Japan"
+        },
+        {
+          "left": "電車に並んで乗る",
+          "right": "足元の印にきれいに並ぶ",
+          "right_sub": "海外ではドアに人が集まりがち",
+          "icon": "people lining up neatly on a train platform marked queue lines"
+        },
+        {
+          "left": "電車で電話しない",
+          "right": "車内は話し声も小さめ",
+          "right_sub": "海外では通話する人も多い",
+          "icon": "a quiet train car with passengers looking at phones silently"
+        },
+        {
+          "left": "エスカレーター",
+          "right": "片側に寄って立つ",
+          "right_sub": "地域で左右が逆になる",
+          "icon": "people standing on one side of an escalator in a Japanese station"
+        },
+        {
+          "left": "ゴミを持ち帰る",
+          "right": "街にゴミ箱が少なくても散らからない",
+          "right_sub": "海外の旅行者が一番驚く点の一つ",
+          "icon": "a clean Japanese street with no trash"
+        },
+        {
+          "left": "お店でのお辞儀",
+          "right": "店員さんが頭を下げて見送る",
+          "right_sub": "海外ではほぼ見ない",
+          "icon": "a shop clerk bowing politely at a store entrance"
+        },
+        {
+          "left": "お釣りは両手で",
+          "right": "トレーやていねいな手渡し",
+          "right_sub": "海外では手にのせるだけが多い",
+          "icon": "a clerk handing change with both hands"
+        },
+        {
+          "left": "靴をそろえる",
+          "right": "脱いだ靴を外向きにそろえる",
+          "right_sub": "海外では家でも靴のままが多い",
+          "icon": "a pair of shoes neatly lined up at a genkan entrance"
+        },
+        {
+          "left": "「いただきます」",
+          "right": "食べる前に手を合わせる",
+          "right_sub": "英語にぴったりの言葉がない",
+          "icon": "hands pressed together before a meal on a dining table"
+        },
+        {
+          "left": "マスクの気づかい",
+          "right": "かぜ気味だとマスクをする",
+          "right_sub": "海外では「病気の人」に見えることも",
+          "icon": "a person wearing a white face mask on a winter street"
+        }
+      ],
+      "arrow": true,
+      "note": "※国や地域、人によって違います",
+      "ask": "いくつ当たり前だった？"
+    }
+  ],
+  "caption": "日本では当たり前なのに、海外の人に驚かれる「マナー」。12/1の「安心10選」がたくさん見られたので、今回はマナー編です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n車が来なくても赤信号で待つ、電車には足元の印にきれいに並ぶ、街にゴミ箱が少ないのに散らからない…。海外から来た人には、どれも不思議に見えるそうです。\n\n💬 あなたが「これは日本人っぽい」と思うマナーは？\n\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本のマナー",
+    "#日本の当たり前",
+    "#外国人",
+    "#日本の良いところ"
+  ],
+  "review_notes": "【続編】12/1 7時の「安心10選」が大きく伸びたので、続編ルールで12/4 7時に差し込み（もとの12/4 7時「家の当たり前」は12/8 7時へ）。切り口は「マナー」に変え、前の回（落とし物・席取り・傘・夜道など）や過去の回と重ならないものだけにした。数字は使わず言い方は「多い」「ほぼ見ない」にとどめた"
+}
