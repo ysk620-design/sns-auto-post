@@ -1,0 +1,59 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-05",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "仕事納めで差がつくふるまい（忘年会の続編）",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "12月の最終日で差がつく",
+      "title": "仕事納めで<br><span class=\"hl\">差がつく</span>ふるまい",
+      "left": {
+        "label": "損する人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, leaving a messy desk in a hurry, tired"
+      },
+      "right": {
+        "label": "得する人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, bowing politely to a colleague next to a tidy desk, smiling"
+      },
+      "rows": [
+        {
+          "ng": "机がそのまま",
+          "ok": "机と共有フォルダを片づける"
+        },
+        {
+          "ng": "だまって帰る",
+          "ok": "お世話になった人に一言"
+        },
+        {
+          "ng": "1月の仕事は白紙",
+          "ok": "年明けの3つを書き出す"
+        },
+        {
+          "ng": "休み中も通知チェック",
+          "ok": "不在の連絡をして休む"
+        },
+        {
+          "ng": "年明けにあいさつなし",
+          "ok": "仕事始めに一言メール"
+        },
+        {
+          "ng": "今年のふり返りゼロ",
+          "ok": "できたことを3つメモ"
+        }
+      ],
+      "verdict": "最後の1日で「来年の印象」が決まる",
+      "ask": "仕事納めはいつ？"
+    }
+  ],
+  "caption": "今年の仕事納めが近い同期に送ってあげて。\n忘年会のふるまいがたくさん見てもらえたので、今回は仕事納めの日。\n最後の1日の過ごし方で、年明けに「あの人、ちゃんとしてる」と思われるかが決まります。\n\n✅ 机と共有フォルダを片づける\n✅ お世話になった人に一言\n✅ 年明けにやる3つを書き出して帰る\n\n💬 あなたの仕事納めはいつ？\n\n📌 保存して、最終日に見返してね\n👤 フォローすると、仕事で差がつく考え方が毎日わかる → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#20代",
+    "#忘年会",
+    "#新社会人",
+    "#シゴトの差"
+  ],
+  "review_notes": "【続編】12/2の「忘年会で差がつくふるまい」が大きく伸びたので、続編ルールで12/5 21時に差し込み（もとの12/5 21時「休日で回復する人」は12/6 21時へ）。切り口は仕事納めの日に変えた。ここに実体験を一言（仕事納めの日にやっていること）"
+}
