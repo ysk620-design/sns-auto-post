@@ -1,0 +1,103 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-06",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "外国人が驚く日本の駅Tier表（電車Tier表の続編）",
+  "slides": [
+    {
+      "layout": "tier",
+      "kicker": "海外の反応から｜電車の次は駅",
+      "title": "外国人が驚く<br>日本の<span class=\"hl\">駅</span>Tier表",
+      "bubble": "遅れたら\n証明書が出る！",
+      "bg": "a softly blurred Japanese train station platform at dusk with a train arriving",
+      "tiers": [
+        {
+          "rank": "S",
+          "label": "信じられない",
+          "items": [
+            {
+              "name": "ホームドア",
+              "icon": "platform screen doors on a Japanese train platform",
+              "note": "落ちない工夫"
+            },
+            {
+              "name": "駅ナカ",
+              "icon": "a busy shopping arcade inside a Japanese station",
+              "note": "改札内で買い物"
+            },
+            {
+              "name": "白手袋",
+              "icon": "a station staff member wearing white gloves",
+              "note": "駅員さんの正装"
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "label": "感動した",
+          "items": [
+            {
+              "name": "足元の案内",
+              "icon": "colorful direction lines painted on a station floor",
+              "note": "床の色で道案内"
+            },
+            {
+              "name": "ICで1秒",
+              "icon": "a hand tapping a transit IC card at a ticket gate",
+              "note": "改札をタッチ"
+            },
+            {
+              "name": "コインロッカー",
+              "icon": "rows of coin lockers in a station",
+              "note": "どの駅にも"
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "label": "便利！",
+          "items": [
+            {
+              "name": "立ち食いそば",
+              "icon": "a bowl of soba at a standing noodle counter in a station",
+              "note": "5分で1杯"
+            },
+            {
+              "name": "駅スタンプ",
+              "icon": "a rubber stamp and an ink pad on a station desk",
+              "note": "集めたくなる"
+            }
+          ]
+        },
+        {
+          "rank": "C",
+          "label": "最初はびっくり",
+          "items": [
+            {
+              "name": "迷路の新宿駅",
+              "icon": "a crowded maze-like underground station passage with many signs",
+              "note": "出口が多すぎ"
+            },
+            {
+              "name": "終電ダッシュ",
+              "icon": "people running to catch the last train at night",
+              "note": "夜中の全力疾走"
+            }
+          ]
+        }
+      ],
+      "note": "※海外の反応をもとにした独断のランクです",
+      "ask": "あなたのSはどれ？"
+    }
+  ],
+  "caption": "電車のTier表をたくさん見てもらえたので、今回は「駅」編。海外の人が驚く日本の駅を、独断でTier表にしました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nSは「信じられない」レベル。ホームドアで線路に落ちない、改札の中で買い物ができる駅ナカ、白い手袋の駅員さん。\nCは「最初はびっくり」。出口がありすぎる新宿駅は、海外の人にもよく迷路と言われます。\n\n💬 あなたの最寄り駅の「当たり前」は？\n\n※独断です\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本の電車",
+    "#ティア表",
+    "#遅延証明書",
+    "#海外のほっこり話"
+  ],
+  "review_notes": "【続編】12/3 22時の「電車Tier表」が大きく伸びたので、続編ルールで12/6 22時に差し込み。切り口は「駅」。電車Tier表（遅延証明書・清掃・指差し確認・整列乗車・発車メロディ・駅弁・満員電車など）とマナー10選の項目とは重ねていない。独断のTier表で、事実の数字は使っていない"
+}
