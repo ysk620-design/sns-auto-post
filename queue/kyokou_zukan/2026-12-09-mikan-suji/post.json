@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-09",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ミカンスジ（みかんの白いすじが取っても出てくるのはこいつが編んでるから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "021",
+      "name": "ミカンスジ",
+      "latin": "Citrus textor",
+      "group": "こたつに棲む編み物獣のなかま",
+      "hook_top": "みかんの白いすじ<br>取っても出てくるのは",
+      "hook_bottom": "こいつが編んでる。",
+      "feature": "こたつのみかんに住み<br>夜どおし<b>すじを編む</b>",
+      "ochi": "1本取ると<br>2本編みなおす。",
+      "ask": "すじ全部取る派は🙋",
+      "voice": [
+        "みかんの白いすじ、取っても出てくるのは、こいつが編んでる。",
+        "ミカンスジ。こたつのみかんに住み、夜どおし、すじを編む。",
+        "1本取ると、2本編みなおす。"
+      ],
+      "plate": "a tiny fluffy white creature with big black eyes sitting on a peeled mandarin orange, weaving thin white strings with its little hands",
+      "scene": "a cozy Japanese room with a kotatsu, a tiny white fluffy creature weaving white strings around a peeled mandarin orange on a table"
+    }
+  ],
+  "caption": "みかんのすじを全部取る家族に送ってあげて。\n\n虚構図鑑 No.021「ミカンスジ」\nこたつのみかんに住み、夜どおしすじを編む。1本取ると、2本編みなおす。\n\n🙋 すじ全部取る派はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#みかん",
+    "#虚構図鑑"
+  ],
+  "review_notes": "【動画】本人のGemini動画つき（12/5）。来週の21時用に先に作った回。図鑑番号は12/9 7時=020として021にしてある（週次の投稿づくりで番号がずれたら直す）"
+}
