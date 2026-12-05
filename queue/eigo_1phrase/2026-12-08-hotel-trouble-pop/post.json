@@ -8,7 +8,7 @@
     {
       "layout": "pop",
       "kicker": "保存版｜ホテルのトラブル",
-      "bubble": "フロントに\n電話する前に",
+      "bubble": "海外のホテルで\nガチで困るやつ",
       "title": "それ、<span class=\"hl\">通じません</span><br>ホテルの言いかえ9選",
       "head": [
         "日本語",
@@ -21,6 +21,13 @@
           "right": "There's no hot water.",
           "right_sub": "ゼアズ ノウ ホット ウォーター",
           "icon": "a shower head dripping cold water"
+        },
+        {
+          "left": "カードキーが使えない",
+          "ng": "Card key is broken.",
+          "right": "My key card isn't working.",
+          "right_sub": "マイ キーカード イズント ワーキング",
+          "icon": "a hotel key card with a red light on the door lock"
         },
         {
           "left": "エアコンが壊れた",
@@ -65,13 +72,6 @@
           "icon": "two hotel doors with an arrow between them"
         },
         {
-          "left": "モーニングコール",
-          "ng": "a morning call",
-          "right": "a wake-up call",
-          "right_sub": "ア ウェイカップ コール",
-          "icon": "an old hotel phone with an alarm clock"
-        },
-        {
           "left": "遅めにチェックアウト",
           "ng": "I want to check out late.",
           "right": "Can I get a late checkout?",
@@ -80,10 +80,12 @@
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",
-      "bg": "A cozy hotel lobby with a reception desk and warm lights"
+      "bg": "A cozy hotel lobby with a reception desk and warm lights",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "困ったことある？"
     }
   ],
-  "caption": "海外のホテルで「お湯が出ない！」、英語で言えますか？\nトラブルのときこそ、短い決まり文句が役に立ちます。\n9つのうち、いくつ言えた？\n\n✕ The cooler is broken. → ○ The AC isn't working.\n✕ The toilet doesn't flow. → ○ The toilet won't flush.\n✕ a morning call → ○ a wake-up call\n\n💬 いくつ言えたかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "caption": "海外のホテルで「お湯が出ない！」、英語で言えますか？\nトラブルのときこそ、短い決まり文句が役に立ちます。\n9つのうち、いくつ言えた？\n\n✕ The cooler is broken. → ○ The AC isn't working.\n✕ The toilet doesn't flow. → ○ The toilet won't flush.\n✕ Card key is broken. → ○ My key card isn't working.\n\n💬 海外のホテルで困ったことある？コメントで\n📤 年末年始に旅行する人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
   "hashtags": [
     "#英会話",
     "#ホテル英語",
@@ -91,5 +93,5 @@
     "#海外旅行英語",
     "#それ通じません英語"
   ],
-  "review_notes": "【リールだけ・12/8 7時台・pop・つかみ「それ、通じません」（比較用）×ホテルのトラブル】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 11/26 の旅行・ホテル回（フロント・荷物を預かって・鍵の閉め出し）と重ならないトラブル系に。wake-up call はネイティブ度テスト①の復習（1行）。"
+  "review_notes": "【リールだけ・12/8 7時台・pop・つかみ「それ、通じません」（比較用）×ホテルのトラブル】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 11/26 の旅行・ホテル回（フロント・荷物を預かって・鍵の閉め出し）と重ならないトラブル系に。wake-up call はネイティブ度テスト①の復習（1行）。 【Geminiレビュー後の直し】単語だけで浮いていた「モーニングコール」を、旅行でいちばん焦る「カードキーが使えない」に差し替え（review_notes 上の wake-up call 復習の記述は無効）。吹き出し・フォローの帯・コメントの問いを旅行のトラブル向けに。"
 }

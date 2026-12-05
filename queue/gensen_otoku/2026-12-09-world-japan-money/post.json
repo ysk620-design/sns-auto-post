@@ -100,7 +100,7 @@
     {
       "layout": "cta",
       "title": "住んでみたい国は<br>どこ？",
-      "body": "コメントで教えてね。<br>リクエストが多い国を比べます。",
+      "body": "フォローすると、知らないと損する<br>子育て家計のお金を毎日お届け。",
       "cta": "📌 保存して見返してね"
     }
   ],
@@ -113,5 +113,5 @@
     "#円安"
   ],
   "pr": false,
-  "review_notes": "【国別の検証・カルーセル版】確認日 2026-12-05。出典は12/6 18時（最低賃金 OECD Real minimum wages 2025・https://statisticsoftheworld.com/series/OECD.L.MINWAGE.REAL.HOURLY.PPP.A ）と12/8 18時（The Economist https://github.com/TheEconomist/big-mac-data 2026-07-01）の1枚まとめと同じ。日本の2026年度最低賃金 1,177円 JIL https://www.jil.go.jp/kokunai/blt/backnumber/2026/10/special_03.html 。【確認してほしい点】カルーセルはふだん届きにくいので、国別の型がカルーセルでも届くかの比較用です。"
+  "review_notes": "【国別の検証・カルーセル版】確認日 2026-12-05。出典は12/6 18時（最低賃金 OECD Real minimum wages 2025・https://statisticsoftheworld.com/series/OECD.L.MINWAGE.REAL.HOURLY.PPP.A ）と12/8 18時（The Economist https://github.com/TheEconomist/big-mac-data 2026-07-01）の1枚まとめと同じ。日本の2026年度最低賃金 1,177円 JIL https://www.jil.go.jp/kokunai/blt/backnumber/2026/10/special_03.html 。【確認してほしい点】カルーセルはふだん届きにくいので、国別の型がカルーセルでも届くかの比較用です。 【Geminiのレビュー（12/6〜12/7分）の学びを反映】締めの1枚に送る相手とフォローの理由を入れた。"
 }

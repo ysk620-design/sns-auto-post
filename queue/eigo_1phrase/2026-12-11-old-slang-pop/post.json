@@ -8,7 +8,7 @@
     {
       "layout": "pop",
       "kicker": "保存版｜SNS・若者ことば",
-      "bubble": "それ言うと\n年がバレる？",
+      "bubble": "on fleek は\nもう死語？",
       "title": "それ、<span class=\"hl\">10年前の英語</span><br>SNSの言いかえ8選",
       "head": [
         "日本語",
@@ -16,11 +16,11 @@
       ],
       "items": [
         {
-          "left": "爆笑",
-          "ng": "LOL（声に出して）",
-          "right": "I'm dead.",
-          "right_sub": "アイム デッド",
-          "icon": "a character laughing and rolling on the floor"
+          "left": "完璧",
+          "ng": "on fleek",
+          "right": "on point",
+          "right_sub": "オン ポイント",
+          "icon": "a perfect makeup palette and brush"
         },
         {
           "left": "最強",
@@ -30,18 +30,18 @@
           "icon": "a cute goat wearing a gold crown"
         },
         {
+          "left": "爆笑",
+          "ng": "LOL（声に出して）",
+          "right": "I'm dead.",
+          "right_sub": "アイム デッド",
+          "icon": "a character laughing and rolling on the floor"
+        },
+        {
           "left": "かっこいい！",
           "ng": "Swag!",
           "right": "That's fire!",
           "right_sub": "ザッツ ファイア",
           "icon": "a sneaker with flames"
-        },
-        {
-          "left": "完璧",
-          "ng": "on fleek",
-          "right": "on point",
-          "right_sub": "オン ポイント",
-          "icon": "a perfect makeup palette and brush"
         },
         {
           "left": "ガチで",
@@ -74,10 +74,11 @@
       ],
       "note": "※若者ことばは人や地域で差があります。読みは目安です",
       "sub": "教科書にも載ってない、今の言い方",
-      "bg": "A colorful city street at night with neon lights and young people"
+      "bg": "A colorful city street at night with neon lights and young people",
+      "ask": "使ってたのどれ？"
     }
   ],
-  "caption": "その英語、もしかして10年前のまま？\nSNSや若い人の会話で使われる、今どきの言い方をまとめました。\n8つのうち、いくつ知ってた？\n\n✕ on fleek → ○ on point（完璧）\n✕ the bomb → ○ the GOAT（Greatest Of All Time＝史上最高）\n✕ What's your mail address? → ○ What's your Insta?\n\n若者ことばは人や地域で差があり、流行りもすぐ変わります。まずは聞いてわかればOK。\n\n💬 いくつ言えたかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "caption": "その英語、もしかして10年前のまま？\nSNSや若い人の会話で使われる、今どきの言い方をまとめました。\n8つのうち、いくつ知ってた？\n\n✕ on fleek → ○ on point（完璧）\n✕ the bomb → ○ the GOAT（Greatest Of All Time＝史上最高）\n✕ What's your mail address? → ○ What's your Insta?\n\n若者ことばは人や地域で差があり、流行りもすぐ変わります。まずは聞いてわかればOK。\n\n💬 使ってたのはどれ？番号でコメント\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
   "hashtags": [
     "#英会話",
     "#英語スラング",
@@ -85,5 +86,5 @@
     "#英語フレーズ",
     "#それ通じません英語"
   ],
-  "review_notes": "【リールだけ・12/11 7時台・pop・つかみ「それ、10年前の英語」×SNS・若者ことば】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 on fleek・swag・the bomb・Word. は「ひと昔前のはやり言葉」としてよく挙げられるもの（the bomb・Word. は10年より古い）。I'm dead.（笑いすぎて死んだ）・No cap.（うそじゃない）・cringe・the GOAT・left on read は今の若者ことば。スラングなので、本人の感覚で強すぎる行があれば差し替えを。"
+  "review_notes": "【リールだけ・12/11 7時台・pop・つかみ「それ、10年前の英語」×SNS・若者ことば】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 on fleek・swag・the bomb・Word. は「ひと昔前のはやり言葉」としてよく挙げられるもの（the bomb・Word. は10年より古い）。I'm dead.（笑いすぎて死んだ）・No cap.（うそじゃない）・cringe・the GOAT・left on read は今の若者ことば。スラングなので、本人の感覚で強すぎる行があれば差し替えを。 【Geminiレビュー後の直し】（12/6〜8のレビューを反映）吹き出しを具体的な言葉に、on fleek を1行目に。"
 }

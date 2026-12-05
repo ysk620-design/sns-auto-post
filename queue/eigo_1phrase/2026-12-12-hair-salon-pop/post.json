@@ -8,7 +8,7 @@
     {
       "layout": "pop",
       "kicker": "保存版｜美容院",
-      "bubble": "海外の美容院で\n失敗しない",
+      "bubble": "shortcut は\n「近道」です",
       "title": "それ、<span class=\"hl\">通じません</span><br>美容院の言いかえ9選",
       "head": [
         "日本語",
@@ -16,11 +16,11 @@
       ],
       "items": [
         {
-          "left": "毛先だけ切って",
-          "ng": "Cut only the end.",
-          "right": "Just a trim, please.",
-          "right_sub": "ジャスト ア トリム プリーズ",
-          "icon": "a pair of hair scissors"
+          "left": "ショートカット",
+          "ng": "shortcut",
+          "right": "a short haircut",
+          "right_sub": "ア ショート ヘアカット",
+          "icon": "a cute character with a short bob"
         },
         {
           "left": "前髪",
@@ -28,6 +28,20 @@
           "right": "bangs",
           "right_sub": "バングズ",
           "icon": "a cute character with neat bangs"
+        },
+        {
+          "left": "メッシュ",
+          "ng": "mesh",
+          "right": "highlights",
+          "right_sub": "ハイライツ",
+          "icon": "hair with bright highlight streaks"
+        },
+        {
+          "left": "毛先だけ切って",
+          "ng": "Cut only the end.",
+          "right": "Just a trim, please.",
+          "right_sub": "ジャスト ア トリム プリーズ",
+          "icon": "a pair of hair scissors"
         },
         {
           "left": "すいてください",
@@ -42,20 +56,6 @@
           "right": "Add some layers.",
           "right_sub": "アッド サム レイヤーズ",
           "icon": "layered wavy hair"
-        },
-        {
-          "left": "メッシュ",
-          "ng": "mesh",
-          "right": "highlights",
-          "right_sub": "ハイライツ",
-          "icon": "hair with bright highlight streaks"
-        },
-        {
-          "left": "ショートカット",
-          "ng": "shortcut",
-          "right": "a short haircut",
-          "right_sub": "ア ショート ヘアカット",
-          "icon": "a cute character with a short bob"
         },
         {
           "left": "刈り上げ",
@@ -80,10 +80,12 @@
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",
-      "bg": "A bright hair salon with mirrors and plants"
+      "bg": "A bright hair salon with mirrors and plants",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "行ったことある？"
     }
   ],
-  "caption": "海外の美容院で「前髪」「すいてください」、英語で言えますか？\nshortcut は「近道」、mesh は「網」。カタカナのままだと伝わりません。\n9つのうち、いくつ言えた？\n\n✕ front hair → ○ bangs（イギリスでは fringe）\n✕ shortcut（近道）→ ○ a short haircut\n✕ mesh（網）→ ○ highlights\n\n💬 いくつ言えたかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "caption": "海外の美容院で「前髪」「すいてください」、英語で言えますか？\nshortcut は「近道」、mesh は「網」。カタカナのままだと伝わりません。\n9つのうち、いくつ言えた？\n\n✕ front hair → ○ bangs（イギリスでは fringe）\n✕ shortcut（近道）→ ○ a short haircut\n✕ mesh（網）→ ○ highlights\n\n💬 海外の美容院、行ったことある？コメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
   "hashtags": [
     "#英会話",
     "#美容院英語",
@@ -91,5 +93,5 @@
     "#海外生活",
     "#それ通じません英語"
   ],
-  "review_notes": "【リールだけ・12/12 21時台・pop・つかみ「それ、通じません」（比較用）×美容院】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 Don't cut too much. でも通じるが、Not too short, please. の方が美容院の決まり文句として自然。straight perm も一部では通じるため、ng は「通じにくい」程度の扱い。【実体験】海外の美容院の思い出があれば一言。"
+  "review_notes": "【リールだけ・12/12 21時台・pop・つかみ「それ、通じません」（比較用）×美容院】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 Don't cut too much. でも通じるが、Not too short, please. の方が美容院の決まり文句として自然。straight perm も一部では通じるため、ng は「通じにくい」程度の扱い。【実体験】海外の美容院の思い出があれば一言。 【Geminiレビュー後の直し】（12/6〜8のレビューを反映）吹き出しを具体的なNGに、ショートカットを1行目に。"
 }
