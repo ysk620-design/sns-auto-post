@@ -8,9 +8,8 @@
     {
       "layout": "bars",
       "kicker": "厚生労働省｜2025年の生命表",
-      "title": "男性の<span class=\"hl\">平均寿命</span><br>日本は何位？",
-      "bubble": "女性は\nほぼトップなのに",
-      "sub": "女性は87.33歳でトップなのに、男性は7位",
+      "title": "女性は世界トップ<br>じゃあ<span class=\"hl\">男性</span>は何位？",
+      "bubble": "日本の男性\n実は…",
       "bg": "a softly blurred sunny park with elderly people walking",
       "items": [
         {
