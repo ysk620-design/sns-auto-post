@@ -1,0 +1,84 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-07",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：海外で誤解されるジェスチャー",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜海外旅行の前に",
+      "bubble": "英語より先に\n手が誤解される",
+      "title": "海外でやると<span class=\"hl\">誤解される</span><br>ジェスチャー9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "手まねき",
+          "a": "「あっち行け」に",
+          "b": "◯ 手のひらを上にして呼ぶ",
+          "icon": "a hand beckoning with the palm facing down"
+        },
+        {
+          "label": "裏ピース",
+          "a": "英国などで〇〇な意味",
+          "b": "◯ 手のひらを前に向ける",
+          "icon": "a hand making a peace sign"
+        },
+        {
+          "label": "OKサイン",
+          "a": "国によって失礼",
+          "b": "◯ 言葉で It's OK! と言う",
+          "icon": "a hand making a circle with thumb and finger"
+        },
+        {
+          "label": "鼻を指して私",
+          "a": "「私」に見えない",
+          "b": "◯ 自分の胸を指す",
+          "icon": "a cute character pointing at its own nose"
+        },
+        {
+          "label": "顔の前で手を振る",
+          "a": "「くさい」に見えることも",
+          "b": "◯ No, thanks. と言う",
+          "icon": "a character waving a hand in front of its face"
+        },
+        {
+          "label": "親指を立てる",
+          "a": "一部の国では失礼",
+          "b": "◯ 中東などでは控えめに",
+          "icon": "a hand giving a thumbs-up"
+        },
+        {
+          "label": "子どもの頭をなでる",
+          "a": "タイなどではNG",
+          "b": "◯ 頭は大切とされる国も",
+          "icon": "a hand patting a small child's head"
+        },
+        {
+          "label": "腕で×",
+          "a": "意味が伝わりにくい",
+          "b": "◯ No. と言葉で伝える",
+          "icon": "a character crossing its arms in an X shape"
+        },
+        {
+          "label": "鼻をすする",
+          "a": "欧米では不快がられる",
+          "b": "◯ 鼻はかむのがマナー",
+          "icon": "a box of tissues"
+        }
+      ],
+      "note": "※国・地域や人によって受け取り方は違います",
+      "ask": "いくつ知ってた？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "日本のつもりの手まねき、海外では「あっち行け」に見えるかも。\n英語が話せても、ジェスチャーで誤解されることがあります。\n9つのうち、いくつ知ってた？\n\n✕ 手のひらを下にして手まねき → ○ 手のひらを上にして呼ぶ\n✕ 鼻を指して「私？」→ ○ 胸を指す\n✕ 顔の前で手を振って「いえいえ」→ ○ No, thanks. と言葉で\n\n裏ピースは、イギリスなどでは失礼な意味になると言われています。国や人によって受け取り方は違うので、迷ったら言葉で伝えるのが安心です。\n\n💬 いくつ知ってたかコメントで\n📌 保存して旅行の前に見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行",
+    "#ジェスチャー",
+    "#異文化コミュニケーション",
+    "#海外旅行英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【型の試し】【リールだけ・12/7 18時台・tiles】新しい題材「ジェスチャー」（md の「危ないかも」の例にあったもの。つかみの比較を崩さないよう、題は10個のつかみ以外の言い方にした）。どれも旅行ガイドや異文化マナーで広く言われている例（手まねき＝欧米で「あっち行け」、裏ピース＝英国・豪州などで侮辱、OKサイン＝ブラジルなどで失礼、親指＝中東・西アフリカの一部で失礼、タイで頭をなでない）。国や人で差があるので note とキャプションに「〜と言われている」を入れた。画像には侮辱の意味の言葉そのものは書かず「〇〇な意味」にした。"
+}

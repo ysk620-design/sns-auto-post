@@ -1,0 +1,87 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-08",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第15弾 世界の風邪ごはん",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第15弾｜風邪ごはん",
+      "bubble": "大人は\nお酒を飲む国も",
+      "title": "風邪をひいたら<br>世界は<span class=\"hl\">何を食べる</span>？",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a bowl of Japanese rice porridge with a pickled plum",
+          "a": "おかゆ・うどん",
+          "b": "卵酒を飲む家も"
+        },
+        {
+          "label": "アメリカ",
+          "icon": "a bowl of chicken noodle soup",
+          "a": "チキンヌードルスープ",
+          "b": "「ママの味」の定番"
+        },
+        {
+          "label": "韓国",
+          "icon": "a bowl of Korean abalone rice porridge",
+          "a": "アワビのおかゆ",
+          "b": "元気をつける特別なおかゆ"
+        },
+        {
+          "label": "イタリア",
+          "icon": "a bowl of tiny star pasta in clear broth",
+          "a": "小さなパスタのスープ",
+          "b": "「パスティーナ」"
+        },
+        {
+          "label": "ロシア",
+          "icon": "a cup of black tea with a spoonful of raspberry jam",
+          "a": "ラズベリージャムの紅茶",
+          "b": "はちみつを入れることも"
+        },
+        {
+          "label": "インド",
+          "icon": "a glass of warm golden turmeric milk",
+          "a": "ターメリックミルク",
+          "b": "ウコン入りの温かい牛乳"
+        },
+        {
+          "label": "フィリピン",
+          "icon": "a bowl of Filipino chicken rice porridge with ginger",
+          "a": "鶏のおかゆ",
+          "b": "しょうが入りの「アロスカルド」"
+        },
+        {
+          "label": "スコットランド",
+          "icon": "a glass mug of hot toddy with lemon and honey",
+          "a": "ウイスキーのお湯割り",
+          "b": "「ホットトディ」大人だけ"
+        },
+        {
+          "label": "ベトナム",
+          "icon": "a bowl of Vietnamese rice porridge with green onions",
+          "a": "ねぎのおかゆ",
+          "b": "熱いうちに食べて汗をかく"
+        }
+      ],
+      "summary": {
+        "label": "9か国のうち",
+        "big": "4か国がおかゆ"
+      },
+      "note": "※国・地域・家庭によって違います。お酒は大人だけ。医学的な効き目の話ではありません",
+      "ask": "あなたの風邪ごはんは？"
+    }
+  ],
+  "caption": "風邪をひいたとき、日本ならおかゆかうどん。世界の人は何を食べているのでしょう？\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nアメリカはチキンヌードルスープ、ロシアはラズベリージャムを入れた紅茶、インドはウコン入りの温かい牛乳。\nスコットランドでは、大人はウイスキーのお湯割り「ホットトディ」を飲むことも（日本の卵酒に近い？）。\n韓国・フィリピン・ベトナムもおかゆ派で、アジアは「弱ったらおかゆ」が多いんです。\n\n💬 あなたの家の風邪ごはんは？\n\n※国や家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#風邪ごはん",
+    "#おかゆ",
+    "#世界の料理",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【当たり狙い】plans の「風邪をひいたときに食べるもの（国別）」を「日本では当たり前」シリーズ型にした（第15弾）。送りたい相手＝風邪をひいた友だち・家族。確認日 2026-12-05。数字は使っていない（summary の「4か国」は表の中の数：日本・韓国・フィリピン・ベトナム）。各国の料理は家庭の風邪の定番としてよく紹介されるもの：米 chicken noodle soup／韓 전복죽（アワビ粥）／伊 pastina in brodo（「イタリアのペニシリン」とも）／露 чай с малиновым вареньем／印 haldi doodh（ターメリックミルク）／比 arroz caldo／スコットランド hot toddy／越 cháo hành（ねぎ粥。熱いうちに食べて汗をかく）。効き目をうたう書き方はしていない（note に明記）。お酒の話があるので note に「大人だけ」。日本の b「卵酒を飲む家も」は昔ながらの民間の習慣。なじみがなければ「スポーツドリンクも」に変えてもよい（商品名は出さない）"
+}

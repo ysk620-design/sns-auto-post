@@ -1,0 +1,91 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-11",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "日本旅行にいちばん長くいる国ランキング",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "観光庁の調査｜2025年",
+      "title": "日本旅行に<br>いちばん<span class=\"hl\">長くいる国</span>",
+      "bubble": "韓国は\n3.4泊",
+      "sub": "観光で来た人の平均。全体の平均は7.1泊",
+      "bg": "a softly blurred Japanese hotel room with a suitcase by the window",
+      "items": [
+        {
+          "name": "フランス",
+          "value": "16.5泊",
+          "num": 16.5,
+          "icon": "a small French flag on a short stick",
+          "note": "2週間以上"
+        },
+        {
+          "name": "ドイツ",
+          "value": "15.2泊",
+          "num": 15.2,
+          "icon": "a small German flag on a short stick"
+        },
+        {
+          "name": "イタリア",
+          "value": "13.4泊",
+          "num": 13.4,
+          "icon": "a small Italian flag on a short stick"
+        },
+        {
+          "name": "オーストラリア",
+          "value": "13.2泊",
+          "num": 13.2,
+          "icon": "a small Australian flag on a short stick"
+        },
+        {
+          "name": "スペイン",
+          "value": "13.1泊",
+          "num": 13.1,
+          "icon": "a small Spanish flag on a short stick"
+        },
+        {
+          "name": "英国",
+          "value": "12.8泊",
+          "num": 12.8,
+          "icon": "a small British flag on a short stick"
+        },
+        {
+          "name": "カナダ",
+          "value": "12.5泊",
+          "num": 12.5,
+          "icon": "a small Canadian flag on a short stick"
+        },
+        {
+          "name": "米国",
+          "value": "10.7泊",
+          "num": 10.7,
+          "icon": "a small American flag on a short stick"
+        },
+        {
+          "name": "ロシア",
+          "value": "10.7泊",
+          "num": 10.7,
+          "icon": "a small Russian flag on a short stick"
+        },
+        {
+          "name": "インド",
+          "value": "10.0泊",
+          "num": 10.0,
+          "icon": "a small Indian flag on a short stick"
+        }
+      ],
+      "note": "※観光庁「インバウンド消費動向調査」2025年。観光・レジャー目的の平均泊数（調査した国・地域の中で）",
+      "ask": "旅行は何泊が好き？"
+    }
+  ],
+  "caption": "観光で日本に来た外国人が、いちばん長く泊まる国は？ 1位はフランスで、平均16.5泊でした。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n2位はドイツの15.2泊、3位はイタリアの13.4泊。ヨーロッパの人は2週間ほどかけて、日本をじっくり回る人が多いんです。\nいっぽう近い韓国は3.4泊で、週末に気軽に来る人が多いよう。\n全体の平均は7.1泊でした。\n\n💬 あなたは旅行、何泊がちょうどいい？\n\n※観光・レジャー目的の平均です\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#訪日外国人",
+    "#インバウンド",
+    "#フランス人",
+    "#ランキング"
+  ],
+  "review_notes": "【リールだけの投稿・12/11 22時台・10位までの横棒】確認日 2026-12-05。出典：観光庁「インバウンド消費動向調査」2025年 年次報告書 p.7 図表1-12 平均泊数（国籍・地域別、観光・レジャー目的） https://www.mlit.go.jp/kankocho/content/002003329.pdf 。フランス16.5・ドイツ15.2・イタリア13.4・豪州13.2・スペイン13.1・英国12.8・カナダ12.5・米国10.7・ロシア10.7・インド10.0・韓国3.4・全体7.1。※グラフ（棒の図）から読み取った値なので、念のためPDFの p.7 で数字を確かめてください。全目的（留学・仕事を含む）だとベトナムが45.3泊で1位になるので、観光・レジャー目的にしぼった（sub と note に明記）。米国とロシアは同じ10.7泊"
+}

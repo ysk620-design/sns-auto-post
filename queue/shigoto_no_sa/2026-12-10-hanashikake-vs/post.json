@@ -1,0 +1,59 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "話しかけやすい人と話しかけにくい人",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "仕事が集まる人の共通点",
+      "title": "<span class=\"hl\">話しかけやすい人</span>と<br>話しかけにくい人",
+      "left": {
+        "label": "話しかけにくい",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, staring at a laptop with earphones in and a stern face"
+      },
+      "right": {
+        "label": "話しかけやすい",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, turning toward a coworker with a warm smile and open posture"
+      },
+      "rows": [
+        {
+          "ng": "イヤホンで常に作業",
+          "ok": "人が来たら外す"
+        },
+        {
+          "ng": "画面を見たまま返事",
+          "ok": "体ごと向いて聞く"
+        },
+        {
+          "ng": "「今ですか？」と言う",
+          "ok": "「5分後でいい？」"
+        },
+        {
+          "ng": "ため息をつきがち",
+          "ok": "忙しくても表情は明るく"
+        },
+        {
+          "ng": "自分から挨拶しない",
+          "ok": "名前を呼んで挨拶"
+        },
+        {
+          "ng": "相談に正論だけ返す",
+          "ok": "まず「大変だったね」"
+        }
+      ],
+      "verdict": "情報も仕事も、話しかけやすい人に集まる",
+      "ask": "あなたはどっち？"
+    }
+  ],
+  "caption": "「最近、だれにも話しかけられない」と感じている人に送ってあげて。\n話しかけやすい人には、情報もチャンスも自然と集まります。性格ではなく、ちょっとした動きの差です。\n\n✅ 話しかけられたら、イヤホンを外して体ごと向く\n✅ 忙しいときは「今ムリ」ではなく「5分後でいい？」\n✅ 挨拶に名前をつける\n\n明日の朝、だれかの名前を呼んで挨拶してみてください。\nあなたはどっち？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#20代",
+    "#人間関係",
+    "#コミュニケーション",
+    "#シゴトの差"
+  ],
+  "review_notes": "人間関係（いつもの vs）。【話題の出どころ】noteやビジネスメディアで「話しかけやすい人の特徴」「話しかけにくい人」が人気の定番記事。Xでも「イヤホンして仕事する若手」がたびたび話題になる。数字・制度の話はないので出典なし。ここに実体験を一言（話しかけやすい先輩の共通点など）もよいです"
+}

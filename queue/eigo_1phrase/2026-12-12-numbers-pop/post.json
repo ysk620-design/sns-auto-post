@@ -1,0 +1,94 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-12",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：英語の数字の読み方",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜数字の読み方",
+      "bubble": "学校では\n習わなかった",
+      "title": "<span class=\"hl\">読めたらすごい</span><br>英語の数字9選",
+      "head": [
+        "数字",
+        "英語の読み方"
+      ],
+      "items": [
+        {
+          "left": "2026年",
+          "left_sub": "西暦",
+          "right": "twenty twenty-six",
+          "right_sub": "トゥエンティ トゥエンティシックス",
+          "icon": "a calendar for a new year"
+        },
+        {
+          "left": "101号室",
+          "left_sub": "ホテルの部屋番号",
+          "right": "one-oh-one",
+          "right_sub": "ワン オウ ワン",
+          "icon": "a hotel room door"
+        },
+        {
+          "left": "007",
+          "left_sub": "あのスパイ映画",
+          "right": "double-oh seven",
+          "right_sub": "ダブル オウ セヴン",
+          "icon": "a black tuxedo bow tie"
+        },
+        {
+          "left": "1,500円",
+          "left_sub": "値段",
+          "right": "fifteen hundred yen",
+          "right_sub": "フィフティーン ハンドレッド イェン",
+          "icon": "a few coins and a bill"
+        },
+        {
+          "left": "10:45",
+          "left_sub": "時刻",
+          "right": "a quarter to eleven",
+          "right_sub": "ア クォーター トゥ イレヴン",
+          "icon": "a round wall clock"
+        },
+        {
+          "left": "3/4",
+          "left_sub": "分数",
+          "right": "three quarters",
+          "right_sub": "スリー クォーターズ",
+          "icon": "a pizza with one slice missing"
+        },
+        {
+          "left": "0.5",
+          "left_sub": "小数",
+          "right": "point five",
+          "right_sub": "ポイント ファイヴ",
+          "icon": "a glass half full of juice"
+        },
+        {
+          "left": "100万",
+          "left_sub": "大きい数",
+          "right": "a million",
+          "right_sub": "ア ミリオン",
+          "icon": "a big pile of gold coins"
+        },
+        {
+          "left": "1億",
+          "left_sub": "もっと大きい数",
+          "right": "a hundred million",
+          "right_sub": "ア ハンドレッド ミリオン",
+          "icon": "a treasure chest overflowing with coins"
+        }
+      ],
+      "note": "※ほかの読み方もあります（10:45＝ten forty-five など）。読みは目安です"
+    }
+  ],
+  "caption": "「2026年」「101号室」、英語で読めますか？\n数字の読み方は、知らないとその場で固まりがちです。\n9つのうち、いくつ読めた？\n\n2026年 → twenty twenty-six\n101号室 → one-oh-one（0は「オウ」と読むことが多い）\n1,500円 → fifteen hundred yen（one thousand five hundred でもOK）\n\n💬 いくつ読めたかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#英語の数字",
+    "#英語やり直し",
+    "#英語フレーズ",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/12 18時台・pop】新しい題材「数字の読み方」（クイズ感覚で止まって読む想定。✕ はなしで、左に数字と種類）。0.5 は zero point five / point five の両方あり。10:45 は ten forty-five の方が日常ではむしろ多いので note に書いた。"
+}

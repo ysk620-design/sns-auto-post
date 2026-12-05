@@ -1,0 +1,95 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-07",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：電話の直訳しがちな英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜電話",
+      "bubble": "電話の英語が\nいちばん怖い",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>電話の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "（名乗って）田中です",
+          "ng": "I'm Tanaka.",
+          "right": "This is Tanaka.",
+          "right_sub": "ディス イズ タナカ",
+          "icon": "a character holding a phone to its ear"
+        },
+        {
+          "left": "〇〇さんいますか",
+          "ng": "Are you there, Mr. Smith?",
+          "right": "Can I speak to Mr. Smith?",
+          "right_sub": "キャナイ スピーク トゥ ミスター スミス",
+          "icon": "an office phone on a desk"
+        },
+        {
+          "left": "少々お待ちください",
+          "ng": "Please wait a little.",
+          "right": "Hold on a moment.",
+          "right_sub": "ホウルド オン ア モウメント",
+          "icon": "an hourglass next to a phone"
+        },
+        {
+          "left": "電波が悪い",
+          "ng": "I can't hear.",
+          "right": "You're breaking up.",
+          "right_sub": "ユア ブレイキング アップ",
+          "icon": "a smartphone with weak signal bars"
+        },
+        {
+          "left": "折り返します",
+          "ng": "I'll return.",
+          "right": "I'll call you back.",
+          "right_sub": "アイル コール ユー バック",
+          "icon": "a phone with a curved return arrow"
+        },
+        {
+          "left": "もう一度お願いします",
+          "ng": "One more, please.",
+          "right": "Could you say that again?",
+          "right_sub": "クッジュー セイ ザット アゲン",
+          "icon": "a speech bubble with a repeat arrow"
+        },
+        {
+          "left": "伝言をお願いしたい",
+          "ng": "Please tell him.",
+          "right": "Can I leave a message?",
+          "right_sub": "キャナイ リーヴ ア メッセージ",
+          "icon": "a memo pad with a pen"
+        },
+        {
+          "left": "ほかの電話に出ています",
+          "ng": "He's telephoning.",
+          "right": "He's on another line.",
+          "right_sub": "ヒーズ オン アナザー ライン",
+          "icon": "two telephones side by side"
+        },
+        {
+          "left": "間違い電話です",
+          "ng": "You're wrong.",
+          "right": "Wrong number.",
+          "right_sub": "ロング ナンバー",
+          "icon": "a phone with a red cross mark"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "bg": "A cozy modern office with a desk, a phone and big windows"
+    }
+  ],
+  "caption": "電話の英語、相手に意図が伝わっていますか？\n電話では I'm〜 ではなく This is〜 で名乗ります。\n9つのうち、いくつ言えた？\n\n✕ I'm Tanaka. → ○ This is Tanaka.\n✕ I can't hear.（あなたの声が聞こえない）→ ○ You're breaking up.（電波が悪い）\n✕ You're wrong.（あなたは間違っている！）→ ○ Wrong number.\n\n💬 いくつ言えたかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#電話英語",
+    "#ビジネス英語",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/7 7時台・pop・つかみ「それ、伝わってない」×電話】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 「伝わってない」は、文法は通じても意図がずれる（You're wrong. ＝あなたが間違ってる、と聞こえる）ものを中心に選んだ。【実体験】電話で英語が出てこなかった経験があれば一言。"
+}

@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-12",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "アマヨビヤモリ（窓をピカピカにふくと次の日雨が降るのはこいつが呼ぶから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "026",
+      "name": "アマヨビヤモリ",
+      "latin": "Gekko pluviam vocans",
+      "group": "窓に棲む雨呼び獣のなかま",
+      "hook_top": "窓をピカピカにふくと<br>次の日雨なのは",
+      "hook_bottom": "こいつが呼ぶ。",
+      "feature": "窓ガラスにはりつき<br>ピカピカになると<b>雨を呼ぶ</b>",
+      "ochi": "洗車した日は<br>鳥まで呼ぶ。",
+      "ask": "洗車した日に雨だった人は🙋",
+      "voice": [
+        "窓をピカピカにふくと、次の日、雨なのは、こいつが呼ぶから。",
+        "アマヨビヤモリ。窓ガラスにはりつき、ピカピカになると、雨を呼ぶ。",
+        "洗車した日は、鳥まで呼ぶ。"
+      ],
+      "plate": "a small pale blue gecko-like creature with a raindrop-shaped head, translucent skin, big shiny eyes, sticky toes, holding a tiny rain cloud",
+      "scene": "a freshly cleaned shining window of a Japanese apartment, a small pale blue gecko creature stuck to the glass in the center, rain clouds gathering outside"
+    }
+  ],
+  "caption": "大掃除で窓ふきを担当する人に送ってあげて。\n\n虚構図鑑 No.026「アマヨビヤモリ」\n窓ガラスにはりつき、ピカピカになると雨を呼ぶ。洗車した日は、鳥まで呼ぶ。\n\n🙋 洗車した日に雨が降った人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#大掃除",
+    "#虚構図鑑"
+  ],
+  "review_notes": "7時の静止画の回（opener.mp4なし。場面の絵がつかみになる）。"
+}

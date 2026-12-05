@@ -1,0 +1,92 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-11",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "自転車で、それ1.2万円（2026年4月からの反則金）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "2026年4月から自転車に青切符｜16歳以上",
+      "bubble": "ママチャリも\n対象です",
+      "title": "自転車で<br><span class=\"hl\">それ、1.2万円</span>",
+      "big_label": "スマホを見ながら自転車に乗ると、反則金",
+      "big": "12,000<small>円</small>",
+      "sub": "知らずにやっている人、多いかも",
+      "head": [
+        "やりがちな違反",
+        "反則金"
+      ],
+      "items": [
+        {
+          "left": "スマホを見ながら",
+          "right": "12,000円",
+          "left_sub": "ながら運転",
+          "icon": "a smartphone with a red warning sign"
+        },
+        {
+          "left": "下りた踏切に入る",
+          "right": "7,000円",
+          "left_sub": "遮断踏切立入り",
+          "icon": "a railway crossing gate"
+        },
+        {
+          "left": "信号無視",
+          "right": "6,000円",
+          "left_sub": "赤信号で進む",
+          "icon": "a red traffic light"
+        },
+        {
+          "left": "右側を走る・歩道を走る",
+          "right": "6,000円",
+          "left_sub": "通行区分違反（OKな歩道は別）",
+          "icon": "a bicycle on a sidewalk"
+        },
+        {
+          "left": "止まれで止まらない",
+          "right": "5,000円",
+          "left_sub": "一時不停止",
+          "icon": "a red stop sign"
+        },
+        {
+          "left": "傘さし・イヤホン",
+          "right": "5,000円",
+          "left_sub": "都道府県のルール違反",
+          "icon": "an umbrella and earphones"
+        },
+        {
+          "left": "夜の無灯火",
+          "right": "5,000円",
+          "left_sub": "ライトをつけない",
+          "icon": "a bicycle light glowing at night"
+        },
+        {
+          "left": "2人乗り",
+          "right": "3,000円",
+          "left_sub": "幼児用座席の子はOK",
+          "icon": "a mom bicycle with a child seat"
+        },
+        {
+          "left": "横に並んで走る",
+          "right": "3,000円",
+          "left_sub": "並進",
+          "icon": "two bicycles side by side"
+        }
+      ],
+      "rank": true,
+      "arrow": false,
+      "note": "※16歳以上が対象。酒気帯びなどは青切符ではなく刑事手続き。2026年4月1日から",
+      "bg": "A bright and cozy Japanese living room with sunlight and green plants",
+      "ask": "やっちゃってない？"
+    }
+  ],
+  "caption": "自転車の「ながらスマホ」、反則金が1万2,000円なのを知っていますか？\n2026年4月から、16歳以上の自転車の交通違反にも青切符（反則金）が導入されました。ママチャリも対象です。\n\n✅ スマホを見ながら：12,000円\n✅ 信号無視・右側通行や走ってはいけない歩道の走行：6,000円\n✅ 傘さし・イヤホン・無灯火・一時不停止：5,000円\n✅ 2人乗り：3,000円（幼児用座席に乗せた子どもはOK）\n\n歩道は「自転車通行可」の標識がある場所や、13歳未満・70歳以上の人などは走れます。\n\n⚠️ 酒気帯びなどは反則金ではなく刑事手続き（赤切符）です。16歳未満は指導・警告が中心です。\n\n💬 やっちゃってるもの、ない？家族に送ってあげてね\n\n📌 保存して、あとで見返してね\n👤 子育て世帯のお得を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#子育て家計",
+    "#自転車",
+    "#青切符",
+    "#交通ルール",
+    "#子乗せ自転車"
+  ],
+  "review_notes": "【当たり狙い】確認日 2026-12-05。出典：警察庁 自転車の交通反則通告制度（2026年4月1日から・16歳以上・16歳未満は指導警告） https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html/control.html ／反則金の額（携帯電話使用等12,000円、遮断踏切立入り7,000円、信号無視6,000円、通行区分違反6,000円、一時不停止5,000円、ブレーキ不良5,000円、公安委員会遵守事項違反（傘・イヤホン）5,000円、無灯火5,000円、並進3,000円、2人乗り3,000円）Impress Watch https://www.watch.impress.co.jp/docs/news/2010052.html ・福岡市チラシ https://www.city.fukuoka.lg.jp/shimin/seikatsuanzen/life/documents/aokipputirasizenntai.pdf （飲酒は赤切符）。【確認してほしい点】①反則金の一覧は警察庁の『自転車ルールブック』でも確認してください（警察庁のページには金額の表がありませんでした） ②『家族に送ってあげてね』で送りたくなる形にしています ③傘さし・イヤホンは都道府県の規則によるので『都道府県のルール違反』としました。"
+}

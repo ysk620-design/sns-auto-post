@@ -1,0 +1,103 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "外国人に食べてほしい日本の鍋Tier表",
+  "slides": [
+    {
+      "layout": "tier",
+      "kicker": "独断のTier表｜冬は鍋",
+      "title": "外国人に食べてほしい<br>日本の<span class=\"hl\">鍋</span>Tier表",
+      "bubble": "シメの雑炊\nまでが鍋です",
+      "bg": "a softly blurred Japanese dining table with a steaming hot pot",
+      "tiers": [
+        {
+          "rank": "S",
+          "label": "まずこれ",
+          "items": [
+            {
+              "name": "すき焼き",
+              "icon": "a sukiyaki hot pot with thin beef slices and a raw egg dip",
+              "note": "生卵につける"
+            },
+            {
+              "name": "しゃぶしゃぶ",
+              "icon": "chopsticks swishing a thin slice of beef in a hot pot",
+              "note": "しゃぶっと10秒"
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "label": "ハマる",
+          "items": [
+            {
+              "name": "もつ鍋",
+              "icon": "a motsunabe hot pot with cabbage and chives",
+              "note": "福岡の名物"
+            },
+            {
+              "name": "ちゃんこ鍋",
+              "icon": "a big chanko hot pot with chicken and vegetables",
+              "note": "力士の鍋"
+            },
+            {
+              "name": "寄せ鍋",
+              "icon": "a yosenabe hot pot with seafood and vegetables",
+              "note": "なんでも入る"
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "label": "通好み",
+          "items": [
+            {
+              "name": "きりたんぽ鍋",
+              "icon": "a hot pot with grilled rice sticks kiritanpo",
+              "note": "秋田のごはん串"
+            },
+            {
+              "name": "豆乳鍋",
+              "icon": "a creamy white soy milk hot pot",
+              "note": "まろやか"
+            },
+            {
+              "name": "キムチ鍋",
+              "icon": "a red spicy kimchi hot pot",
+              "note": "日本でも定番"
+            }
+          ]
+        },
+        {
+          "rank": "C",
+          "label": "見た目で驚く",
+          "items": [
+            {
+              "name": "あんこう鍋",
+              "icon": "a monkfish hot pot with vegetables",
+              "note": "魚の顔が…"
+            },
+            {
+              "name": "湯豆腐",
+              "icon": "white tofu cubes simmering in a clay pot",
+              "note": "ほぼお湯？"
+            }
+          ]
+        }
+      ],
+      "note": "※海外の反応をもとにした独断のランクです",
+      "ask": "あなたのSの鍋は？"
+    }
+  ],
+  "caption": "寒い日は鍋。海外の人にぜひ食べてほしい日本の鍋を、独断でTier表にしました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nSは、生卵につけるすき焼きと、さっとくぐらせるしゃぶしゃぶ。\nCは「見た目で驚く」枠。あんこう鍋の見た目や、ほぼお湯に見える湯豆腐は、最初はびっくりされがちです。\nシメの雑炊やうどんまでが鍋、というのも海外の人には新鮮だそうです。\n\n💬 あなたのSランクの鍋は？\n\n※独断です\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#鍋",
+    "#鍋料理",
+    "#ティア表",
+    "#日本の冬"
+  ],
+  "review_notes": "【リールだけの投稿・12/10 22時台・Tier表】確認日 2026-12-05。独断のTier表で数字は使っていない。12/2の「冬の当たり前」のおでん、12/2の「おにぎりの具Tier」とは重ねていない。「すき焼きを生卵につける」は海外の人がよく驚く話として定番。C の「ほぼお湯？」はユーモア（湯豆腐好きに失礼に見えるなら「シンプルさに驚く」に）"
+}

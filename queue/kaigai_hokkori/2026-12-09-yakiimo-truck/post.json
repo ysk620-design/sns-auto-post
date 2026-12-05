@@ -1,0 +1,101 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-09",
+  "type": "story",
+  "title": "歌う焼き芋の車と留学生",
+  "icon": "noren:やきいも",
+  "burst": "WHAT?!",
+  "top": "冬の夜、謎の歌声…",
+  "big": "歌うトラックを<br>追いかけたら",
+  "big_size": 100,
+  "chat_title": "<em>歌う焼き芋の車</em>に<br>→ 海外の反応は…",
+  "art": {
+    "cast": "Mia: a cheerful Australian exchange student in her early 20s with long blonde hair in a ponytail, light skin, a green parka and a red striped scarf. The vendor: a kind elderly Japanese man with short gray hair, a white towel tied around his head, a navy work jacket and a warm smile.",
+    "cover": "On a quiet Japanese residential street at dusk in winter, Mia stands in the center with wide surprised eyes and one hand cupped to her ear, as a small white light truck with a wood-fired stone oven on its bed slowly drives toward her with steam rising",
+    "end": "Mia and the elderly vendor smile together under a street light on a cold winter night, Mia holding a steaming roasted sweet potato in a paper bag with both hands, her breath white"
+  },
+  "scenes": [
+    {
+      "title": "冬の帰り道",
+      "mood": "think",
+      "say": "この歌、なに？",
+      "nar": "冬の夕方、静かな住宅街に<br>のんびりした歌声が流れてきた。",
+      "art": "A quiet Japanese residential street at dusk with small houses and power lines; Mia on the right stops walking, tilts her head and listens with a puzzled look, a faint truck light far behind her"
+    },
+    {
+      "title": "ゆっくり走る車",
+      "mood": "wow",
+      "say": "トラックが歌ってる！",
+      "nar": "声の正体は、小さなトラック。<br>歩くくらいの速さで進んでいく。",
+      "art": "A small white light truck with a black stone oven and a little chimney on its bed drives very slowly down the narrow street; Mia on the right points at it with her mouth open in amazement"
+    },
+    {
+      "title": "石の窯",
+      "mood": "love",
+      "clerk": "happy",
+      "look": {
+        "hair": "#9a9a9a",
+        "shirt": "#2b3a67"
+      },
+      "say": "石の中にお芋が！",
+      "nar": "熱い小石の中で、さつまいもを<br>じっくり焼いているのだという。",
+      "art": "The elderly vendor on the left opens the lid of the stone oven on the truck, showing sweet potatoes buried in hot glowing pebbles with steam rising; Mia on the right leans in with sparkling eyes"
+    },
+    {
+      "title": "あつあつの1本",
+      "mood": "happy",
+      "say": "甘い！スイーツみたい",
+      "nar": "割るとほくほくの黄金色。<br>寒い夜に、手も心もぽかぽか。",
+      "art": "Mia on the right breaks a roasted sweet potato in half, revealing golden steaming flesh, and takes a happy bite with closed eyes; the vendor on the left watches with a gentle smile"
+    }
+  ],
+  "comments": [
+    ["🇺🇸", "米国出身の旅行ライター", "アイスクリームの車の代わりに、日本には焼き芋の車がある"],
+    ["🇺🇸", "同じライター", "ひと口目で、甘い香りが口と鼻いっぱいに広がった"],
+    ["🌏", "東京の節約旅行サイト", "焼きたてをひと口食べれば、人気の理由がわかる"],
+    ["🌏", "同じサイト", "昔ながらの雰囲気に、値段のことも忘れてしまう"],
+    ["🌏", "英字新聞の食のコラム", "あつあつの焼き芋は、子どものころの大切な思い出"]
+  ],
+  "stat": {
+    "l1": "焼き上がりのお芋の中",
+    "n1": "70〜80℃",
+    "l2": "じっくり焼く時間",
+    "n2": "約90分",
+    "msg": "低めの温度で時間をかけて焼くから、<br>あの甘さになる。",
+    "src": "出典：LIVE JAPAN（焼き芋屋さんへの取材記事）"
+  },
+  "cta": "あなたは焼き芋の車を<br>追いかけたこと<br>ある？",
+  "reel_script": {
+    "comments": [
+      ["🇺🇸", "米国出身の旅行ライター", "アイスの車の代わりに焼き芋の車"],
+      ["🌏", "東京の節約旅行サイト", "ひと口で人気の理由がわかる"],
+      ["🌏", "英字新聞のコラム", "子どものころの大切な思い出"]
+    ],
+    "nar": [
+      "冬の夜、住宅街に流れる謎の歌声。その正体を追いかけたら…",
+      "冬の夕方、静かな住宅街に、のんびりした歌声が流れてきた。",
+      "声の正体は、小さなトラック。歩くくらいの速さで進んでいく。",
+      "熱い小石の中で、さつまいもをじっくり焼いているのだという。",
+      "割るとほくほくの黄金色。寒い夜に、手も心もぽかぽか。",
+      "アメリカ出身のライターいわく、「アイスの車の代わりに、日本には焼き芋の車がある」",
+      "東京の旅行サイトは、「焼きたてをひと口食べれば、人気の理由がわかる」",
+      "英字新聞のコラムは、「あつあつの焼き芋は、子どものころの大切な思い出」",
+      "実はお芋の中は70から80度。約90分かけて、じっくり焼き上げるんです。",
+      "あなたは焼き芋の車を追いかけたことある？　コメントで教えてね。"
+    ]
+  },
+  "caption": "冬の夕方、住宅街に流れてくるのんびりした歌声…🍠\nその正体は、石焼き芋の車。海外から来た人には「歌うトラック」に見えるそうです。\n\nアメリカ出身の旅行ライターいわく「アイスクリームの車の代わりに、日本には焼き芋の車がある」。\n熱い小石の中で約90分。お芋の中を70〜80℃に保って、じっくり甘くするんだとか。\n\n💬 あなたは焼き芋の車を追いかけたことある？\n📌 保存して友だちにシェア\n🌏 海外が驚いた日本のいい話を毎日お届け → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#焼き芋",
+    "#石焼き芋",
+    "#日本の冬",
+    "#海外のほっこり話"
+  ],
+  "sources": [
+    "LIVE JAPAN（Korey Keen：Instead of Ice Cream Trucks Japan Has... Roasted Sweet Potato Trucks?／With the first bite, the juicy Japanese sweet potato filled my mouth and nostrils with a savory sweet aroma／芋の中は70〜80℃・焼き時間90〜100分） https://livejapan.com/en/article-a0001706",
+    "Tokyo Cheapo（One bite of a just-baked yakiimo explains why／the old-fashioned atmosphere surrounding them... are enough to make you forget their price） https://tokyocheapo.com/food-and-drink/yakiimo-japanese-sweet-potato/",
+    "The Japan Times 2011年（a piping hot sweet potato wrapped in newspaper ... is a precious memory from my childhood） https://japantimes.co.jp/life/2011/11/25/food/sweet-dreams-of-a-childhood-winter-warmer"
+  ],
+  "review_notes": "【カルーセル（漫画）・12/9（水）20時台・今週の1本】確認日 2026-12-05。「あるある」型の再現です。主人公ミア（オーストラリアからの留学生）と焼き芋屋さんは架空で、特定の人の実話には見せていません。海外の声は実在の記事の文を短く訳したもの（だれの声か＝記事の書き手・サイト）。LIVE JAPAN の筆者はネバダ州出身と紹介されているので 🇺🇸。英字新聞のコラムは筆者の国籍が分からないので 🌏（子どものころの思い出なので日本育ちの筆者かもしれません。気になるなら差し替えを）。【数字】stat の「70〜80℃」「約90分」は LIVE JAPAN の焼き芋屋さんへの取材記事（焼き時間は90〜100分と書かれているので「約90分」）。msg の「低めの温度でじっくり焼くと甘くなる」は、さつまいものでんぷんが糖に変わる温度帯の話として一般に知られている説明。【つながり】12/8 の冬グッズTierからは焼き芋の車を外して、こちらで使った。【表紙】top/big は今週ほかの回と言い回しが重ならないようにした（「まさかの」「その正体は」は表紙に使っていない）。【読み方】「70から80度」「黄金色（こがねいろ）」を確認してください。系統：日本の冬・町の風景。ここに実体験を一言（焼き芋の車を追いかけた思い出など）を入れると共感が増えます。"
+}

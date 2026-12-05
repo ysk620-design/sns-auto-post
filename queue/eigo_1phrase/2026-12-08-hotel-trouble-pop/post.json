@@ -1,0 +1,95 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-08",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：ホテルのトラブルの直訳しがちな英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜ホテルのトラブル",
+      "bubble": "フロントに\n電話する前に",
+      "title": "それ、<span class=\"hl\">通じません</span><br>ホテルの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "お湯が出ない",
+          "ng": "Hot water doesn't come.",
+          "right": "There's no hot water.",
+          "right_sub": "ゼアズ ノウ ホット ウォーター",
+          "icon": "a shower head dripping cold water"
+        },
+        {
+          "left": "エアコンが壊れた",
+          "ng": "The cooler is broken.",
+          "right": "The AC isn't working.",
+          "right_sub": "ジ エイシー イズント ワーキング",
+          "icon": "an air conditioner with a sad face"
+        },
+        {
+          "left": "トイレが流れない",
+          "ng": "The toilet doesn't flow.",
+          "right": "The toilet won't flush.",
+          "right_sub": "ザ トイレット ウォウント フラッシュ",
+          "icon": "a white toilet with a question mark"
+        },
+        {
+          "left": "Wi-Fiがつながらない",
+          "ng": "I can't connect Wi-Fi.",
+          "right": "The Wi-Fi is down.",
+          "right_sub": "ザ ワイファイ イズ ダウン",
+          "icon": "a laptop with a broken wifi symbol"
+        },
+        {
+          "left": "タオルが足りない",
+          "ng": "Towel is not enough.",
+          "right": "Can I get more towels?",
+          "right_sub": "キャナイ ゲット モア タオルズ",
+          "icon": "a stack of fluffy white towels"
+        },
+        {
+          "left": "隣がうるさい",
+          "ng": "Next room is noisy.",
+          "right": "It's really loud next door.",
+          "right_sub": "イッツ リアリー ラウド ネクスト ドア",
+          "icon": "a character covering its ears next to a wall"
+        },
+        {
+          "left": "部屋を変えたい",
+          "ng": "Change my room.",
+          "right": "Can I switch rooms?",
+          "right_sub": "キャナイ スウィッチ ルームズ",
+          "icon": "two hotel doors with an arrow between them"
+        },
+        {
+          "left": "モーニングコール",
+          "ng": "a morning call",
+          "right": "a wake-up call",
+          "right_sub": "ア ウェイカップ コール",
+          "icon": "an old hotel phone with an alarm clock"
+        },
+        {
+          "left": "遅めにチェックアウト",
+          "ng": "I want to check out late.",
+          "right": "Can I get a late checkout?",
+          "right_sub": "キャナイ ゲッタ レイト チェックアウト",
+          "icon": "a hotel key card with a clock"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "bg": "A cozy hotel lobby with a reception desk and warm lights"
+    }
+  ],
+  "caption": "海外のホテルで「お湯が出ない！」、英語で言えますか？\nトラブルのときこそ、短い決まり文句が役に立ちます。\n9つのうち、いくつ言えた？\n\n✕ The cooler is broken. → ○ The AC isn't working.\n✕ The toilet doesn't flow. → ○ The toilet won't flush.\n✕ a morning call → ○ a wake-up call\n\n💬 いくつ言えたかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#ホテル英語",
+    "#旅行英語",
+    "#海外旅行英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/8 7時台・pop・つかみ「それ、通じません」（比較用）×ホテルのトラブル】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 11/26 の旅行・ホテル回（フロント・荷物を預かって・鍵の閉め出し）と重ならないトラブル系に。wake-up call はネイティブ度テスト①の復習（1行）。"
+}

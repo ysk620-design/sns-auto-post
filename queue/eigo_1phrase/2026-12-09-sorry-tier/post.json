@@ -1,0 +1,93 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-09",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：「ごめん」の英語Tier表",
+  "slides": [
+    {
+      "layout": "tier",
+      "kicker": "独断｜使いやすさ",
+      "bubble": "Sorry だけだと\n重いときも",
+      "title": "<span class=\"hl\">「ごめん」</span>の英語<br>使いどころTier表",
+      "tiers": [
+        {
+          "rank": "S",
+          "label": "どこでも使える",
+          "items": [
+            {
+              "name": "Sorry!",
+              "note": "ごめん！",
+              "icon": "a cute character bowing slightly with a sweat drop"
+            },
+            {
+              "name": "So sorry!",
+              "note": "本当にごめん",
+              "icon": "a cute character with teary eyes holding its hands together"
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "label": "友だちに",
+          "items": [
+            {
+              "name": "My bad.",
+              "note": "あ、オレのせい",
+              "icon": "a cute character scratching its head with a grin"
+            },
+            {
+              "name": "Oops!",
+              "note": "やっちゃった",
+              "icon": "a spilled coffee cup"
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "label": "メール・仕事",
+          "items": [
+            {
+              "name": "My fault.",
+              "note": "私のミスです",
+              "icon": "a character raising its hand honestly"
+            },
+            {
+              "name": "Apologies",
+              "note": "失礼しました",
+              "icon": "a neat envelope with a small bow"
+            }
+          ]
+        },
+        {
+          "rank": "C",
+          "label": "場面を選ぶ",
+          "items": [
+            {
+              "name": "Excuse me",
+              "note": "通ります・あの",
+              "icon": "a character squeezing through a crowd"
+            },
+            {
+              "name": "Pardon?",
+              "note": "もう一度？",
+              "icon": "a big ear with a question mark"
+            }
+          ]
+        }
+      ],
+      "note": "※独断です。地域や相手によって感じ方は違います",
+      "ask": "いつもどれ使う？",
+      "bg": "A cozy New York street with yellow taxis and brownstone buildings in autumn"
+    }
+  ],
+  "caption": "日本人は Sorry を言いすぎ、とよく言われます。\n軽いミスなら My bad. や Oops! で十分なことも。場面で使い分けると自然です。\n\nS：Sorry! ／ So sorry!\nA：My bad. ／ Oops!\nB：My fault. ／ Apologies.\nC：Excuse me ／ Pardon?\n\nExcuse me は「通ります」「あの、すみません」、Pardon? は聞き返しのときの「すみません」です。\n\n💬 いつもどれを使うかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#ネイティブ英語",
+    "#英語ティア表"
+  ],
+  "review_notes": "【次のシリーズ探し】【型の試し】【リールだけ・12/9 18時台・tier】「ごめん・すみません」の使い分け（過去の Tier 表：バイバイ・相づち・了解・すごい と重ならない題材）。並べ方は独断と明記。"
+}

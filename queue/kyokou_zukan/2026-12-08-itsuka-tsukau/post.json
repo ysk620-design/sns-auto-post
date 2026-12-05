@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-08",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "イツカツカウ（大掃除で紙袋が捨てられないのはこいつがささやくから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "018",
+      "name": "イツカツカウ",
+      "latin": "Saccus aliquando utilis",
+      "group": "押し入れに棲むささやき獣のなかま",
+      "hook_top": "大掃除で<br>紙袋が捨てられない",
+      "hook_bottom": "こいつの巣です。",
+      "feature": "押し入れに住み<br>紙袋に<b>「いつか使う」</b>とささやく",
+      "ochi": "捨てた次の日<br>ちょうど必要になる。",
+      "ask": "紙袋が30枚以上ある人は🙋",
+      "voice": [
+        "大掃除で、紙袋が捨てられないのは、こいつの巣だから。",
+        "イツカツカウ。押し入れに住み、紙袋に、いつか使う、とささやく。",
+        "捨てた次の日、ちょうど必要になる。"
+      ],
+      "plate": "a small brown creature made of folded paper bags, big pleading eyes, peeking out of a stack of shopping bags, tiny paper ears",
+      "scene": "inside an open Japanese closet stuffed with paper shopping bags, a small brown paper-bag creature with pleading eyes peeking out in the center"
+    }
+  ],
+  "caption": "紙袋をため込んでる家族に送ってあげて。\n\n虚構図鑑 No.018「イツカツカウ」\n押し入れに住み、紙袋や空き箱に「いつか使う」とささやいて捨てさせない。思い切って捨てた次の日、ちょうど必要になる。\n\n🙋 紙袋が30枚以上ある人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#大掃除",
+    "#虚構図鑑"
+  ],
+  "review_notes": "7時の静止画の回（opener.mp4なし。場面の絵がつかみになる）。大掃除の回はNo.006テトメムシ（漫画を読んで手が止まる）と切り口が別（紙袋・空き箱をためる）"
+}

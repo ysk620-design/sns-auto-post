@@ -1,0 +1,73 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "18歳の3月で止まるお金（私立高校の子なら年約58万円）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "〇歳で変わるお金｜18歳",
+      "bubble": "大学の入学金と\n同じ時期に…",
+      "title": "18歳の3月で<br><span class=\"hl\">止まるお金</span>",
+      "big_label": "私立高校に通う子なら、卒業の春に止まるのは",
+      "big": "年約58<small>万円</small>",
+      "sub": "高校の授業料支援と児童手当がいっしょに終わる",
+      "head": [
+        "止まるお金",
+        "1年で"
+      ],
+      "items": [
+        {
+          "left": "私立高校の授業料支援",
+          "right": "年45.72万円",
+          "left_sub": "就学支援金・高校卒業まで",
+          "icon": "a high school student with a school bag"
+        },
+        {
+          "left": "児童手当（第3子以降）",
+          "right": "年36万円",
+          "left_sub": "その子が18歳の年度末まで",
+          "icon": "three children holding hands"
+        },
+        {
+          "left": "障害年金の子の加算",
+          "right": "年24.38万円",
+          "left_sub": "1人あたり・18歳の年度末まで",
+          "icon": "a pension book with a small coin"
+        },
+        {
+          "left": "児童手当（第1子・第2子）",
+          "right": "年12万円",
+          "left_sub": "18歳の年度末まで",
+          "icon": "a baby bottle with a small coin"
+        },
+        {
+          "left": "公立高校の授業料支援",
+          "right": "年11.88万円",
+          "left_sub": "就学支援金・高校卒業まで",
+          "icon": "a classic school building with a clock"
+        },
+        {
+          "left": "扶養控除（16〜18歳）",
+          "right": "控除38万円",
+          "left_sub": "19歳から特定扶養63万円に増える",
+          "icon": "a magnifying glass over a document"
+        }
+      ],
+      "arrow": false,
+      "note": "※2026年12月時点。私立高校の金額は上限。子の加算は障害基礎年金を受けている場合",
+      "bg": "A warm wooden kitchen table with a piggy bank and notebooks in soft morning light",
+      "ask": "大学資金、準備してる？"
+    }
+  ],
+  "caption": "子どもが18歳になった3月に、止まるお金があるのを知っていますか？\n私立高校に通う子なら、授業料の支援（年45.72万円まで）と児童手当（年12万円）が卒業の春にいっしょに終わります。合わせて年約58万円です。\n\n✅ 児童手当は「18歳の誕生日のあとの最初の3月31日」まで\n✅ 第3子以降の児童手当（月3万円）も、その子が18歳の年度末まで\n✅ 逆に、19〜22歳は扶養控除が38万円→63万円に増える\n\nちょうど大学の入学金を払う時期。小学生のうちから、この春の分を見込んでおくと安心です。\n\n⚠️ 私立高校の支援額は上限で、学校の授業料が安い場合はその額まで。申請が必要です。\n\n💬 大学資金、準備してる？コメントで教えてね\n\n📌 保存して、あとで見返してね\n👤 子育て世帯のお得を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#子育て家計",
+    "#児童手当",
+    "#教育費",
+    "#高校無償化",
+    "#大学資金"
+  ],
+  "review_notes": "確認日 2026-12-05。出典：就学支援金 文部科学省 https://www.mext.go.jp/a_menu/shotou/mushouka/1342600.htm （私立全日制 年457,200円・公立 月9,900円）／児童手当 大阪府 https://www.pref.osaka.lg.jp/o090130/kateishien/teate/jite_202410.html ／障害基礎年金の子の加算 243,800円 日本年金機構 https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20150514.html 。扶養控除（16〜18歳38万円・19〜22歳の特定扶養63万円）は所得税の基本の額で、16〜18歳の縮小は見送り（大和総研 https://www.dir.co.jp/report/research/law-research/tax/20251225_025492.pdf などの報道。今回は国税庁のページで再確認していません）。【計算】45.72＋12＝57.72→年約58万円。【確認してほしい点】①『〇歳でもらえるお金』の続き（18歳で止まる側）です ②読者が未就学〜小学生の親なので、キャプションで「今から見込む」につなげました。"
+}

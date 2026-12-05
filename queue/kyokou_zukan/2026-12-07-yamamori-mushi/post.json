@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-07",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "ヤマモリムシ（実家に帰るとご飯が山盛りなのはこいつが盛ってるから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "016",
+      "name": "ヤマモリムシ",
+      "latin": "Oryza montana parentalis",
+      "group": "台所に棲む給仕虫のなかま",
+      "hook_top": "実家に帰ると<br>ご飯が山盛りなのは",
+      "hook_bottom": "こいつが盛ってる。",
+      "feature": "実家の台所に住み<br>帰省した子の茶碗を<b>山盛り</b>にする",
+      "ochi": "「もうお腹いっぱい」で<br>おかずが1品増える。",
+      "ask": "帰省で3kg太った人は🙋",
+      "voice": [
+        "実家に帰ると、ご飯が山盛りなのは、こいつが盛ってる。",
+        "ヤマモリムシ。実家の台所に住み、帰省した子の茶碗を、山盛りにする。",
+        "もうお腹いっぱい、と言うと、おかずが1品増える。"
+      ],
+      "plate": "a small round beetle-like creature with a rice-bowl-shaped white shell piled high with rice, tiny arms holding a rice paddle, kind round eyes",
+      "scene": "a warm Japanese family kitchen table, a small round beetle creature with a rice-bowl shell piling rice high into a bowl in the center"
+    }
+  ],
+  "caption": "年末に帰省する友だちに送ってあげて。\n\n虚構図鑑 No.016「ヤマモリムシ」\n実家の台所に住み、帰省した子の茶碗を山盛りにする。「もうお腹いっぱい」と言うと、おかずが1品増える。\n\n🙋 帰省するたびに太って帰る人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#帰省",
+    "#虚構図鑑"
+  ],
+  "review_notes": "7時の静止画の回（opener.mp4なし。場面の絵がつかみになる）。帰省シーズン前。家族・友だちに送られやすいあるある"
+}

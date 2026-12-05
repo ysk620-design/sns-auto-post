@@ -1,0 +1,97 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-08",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界でいちばん雪が降る街ランキング",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "米国の気象会社の発表から",
+      "title": "世界でいちばん<br><span class=\"hl\">雪が降る街</span>",
+      "bubble": "上位3つは\nぜんぶ日本！",
+      "sub": "人口10万人以上の街の、1年の平均の雪の量",
+      "bg": "a softly blurred snowy Japanese city street at night with deep snow walls",
+      "items": [
+        {
+          "name": "青森市",
+          "value": "約792cm",
+          "num": 792,
+          "icon": "a snowy Japanese city with very tall snow walls along the road",
+          "note": "大人の背の4倍以上"
+        },
+        {
+          "name": "札幌市",
+          "value": "約485cm",
+          "num": 485,
+          "icon": "snow sculptures in a snowy Japanese park"
+        },
+        {
+          "name": "富山市",
+          "value": "約363cm",
+          "num": 363,
+          "icon": "snowy mountains behind a quiet Japanese town"
+        },
+        {
+          "name": "セントジョンズ",
+          "value": "約333cm",
+          "num": 333,
+          "icon": "a small Canadian flag on a short stick",
+          "note": "カナダ"
+        },
+        {
+          "name": "シラキュース",
+          "value": "約315cm",
+          "num": 315,
+          "icon": "a small American flag on a short stick",
+          "note": "アメリカ"
+        },
+        {
+          "name": "ケベック",
+          "value": "約315cm",
+          "num": 315,
+          "icon": "a small Canadian flag on a short stick",
+          "note": "カナダ"
+        },
+        {
+          "name": "サグネ",
+          "value": "約312cm",
+          "num": 312,
+          "icon": "a small Canadian flag on a short stick",
+          "note": "カナダ"
+        },
+        {
+          "name": "秋田市",
+          "value": "約272cm",
+          "num": 272,
+          "icon": "a snowy Japanese countryside with thatched roofs"
+        },
+        {
+          "name": "ロチェスター",
+          "value": "約251cm",
+          "num": 251,
+          "icon": "a small American flag on a short stick",
+          "note": "アメリカ"
+        },
+        {
+          "name": "バッファロー",
+          "value": "約241cm",
+          "num": 241,
+          "icon": "a small American flag on a short stick",
+          "note": "アメリカ"
+        }
+      ],
+      "note": "※米AccuWeather（2016年）の年間平均降雪量をcmに直した値。気象庁の平年値（1991〜2020年）では青森市は567cm",
+      "ask": "雪かきしたことある？"
+    }
+  ],
+  "caption": "世界でいちばん雪が降る街は、日本の青森市。しかも上位3つは、ぜんぶ日本の街でした。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nアメリカの気象会社が、人口10万人以上の街の1年の平均の雪の量を比べたランキング。\n1位の青森市は約792cm、2位の札幌市は約485cm、3位の富山市は約363cm。\n海外では「こんなに雪が降るのに、街がふつうに動いているのがすごい」と驚かれることも。\n\n💬 あなたの街は1年でどれくらい雪が降る？\n\n※気象庁の平年値では青森市は567cmです\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#青森",
+    "#雪国",
+    "#大雪",
+    "#世界ランキング"
+  ],
+  "review_notes": "【リールだけの投稿・12/8 18時台・10位までの横棒】確認日 2026-12-05。出典：AccuWeather「Top 10 snowiest major cities around the world」2016年1月 https://www.accuweather.com/en/weather-news/top-10-snowiest-major-cities-around-the-world/375130 （人口10万人以上・年間平均の降雪量。インチをcmに換算：312→792、191→485、143→363、131→333、124→315、123→312、107→272、99→251、95→241）。5位はシラキュースとケベックが同じ124インチ（記事では同率5位で、サグネが6位）。画像では棒の順に1〜10の番号が付くため、ケベックが6位・サグネが7位に見えます（同率の説明は画像にもキャプションにも入れていません。必要なら一言足してください）。古い（2016年）発表で、気象庁の青森の平年値（1991〜2020年）は567cm なので note とキャプションに書いた（それでも上位の外国の街より多い）。キャプションの「街がふつうに動いているのがすごい」は特定の人の発言ではない言い回し。青森の note「大人の背の4倍以上」は792cm÷170cm≒4.7から"
+}

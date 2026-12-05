@@ -1,0 +1,96 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-07",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "それ、上司は気にしてます メールの言いかえ9選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜ビジネスメール",
+      "bubble": "送信ボタンを\n押す前に",
+      "title": "それ、<span class=\"hl\">上司は気にしてます</span><br>メールの言いかえ9選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "依頼するとき",
+          "ng": "至急お願いします",
+          "right": "〇日15時までにお願いします",
+          "right_sub": "「至急」は人によって違う",
+          "icon": "an envelope with a small alarm clock"
+        },
+        {
+          "left": "確認を頼む",
+          "ng": "ご確認ください",
+          "right": "〇〇の点をご確認ください",
+          "right_sub": "どこを見ればいいか書く",
+          "icon": "a document with a highlighted line"
+        },
+        {
+          "left": "返事がこない",
+          "ng": "まだでしょうか",
+          "right": "その後いかがでしょうか",
+          "right_sub": "責めずに状況を聞く",
+          "icon": "a paper plane with a question mark"
+        },
+        {
+          "left": "資料を送る",
+          "ng": "添付しました",
+          "right": "3点添付しました",
+          "right_sub": "数を書くと漏れに気づける",
+          "icon": "three paper clips on a folder"
+        },
+        {
+          "left": "断るとき",
+          "ng": "できかねます。",
+          "right": "〇日以降なら対応できます",
+          "right_sub": "代わりの案をそえる",
+          "icon": "a calendar with an arrow to a later date"
+        },
+        {
+          "left": "お礼",
+          "ng": "ありがとうございました。",
+          "right": "おかげで〇〇できました",
+          "right_sub": "何が助かったかを一言",
+          "icon": "a small gift box with a thank you card"
+        },
+        {
+          "left": "件名",
+          "ng": "お疲れさまです",
+          "right": "【〇日まで】見積の確認",
+          "right_sub": "件名で用件と期限がわかる",
+          "icon": "an email inbox with a red tag"
+        },
+        {
+          "left": "結び",
+          "ng": "以上、よろしくです",
+          "right": "以上、よろしくお願いいたします",
+          "right_sub": "くだけすぎは社外で目立つ",
+          "icon": "a fountain pen signing a letter"
+        },
+        {
+          "left": "CCに入れる",
+          "ng": "（説明なしでCC）",
+          "right": "CC：〇〇さん（ご参考まで）",
+          "right_sub": "なぜ入れたかを一行で",
+          "icon": "two small envelopes connected by a line"
+        }
+      ],
+      "note": "※社風や相手との関係で、ちょうどいい言い方は変わります",
+      "ask": "やってたのはどれ？",
+      "bg": "A clean desk with a laptop showing an email screen and a cup of coffee in soft light"
+    }
+  ],
+  "caption": "メールが多い部署の後輩に送ってあげて。\n上司はメールの中身より先に「この人に任せて大丈夫か」を見ています。言いかえは、ほんの数文字です。\n\n✅ 「至急」→ 期限を日時で書く\n✅ 「ご確認ください」→ どこを見ればいいか書く\n✅ 件名だけで用件と期限がわかるようにする\n\n次に送るメールで、ひとつだけ試してみてください。\nやってたのはどれ？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#ビジネスメール",
+    "#言い換え",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【言いかえ表の試し】英語で届いている「言いかえN選」の表（pop）の仕事版。左に場面、✕にやりがちな言い方、右に言いかえ、小さい字に理由。今週の検証「言いかえ表と vs のどちらが届くか」の1本。つかみは企画どおり「それ、上司は気にしてます」。【話題の出どころ】ビジネスメディア・転職サイトの「ビジネスメールの誤用表現」「NG表現」記事が人気の定番（例：https://directscout.recruit.co.jp/contents/article/1273 ）。数字・制度の話はないので出典なし。ここに実体験を一言（言われて直したメールの言い方など）もよいです"
+}

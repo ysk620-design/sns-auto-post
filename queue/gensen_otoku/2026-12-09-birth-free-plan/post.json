@@ -1,0 +1,73 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-09",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "出産が0円に？決まったこと・まだのこと（平均約52万円が0円へ）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "出産費用の無償化｜2026年12月の状況",
+      "bubble": "金額は\nまだ決定ではない",
+      "title": "出産が0円に？<br><span class=\"hl\">決まったこと</span>・まだのこと",
+      "big_label": "正常分娩の平均費用（2024年度）は約52万円。これが",
+      "big": "0<small>円</small>へ",
+      "sub": "法律は成立。2028年6月ごろまでに始まる予定",
+      "head": [
+        "出産のとき",
+        "自己負担"
+      ],
+      "items": [
+        {
+          "left": "正常分娩",
+          "right": "0円（予定）",
+          "left_sub": "標準的な費用を国が決めて直接払う",
+          "icon": "a newborn baby wrapped in a soft blanket"
+        },
+        {
+          "left": "帝王切開などの保険診療",
+          "right": "3割（高額療養費あり）",
+          "left_sub": "今までどおり",
+          "icon": "a hospital bed with a pillow"
+        },
+        {
+          "left": "無痛分娩の麻酔",
+          "right": "今は10万〜20万円が多い",
+          "left_sub": "扱いはまだ決定ではない",
+          "icon": "a calm pregnant woman resting on a sofa"
+        },
+        {
+          "left": "個室・お祝い膳など",
+          "right": "全額自己負担",
+          "left_sub": "標準の費用に入らない",
+          "icon": "a tray with a celebration meal"
+        },
+        {
+          "left": "今の出産育児一時金",
+          "right": "50万円",
+          "left_sub": "当分は今の制度を選ぶ病院も",
+          "icon": "a baby bottle with a small coin"
+        },
+        {
+          "left": "妊婦のための支援給付",
+          "right": "計10万円",
+          "left_sub": "妊娠時と出産後（今もある）",
+          "icon": "a pink mother and child health handbook"
+        }
+      ],
+      "arrow": false,
+      "note": "※2026年12月時点。給付の水準は12月ごろとりまとめ予定で、まだ決定ではありません",
+      "bg": "A bright and cozy Japanese living room with sunlight and green plants",
+      "ask": "どう思う？"
+    }
+  ],
+  "caption": "出産費用が0円になるって本当？決まったことと、まだ決まっていないことをまとめました。\n出産を保険でまかなう法律は2026年に成立。正常分娩の標準的な費用は、自己負担なしになる予定です（2028年6月ごろまでに開始）。\n\n✅ 決まったこと：正常分娩は国が単価を決めて、病院に直接払う形に\n✅ まだ決定ではない：単価・全員に出る定額の給付の金額・無痛分娩の扱い\n✅ 今は：出産育児一時金50万円＋妊婦のための支援給付10万円\n\n個室やお祝い膳などは、無償化のあとも自己負担の見込みです。\n\n⚠️ 制度の全体像は2026年12月ごろにとりまとめの予定。まだ決定ではない部分が多いので、続報が出たらお知らせします。\n\n💬 どう思う？コメントで教えてね\n\n📌 保存して、あとで見返してね\n👤 子育て世帯のお得を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#子育て家計",
+    "#出産費用",
+    "#出産無償化",
+    "#妊娠準備",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "確認日 2026-12-05。出典：厚生労働省 医療保険部会資料 https://www.mhlw.go.jp/content/12401000/001759823.pdf （令和8年法律第31号・6月5日公布、出産の給付体系の見直しは公布後2年以内に政令で定める日、正常分娩は基本単価を設定して保険者から施設へ直接支払い、保険診療部分は一部負担、全妊婦への定額の現金給付の方針、当分の間は施設ごとに現行の一時金も可、令和8年12月頃に給付水準を含む全体像をとりまとめ予定）／補助金ポータル https://hojyokin-portal.jp/columns/shussan-mushouka （令和6年度の正常分娩の全国平均 約52万円、無痛分娩の麻酔の相場10万〜20万円）／妊婦のための支援給付 横浜市 https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/syussankosodateouen.html 。【確認してほしい点】①画像・キャプションに『まだ決定ではない』を入れました ②平均約52万円と無痛分娩の相場は民間のまとめ記事の数字です（厚労省の資料の数字に差し替えられるならその方が確実） ③12月中に給付水準がとりまとめられたら、速報の1枚まとめで続編を出せます。"
+}

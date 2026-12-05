@@ -1,0 +1,59 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-11",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "転職で年収が上がる人と下がる人",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "転職で上がるのは約4割",
+      "title": "転職で<span class=\"hl\">年収が上がる人</span>と<br>下がる人",
+      "left": {
+        "label": "下がる人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, looking at a smaller paycheck with a confused frown"
+      },
+      "right": {
+        "label": "上がる人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, holding a job offer letter with a bright confident smile"
+      },
+      "rows": [
+        {
+          "ng": "今の会社が嫌で動く",
+          "ok": "やりたい仕事で動く"
+        },
+        {
+          "ng": "求人の年収だけ見る",
+          "ok": "手当と残業代も比べる"
+        },
+        {
+          "ng": "希望年収を言わない",
+          "ok": "根拠をつけて伝える"
+        },
+        {
+          "ng": "辞めてから探す",
+          "ok": "働きながら探す"
+        },
+        {
+          "ng": "1社だけ受ける",
+          "ok": "複数社で比べる"
+        },
+        {
+          "ng": "経歴に「担当」だけ",
+          "ok": "実績を数字で書く"
+        }
+      ],
+      "verdict": "上がる人は「辞める前」に動いている",
+      "ask": "転職、考えたことある？"
+    }
+  ],
+  "caption": "転職を考えはじめた同期に送ってあげて。\n厚生労働省の調査では、転職して前の会社より賃金が増えた人は40.5%、減った人は29.4%（2024年）。上がるか下がるかは、動き方で変わります。\n\n✅ 求人の年収は、手当・残業代・賞与の中身まで比べる\n✅ 希望年収は「根拠」とセットで伝える\n✅ できれば働きながら探して、複数社を比べる\n\n※調査の数字は全年代・全業種の結果です\n\n転職、考えたことある？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#転職",
+    "#20代",
+    "#年収アップ",
+    "#キャリア",
+    "#シゴトの差"
+  ],
+  "review_notes": "年収・お金の回（いつもの vs）。【話題の出どころ】転職サイトの年収調査・「転職で年収アップ」記事が常に人気。年末年始は転職を考える人が増える時期としてニュースでも取り上げられる。確認日 2026-12-05。出典：厚生労働省「令和6年 雇用動向調査結果の概要」 https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/25-2/dl/siryo.pdf （転職入職者の賃金変動：前職より「増加」40.5%、「減少」29.4%）。kicker の「約4割」はこの40.5%。12/5 の「年収が上がる人と上がらない人」（社内での上げ方）とは、転職での上げ方に切り口を分けた（行の中身も重ならないようにした）"
+}

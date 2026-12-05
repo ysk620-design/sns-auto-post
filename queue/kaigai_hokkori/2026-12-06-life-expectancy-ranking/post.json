@@ -1,0 +1,92 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-06",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "男性の平均寿命 世界ランキング",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "厚生労働省｜2025年の生命表",
+      "title": "男性の<span class=\"hl\">平均寿命</span><br>日本は何位？",
+      "bubble": "女性は\nほぼトップなのに",
+      "sub": "女性は87.33歳でトップなのに、男性は7位",
+      "bg": "a softly blurred sunny park with elderly people walking",
+      "items": [
+        {
+          "name": "スウェーデン",
+          "value": "82.52歳",
+          "num": 82.52,
+          "icon": "a small Swedish flag on a short stick",
+          "note": "1位"
+        },
+        {
+          "name": "スイス",
+          "value": "82.40歳",
+          "num": 82.4,
+          "icon": "a small Swiss flag on a short stick"
+        },
+        {
+          "name": "イタリア",
+          "value": "81.74歳",
+          "num": 81.74,
+          "icon": "a small Italian flag on a short stick"
+        },
+        {
+          "name": "ノルウェー",
+          "value": "81.61歳",
+          "num": 81.61,
+          "icon": "a small Norwegian flag on a short stick"
+        },
+        {
+          "name": "キプロス",
+          "value": "81.44歳",
+          "num": 81.44,
+          "icon": "a small Cypriot flag on a short stick"
+        },
+        {
+          "name": "スペイン",
+          "value": "81.38歳",
+          "num": 81.38,
+          "icon": "a small Spanish flag on a short stick"
+        },
+        {
+          "name": "日本",
+          "value": "81.35歳",
+          "num": 81.35,
+          "icon": "a small Japanese flag on a short stick",
+          "note": "女性は87.33歳"
+        },
+        {
+          "name": "シンガポール",
+          "value": "81.23歳",
+          "num": 81.23,
+          "icon": "a small Singaporean flag on a short stick"
+        },
+        {
+          "name": "オーストラリア",
+          "value": "81.06歳",
+          "num": 81.06,
+          "icon": "a small Australian flag on a short stick"
+        },
+        {
+          "name": "アイスランド",
+          "value": "80.90歳",
+          "num": 80.9,
+          "icon": "a small Icelandic flag on a short stick"
+        }
+      ],
+      "note": "※厚労省「令和7年簡易生命表」の国際比較（各国の最新値・年はばらばら）。参考扱いの香港は男性83.27歳",
+      "ask": "日本は何位だと思った？"
+    }
+  ],
+  "caption": "男性の平均寿命、日本は世界で何位だと思いますか？厚生労働省がまとめた国際比較では、7位でした。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n1位はスウェーデンで82.52歳。日本の男性は81.35歳で、1位とは約1年の差です。\nいっぽう日本の女性は87.33歳で、表の中でいちばん長生き（参考扱いの香港をのぞく）。\n男女の差が大きいのも、日本の特徴です。\n\n💬 あなたのまわりで一番長生きの人は何歳？\n\n※各国の数字は作られた年が違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#平均寿命",
+    "#長生き",
+    "#世界ランキング",
+    "#健康寿命"
+  ],
+  "review_notes": "【リールだけの投稿・12/6 18時台・10位までの横棒】確認日 2026-12-05。出典：厚生労働省「令和7年簡易生命表の概況」参考資料 主な国の平均寿命の年次推移・国際比較 https://www.mhlw.go.jp/toukei/saikin/hw/life/life25/dl/life25-04.pdf 。男性：スウェーデン82.52（2025）・スイス82.4（2024）・イタリア81.744（2025）・ノルウェー81.61（2025）・キプロス81.44（2024）・スペイン81.38（2024）・日本81.35（2025）・シンガポール81.23（2024）・オーストラリア81.06（2022-2024）・アイスランド80.9（2024）。女性：日本87.33が表の中で最高（韓国86.6・スペイン86.53）。香港（男83.27・女88.73）は表の外に「参考」として載っているので、順位から外して note に書いた。「世界で7位」は厚労省の表に載った約50の国の中での順位（すべての国ではない）。気になるなら sub を「厚労省がまとめた国の中で7位」に。"
+}

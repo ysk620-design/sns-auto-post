@@ -1,0 +1,87 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-09",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第16弾 お風呂・銭湯編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第16弾｜お風呂編",
+      "bubble": "家族で\n同じお湯って\n本当？",
+      "title": "日本の<span class=\"hl\">お風呂</span>では当たり前<br>海外では驚かれること",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "洗ってから入る",
+          "icon": "a small wooden stool and bucket at a Japanese bathing area",
+          "a": "日本：湯船の外で洗う",
+          "b": "海外：バスタブの中で洗う国も"
+        },
+        {
+          "label": "家族で同じお湯",
+          "icon": "a deep Japanese bathtub filled with hot water and a lid",
+          "a": "日本：お湯はそのまま",
+          "b": "海外：1人ずつ入れかえる"
+        },
+        {
+          "label": "肩までつかる",
+          "icon": "a person relaxing in a deep square Japanese bathtub",
+          "a": "日本：深い湯船",
+          "b": "海外：浅くて寝そべる形"
+        },
+        {
+          "label": "銭湯の富士山",
+          "icon": "a big mural of Mount Fuji on a public bathhouse wall",
+          "a": "日本：壁いっぱいの絵",
+          "b": "海外：「美術館みたい」"
+        },
+        {
+          "label": "風呂上がりの牛乳",
+          "icon": "a glass bottle of milk next to a towel",
+          "a": "日本：腰に手を当て一気",
+          "b": "海外：「なぜ牛乳？」"
+        },
+        {
+          "label": "タオルを頭に",
+          "icon": "a small folded towel on top of a head in a hot bath",
+          "a": "日本：湯船に入れない",
+          "b": "海外：「なぜ頭に？」"
+        },
+        {
+          "label": "タトゥー",
+          "icon": "a traditional Japanese hot spring entrance with a plain cloth curtain",
+          "a": "日本：断る施設もある",
+          "b": "海外：気にしない国が多い"
+        },
+        {
+          "label": "夜に入る",
+          "icon": "a steaming bathroom at night with warm light",
+          "a": "日本：夜に湯船が多い",
+          "b": "海外：朝シャワーの国も"
+        },
+        {
+          "label": "温泉のマーク",
+          "icon": "a steaming hot spring pool surrounded by rocks",
+          "a": "日本：湯けむりの地図記号",
+          "b": "海外：「焼き肉の印？」"
+        }
+      ],
+      "summary": {
+        "label": "外国人が次の旅で",
+        "big": "温泉は2人に1人"
+      },
+      "note": "※国・家庭・施設によって違います。温泉の数字は観光庁の2025年の調査（次回したいこと51.4%）",
+      "ask": "いくつ当たり前だった？"
+    }
+  ],
+  "caption": "日本のお風呂では当たり前なのに、海外の人に驚かれること。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n体は湯船の外で洗う、家族みんなで同じお湯に入る、肩までつかれる深い湯船。\n銭湯の壁いっぱいの富士山や、風呂上がりの牛乳も「なぜ？」と聞かれる定番です。\n観光庁の調査では、外国人旅行者の2人に1人が「次の旅で温泉に入りたい」と答えています。\n\n💬 あなたはお風呂、夜派？朝派？\n\n※国・家庭・施設によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本のお風呂",
+    "#銭湯",
+    "#温泉",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/9 7時台・タイル（日本では当たり前シリーズ・plans の新しい切り口「お風呂・銭湯」）】確認日 2026-12-05。12/4の「家の当たり前」（毎日湯船・お風呂がしゃべる・トイレとお風呂が別）、12/1のマナー（温泉ははだか）、12/2の冬（ゆず湯）、12/3の便利（自動の風呂わかし）とは重ねていない。summary：観光庁「インバウンド消費動向調査」2025年 年次報告書 p.24 次回したいこと「温泉入浴」51.4%（今回したことは27.0%） https://www.mlit.go.jp/kankocho/content/002003329.pdf 。温泉マーク「焼き肉の印？」は外国人に誤解されやすいと言われた話（2016年に外国人向けの別の記号が作られた）。ユーモアなので、気になるなら「海外：通じないことも」に。タトゥーの icon は文字が入らないようにした。ほかは傾向の言い方で数字ではない"
+}

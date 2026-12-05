@@ -1,0 +1,89 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-06",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：日本人だけが言う英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜友だちとの会話",
+      "bubble": "Let's と Me too\n使いすぎ？",
+      "title": "それ、<span class=\"hl\">日本人だけ</span><br>友だちとの言いかえ8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "ランチ行こう",
+          "ng": "Let's eat lunch together.",
+          "right": "Wanna grab lunch?",
+          "right_sub": "ワナ グラブ ランチ",
+          "icon": "two sandwiches and coffee cups on a table"
+        },
+        {
+          "left": "遊ぼうよ",
+          "ng": "Let's play!",
+          "right": "Wanna hang out?",
+          "right_sub": "ワナ ハング アウト",
+          "icon": "two friends waving at each other"
+        },
+        {
+          "left": "私も（〜じゃない）",
+          "ng": "Me too.",
+          "right": "Me neither.",
+          "right_sub": "ミー ニーザー",
+          "icon": "two characters shaking their heads together"
+        },
+        {
+          "left": "週末、予定ある？",
+          "ng": "Do you have a plan?",
+          "right": "Got any plans?",
+          "right_sub": "ガット エニー プランズ",
+          "icon": "a weekend calendar with a sun sticker"
+        },
+        {
+          "left": "（渡して）どうぞ",
+          "ng": "Please.",
+          "right": "Here you go.",
+          "right_sub": "ヒア ユー ゴウ",
+          "icon": "a hand offering a small gift box"
+        },
+        {
+          "left": "またね",
+          "ng": "See you again.",
+          "right": "See you!",
+          "right_sub": "シー ユー",
+          "icon": "a character waving goodbye at a station"
+        },
+        {
+          "left": "（感謝で）すみません",
+          "ng": "Sorry.",
+          "right": "Thank you so much!",
+          "right_sub": "サンキュー ソー マッチ",
+          "icon": "a character bowing with a pink heart"
+        },
+        {
+          "left": "はい、好きじゃない",
+          "ng": "Yes.（否定の質問に）",
+          "right": "No, I don't.",
+          "right_sub": "ノウ アイ ドウント",
+          "icon": "a character crossing arms in front of broccoli"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "sub": "伝わるけど、ちょっと日本人っぽい",
+      "bg": "A cozy New York street with yellow taxis and brownstone buildings in autumn"
+    }
+  ],
+  "caption": "Let's〜、Me too、Sorry…日本人が使いすぎている英語、ありませんか？\n間違いではないけれど、ネイティブは別の言い方をすることが多い8つです。\n8つのうち、いくつ言えた？\n\n✕ Let's eat lunch together. → ○ Wanna grab lunch?\n✕ Me too.（相手が「〜じゃない」と言ったとき）→ ○ Me neither.\n✕ Sorry.（お礼のつもり）→ ○ Thank you so much!\n\n「好きじゃないの？」と聞かれて「はい（好きじゃない）」は、英語だと No, I don't. になります。\n\n💬 いくつ言えたかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#日常英会話",
+    "#英会話初心者",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/6 21時台・pop・つかみ「それ、日本人だけ」×友だちとの会話】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 Let's〜 は間違いではないので、誘うときは Wanna〜? が多い、という「使いすぎ」の切り口にした。Let's play! は大人どうしだと子どもっぽく聞こえる。【実体験】海外の友だちに Sorry と言って「なんで謝るの？」と言われた、などの一言があると強い。"
+}

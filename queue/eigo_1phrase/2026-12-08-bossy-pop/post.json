@@ -1,0 +1,89 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-08",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：上から目線に聞こえる英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜すすめる・頼む",
+      "bubble": "親切のつもりが\n命令口調に",
+      "title": "それ、<span class=\"hl\">上から目線かも</span><br>すすめ方の言いかえ8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "〜した方がいいよ",
+          "ng": "You had better go.",
+          "right": "You might want to go.",
+          "right_sub": "ユー マイト ウォント トゥ ゴウ",
+          "icon": "a character gently pointing at a map"
+        },
+        {
+          "left": "やってみなよ",
+          "ng": "You should do it.",
+          "right": "Why don't you try it?",
+          "right_sub": "ワイ ドウンチュー トライ イット",
+          "icon": "a character offering a microphone"
+        },
+        {
+          "left": "わかりましたか？",
+          "ng": "Do you understand?",
+          "right": "Does that make sense?",
+          "right_sub": "ダズ ザット メイク センス",
+          "icon": "a whiteboard with a simple diagram"
+        },
+        {
+          "left": "教えてあげる",
+          "ng": "I'll teach you.",
+          "right": "Let me show you.",
+          "right_sub": "レット ミー ショウ ユー",
+          "icon": "a character pointing at a laptop screen"
+        },
+        {
+          "left": "座ってください",
+          "ng": "Please sit down.",
+          "right": "Have a seat.",
+          "right_sub": "ハヴ ア シート",
+          "icon": "a comfy armchair"
+        },
+        {
+          "left": "ご用件は？",
+          "ng": "What do you want?",
+          "right": "How can I help?",
+          "right_sub": "ハウ キャナイ ヘルプ",
+          "icon": "a friendly character at a reception desk"
+        },
+        {
+          "left": "（上司に）よかったです",
+          "ng": "Good job.",
+          "right": "Great presentation!",
+          "right_sub": "グレイト プレゼンテイション",
+          "icon": "a presentation screen with a rising chart"
+        },
+        {
+          "left": "簡単だよ",
+          "ng": "It's easy.",
+          "right": "You'll get the hang of it.",
+          "right_sub": "ユール ゲット ザ ハング オヴ イット",
+          "icon": "a character riding a bicycle for the first time"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "sub": "please を付けても、命令は命令",
+      "bg": "A cozy modern office with a desk, a phone and big windows"
+    }
+  ],
+  "caption": "親切のつもりの英語、上から目線に聞こえているかも。\nhad better は「そうしないと困るよ」という警告に近く、Please sit down. も「座りなさい」の響きがあります。\n8つのうち、いくつ言えた？\n\n✕ You had better go. → ○ You might want to go.\n✕ Do you understand?（理解できた？）→ ○ Does that make sense?\n✕ I'll teach you.（教えてやる）→ ○ Let me show you.\n\n💬 いくつ言えたかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#ビジネス英語",
+    "#ネイティブ英語",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/8 21時台・pop・つかみ「それ、上から目線かも」×すすめる・頼む】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 You should〜 は友だちどうしでは普通に使う言い方なので、画像では「やってみなよ」の場面にとどめた（強く押しつける響きになりうる、という程度）。上司に Good job. は「評価している側」の響きになるとよく言われるので、具体的に褒める言い方に。"
+}

@@ -1,0 +1,88 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-07",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "知らないと損 会社の制度9選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "会社は教えてくれない",
+      "bubble": "就業規則、\n読んだことある？",
+      "title": "知らないと損<br><span class=\"hl\">会社の制度</span>9選",
+      "head": [
+        "制度",
+        "こういうもの"
+      ],
+      "items": [
+        {
+          "left": "住宅手当・家賃補助",
+          "left_sub": "申請しないと出ない会社も",
+          "right": "家賃の一部を会社が負担",
+          "icon": "a small apartment building with a yen coin"
+        },
+        {
+          "left": "資格手当・受験料補助",
+          "left_sub": "受ける前の申請が必要なことも",
+          "right": "資格の費用を会社が出す",
+          "icon": "a certificate with a gold ribbon"
+        },
+        {
+          "left": "書籍・研修の補助",
+          "left_sub": "本代やセミナー代",
+          "right": "自己投資を会社のお金で",
+          "icon": "a stack of business books with a bookmark"
+        },
+        {
+          "left": "企業型DC（企業年金）",
+          "left_sub": "会社が掛金を出す年金",
+          "right": "選ばないと会社の決めた商品で運用",
+          "icon": "a growing plant in a pot made of coins"
+        },
+        {
+          "left": "財形貯蓄",
+          "left_sub": "給料から天引きで積み立て",
+          "right": "勝手に貯まる仕組み",
+          "icon": "a glass jar filling with coins"
+        },
+        {
+          "left": "社員持株会",
+          "left_sub": "奨励金が上乗せされる会社も",
+          "right": "自社株を少しずつ買える",
+          "icon": "a rising stock chart with a small building"
+        },
+        {
+          "left": "福利厚生サービス",
+          "left_sub": "旅行・映画・ジムが割引に",
+          "right": "会員サイトを一度のぞく",
+          "icon": "movie tickets and a gym dumbbell"
+        },
+        {
+          "left": "健康保険組合の補助",
+          "left_sub": "加入している健保による",
+          "right": "保養所・健診・ジムが安く",
+          "icon": "a health insurance card with a small heart"
+        },
+        {
+          "left": "リフレッシュ休暇",
+          "left_sub": "勤続年数で付く会社も",
+          "right": "有給とは別に休める",
+          "icon": "a beach chair under a palm tree"
+        }
+      ],
+      "arrow": false,
+      "note": "※制度があるか・条件は会社によって違います。就業規則や社内ポータルで確認を",
+      "ask": "いくつ使ってた？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light"
+    }
+  ],
+  "caption": "入社1〜3年目の同期に送ってあげて。\n会社の制度は、知っている人だけが得をして、知らない人には誰も教えてくれません。申請しないと0円のものも多いです。\n\n✅ 住宅手当・資格の補助は「申請しないと出ない」会社が多い\n✅ 企業型DCは、運用先を自分で選ばないと会社の決めた商品のまま\n✅ 福利厚生サービスや健保の補助は、会員サイトを一度見るだけで発見がある\n\n今日の昼休みに、社内ポータルの「福利厚生」を1回だけ開いてみてください。\n9つのうち、いくつ使ってた？コメントで教えてください👇\n\n※制度があるか・条件は会社によって違います\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#お金の勉強",
+    "#20代",
+    "#福利厚生",
+    "#社会人",
+    "#シゴトの差"
+  ],
+  "review_notes": "年収・お金の回（pop）。「申請しないと0円」型の損の言い方。【話題の出どころ】転職サイト・マネーメディアの「使わないと損な福利厚生」記事が定番で、知恵袋にも「住宅手当 申請しないともらえない？」の質問が多い。どれも「ある会社なら」の一般論で、金額は出していない（画像とキャプションに「会社によって違う」と入れた）。企業型DCは、加入者が商品を選ばないと規約で決めた「指定運用方法」で運用されるしくみ（会社によって中身は違う）。【確認してほしい点】持株会・リフレッシュ休暇など、20代に身近でないものがあれば差し替えてOK。ここに実体験を一言（使ってよかった制度など）もよいです"
+}

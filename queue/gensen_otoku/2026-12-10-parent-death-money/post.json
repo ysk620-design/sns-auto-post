@@ -1,0 +1,68 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "親が亡くなったら申請しないと0円のお金（死亡一時金は最大32万円）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "いつか来る日のために｜2年で消えるお金",
+      "bubble": "期限は\nたった2年",
+      "title": "親が亡くなったら<br><span class=\"hl\">申請しないと0円</span>",
+      "big_label": "国民年金を35年以上払っていた親なら、死亡一時金は",
+      "big": "32<small>万円</small>",
+      "sub": "どれも自動では振り込まれない",
+      "head": [
+        "もらえるお金",
+        "金額"
+      ],
+      "items": [
+        {
+          "left": "死亡一時金",
+          "right": "12万〜32万円",
+          "left_sub": "国民年金を3年以上・2年以内に",
+          "icon": "a pension book with a small coin"
+        },
+        {
+          "left": "葬祭費（国民健康保険）",
+          "right": "例：世田谷区は7万円",
+          "left_sub": "葬儀の翌日から2年・自治体で違う",
+          "icon": "a white chrysanthemum flower"
+        },
+        {
+          "left": "埋葬料（会社の健康保険）",
+          "right": "5万円",
+          "left_sub": "協会けんぽ・家族の場合も",
+          "icon": "a white lily in a vase"
+        },
+        {
+          "left": "付加保険料を払っていた",
+          "right": "＋8,500円",
+          "left_sub": "死亡一時金に上乗せ",
+          "icon": "a small coin stack"
+        },
+        {
+          "left": "まだ受け取っていない年金",
+          "right": "亡くなった月の分まで",
+          "left_sub": "未支給年金・同じ生計の家族",
+          "icon": "an envelope with a coin"
+        }
+      ],
+      "rank": true,
+      "arrow": false,
+      "note": "※死亡一時金は遺族基礎年金をもらえる人がいないとき。寡婦年金とはどちらか1つ。2026年12月時点",
+      "bg": "A bright and cozy Japanese living room with sunlight and green plants",
+      "ask": "知ってた？"
+    }
+  ],
+  "caption": "親が亡くなったときに、申請しないともらえないお金があるのを知っていますか？\nどれも自動では振り込まれず、期限は多くが2年です。\n\n✅ 死亡一時金：国民年金を3年以上払っていたら12万〜32万円（亡くなった翌日から2年）\n✅ 葬祭費：国民健康保険なら自治体から（世田谷区などは7万円）\n✅ 埋葬料：会社の健康保険なら5万円（協会けんぽ）\n✅ 未支給年金：亡くなった月の分までの、まだ受け取っていない年金\n\nいざという時はバタバタして忘れがち。家族で共有しておくと安心です。\n\n⚠️ 死亡一時金は遺族基礎年金をもらえる人がいない場合で、寡婦年金とはどちらか1つ。75歳以上の親の葬祭費は後期高齢者医療の窓口です。\n\n💬 知ってた？コメントで教えてね\n\n📌 保存して、あとで見返してね\n👤 子育て世帯のお得を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#子育て家計",
+    "#申請しないと損するお金",
+    "#死亡一時金",
+    "#葬祭費",
+    "#親のこと"
+  ],
+  "review_notes": "【当たり狙い】確認日 2026-12-05。出典：死亡一時金（36か月以上、3年以上15年未満120,000円〜35年以上320,000円、付加保険料36か月以上で8,500円加算、死亡日の翌日から2年、遺族基礎年金を受けられる人がいないとき、寡婦年金と選択）広島市 https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021145/1006017/1025570/1012136.html ／寡婦年金・未支給年金（亡くなった月分まで、生計を同じくしていた遺族）大田区 https://www.city.ota.tokyo.jp/seikatsu/kokunen/nenkin/kyufu/nenkinnakunattatoki.html ／葬祭費 7万円・葬儀の翌日から2年・後期高齢者は後期高齢者医療に申請 世田谷区 https://www.city.setagaya.lg.jp/02060/329.html ／埋葬料・家族埋葬料 50,000円 協会けんぽ https://www.kyoukaikenpo.or.jp/benefit/burial_charges/index.html 。【確認してほしい点】①『〇歳でもらえるお金』の続きとして「親」の立場にしました。重い題材なので、反応を見て続けるか判断してください ②埋葬料の時効（2年）は協会けんぽのページに書かれていなかったので、画像には入れていません。"
+}

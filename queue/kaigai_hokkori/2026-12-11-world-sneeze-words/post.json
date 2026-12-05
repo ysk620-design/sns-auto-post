@@ -1,0 +1,95 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-11",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界のくしゃみをした人へのひとこと",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "世界のくしゃみの返事10選",
+      "title": "くしゃみをしたら<br>世界は<span class=\"hl\">何て言う</span>？",
+      "bubble": "日本は\n何も言わない",
+      "sub": "多いのは「健康を」。日本は1回ならほめられてる？",
+      "bg": "a softly blurred cozy cafe in winter with people wearing scarves",
+      "head": [
+        "国",
+        "くしゃみの人へ"
+      ],
+      "arrow": true,
+      "items": [
+        {
+          "left": "英語の国",
+          "right": "ブレス ユー",
+          "right_sub": "「神のご加護を」",
+          "icon": "a person sneezing into a tissue"
+        },
+        {
+          "left": "ドイツ",
+          "right": "ゲズントハイト",
+          "right_sub": "「健康を」",
+          "icon": "a small German flag on a short stick"
+        },
+        {
+          "left": "イタリア",
+          "right": "サルーテ",
+          "right_sub": "「健康を」",
+          "icon": "a small Italian flag on a short stick"
+        },
+        {
+          "left": "スペイン",
+          "right": "ヘスス",
+          "right_sub": "「イエスさま」。サルーも",
+          "icon": "a small Spanish flag on a short stick"
+        },
+        {
+          "left": "フランス",
+          "right": "ア テ スエ",
+          "right_sub": "「願いがかないますように」",
+          "icon": "a small French flag on a short stick"
+        },
+        {
+          "left": "ロシア",
+          "right": "ブッチ ズダローフ",
+          "right_sub": "「元気でいてね」",
+          "icon": "a small Russian flag on a short stick"
+        },
+        {
+          "left": "トルコ",
+          "right": "チョク ヤシャ",
+          "right_sub": "「長生きしてね」→「あなたも」",
+          "icon": "a small Turkish flag on a short stick"
+        },
+        {
+          "left": "アラビア語の国",
+          "right": "ヤルハムカッラー",
+          "right_sub": "「神のあわれみを」",
+          "icon": "a crescent moon and star decoration"
+        },
+        {
+          "left": "中国",
+          "right": "言わないことが多い",
+          "right_sub": "子どもには「長生きを」と言う家も",
+          "icon": "a small Chinese flag on a short stick"
+        },
+        {
+          "left": "日本",
+          "right": "何も言わない",
+          "right_sub": "1回はほめられ、2回は悪口？",
+          "icon": "a Japanese person sneezing with a surprised face"
+        }
+      ],
+      "note": "※地域や家庭によって違います。読み方はカタカナでの目安です",
+      "ask": "くしゃみされたらどうする？"
+    }
+  ],
+  "caption": "くしゃみをした人に、世界ではなんて声をかける？ 日本では何も言わないのがふつうですよね。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n英語は「ブレス ユー（神のご加護を）」、ドイツは「ゲズントハイト（健康を）」。\nトルコは「長生きしてね」と言われたら「あなたも」と返すのがお約束。\n日本には「1回はほめられ、2回は悪口、3回はほれられ、4回は風邪」という言い伝えがあります。\n\n💬 あなたはくしゃみされたら、何か言う？\n\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#くしゃみ",
+    "#世界の言葉",
+    "#ブレスユー",
+    "#海外と日本の違い"
+  ],
+  "review_notes": "【リールだけの投稿・12/11 18時台・言葉の10選（pop）】風邪の週（12/6・12/8）とつながる軽い回。確認日 2026-12-05。数字は使っていない。各国の言い方（英 Bless you／独 Gesundheit／伊 Salute／西 ¡Jesús!・¡Salud!／仏 À tes souhaits／露 Будь здоров／土 Çok yaşa→Sen de gör／アラビア語 Yarhamuk Allah）は一般的な言い方。中国は決まった言い方がないことが多く、子どもに「长命百岁（長生きしてね）」と言う家もあると言われる。日本の言い伝え「一ほめられ二憎まれ（悪口）三ほれられ四風邪をひく」は地域で言い方が違う。12/7の「世界のいただきます」と同じ型なので、続けて見た人に「世界の言葉シリーズ」と伝わる"
+}

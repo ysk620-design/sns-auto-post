@@ -1,0 +1,69 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-07",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "日本では当たり前 第14弾 病院編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第14弾｜病院編",
+      "bubble": "入院の長さ\n米国の2倍以上",
+      "title": "日本の<span class=\"hl\">病院</span>では当たり前<br>海外では驚かれること",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "予約なしで受診",
+          "icon": "a small Japanese clinic waiting room with a reception counter",
+          "a": "日本：その日に行ける所も",
+          "b": "イギリス：まずかかりつけ医を予約"
+        },
+        {
+          "label": "窓口で払う額",
+          "icon": "a hospital bill and a few coins on a tray",
+          "a": "日本：多くの人は3割",
+          "b": "米国：保険しだいで高額に"
+        },
+        {
+          "label": "会社の健康診断",
+          "icon": "a person on a scale during a health checkup",
+          "a": "日本：毎年うけるのが決まり",
+          "b": "海外：会社の健診はない国が多い"
+        },
+        {
+          "label": "入院の長さ",
+          "icon": "a neat hospital bed by a window",
+          "a": "日本：平均約15日",
+          "b": "米国：平均約6日"
+        },
+        {
+          "label": "お薬手帳",
+          "icon": "a small medicine notebook with stickers and pill packets",
+          "a": "日本：飲んだ薬を1冊に",
+          "b": "海外：「紙の手帳！？」"
+        },
+        {
+          "label": "院内コンビニ",
+          "icon": "a small convenience store inside a hospital lobby",
+          "a": "日本：大きな病院の中に",
+          "b": "海外：売店やカフェが多い"
+        }
+      ],
+      "summary": {
+        "label": "日本の入院は米国の",
+        "big": "約2.5倍の長さ"
+      },
+      "note": "※国・病院・保険によって違います。入院日数はOECDの統計（日本2024年・米国2022年）",
+      "ask": "どれに驚いた？"
+    }
+  ],
+  "caption": "日本の病院では当たり前なのに、海外の人に驚かれること。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nOECDの統計では、入院する日数は日本が平均約15日、アメリカは約6日。\n会社で毎年の健康診断を受けるのも、法律で決まっている日本ならでは。\n飲んだ薬を1冊にまとめる「お薬手帳」も、海外の人には珍しく見えるようです。\n\n💬 あなたが病院でいちばん「日本っぽい」と思うのは？\n\n※国・病院・保険によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本の病院",
+    "#医療制度",
+    "#カルチャーショック",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/7 18時台・タイル（日本では当たり前シリーズ）】12/7 は7時が既存の買い物ランキングなので、この日のシリーズは18時に置いた。確認日 2026-12-05。入院日数：OECD Health Statistics 2025（治療のための入院の平均日数。日本15.5日・2024年、米国6.0日・2022年）を紹介した記事 https://www.voronoiapp.com/healthcare/A-hospital-stay-lasts-155-days-in-Japan-but-6-in-the-US-Canada-and-the-UK-keep-patients-longer-9456/ （国によって数え方が違う）。15.5÷6.0≒2.6なので summary は「約2.5倍」と控えめに丸めた。3割負担：70歳未満の多くの人（年齢・所得で1〜3割）。会社の健康診断：労働安全衛生法第66条で年1回が義務。「イギリス：まずかかりつけ医を予約」は NHS の仕組み（GPに登録して受診）の一般的な説明。「海外：会社の健診はない国が多い」「院内コンビニ」は傾向の言い方で数字ではない。お薬手帳の b はユーモア（気になるなら「海外：ない国が多い」に）。12/6の風邪編とテーマが近いので、病院の仕組みの話にしぼった"
+}

@@ -1,0 +1,93 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1年に働く時間 国別ランキング",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "OECDの統計｜2024年",
+      "title": "1年に<span class=\"hl\">働く時間</span><br>日本は何位？",
+      "bubble": "アメリカより\n日本が短い！？",
+      "sub": "ドイツは1,331時間。日本より約290時間短い",
+      "bg": "a softly blurred city office at night with lights on",
+      "items": [
+        {
+          "name": "メキシコ",
+          "value": "2,193時間",
+          "num": 2193,
+          "icon": "a small Mexican flag on a short stick",
+          "note": "1位"
+        },
+        {
+          "name": "韓国",
+          "value": "1,865時間",
+          "num": 1865,
+          "icon": "a small South Korean flag on a short stick"
+        },
+        {
+          "name": "米国",
+          "value": "1,796時間",
+          "num": 1796,
+          "icon": "a small American flag on a short stick",
+          "note": "日本より約180時間長い"
+        },
+        {
+          "name": "ニュージーランド",
+          "value": "1,741時間",
+          "num": 1741,
+          "icon": "a small New Zealand flag on a short stick"
+        },
+        {
+          "name": "イタリア",
+          "value": "1,709時間",
+          "num": 1709,
+          "icon": "a small Italian flag on a short stick"
+        },
+        {
+          "name": "カナダ",
+          "value": "1,697時間",
+          "num": 1697,
+          "icon": "a small Canadian flag on a short stick"
+        },
+        {
+          "name": "オーストラリア",
+          "value": "1,627時間",
+          "num": 1627,
+          "icon": "a small Australian flag on a short stick"
+        },
+        {
+          "name": "日本",
+          "value": "1,617時間",
+          "num": 1617,
+          "icon": "a small Japanese flag on a short stick",
+          "note": "意外と8位"
+        },
+        {
+          "name": "ベルギー",
+          "value": "1,593時間",
+          "num": 1593,
+          "icon": "a small Belgian flag on a short stick"
+        },
+        {
+          "name": "英国",
+          "value": "1,512時間",
+          "num": 1512,
+          "icon": "a small British flag on a short stick"
+        }
+      ],
+      "note": "※JIL「データブック国際労働比較2026」（OECD）の主な国。パートも含む全就業者の平均で、国どうしの比較は目安",
+      "ask": "日本は何位と思った？"
+    }
+  ],
+  "caption": "「日本人は働きすぎ」と海外で言われますが、1年に働く時間を比べると、日本はアメリカより短い8位でした。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n1位はメキシコで2,193時間、2位は韓国、3位はアメリカ。\n日本は1,617時間で、アメリカより約180時間短い結果に。\nいちばん短いドイツは1,331時間で、日本より約290時間短くなっています。\nただしパートで働く人も含めた平均なので、長く働く人が多いかどうかとは別の話です。\n\n💬 あなたの1日の働く時間は？\n\n※国どうしの比較は目安です\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#働き方",
+    "#労働時間",
+    "#世界ランキング",
+    "#ワークライフバランス"
+  ],
+  "review_notes": "【リールだけの投稿・12/10 18時台・10位までの横棒】確認日 2026-12-05。出典：労働政策研究・研修機構（JIL）「データブック国際労働比較2026」第6-1表 1人当たり平均年間総実労働時間（OECD Database、2024年） https://www.jil.go.jp/kokunai/statistics/databook/2026/06/d2026_6T-01.pdf 。表にあるのは主な国（17か国）だけなので、OECDの全加盟国の順位ではない（kicker「OECDの統計」、note に「主な国」と明記）。気になるなら title を「主な国で比べると」に。メキシコ2,193・韓国1,865・米国1,796・NZ1,741・イタリア1,709・カナダ1,697・豪州1,627・日本1,617・ベルギー1,593・英国1,512（11位以下：フィンランド1,509・フランス1,491…ドイツ1,331）。JIL も「水準の国際比較には適さない（目安）」と注意しているので、キャプションに一言入れた。12/6の風邪の休み方とつながる「働き方」の話"
+}

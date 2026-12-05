@@ -1,0 +1,89 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-12",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "それ、損する断り方 職場の断り方8選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜年末の誘いと頼まれごと",
+      "bubble": "断っても\n嫌われない",
+      "title": "それ、<span class=\"hl\">損する断り方</span><br>職場の断り方8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "飲み会の誘い",
+          "ng": "行けたら行きます",
+          "right": "今回は失礼します、次はぜひ",
+          "right_sub": "あいまいが一番気まずい",
+          "icon": "a beer mug with a small calendar"
+        },
+        {
+          "left": "急な仕事",
+          "ng": "無理です",
+          "right": "今日は〇〇があり、明日なら",
+          "right_sub": "理由と代わりの案",
+          "icon": "a desk lamp with a clock"
+        },
+        {
+          "left": "休日の連絡",
+          "ng": "（無視する）",
+          "right": "月曜の朝に対応します",
+          "right_sub": "いつ対応するかだけ返す",
+          "icon": "a phone on a sofa with a sleeping icon"
+        },
+        {
+          "left": "頼まれごと",
+          "ng": "ちょっと厳しいです…",
+          "right": "今週は難しいです",
+          "right_sub": "期限を区切るとはっきり",
+          "icon": "a calendar week with a red line"
+        },
+        {
+          "left": "仕事の追加",
+          "ng": "わかりました（抱える）",
+          "right": "どれを後回しにしますか？",
+          "right_sub": "優先順位を上司に決めてもらう",
+          "icon": "a scale balancing two folders"
+        },
+        {
+          "left": "二次会",
+          "ng": "えー、どうしよう…",
+          "right": "明日早いので、ここで！",
+          "right_sub": "明るく短く",
+          "icon": "a waving hand under a night sky"
+        },
+        {
+          "left": "残業の打診",
+          "ng": "大丈夫です…（本当は無理）",
+          "right": "19時までならできます",
+          "right_sub": "できる範囲を先に言う",
+          "icon": "a wall clock showing seven"
+        },
+        {
+          "left": "雑用が毎回くる",
+          "ng": "はい…（毎回受ける）",
+          "right": "今回は〇〇さんにお願いできますか",
+          "right_sub": "順番を提案する",
+          "icon": "a rotating arrow circle with small people"
+        }
+      ],
+      "note": "※断るときこそ、感謝の一言を。言い方は相手との関係で調整を",
+      "ask": "断るの得意？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light"
+    }
+  ],
+  "caption": "断れなくて、いつも抱えこんでいる同期に送ってあげて。\n年末は飲み会も急ぎの仕事も重なる時期。断り方がうまい人は、断っても信頼が落ちません。\n\n✅ 「行けたら行きます」より、はっきり「今回は失礼します」\n✅ 「無理です」ではなく、理由と代わりの案をセットで\n✅ 仕事が重なったら「どれを後回しにしますか？」と上司に聞く\n\n断るのは悪いことではなく、引き受けた仕事をちゃんとやるための準備です。\n断るの、得意？苦手？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#断り方",
+    "#言い換え",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【言いかえ表の試し】英語で届いている「言いかえN選」の表（pop）の仕事版。左に場面、✕にやりがちな言い方、右に言いかえ、小さい字に理由。今週の検証「言いかえ表と vs のどちらが届くか」の1本。【話題の出どころ】知恵袋・noteで「仕事を断れない」「飲み会の上手な断り方」が年末に増える定番の悩み。数字・制度の話はないので出典なし。ここに実体験を一言（うまく断れた言い方など）もよいです"
+}

@@ -1,0 +1,103 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-06",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "それ、評価下がってます 職場の言いかえ10選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜20代の口ぐせ",
+      "bubble": "上司は\n口に出さない",
+      "title": "それ、<span class=\"hl\">評価下がってます</span><br>職場の言いかえ10選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "頼まれたとき",
+          "ng": "一応やっておきます",
+          "right": "やっておきます！",
+          "right_sub": "「一応」は保険をかけて聞こえる",
+          "icon": "a sticky note with a small question mark"
+        },
+        {
+          "left": "説明を受けて",
+          "ng": "なるほどですね",
+          "right": "よくわかりました",
+          "right_sub": "くり返すと聞き流してる感",
+          "icon": "a nodding cartoon face with a speech bubble"
+        },
+        {
+          "left": "意見を言うとき",
+          "ng": "逆に〜じゃないですか",
+          "right": "別の案もあります",
+          "right_sub": "否定から入ると角が立つ",
+          "icon": "two light bulbs side by side"
+        },
+        {
+          "left": "ミスを指摘されて",
+          "ng": "でも〜と言われたので",
+          "right": "確認不足でした",
+          "right_sub": "先に認めて、理由はあとで",
+          "icon": "a magnifying glass over a document"
+        },
+        {
+          "left": "できるか聞かれて",
+          "ng": "たぶん大丈夫です",
+          "right": "明日の朝なら確実です",
+          "right_sub": "「たぶん」は相手を不安にする",
+          "icon": "a calendar page with a check mark"
+        },
+        {
+          "left": "仕事をふられて",
+          "ng": "それ、私がやるんですか",
+          "right": "優先順位を相談させてください",
+          "right_sub": "断るより順番の相談",
+          "icon": "a stack of folders with numbered tabs"
+        },
+        {
+          "left": "わからないとき",
+          "ng": "わかりません",
+          "right": "ここまでは分かりました",
+          "right_sub": "どこまで分かったかを言う",
+          "icon": "a map with a dotted path and a pin"
+        },
+        {
+          "left": "相談するとき",
+          "ng": "ちょっといいですか",
+          "right": "3分だけいいですか",
+          "right_sub": "時間を言うと受けてもらえる",
+          "icon": "a small hourglass with sand"
+        },
+        {
+          "left": "褒められて",
+          "ng": "いえいえ、全然です",
+          "right": "ありがとうございます！",
+          "right_sub": "否定より素直に受け取る",
+          "icon": "a gold star with sparkles"
+        },
+        {
+          "left": "急ぎの依頼で",
+          "ng": "がんばります",
+          "right": "17時に一度見せます",
+          "right_sub": "気合より、途中で見せる時間",
+          "icon": "a wall clock showing five o'clock"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "いくつ言ってた？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light"
+    }
+  ],
+  "caption": "新人や後輩に、そっと送ってあげて。\n上司は口に出さないけど、ちゃんと聞いています。仕事の中身は同じでも、言い方ひとつで「任せられる人」に見えるかどうかが変わります。\n\n✅ 「一応やっておきます」→「やっておきます！」\n✅ 「たぶん大丈夫です」→「明日の朝なら確実です」\n✅ 「ちょっといいですか」→「3分だけいいですか」\n\n全部じゃなくていいので、明日ひとつだけ変えてみてください。\n10個のうち、いくつ言ってた？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【言いかえ表の試し】英語で届いている「言いかえN選」の表（pop）の仕事版。左に場面、✕にやりがちな言い方、右に言いかえ、小さい字に理由。今週の検証「言いかえ表と vs のどちらが届くか」の1本。【話題の出どころ】転職サイト・ビジネスメディアの「職場で言わない方がいい口ぐせ」「NGワード」記事が毎年の定番で、知恵袋にも「なるほどですね は失礼？」の質問が多い（例：転職エージェントのNGワード記事 https://mynavi-agent.jp/dainishinsotsu/canvas/2017/01/ng.html ）。数字・制度の話はないので出典なし。口ぐせの受け取り方は人によるので、画像の下に「言いかえは一例」と入れた。ここに実体験を一言（言われてドキッとした口ぐせなど）もよいです"
+}

@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-08",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：中学英語で言える大人の日本語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜中学英語で言いかえ",
+      "bubble": "難しい単語は\nいらない",
+      "title": "<span class=\"hl\">中学英語</span>で言える<br>大人の日本語9選",
+      "head": [
+        "大人の日本語",
+        "中学英語で"
+      ],
+      "items": [
+        {
+          "left": "臨機応変に",
+          "right": "Let's play it by ear.",
+          "right_sub": "レッツ プレイ イット バイ イヤー",
+          "icon": "a character listening with a hand on its ear"
+        },
+        {
+          "left": "結果オーライ",
+          "right": "It all worked out!",
+          "right_sub": "イット オール ワークト アウト",
+          "icon": "a character giving a relieved thumbs-up"
+        },
+        {
+          "left": "自業自得",
+          "right": "You asked for it.",
+          "right_sub": "ユー アスクト フォー イット",
+          "icon": "a character slipping on a banana peel"
+        },
+        {
+          "left": "様子を見よう",
+          "right": "Let's wait and see.",
+          "right_sub": "レッツ ウェイト アンド シー",
+          "icon": "a character peeking through binoculars"
+        },
+        {
+          "left": "前向きに検討します",
+          "right": "I'll think about it.",
+          "right_sub": "アイル シンク アバウト イット",
+          "icon": "a character thinking with a cloud bubble"
+        },
+        {
+          "left": "灯台下暗し",
+          "right": "It was right under my nose.",
+          "right_sub": "イット ワズ ライト アンダー マイ ノウズ",
+          "icon": "a character finding glasses on its own head"
+        },
+        {
+          "left": "想定内です",
+          "right": "I saw that coming.",
+          "right_sub": "アイ ソー ザット カミング",
+          "icon": "a character holding a crystal ball"
+        },
+        {
+          "left": "一石二鳥",
+          "right": "Two birds, one stone.",
+          "right_sub": "トゥー バーズ ワン ストウン",
+          "icon": "two cute birds sitting on a small stone"
+        },
+        {
+          "left": "三日坊主",
+          "right": "I always quit early.",
+          "right_sub": "アイ オールウェイズ クウィット アーリー",
+          "icon": "a diary with only the first three pages written"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります"
+    }
+  ],
+  "caption": "「臨機応変に」「自業自得」、英語で言えますか？\n難しい単語を知らなくても、中学英語の組み合わせで言えます。\n9つのうち、いくつ言えた？\n\n臨機応変に → Let's play it by ear.（耳で弾く＝楽譜なしで合わせる）\n灯台下暗し → It was right under my nose.（鼻の下にあった）\n前向きに検討します → I'll think about it.（英語でも、やんわり断るときに使われがち）\n\n💬 いくつ言えたかコメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#中学英語",
+    "#英語やり直し",
+    "#英語フレーズ",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/8 18時台・pop】新しい題材「中学英語で言える大人の日本語」（アカウント名の「中学英語で話せる」と直結するシリーズ候補）。ng（✕）はなしで、日本語→英語の対応だけにした。「Two birds, one stone.」は kill two birds with one stone を縮めた口語の言い方。三日坊主の I always quit early. は意訳。"
+}
