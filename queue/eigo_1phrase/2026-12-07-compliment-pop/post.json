@@ -1,0 +1,90 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-07",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：失礼に聞こえる褒め言葉の英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜褒め言葉",
+      "bubble": "Good boy! は\n犬あつかい",
+      "title": "それ、<span class=\"hl\">失礼かも</span><br>褒め言葉の言いかえ8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "えらいね！",
+          "ng": "Good boy!",
+          "right": "Nice work!",
+          "right_sub": "ナイス ワーク",
+          "icon": "a gold star sticker"
+        },
+        {
+          "left": "鼻が高いね",
+          "ng": "Your nose is big!",
+          "right": "You have nice features.",
+          "right_sub": "ユー ハヴ ナイス フィーチャーズ",
+          "icon": "a cute character looking in a hand mirror"
+        },
+        {
+          "left": "意外と上手！",
+          "ng": "You're surprisingly good!",
+          "right": "You're really good!",
+          "right_sub": "ユア リアリー グッド",
+          "icon": "a character playing guitar with sparkles"
+        },
+        {
+          "left": "細いね",
+          "ng": "You're so skinny.",
+          "right": "You look great!",
+          "right_sub": "ユー ルック グレイト",
+          "icon": "a character in a stylish outfit posing"
+        },
+        {
+          "left": "若く見えますね",
+          "ng": "Young for your age.",
+          "right": "You look amazing!",
+          "right_sub": "ユー ルック アメイジング",
+          "icon": "a smiling character with a birthday cake"
+        },
+        {
+          "left": "頑張ってるね",
+          "ng": "You're trying hard.",
+          "right": "You're doing great!",
+          "right_sub": "ユア ドゥーイング グレイト",
+          "icon": "a character climbing stairs with a flag"
+        },
+        {
+          "left": "その服、高そう",
+          "ng": "That looks expensive!",
+          "right": "I love your jacket!",
+          "right_sub": "アイ ラヴ ユア ジャケット",
+          "icon": "a stylish denim jacket on a hanger"
+        },
+        {
+          "left": "お箸上手ですね",
+          "ng": "You can use chopsticks!",
+          "right": "What's your favorite dish?",
+          "right_sub": "ワッツ ユア フェイヴァリット ディッシュ",
+          "icon": "a pair of chopsticks on a bowl of ramen"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "sub": "悪気ゼロでも、そう聞こえるかも",
+      "bg": "A charming street in London with red double-decker buses and old brick buildings",
+      "ask": "言っちゃってた？"
+    }
+  ],
+  "caption": "褒めたつもりの英語、相手には失礼に聞こえているかも。\n「意外と」「年のわりに」「えらいね」は、英語だと上から目線や子ども扱いに聞こえることがあります。\n8つのうち、いくつ言えた？\n\n✕ You're surprisingly good!（意外と＝期待してなかった）→ ○ You're really good!\n✕ You look young for your age.（年のわりに）→ ○ You look amazing!\n✕ Good boy!（犬や子どもに言う言い方）→ ○ Nice work!\n\n日本に長く住む人に「お箸上手ですね」は、子ども扱いに聞こえることがあると言われています。体型や値段の話題も、英語圏では避けるのが無難です。\n\n💬 言っちゃってたのはどれ？番号でコメント\n📤 外国人の友だちがいる人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#褒め言葉",
+    "#ネイティブ英語",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・12/7 21時台・pop・つかみ「それ、失礼かも」×褒め言葉】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 skinny は「やせっぽち」の響きがあり、体型を言うこと自体を避ける人も多い。You have nice features. は少し硬めなので、気になれば別の顔の褒め方（Great smile! など）に。お箸の行は「日本に長く住む外国人に」という前提をキャプションで補った。【実体験】褒めたのに微妙な顔をされた経験があれば一言。 【Geminiレビュー後の直し】吹き出しに具体的なNG（Good boy! は犬あつかい）、1行目を Good boy!・2行目を「鼻が高い」に、コメントを「やらかし共感」の問いに。"
+}

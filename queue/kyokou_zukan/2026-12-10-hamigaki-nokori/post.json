@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ハミガキノコリ（歯みがき粉がもう出ないのに出るのはこいつが隠れてるから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "023",
+      "name": "ハミガキノコリ",
+      "latin": "Dentifricium residuum",
+      "group": "洗面所に棲むしぼられ獣のなかま",
+      "hook_top": "歯みがき粉<br>もう出ないのに出るのは",
+      "hook_bottom": "こいつが隠れてる。",
+      "feature": "チューブの口に住み<br><b>最後のひと押し</b>をためこむ",
+      "ochi": "新しいのを買った日に<br>急にたくさん出てくる。",
+      "ask": "最後までしぼりきる派は🙋",
+      "voice": [
+        "歯みがき粉、もう出ないのに出るのは、こいつが隠れてる。",
+        "ハミガキノコリ。チューブの口に住み、最後のひと押しをためこむ。",
+        "新しいのを買った日に、急にたくさん出てくる。"
+      ],
+      "plate": "a tiny mint-green creature with big round eyes peeking out of the cap opening of a squeezed toothpaste tube",
+      "scene": "a sunlit bathroom sink, a tiny mint-green creature peeking out of the opening of an almost empty toothpaste tube"
+    }
+  ],
+  "caption": "歯みがき粉を最後の最後までしぼる家族に送ってあげて。\n\n虚構図鑑 No.023「ハミガキノコリ」\nチューブの口に住み、最後のひと押しをためこむ。新しいのを買った日に、急にたくさん出てくる。\n\n🙋 最後までしぼりきる派はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#歯みがき",
+    "#虚構図鑑"
+  ],
+  "review_notes": "【動画】本人のGemini動画つき（12/5）。21時の動画回。エンリョノカタマリ以降の21時は1日ずつうしろへ移動した（エンリョノカタマリ12/11・ノコリサンタ12/12・アズカッテオク12/13）。"
+}

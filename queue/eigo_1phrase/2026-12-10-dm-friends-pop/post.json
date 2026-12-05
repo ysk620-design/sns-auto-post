@@ -1,0 +1,96 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：外国人の友だちができるDMの英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜SNS・DM",
+      "bubble": "留学したい\n友だちに送って",
+      "title": "<span class=\"hl\">外国人の友だち</span>ができる<br>DMの英語9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "投稿いいね！（初DM）",
+          "ng": "I saw your post.",
+          "right": "Hey! Love your posts!",
+          "right_sub": "ヘイ ラヴ ユア ポウスツ",
+          "icon": "a smartphone with a pink heart on a photo"
+        },
+        {
+          "left": "フォローありがとう",
+          "ng": "Thank you for your follow.",
+          "right": "Thanks for the follow!",
+          "right_sub": "サンクス フォー ザ フォロー",
+          "icon": "a smartphone with a plus icon and sparkles"
+        },
+        {
+          "left": "相互フォローしよう",
+          "ng": "Let's exchange follow.",
+          "right": "Wanna follow each other?",
+          "right_sub": "ワナ フォロー イーチ アザー",
+          "icon": "two smartphones connected with a heart"
+        },
+        {
+          "left": "どこに住んでるの？",
+          "ng": "Where do you live?",
+          "right": "Where are you based?",
+          "right_sub": "ウェア アー ユー ベイスト",
+          "icon": "a globe with a small location pin"
+        },
+        {
+          "left": "英語勉強中です",
+          "ng": "My English is bad.",
+          "right": "I'm learning English!",
+          "right_sub": "アイム ラーニング イングリッシュ",
+          "icon": "a cute character studying with a notebook and a smartphone"
+        },
+        {
+          "left": "最近おすすめのアニメある？",
+          "ng": "What anime do you like?",
+          "right": "Seen any good anime lately?",
+          "right_sub": "シーン エニー グッド アニメ レイトリー",
+          "icon": "a cute character watching a tablet with popcorn"
+        },
+        {
+          "left": "返信遅れてごめん",
+          "ng": "Sorry for late reply.",
+          "right": "Sorry for the late reply!",
+          "right_sub": "ソーリー フォー ザ レイト リプライ",
+          "icon": "a smartphone with a small clock and a sweat drop"
+        },
+        {
+          "left": "話せて楽しかった",
+          "ng": "I'm happy to talk you.",
+          "right": "Great chatting with you!",
+          "right_sub": "グレイト チャッティング ウィズ ユー",
+          "icon": "two chat bubbles with smiling faces"
+        },
+        {
+          "left": "またね",
+          "ng": "Let's talk again.",
+          "right": "Talk soon!",
+          "right_sub": "トーク スーン",
+          "icon": "a cute character waving at a smartphone"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、使える英語を毎日1枚",
+      "ask": "誰と話してみたい？"
+    }
+  ],
+  "caption": "外国人の友だち、SNSで作ってみたくないですか？\n最初のDMは「Hey! Love your posts!」くらいの軽さで大丈夫です。\n9つのうち、いくつ言えた？\n\n✕ Thank you for your follow. → ○ Thanks for the follow!\n✕ Where do you live?（初対面だと少し踏み込みすぎ）→ ○ Where are you based?\n✕ My English is bad. → ○ I'm learning English!（前向きに言うと話がつづく）\n\n💬 どこの国の人と友だちになりたい？コメントで\n📤 留学したい友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#英語DM",
+    "#外国人の友達",
+    "#留学準備",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/10 18時台・pop】本人の案（12/5）：若い人・学生の視聴者が多い感触があるので、10代〜20代向けの題材を試す回。同じ18時の探し枠（英語にない日本語・ジェスチャー・外国人の彼女／彼氏 など）と比べて、若い人向けの題材が届くかを見る。 SNS・DMで知り合った人との最初のやりとり。Where are you based? は「どこを拠点にしてるの？」で、住所を聞く感じが弱い。オンラインで知り合った人に住所や個人情報を細かく聞かない・教えない、は一般的な注意としてキャプションに入れていない（入れるなら一言）。12/11 の「What's your Insta?」と重ならないよう、相互フォローは Wanna follow each other? にした。"
+}

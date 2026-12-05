@@ -1,0 +1,56 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-09",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ふるさと納税で損する人と得する人",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "12月31日までで差がつく",
+      "title": "ふるさと納税で<br><span class=\"hl\">損する人</span>と得する人",
+      "left": {
+        "label": "損する人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, looking at a calendar with Dec 31 crossed out, regretful"
+      },
+      "right": {
+        "label": "得する人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, happily unpacking a box of fresh crab and fruits, satisfied"
+      },
+      "rows": [
+        {
+          "ng": "年明けにやろうと思う",
+          "ok": "12月31日までに寄付"
+        },
+        {
+          "ng": "上限を調べず寄付",
+          "ok": "上限を先に試算する"
+        },
+        {
+          "ng": "特例の書類を放置",
+          "ok": "書類を期限内に出す"
+        },
+        {
+          "ng": "確定申告するのに特例",
+          "ok": "申告に寄付も書く"
+        },
+        {
+          "ng": "ポイント目当てで選ぶ",
+          "ok": "返礼品と使い道で選ぶ"
+        }
+      ],
+      "verdict": "今年の分は12月31日まで",
+      "ask": "今年はもう寄付した？",
+      "follow": "フォローで、会社が教えないお金の話を毎日"
+    }
+  ],
+  "caption": "ふるさと納税、まだの同期に送ってあげて。\n今年の分として扱われるのは、12月31日までに寄付（支払い）したもの。年明けにやると、来年の分になります。\n\n✅ 上限額をこえた分は、ただの寄付（自己負担が増える）\n✅ ワンストップ特例は5団体まで。書類の期限は寄付先の案内を確認（多くは翌年1月10日まで）\n✅ 医療費控除などで確定申告をする人は、特例が使えないので申告に寄付も書く\n✅ 2025年10月から、ポイントがつくサイトでの寄付は禁止に\n\nクレジットカードは決済の日、振込は入金の日が基準になることが多いので、ギリギリは避けてください。\n今年はもう寄付した？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#お金の勉強",
+    "#20代",
+    "#ふるさと納税",
+    "#節税",
+    "#シゴトの差"
+  ],
+  "review_notes": "【季節の vs】年収・お金の回。年末の締め切り（12/31）。【話題の出どころ】12月はニュース・マネーメディア・Xで「ふるさと納税 駆け込み」「ふるさと納税 いつまで」が毎年上位の話題。確認日 2026-12-05。出典：総務省「ふるさと納税の流れ」 https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/procedure.html （ワンストップ特例は確定申告が不要な給与所得者等・寄付先5団体以内）／総務省「ワンストップ特例を申請する皆様へ」 https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/file/20160818.pdf （確定申告をする人・6団体以上は特例が適用されない）／控除の上限・2,000円 https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/deduction.html ／ポイント付与を伴う募集の禁止（2025年10月〜、総務省告示）：報道 https://netshop.impress.co.jp/node/12499 。ワンストップ特例の申請書の「翌年1月10日必着」は一般的な期限だが、総務省のページでは日付を確認できなかったので、キャプションは「寄付先の案内を確認（多くは翌年1月10日まで）」とした。【確認してほしい点】2026年度にふるさと納税の制度変更（返礼品の基準など）が追加で入っていないか、公開前に一度見てください"
+}

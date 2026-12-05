@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-08",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：オンラインゲームの英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜オンラインゲーム",
+      "bubble": "ゲーム仲間に\n送ってあげて",
+      "title": "それ、<span class=\"hl\">ゲームで通じません</span><br>ボイチャの言いかえ9選",
+      "head": [
+        "日本語",
+        "ゲームの英語"
+      ],
+      "items": [
+        {
+          "left": "ちょっと離席",
+          "ng": "I leave a little.",
+          "right": "brb",
+          "right_sub": "ビーアールビー",
+          "icon": "a gaming headset resting on an empty chair"
+        },
+        {
+          "left": "援護して！",
+          "ng": "Help me fight!",
+          "right": "Cover me!",
+          "right_sub": "カヴァー ミー",
+          "icon": "a cute character hiding behind a shield"
+        },
+        {
+          "left": "回復して！",
+          "ng": "Recover me!",
+          "right": "Heal me!",
+          "right_sub": "ヒール ミー",
+          "icon": "a glowing green health potion"
+        },
+        {
+          "left": "敵いた！",
+          "ng": "There is an enemy.",
+          "right": "Enemy spotted!",
+          "right_sub": "エネミー スパッティッド",
+          "icon": "a pair of binoculars with a red target mark"
+        },
+        {
+          "left": "ナイス！",
+          "ng": "Good.",
+          "right": "Nice one!",
+          "right_sub": "ナイス ワン",
+          "icon": "a cute character giving a thumbs-up with a game controller"
+        },
+        {
+          "left": "ドンマイ",
+          "ng": "Don't mind!",
+          "right": "Unlucky!",
+          "right_sub": "アンラッキー",
+          "icon": "a cute character patting a sad teammate"
+        },
+        {
+          "left": "ラグい…",
+          "ng": "Rug!",
+          "right": "I'm lagging.",
+          "right_sub": "アイム ラギング",
+          "icon": "a computer screen with a spinning loading circle"
+        },
+        {
+          "left": "もう1回やろう",
+          "ng": "One more time game.",
+          "right": "Rematch?",
+          "right_sub": "リーマッチ",
+          "icon": "two game controllers side by side"
+        },
+        {
+          "left": "いい試合だった",
+          "ng": "Good fight.",
+          "right": "GG!",
+          "right_sub": "ジージー",
+          "icon": "two cute characters shaking hands after a match"
+        }
+      ],
+      "note": "※brb＝be right back、GG＝good game の略。読みは目安です",
+      "follow": "フォローで、使える英語を毎日1枚",
+      "ask": "よく使うのどれ？",
+      "bg": "A cozy gaming room at night with a glowing monitor, a headset and colorful lights"
+    }
+  ],
+  "caption": "海外の人とオンラインゲーム、ボイチャで固まっていませんか？\n「離席」「援護して」「いい試合だった」、英語なら短い一言で通じます。\n9つのうち、いくつ知ってた？\n\n✕ I leave a little. → ○ brb（be right back＝すぐ戻る）\n✕ Help me fight! → ○ Cover me!（援護して）\n✕ Good fight. → ○ GG!（good game＝いい試合だった）\n\n💬 ゲームでよく使うのはどれ？コメントで\n📤 一緒にゲームする友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#ゲーム英語",
+    "#オンラインゲーム",
+    "#英語スラング",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/8 18時台・pop】本人の案（12/5）：若い人・学生の視聴者が多い感触があるので、10代〜20代向けの題材を試す回。同じ18時の探し枠（英語にない日本語・ジェスチャー・外国人の彼女／彼氏 など）と比べて、若い人向けの題材が届くかを見る。 ゲームのボイチャ・チャットの言い方。確認（2026-12-05）：GG＝good game・brb＝be right back（Merriam-Webster「Popular Gaming Terms Explained」https://www.merriam-webster.com/wordplay/popular-gaming-terms-explained 、Cambridge https://dictionary.cambridge.org/us/dictionary/english/brb ）。Unlucky! はイギリス英語寄りのなぐさめ（アメリカでは Nice try! なども）。ng の「Rug!」は「ラグ（敷物）」とのダジャレ的な間違い例。【実体験】ゲームで海外の人と話した経験があれば一言。"
+}

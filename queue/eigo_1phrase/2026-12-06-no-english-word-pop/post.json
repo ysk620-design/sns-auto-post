@@ -1,0 +1,95 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-06",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：英語にない日本語の言い方",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜英語にない日本語",
+      "bubble": "外国人の友だちに\n聞かれたら",
+      "title": "英語に訳せない日本語<br><span class=\"hl\">一発で伝わる</span>言い方9選",
+      "head": [
+        "日本語",
+        "こう言えばOK"
+      ],
+      "items": [
+        {
+          "left": "お邪魔します",
+          "ng": "I'll disturb you.",
+          "right": "Thanks for having me!",
+          "right_sub": "サンクス フォー ハヴィング ミー",
+          "icon": "a guest taking off shoes at a front door"
+        },
+        {
+          "left": "もったいない",
+          "ng": "mottainai",
+          "right": "What a waste.",
+          "right_sub": "ワッタ ウェイスト",
+          "icon": "a half-eaten rice bowl"
+        },
+        {
+          "left": "面倒くさい",
+          "ng": "trouble",
+          "right": "What a pain.",
+          "right_sub": "ワッタ ペイン",
+          "icon": "a tired character in front of a big pile of laundry"
+        },
+        {
+          "left": "懐かしい",
+          "ng": "nostalgic（硬い）",
+          "right": "This brings back memories.",
+          "right_sub": "ディス ブリングズ バック メモリーズ",
+          "icon": "an old photo album and a cassette tape"
+        },
+        {
+          "left": "気まずい",
+          "ng": "uncomfortable",
+          "right": "That's awkward.",
+          "right_sub": "ザッツ オークワード",
+          "icon": "two characters avoiding eye contact in an elevator"
+        },
+        {
+          "left": "微妙…",
+          "ng": "delicate",
+          "right": "It's just okay.",
+          "right_sub": "イッツ ジャスト オウケイ",
+          "icon": "a character tilting its head with a so-so face"
+        },
+        {
+          "left": "しょうがない",
+          "ng": "No way.",
+          "right": "It is what it is.",
+          "right_sub": "イティズ ワット イティズ",
+          "icon": "a character shrugging under a rain cloud"
+        },
+        {
+          "left": "案の定",
+          "ng": "as expected",
+          "right": "I knew it!",
+          "right_sub": "アイ ニュー イット",
+          "icon": "a character snapping fingers with a light bulb"
+        },
+        {
+          "left": "おかげさまで",
+          "ng": "Thanks to you.",
+          "right": "Good, thanks for asking!",
+          "right_sub": "グッド サンクス フォー アスキング",
+          "icon": "a smiling character holding a warm cup of tea"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "ask": "説明に困った言葉は？"
+    }
+  ],
+  "caption": "「お邪魔します」を I'll disturb you.（あなたを邪魔します）と言っていませんか？\n英語には1語でぴったりの言葉がない日本語も、場面の決まり文句なら自然に伝わります。\n9つのうち、いくつ言えた？\n\n✕ mottainai → ○ What a waste.\n✕ I'll disturb you.（お邪魔します）→ ○ Thanks for having me!\n✕ trouble（面倒くさい）→ ○ What a pain.\n\n💬 外国人に説明できなくて困った日本語ある？コメントで\n📤 外国人の友だちがいる人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#英語にない日本語",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/6 18時台・pop】新しい題材「英語にない日本語」。伸びたら「英語にない日本語 第2弾」（甘える・よろしく系など）をシリーズに。nostalgic は使える言葉だが日常会話では「懐かしい！」に This brings back memories. の方が自然なので「（硬い）」とした。ng はどれも「通じるけど伝わり方がずれる」寄りなので、本人の感覚で気になる行があれば差し替えを。 【Geminiレビュー後の直し】1行目をツッコミどころのある「お邪魔します（I'll disturb you.）」に、題を「英語に訳せない日本語／一発で伝わる言い方」に、吹き出しを「外国人の友だちに聞かれたら」（送る相手が浮かぶ形）に。"
+}

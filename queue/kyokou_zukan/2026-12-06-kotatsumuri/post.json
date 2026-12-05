@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-06",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "コタツムリ（こたつで寝落ちするのはこいつが足をあたためてるから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "014",
+      "name": "コタツムリ",
+      "latin": "Kotatsulimax somnifer",
+      "group": "暖房に棲む軟体獣のなかま",
+      "hook_top": "こたつで<br>寝落ちするのは",
+      "hook_bottom": "こいつが原因。",
+      "feature": "こたつの中に住み<br>入った人を<b>30秒で寝かす</b>",
+      "ochi": "起きると<br>のどだけカラカラ。",
+      "ask": "昨日こたつで寝た人は🙋",
+      "voice": [
+        "こたつで寝落ちするのは、こいつが原因。",
+        "コタツムリ。こたつの中に住み、入った人を、30秒で寝かす。",
+        "起きると、のどだけカラカラ。"
+      ],
+      "plate": "a plump orange snail-like creature with a shell shaped like a tiny kotatsu table with a quilt, sleepy half-closed eyes, short soft feelers",
+      "scene": "under a Japanese kotatsu quilt in a cozy living room at night, a plump orange snail creature with a tiny kotatsu-shaped shell beside a sleeping person's feet"
+    }
+  ],
+  "caption": "こたつで毎晩寝落ちしてる家族に送ってあげて。\n\n虚構図鑑 No.014「コタツムリ」\nこたつの中に住み、入った人を30秒で寝かしつける。起きると、のどだけカラカラになっている。\n\n🙋 昨日こたつで寝落ちした人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#こたつ",
+    "#虚構図鑑"
+  ],
+  "review_notes": "7時の静止画の回（opener.mp4なし。場面の絵がつかみになる）。名前はカタツムリとこたつのしゃれ。オチの「のどカラカラ」に本人の一言（体験）を足してもよい"
+}

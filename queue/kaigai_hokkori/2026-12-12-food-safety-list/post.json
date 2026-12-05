@@ -1,0 +1,96 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-12",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "日本では当たり前、海外では驚かれる「食の安心」10選（安心10選 第3弾）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "日本では当たり前 第20弾｜安心10選③",
+      "title": "日本では当たり前<br>海外では驚かれる<span class=\"hl\">食の安心</span>10選",
+      "bubble": "生卵をごはんに\nかけるの！？",
+      "sub": "アレルギーの表示は8品目が義務",
+      "bg": "a softly blurred Japanese supermarket fresh food section",
+      "head": [
+        "日本の当たり前",
+        "海外の人の驚き"
+      ],
+      "arrow": true,
+      "items": [
+        {
+          "left": "卵かけごはん",
+          "right": "生卵をそのまま食べる",
+          "right_sub": "海外では生はさける国も",
+          "icon": "a raw egg on a bowl of white rice"
+        },
+        {
+          "left": "スーパーの刺身",
+          "right": "生の魚が気軽に買える",
+          "right_sub": "「スーパーで生魚！？」",
+          "icon": "a pack of fresh sashimi in a supermarket"
+        },
+        {
+          "left": "アレルギー表示",
+          "right": "8品目は表示が義務",
+          "right_sub": "パッケージで一目でわかる",
+          "icon": "a food package with a clear ingredient label"
+        },
+        {
+          "left": "2つの期限",
+          "right": "消費期限と賞味期限",
+          "right_sub": "安全とおいしさで分ける",
+          "icon": "a food package with a date stamp"
+        },
+        {
+          "left": "産地の表示",
+          "right": "野菜や肉に産地",
+          "right_sub": "どこで育ったかわかる",
+          "icon": "fresh vegetables with small price tags in a market"
+        },
+        {
+          "left": "生産者の顔",
+          "right": "農家さんの写真つき",
+          "right_sub": "作った人が見える",
+          "icon": "a farmer holding fresh vegetables with a smile"
+        },
+        {
+          "left": "サラダの生野菜",
+          "right": "そのまま食べられる",
+          "right_sub": "旅行者は生野菜に注意の国も",
+          "icon": "a fresh green salad in a bowl"
+        },
+        {
+          "left": "食品サンプル",
+          "right": "見た目どおりの料理",
+          "right_sub": "注文で失敗しない",
+          "icon": "realistic plastic food samples in a restaurant window"
+        },
+        {
+          "left": "コンビニ弁当",
+          "right": "1日に何回も届く",
+          "right_sub": "いつも作りたて",
+          "icon": "a delivery truck unloading bento boxes at a convenience store"
+        },
+        {
+          "left": "無糖のお茶",
+          "right": "砂糖なしが当たり前",
+          "right_sub": "海外は甘いお茶が多い",
+          "icon": "a plastic bottle of green tea"
+        }
+      ],
+      "note": "※国・地域・お店によって違います。卵の生食は日本の衛生基準で管理されたものに限ります",
+      "ask": "いくつ当たり前だった？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "日本では当たり前なのに、海外の人に驚かれる「食の安心」。12/1の「安心10選」、12/4の「マナー10選」に続く第3弾です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n生卵をごはんにかけて食べる、スーパーで刺身が買える、アレルギーの原因になる8品目は表示が義務。\n野菜に農家さんの写真がついていたり、店先の食品サンプルで料理が一目でわかったり。\n海外から来た人には、どれも「安心して食べられる国」の理由に見えるそうです。\n\n💬 あなたが外国人に食べてほしい日本の「生」のものは？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本の食文化",
+    "#卵かけご飯",
+    "#日本の当たり前",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/12 22時台・10選（安心10選・マナー10選の第3弾。plans の「伸びたら第3弾」）】確認日 2026-12-05。安心10選（落とし物・席取り・子どもだけで電車・夜道・置き配など）とマナー10選（赤信号・整列・いただきます・マスクなど）、無料の回（蛇口の水・試食）と重ねていない。アレルギー表示：食品表示基準の特定原材料8品目（えび・かに・くるみ・小麦・そば・卵・乳・落花生。くるみは2025年4月から義務） 消費者庁 https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/ 。生鮮食品の原産地表示も食品表示基準で義務。コンビニ弁当「1日に何回も届く」は大手チェーンの1日3回前後の配送から。サラダの生野菜「旅行者は生野菜に注意の国も」はCDCなどの旅行者向けの注意（Cook it, peel it…）から。卵の生食の注意を note に入れた。シリーズ番号：kicker は「日本では当たり前」の通し番号（第20弾）と「安心10選③」を両方入れた"
+}

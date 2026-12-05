@@ -1,0 +1,70 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第17弾 学校編③ 世界の意外な授業",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第17弾｜学校編③",
+      "bubble": "フランスは\n高校で哲学",
+      "title": "世界の学校の<br><span class=\"hl\">意外な授業</span>",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "students cooking and sewing together in a Japanese school home economics room",
+          "a": "家庭科",
+          "b": "男女とも料理と裁縫を習う"
+        },
+        {
+          "label": "フランス",
+          "icon": "a high school student thinking in front of a chalkboard with question marks",
+          "a": "哲学",
+          "b": "高校の最後の年に必修"
+        },
+        {
+          "label": "デンマーク",
+          "icon": "children sitting in a circle talking with a teacher",
+          "a": "クラスの時間",
+          "b": "週1回、気持ちを話し合う"
+        },
+        {
+          "label": "スウェーデン",
+          "icon": "children doing woodwork and knitting in a classroom",
+          "a": "木工と手芸",
+          "b": "「スロイド」という教科"
+        },
+        {
+          "label": "アメリカ",
+          "icon": "a teenager learning to drive with an instructor",
+          "a": "運転の授業",
+          "b": "高校で習える州も"
+        },
+        {
+          "label": "エストニア",
+          "icon": "young children programming a small robot",
+          "a": "プログラミング",
+          "b": "小学生から学ぶ学校も"
+        }
+      ],
+      "summary": {
+        "label": "日本の家庭科は",
+        "big": "1990年代から男女とも"
+      },
+      "note": "※国・地域・学校によって違います",
+      "ask": "受けてみたい授業は？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "日本では当たり前の「家庭科」。実は男女そろって料理と裁縫を習うのは、海外の人に驚かれることがあります。では、世界の学校にはどんな意外な授業があるのでしょう？\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nフランスは高校の最後の年に「哲学」が必修で、大学入試の試験にも出ます。\nデンマークには、週に1回クラスで気持ちや困りごとを話し合う時間。\nスウェーデンは木工と手芸の「スロイド」、アメリカには高校で運転を習える州もあります。\n\n💬 あなたが受けてみたい授業は？\n\n※国・地域・学校によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#世界の学校",
+    "#家庭科",
+    "#教育",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/10 7時台・タイル（学校の当たり前シリーズの続き・plans の「国別の教育を1点にしぼる」＝学校で教わる意外な授業）】第3弾。学校編①②（制服・上履き・修学旅行・プール・書道など）とは重ねていない。確認日 2026-12-05。数字は使っていない。家庭科の男女共修：中学1993年度・高校1994年度から（文部省の学習指導要領）。フランス：リセの最終学年（テルミナル）で哲学が必修、バカロレアの筆記試験の最初の科目。デンマーク：「Klassens tid」（クラスの時間）で、共感を育てる授業として海外メディアで紹介されることが多い。スウェーデン：slöjd（木工・手芸）は義務教育の教科。アメリカ：driver's education を高校で受けられる州がある。エストニア：ProgeTiiger（2012年〜）で小学生からプログラミング。各国の内容は一般に知られた説明で、今回は公式ページを開いて確かめていない。気になるものは差し替えを"
+}

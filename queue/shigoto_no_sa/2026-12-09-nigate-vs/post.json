@@ -1,0 +1,60 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-09",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "苦手な人に振り回される人と気にしない人",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "職場の人間関係で差がつく",
+      "title": "苦手な人に<br><span class=\"hl\">振り回されない人</span>の考え方",
+      "left": {
+        "label": "振り回される人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, anxiously glancing at a coworker over a cubicle wall, tense"
+      },
+      "right": {
+        "label": "気にしない人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, wearing a calm smile with headphones around the neck, relaxed posture"
+      },
+      "rows": [
+        {
+          "ng": "好かれようと頑張る",
+          "ok": "仕事の相手と割り切る"
+        },
+        {
+          "ng": "言われた一言を反すう",
+          "ok": "事実と言い方を分ける"
+        },
+        {
+          "ng": "家でも思い出す",
+          "ok": "会社を出たら考えない"
+        },
+        {
+          "ng": "全部ひとりで我慢",
+          "ok": "信頼できる人に話す"
+        },
+        {
+          "ng": "やりとりは口頭だけ",
+          "ok": "大事なことは文字で残す"
+        },
+        {
+          "ng": "相手を変えようとする",
+          "ok": "距離と回数を変える"
+        }
+      ],
+      "verdict": "苦手な人は「変える」より「離す」",
+      "ask": "職場に苦手な人いる？",
+      "follow": "フォローで、20代の仕事の差を毎日"
+    }
+  ],
+  "caption": "職場の人間関係でしんどそうな友だちに送ってあげて。\n苦手な人がいるのは普通のこと。振り回されない人は、相手を変えようとせず、自分との距離を変えています。\n\n✅ 仕事の相手と割り切って、好かれようとしない\n✅ 言われた「事実」と「言い方」を分けて受け取る\n✅ 大事なやりとりは文字で残しておく\n\nつらさが続くときは、ひとりで抱えずに社内外の相談窓口も使ってください。\n職場に苦手な人、いる？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#20代",
+    "#人間関係",
+    "#職場の悩み",
+    "#シゴトの差"
+  ],
+  "review_notes": "考え方・人間関係（いつもの vs）。【話題の出どころ】Yahoo!知恵袋の「職場の人間関係」カテゴリで「苦手な上司・同僚との付き合い方」が常に上位の悩み。転職サイトの退職理由の調査でも人間関係は定番の上位（数字は画像に出していない）。数字・制度の話はないので出典なし。パワハラの話に見えないよう「苦手な人」の一般論にし、キャプションに相談窓口の一言を入れた"
+}

@@ -1,0 +1,90 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-11",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：ネイティブは言わない雑談の英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜初対面の雑談",
+      "bubble": "How do you do?\nもう古い？",
+      "title": "それ、<span class=\"hl\">ネイティブは<br>言わない</span>雑談の英語8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "はじめまして",
+          "ng": "How do you do?",
+          "right": "Nice to meet you.",
+          "right_sub": "ナイス トゥ ミーチュー",
+          "icon": "two characters shaking hands"
+        },
+        {
+          "left": "お仕事は？",
+          "ng": "What's your job?",
+          "right": "What do you do?",
+          "right_sub": "ワッ ドゥ ユー ドゥ",
+          "icon": "a briefcase and a coffee cup"
+        },
+        {
+          "left": "趣味は？",
+          "ng": "What's your hobby?",
+          "right": "What do you do for fun?",
+          "right_sub": "ワッ ドゥ ユー ドゥ フォー ファン",
+          "icon": "a guitar, a tennis racket and a book"
+        },
+        {
+          "left": "いい天気ですね",
+          "ng": "It is fine today.",
+          "right": "Nice day, huh?",
+          "right_sub": "ナイス デイ ハァ",
+          "icon": "a bright sun with fluffy clouds"
+        },
+        {
+          "left": "どしゃ降り",
+          "ng": "Raining cats and dogs.",
+          "right": "It's pouring.",
+          "right_sub": "イッツ ポーリング",
+          "icon": "heavy rain falling on an umbrella"
+        },
+        {
+          "left": "なんて？",
+          "ng": "Pardon?",
+          "right": "Sorry, what was that?",
+          "right_sub": "ソーリー ワット ワズ ザット",
+          "icon": "a character cupping its ear"
+        },
+        {
+          "left": "すごく好き",
+          "ng": "I like it very much.",
+          "right": "I love it!",
+          "right_sub": "アイ ラヴ イット",
+          "icon": "a character hugging a big red heart"
+        },
+        {
+          "left": "会えてよかった",
+          "ng": "I was glad to meet you.",
+          "right": "Great meeting you!",
+          "right_sub": "グレイト ミーティング ユー",
+          "icon": "two characters waving goodbye happily"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "sub": "間違いじゃないけど、ちょっと古風",
+      "bg": "A cozy cafe with books, a laptop and warm lights",
+      "ask": "習ったのどれ？"
+    }
+  ],
+  "caption": "How do you do? や It's raining cats and dogs.、ネイティブはほとんど言わないかも。\n教科書の定番フレーズを、今の雑談で使う言い方にしました。\n8つのうち、いくつ言えた？\n\n✕ How do you do? → ○ Nice to meet you.\n✕ What's your hobby? → ○ What do you do for fun?\n✕ It's raining cats and dogs. → ○ It's pouring.\n\nどれも間違いではありませんが、今の会話だと少し古風・硬めに聞こえます。\n\n💬 学校で習ったのはどれ？番号でコメント\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#教科書英語",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/11 21時台・pop・つかみ「それ、ネイティブは言わない」×初対面の雑談】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 「ネイティブは言わない」は強めの言い切りなので、sub とキャプションで「間違いじゃないけど古風」と補った。Nice to meet you. は 11/29 の「英語で出てこない」回の復習（1行）。12/9 の自己紹介（自分のことを言う英語）とは、相手に聞く・天気の雑談で分けた。 【Geminiレビュー後の直し】（12/6〜8のレビューを反映）吹き出しを具体的なフレーズに、コメントを共感の問いに。"
+}

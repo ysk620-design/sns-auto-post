@@ -1,0 +1,112 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-07",
+  "type": "carousel",
+  "title": "バイト",
+  "reel_title": "「バイトしてる」英語で言える？",
+  "slides": [
+    {
+      "layout": "cover",
+      "top": "「バイトしてる」を",
+      "ng": "I do arbeit.",
+      "bottom": "って言ってない？",
+      "sub": "arbeit はドイツ語。<br>ネイティブには<b>「え、ドイツ語？」</b>と聞こえる<br>正解は<span class=\"hl\">場面で6つ</span>"
+    },
+    {
+      "layout": "callout",
+      "style": "ng",
+      "label": "✕ 直訳しがち",
+      "title": "I do arbeit.",
+      "body": "（英語圏では意味が通じない）",
+      "note": "「アルバイト」はドイツ語の Arbeit（仕事）から来た日本語。英語では part-time job（パートの仕事）と言います。"
+    },
+    {
+      "layout": "cards",
+      "title": "バイトしています",
+      "cards": [
+        [
+          "I have a part-time job.",
+          "バイトしています"
+        ],
+        [
+          "I work part-time at a café.",
+          "カフェでバイトしています"
+        ]
+      ]
+    },
+    {
+      "layout": "cards",
+      "title": "シフトの話",
+      "cards": [
+        [
+          "I have a shift tonight.",
+          "今夜バイト（シフト）がある"
+        ],
+        [
+          "Can you cover my shift?",
+          "シフト代わってくれない？"
+        ]
+      ],
+      "note": "shift は「勤務の時間帯」。cover は「代わりに入る」。"
+    },
+    {
+      "layout": "cards",
+      "title": "バイトあるある",
+      "cards": [
+        [
+          "I got paid!",
+          "バイト代入った！"
+        ],
+        [
+          "I'm working alone today.",
+          "今日ワンオペなんだ"
+        ]
+      ],
+      "note": "「ワンオペ」は和製英語。英語では working alone で伝わります。"
+    },
+    {
+      "layout": "table",
+      "title": "「バイト」早見表",
+      "rows": [
+        [
+          "バイトしてる",
+          "I have a part-time job."
+        ],
+        [
+          "カフェで",
+          "I work part-time at a café."
+        ],
+        [
+          "今夜シフト",
+          "I have a shift tonight."
+        ],
+        [
+          "シフト代わって",
+          "Can you cover my shift?"
+        ],
+        [
+          "バイト代入った",
+          "I got paid!"
+        ],
+        [
+          "ワンオペ",
+          "I'm working alone today."
+        ]
+      ]
+    },
+    {
+      "layout": "quiz",
+      "question": "友だちに<br>「明日バイトだから行けない」<br>と言うなら？",
+      "cta": "📌 保存して、明日さっそく使おう<br>👤 フォローで、通じる英語が毎日1つ身につく"
+    }
+  ],
+  "caption": "「バイトしてる」を I do arbeit. と言っていませんか？\n\n✕ I do arbeit.（arbeit はドイツ語で、英語では通じない）\n○ I have a part-time job.\n○ Can you cover my shift?（シフト代わって）\n○ I got paid!（バイト代入った！）\n\nシフト・バイト代・ワンオペまで、バイト仲間とそのまま使える言い方をまとめました。\n\n💬 クイズの答えをコメントで\n📤 バイト仲間に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#直訳しがちな英語"
+  ],
+  "review_notes": "【カルーセル・12/7 7時台】今週のカルーセルはこの1本だけ（12/5 の判定でカルーセルは週1本）。「アルバイト」はドイツ語 Arbeit 由来の日本語。part-time job は学生のバイト・主婦のパートの両方に使える。side hustle はカジュアルな「副業」。【実体験】ここに学生時代のバイトの一言（海外の人に通じなかった、など）があると強い。 【Geminiレビュー後の直し】送りたくなる言い方として「シフト代わって（Can you cover my shift?）」「バイト代入った（I got paid!）」「ワンオペ（I'm working alone today.）」を入れ、I work weekends・掛け持ち・side hustle を外した。表紙の sub を「え、ドイツ語？」に、クイズを本文の組み合わせ問題に、最後の呼びかけを読者の得（毎日1つ身につく）に。Gemini の表紙案「I have bite.」は実際に言う人が多いと確かめられないので不採用。"
+}

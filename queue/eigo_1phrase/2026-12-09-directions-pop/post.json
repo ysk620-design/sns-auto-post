@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-09",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：道案内の直訳しがちな英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜道案内",
+      "bubble": "道を聞かれて\n固まらない",
+      "title": "それ、<span class=\"hl\">通じません</span><br>道案内の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "道に迷いました",
+          "ng": "I lost my way.",
+          "right": "I'm lost.",
+          "right_sub": "アイム ロスト",
+          "icon": "a character holding an upside-down map"
+        },
+        {
+          "left": "駅へはどう行く？",
+          "ng": "Where is station?",
+          "right": "How do I get to the station?",
+          "right_sub": "ハウ ドゥ アイ ゲット トゥ ザ ステイション",
+          "icon": "a small train station building"
+        },
+        {
+          "left": "歩ける距離？",
+          "ng": "How many minutes walk?",
+          "right": "Is it walking distance?",
+          "right_sub": "イズ イット ウォーキング ディスタンス",
+          "icon": "walking sneakers with footprints"
+        },
+        {
+          "left": "2つ目を左",
+          "ng": "Second corner left.",
+          "right": "Take the second left.",
+          "right_sub": "テイク ザ セカンド レフト",
+          "icon": "a street sign with a left arrow"
+        },
+        {
+          "left": "信号",
+          "ng": "signal",
+          "right": "the traffic light",
+          "right_sub": "ザ トラフィック ライト",
+          "icon": "a traffic light showing green"
+        },
+        {
+          "left": "突き当たり",
+          "ng": "the end place",
+          "right": "at the end of the street",
+          "right_sub": "アット ジ エンド オヴ ザ ストリート",
+          "icon": "a quiet street ending at a wall"
+        },
+        {
+          "left": "すぐわかりますよ",
+          "ng": "You can find easily.",
+          "right": "You can't miss it.",
+          "right_sub": "ユー キャント ミス イット",
+          "icon": "a big red building standing out"
+        },
+        {
+          "left": "一緒に行きますよ",
+          "ng": "I'll guide you.",
+          "right": "I'll walk you there.",
+          "right_sub": "アイル ウォーク ユー ゼア",
+          "icon": "two characters walking side by side"
+        },
+        {
+          "left": "私もこの辺は初めて",
+          "ng": "I'm first here.",
+          "right": "I'm not from around here.",
+          "right_sub": "アイム ノット フロム アラウンド ヒア",
+          "icon": "a character scratching its head at a crossroads"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "bg": "A busy Tokyo street crossing with signs and people",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "聞かれたことある？"
+    }
+  ],
+  "caption": "道を聞かれて「信号」「突き当たり」、英語で言えますか？\n海外でも日本でも、道案内は聞かれる側になることが多い場面です。\n9つのうち、いくつ言えた？\n\n✕ signal → ○ the traffic light\n✕ I'm first here. → ○ I'm not from around here.\n✕ You can find easily. → ○ You can't miss it.（見逃しようがない＝すぐわかる）\n\n💬 外国人に道を聞かれたことある？コメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#道案内英語",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/9 21時台・pop・つかみ「それ、通じません」（比較用）×道案内】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 背景は日本の街（外国人に道を聞かれる場面）。signal でも状況でわかることはあるが、信号機は traffic light が一般的。 【Geminiレビュー後の直し】（12/6〜8のレビューを反映）コメントの問いを体験談に、フォローの帯を内容に合わせた。"
+}

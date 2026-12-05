@@ -1,0 +1,56 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-08",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "給料日前にお金がない人と余裕がある人",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "毎月の給料日前で差がつく",
+      "title": "給料日前に<br><span class=\"hl\">お金がない人</span>とある人",
+      "left": {
+        "label": "いつも金欠",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, looking at a nearly empty bank app on a phone, shocked"
+      },
+      "right": {
+        "label": "余裕がある人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, smiling while checking a phone banking app, relaxed with coffee"
+      },
+      "rows": [
+        {
+          "ng": "残ったら貯金する",
+          "ok": "先に貯金を天引き"
+        },
+        {
+          "ng": "コンビニに毎日寄る",
+          "ok": "寄る日を決める"
+        },
+        {
+          "ng": "サブスクを見直さない",
+          "ok": "使わないのは解約"
+        },
+        {
+          "ng": "給料日にパーッと使う",
+          "ok": "給料日は予算を決める日"
+        },
+        {
+          "ng": "キャッシュレスで無自覚",
+          "ok": "週1で明細を見る"
+        }
+      ],
+      "verdict": "貯まる人は「先に」分けている",
+      "ask": "給料日前、残高どう？",
+      "follow": "フォローで、会社が教えないお金の話を毎日"
+    }
+  ],
+  "caption": "毎月、給料日前に「あと3日…」となる同期に送ってあげて。\nお金が残る人は、我慢しているのではなく、仕組みで先に分けているだけです。\n\n✅ 貯金は「残ったら」ではなく、給料日に先に移す\n✅ サブスクは月1回、使っていないものを解約\n✅ キャッシュレスは週1回、明細を見るだけでいい\n\n今日、使っていないサブスクを1つだけ探してみてください。\n給料日前の残高、どう？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#お金の勉強",
+    "#20代",
+    "#貯金",
+    "#一人暮らし",
+    "#シゴトの差"
+  ],
+  "review_notes": "年収・お金の回（いつもの vs）。【話題の出どころ】知恵袋・noteで「給料日前 金欠」「20代 貯金できない」が定番の悩み。数字・制度の話はないので出典なし。12/6 の「年末に金欠になる人」は12月の行事の出費、こちらは毎月の習慣の話で切り口を分けた。ここに実体験を一言（先取り貯金を始めたきっかけなど）もよいです"
+}

@@ -1,0 +1,89 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-07",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "申請しないと0円 会社の制度9選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "入社3年目までに知らないと損",
+      "bubble": "就業規則、\n読んだことある？",
+      "title": "申請しないと<span class=\"hl\">0円</span><br>会社の制度9選",
+      "head": [
+        "制度",
+        "得するには"
+      ],
+      "items": [
+        {
+          "left": "住宅手当・家賃補助",
+          "left_sub": "申請しないと出ない会社も",
+          "right": "引っ越し前に条件を確認",
+          "icon": "a small apartment building with a yen coin"
+        },
+        {
+          "left": "資格手当・受験料補助",
+          "left_sub": "受けたあとでは出ないことも",
+          "right": "受験の前に申請しておく",
+          "icon": "a certificate with a gold ribbon"
+        },
+        {
+          "left": "書籍・研修の補助",
+          "left_sub": "本代やセミナー代",
+          "right": "領収書をとっておく",
+          "icon": "a stack of business books with a bookmark"
+        },
+        {
+          "left": "企業型DC（企業年金）",
+          "left_sub": "選ばないと会社の決めた商品のまま",
+          "right": "運用先を一度見直す",
+          "icon": "a growing plant in a pot made of coins"
+        },
+        {
+          "left": "財形貯蓄",
+          "left_sub": "申し込むと給料から天引き",
+          "right": "勝手に貯まる仕組みに",
+          "icon": "a glass jar filling with coins"
+        },
+        {
+          "left": "社員持株会",
+          "left_sub": "奨励金が上乗せされる会社も",
+          "right": "上乗せぶんお得に買える",
+          "icon": "a rising stock chart with a small building"
+        },
+        {
+          "left": "福利厚生サービス",
+          "left_sub": "会員登録しないと使えない",
+          "right": "旅行・映画・ジムが割引に",
+          "icon": "movie tickets and a gym dumbbell"
+        },
+        {
+          "left": "健康保険組合の補助",
+          "left_sub": "加入している健保による",
+          "right": "保養所・健診・ジムが安く",
+          "icon": "a health insurance card with a small heart"
+        },
+        {
+          "left": "社員紹介制度",
+          "left_sub": "知り合いを紹介して入社したら",
+          "right": "報奨金が出る会社も",
+          "icon": "two hands shaking with a small gift ribbon"
+        }
+      ],
+      "arrow": false,
+      "note": "※制度があるか・条件は会社によって違います。就業規則や社内ポータルで確認を",
+      "ask": "いくつ使ってた？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、会社が教えないお金の話を毎日"
+    }
+  ],
+  "caption": "入社1〜3年目の同期に送ってあげて。\n会社の制度は、知っている人だけが得をして、知らない人には誰も教えてくれません。申請・登録しないと0円のものばかりです。\n\n✅ 住宅手当・資格の補助は「あとから申請」では出ないことも\n✅ 企業型DCは、運用先を自分で選ばないと会社の決めた商品のまま\n✅ 福利厚生サービスは、会員登録するだけで割引が使える\n\n今日の昼休みに、社内ポータルの「福利厚生」を1回だけ開いてみてください。\n9つのうち、いくつ使ってた？コメントで教えてください👇\n\n※制度があるか・条件は会社によって違います\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#お金の勉強",
+    "#20代",
+    "#福利厚生",
+    "#社会人",
+    "#シゴトの差"
+  ],
+  "review_notes": "【Geminiレビュー後に修正（12/5）】旧「知らないと損 会社の制度9選」3.50点（最後まで2.5・フォロー2.5）。表紙をこのアカウントで強い「申請しないと0円」に、帯をGeminiの案「入社3年目までに知らないと大損する」から「入社3年目までに知らないと損」に。右の列を説明から「得するにはどうするか（行動）」に書き換えた（Geminiの案）。申請がいらないリフレッシュ休暇は外して、社員紹介制度に差し替え。年収・お金の回（pop）。どれも「ある会社なら」の一般論で金額は出していない。企業型DCは、加入者が商品を選ばないと規約で決めた「指定運用方法」で運用されるしくみ。【話題の出どころ】転職サイト・マネーメディアの「使わないと損な福利厚生」記事が定番で、知恵袋にも「住宅手当 申請しないともらえない？」の質問が多い。ここに実体験を一言（使ってよかった制度など）もよいです"
+}

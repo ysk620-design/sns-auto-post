@@ -1,0 +1,90 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-06",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：日本人だけが言う英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜日本人あるある英語",
+      "bubble": "言った瞬間\n日本人とバレる",
+      "title": "それ、<span class=\"hl\">日本人だけ</span><br>一発でバレる英語8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "遊ぼうよ",
+          "ng": "Let's play!",
+          "right": "Wanna hang out?",
+          "right_sub": "ワナ ハング アウト",
+          "icon": "two friends waving at each other"
+        },
+        {
+          "left": "（褒められて）いえいえ",
+          "ng": "No, no, I'm not good.",
+          "right": "Aw, thank you!",
+          "right_sub": "オー サンキュー",
+          "icon": "a blushing character receiving a flower"
+        },
+        {
+          "left": "ジョンさん",
+          "ng": "Mr. John",
+          "right": "John",
+          "right_sub": "ジョン",
+          "icon": "a friendly character with a name tag"
+        },
+        {
+          "left": "ランチ行こう",
+          "ng": "Let's eat lunch together.",
+          "right": "Wanna grab lunch?",
+          "right_sub": "ワナ グラブ ランチ",
+          "icon": "two sandwiches and coffee cups on a table"
+        },
+        {
+          "left": "私も（〜じゃない）",
+          "ng": "Me too.",
+          "right": "Me neither.",
+          "right_sub": "ミー ニーザー",
+          "icon": "two characters shaking their heads together"
+        },
+        {
+          "left": "（感謝で）すみません",
+          "ng": "Sorry.",
+          "right": "Thank you so much!",
+          "right_sub": "サンキュー ソー マッチ",
+          "icon": "a character bowing with a pink heart"
+        },
+        {
+          "left": "はい、好きじゃない",
+          "ng": "Yes.（否定の質問に）",
+          "right": "No, I don't.",
+          "right_sub": "ノウ アイ ドウント",
+          "icon": "a character crossing arms in front of broccoli"
+        },
+        {
+          "left": "（くしゃみした人に）",
+          "ng": "（何も言わない）",
+          "right": "Bless you!",
+          "right_sub": "ブレス ユー",
+          "icon": "a character sneezing with a tissue"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "sub": "悪気はないけど、すぐ日本人とわかる",
+      "bg": "A cozy New York street with yellow taxis and brownstone buildings in autumn",
+      "ask": "やってたのどれ？"
+    }
+  ],
+  "caption": "Let's play!、Mr. John、褒められて No, no…言った瞬間に「日本人だ」とバレる英語、ありませんか？\n間違いとまでは言えなくても、ネイティブはまず言わない8つです。\n8つのうち、いくつやってた？\n\n✕ Let's play!（大人どうしだと子どもっぽい）→ ○ Wanna hang out?\n✕ Mr. John（Mr. は名字につける）→ ○ John\n✕ No, no, I'm not good.（謙遜）→ ○ Aw, thank you!\n\n「好きじゃないの？」に「はい（好きじゃない）」は、英語だと No, I don't. です。\n\n💬 やってたのはどれ？番号でコメント\n📤 英語を勉強中の友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#日常英会話",
+    "#英会話初心者",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/6 21時台・pop・つかみ「それ、日本人だけ」×友だちとの会話】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 Let's〜 は間違いではないので、誘うときは Wanna〜? が多い、という「使いすぎ」の切り口にした。Let's play! は大人どうしだと子どもっぽく聞こえる。【実体験】海外の友だちに Sorry と言って「なんで謝るの？」と言われた、などの一言があると強い。 【Geminiレビュー後の直し】新しさが低い（基本の言いかえが多い）との指摘で、See you again／Here you go／Got any plans を、より「日本人だけ」感の強い Mr. John（名に Mr.）・褒められて謙遜・くしゃみに無言 に差し替え。題の2行目を Gemini 案の「一発でバレる英語」に（つかみ「それ、日本人だけ」は据え置き）。Let's play! を1行目に。Gemini の「大人の play は性的な意味」は確かめられないので書いていない（子どもっぽい、の説明のまま）。"
+}

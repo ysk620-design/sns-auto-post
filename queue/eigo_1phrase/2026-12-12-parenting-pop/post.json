@@ -1,0 +1,96 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-12",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：子育ての直訳しがちな英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜子育て",
+      "bubble": "ベビーカーは\nbaby car じゃない",
+      "title": "それ、<span class=\"hl\">通じません</span><br>子育ての言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "ベビーカー",
+          "ng": "a baby car",
+          "right": "a stroller",
+          "right_sub": "ア ストロウラー",
+          "icon": "a baby stroller"
+        },
+        {
+          "left": "おしゃぶり",
+          "ng": "a sucking toy",
+          "right": "a pacifier",
+          "right_sub": "ア パシファイアー",
+          "icon": "a baby pacifier"
+        },
+        {
+          "left": "哺乳瓶",
+          "ng": "a milk bottle",
+          "right": "a baby bottle",
+          "right_sub": "ア ベイビー ボトル",
+          "icon": "a baby bottle with milk"
+        },
+        {
+          "left": "チャイルドシート",
+          "ng": "a child seat",
+          "right": "a car seat",
+          "right_sub": "ア カー シート",
+          "icon": "a child car seat"
+        },
+        {
+          "left": "保育園",
+          "ng": "a baby school",
+          "right": "daycare",
+          "right_sub": "デイケア",
+          "icon": "colorful toy blocks in a nursery room"
+        },
+        {
+          "left": "歯みがきして",
+          "ng": "Polish your teeth.",
+          "right": "Brush your teeth.",
+          "right_sub": "ブラッシュ ユア ティース",
+          "icon": "a toothbrush with toothpaste"
+        },
+        {
+          "left": "もう寝る時間よ",
+          "ng": "Sleep early!",
+          "right": "Time for bed!",
+          "right_sub": "タイム フォー ベッド",
+          "icon": "a crescent moon over a small bed"
+        },
+        {
+          "left": "いい子にしててね",
+          "ng": "Be a good child.",
+          "right": "Be good!",
+          "right_sub": "ビー グッド",
+          "icon": "a smiling child holding a teddy bear"
+        },
+        {
+          "left": "ママ友",
+          "ng": "mama friends",
+          "right": "mom friends",
+          "right_sub": "マム フレンズ",
+          "icon": "two moms chatting with strollers"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "bg": "A sunny park with green grass, trees and a playground",
+      "ask": "言ってるのどれ？"
+    }
+  ],
+  "caption": "「ベビーカー」「チャイルドシート」、英語で言えますか？\n子育ての毎日のことばは、和製英語がいっぱいです。\n9つのうち、いくつ言えた？\n\n✕ a baby car → ○ a stroller\n✕ a child seat → ○ a car seat\n✕ Polish your teeth.（歯を磨き上げて）→ ○ Brush your teeth.\n\n💬 子どもに英語で言ってるのはどれ？コメントで\n📤 ママ友・パパ友に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#子育て英語",
+    "#おうち英語",
+    "#和製英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/12 7時台・pop・つかみ「それ、通じません」（比較用）×子育て】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 stroller はネイティブ度テスト②の復習（1行）。英国では pushchair / pram、dummy（おしゃぶり）とも言う。【実体験】子どもへの声かけで使っている英語があれば一言。 【Geminiレビュー後の直し】（12/6〜8のレビューを反映）吹き出しを具体的なNGに、送る相手（ママ友・パパ友）をキャプションに。"
+}

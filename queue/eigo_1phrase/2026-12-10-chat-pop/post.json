@@ -1,0 +1,95 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：怒ってると思われるチャットの英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜チャット・メッセージ",
+      "bubble": "K. だけ送ると\nキレてると思われる",
+      "title": "それ、<span class=\"hl\">怒ってると<br>思われる</span>チャット英語9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "わかった",
+          "ng": "K.",
+          "right": "Okay, sounds good!",
+          "right_sub": "オウケイ サウンズ グッド",
+          "icon": "a smartphone chat bubble with a smile"
+        },
+        {
+          "left": "何でもいい",
+          "ng": "Whatever.",
+          "right": "Anything works!",
+          "right_sub": "エニシング ワークス",
+          "icon": "a menu with many tasty dishes"
+        },
+        {
+          "left": "大丈夫だよ",
+          "ng": "Fine.",
+          "right": "All good!",
+          "right_sub": "オール グッド",
+          "icon": "a character making an OK face with a smartphone"
+        },
+        {
+          "left": "いいよ",
+          "ng": "Sure.",
+          "right": "Sure thing!",
+          "right_sub": "シュア シング",
+          "icon": "a thumbs-up emoji style sticker without text"
+        },
+        {
+          "left": "で？",
+          "ng": "So?",
+          "right": "And then?",
+          "right_sub": "アンド ゼン",
+          "icon": "a character leaning forward curiously"
+        },
+        {
+          "left": "気にしないで",
+          "ng": "Forget it.",
+          "right": "Don't worry about it!",
+          "right_sub": "ドウント ウォーリー アバウト イット",
+          "icon": "a character waving its hand with a gentle smile"
+        },
+        {
+          "left": "どういう意味？",
+          "ng": "What do you mean?",
+          "right": "Oh, how so?",
+          "right_sub": "オウ ハウ ソウ",
+          "icon": "a chat bubble with a question mark"
+        },
+        {
+          "left": "返事まだ？",
+          "ng": "Why no reply?",
+          "right": "Just checking in!",
+          "right_sub": "ジャスト チェッキング イン",
+          "icon": "a smartphone with a small bell notification"
+        },
+        {
+          "left": "落ち着いて",
+          "ng": "Calm down.",
+          "right": "It's okay!",
+          "right_sub": "イッツ オウケイ",
+          "icon": "a cup of tea with steam"
+        }
+      ],
+      "note": "※文の最後のピリオドだけでも冷たく見えることがあります。読みは目安です",
+      "ask": "送っちゃってた？"
+    }
+  ],
+  "caption": "英語のチャットで K. と送っていませんか？\n短すぎる返事や、文末のピリオドは「怒ってる？」と思われることがあります。\n9つのうち、いくつ言えた？\n\n✕ K. → ○ Okay, sounds good!\n✕ Fine. → ○ All good!\n✕ Whatever.（どうでもいい）→ ○ Anything works!\n\n文末にピリオドを付けたメッセージは、付けないものより誠実さが低く感じられる、という大学の研究もあります。\n\n💬 送っちゃってたのはどれ？番号でコメント\n📤 外国人とチャットする友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#チャット英語",
+    "#英語メッセージ",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・12/10 21時台・pop・つかみ「それ、怒ってると思われる」×チャット】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 ピリオドの研究：ビンガムトン大学（2015年）の研究で、文末にピリオドがある一語返信は誠実さが低く受け取られた（ScienceDaily https://sciencedaily.com/releases/2015/12/151208094229.htm 、NPR https://www.npr.org/sections/alltechconsidered/2015/12/20/459485722/you-should-watch-the-way-you-punctuate-your-text-messages-period 、2026-12-05確認）。背景はアカウントの日替わり背景のまま（bg なし）。12/5 の daily-tiles の「もういいよ＝Never mind」と重ならないよう「気にしないで」にした。 【Geminiレビュー後の直し】（12/6〜8のレビューを反映）吹き出しを具体的なNG（K.）に、Whatever. を2行目に、コメントを「やらかし共感」に。"
+}

@@ -1,0 +1,99 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-08",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "外国人が驚く日本の冬グッズTier表",
+  "slides": [
+    {
+      "layout": "tier",
+      "kicker": "独断のTier表｜冬グッズ編",
+      "title": "外国人が驚く<br>日本の<span class=\"hl\">冬グッズ</span>Tier表",
+      "bubble": "道路から\n水が出る！？",
+      "bg": "a softly blurred cozy Japanese living room in winter with snow outside the window",
+      "tiers": [
+        {
+          "rank": "S",
+          "label": "信じられない",
+          "items": [
+            {
+              "name": "消雪パイプ",
+              "icon": "water spraying from small nozzles in a snowy Japanese road",
+              "note": "道路から水"
+            },
+            {
+              "name": "灯油の配達車",
+              "icon": "a small truck delivering kerosene tanks on a snowy street",
+              "note": "音楽で来る"
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "label": "ほしい！",
+          "items": [
+            {
+              "name": "湯たんぽ",
+              "icon": "a hot water bottle in a knitted cover",
+              "note": "朝までぬくぬく"
+            },
+            {
+              "name": "着る毛布",
+              "icon": "a person wearing a fluffy wearable blanket",
+              "note": "動ける毛布"
+            },
+            {
+              "name": "ホットカーペット",
+              "icon": "an electric heated carpet on a floor with a cat sleeping on it",
+              "note": "床があったかい"
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "label": "便利！",
+          "items": [
+            {
+              "name": "窓の断熱シート",
+              "icon": "bubble wrap insulation sheet on a window",
+              "note": "プチプチで保温"
+            },
+            {
+              "name": "はんてん",
+              "icon": "a padded Japanese winter jacket hanten",
+              "note": "家用の綿入れ"
+            }
+          ]
+        },
+        {
+          "rank": "C",
+          "label": "最初はびっくり",
+          "items": [
+            {
+              "name": "家の中が寒い",
+              "icon": "a person shivering in a Japanese room with a small heater",
+              "note": "部屋ごとに暖房"
+            },
+            {
+              "name": "寒い脱衣所",
+              "icon": "a chilly Japanese bathroom changing area",
+              "note": "お風呂前が試練"
+            }
+          ]
+        }
+      ],
+      "note": "※海外の反応をもとにした独断のランクです",
+      "ask": "あなたのSはどれ？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "海外の人が驚く日本の冬グッズを、独断でTier表にしました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nSは「信じられない」レベル。雪国の道路から水が出て雪をとかす消雪パイプ、音楽を流しながら来る灯油の配達車。\nCは「最初はびっくり」。家じゅうを暖める暖房が少ない日本の家は、海外の人に「家の中が寒い」と言われがちです。\n\n💬 あなたの冬の相棒はどれ？\n\n※独断です\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#冬グッズ",
+    "#寒さ対策",
+    "#ティア表",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/8 22時台・Tier表（plans の「外国人が驚く日本の冬グッズ」）】確認日 2026-12-05。独断のTier表で数字は使っていない。12/2の「冬の当たり前」（こたつ・使い捨てカイロ・温かい自販機・おでん・ゆず湯など）とは重ねず、焼き芋の車は12/9のカルーセルで使うので外した。消雪パイプ（地下水をまいて雪をとかす。新潟など雪国の道路）・灯油の移動販売（音楽を流して回る）は、海外の動画でもよく驚かれる題材。C の「家の中が寒い」「寒い脱衣所」は日本の家の断熱・暖房の傾向（全館暖房が少ない）。ヒートショックの注意はキャプションに入れていないので、入れるなら一言どうぞ"
+}

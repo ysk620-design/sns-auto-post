@@ -1,0 +1,96 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：veryの言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜very の言いかえ",
+      "bubble": "very cold は\nもう卒業",
+      "title": "それ、<span class=\"hl\">子どもっぽいかも</span><br>veryの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "めっちゃ寒い",
+          "ng": "very cold",
+          "right": "It's freezing!",
+          "right_sub": "イッツ フリージング",
+          "icon": "a shivering character in a snowstorm"
+        },
+        {
+          "left": "めっちゃ暑い",
+          "ng": "very hot",
+          "right": "It's boiling!",
+          "right_sub": "イッツ ボイリング",
+          "icon": "a melting ice cream under a hot sun"
+        },
+        {
+          "left": "めっちゃ大きい",
+          "ng": "very big",
+          "right": "It's huge!",
+          "right_sub": "イッツ ヒュージ",
+          "icon": "a giant pumpkin next to a tiny character"
+        },
+        {
+          "left": "めっちゃ小さい",
+          "ng": "very small",
+          "right": "It's tiny!",
+          "right_sub": "イッツ タイニー",
+          "icon": "a tiny teacup on a fingertip"
+        },
+        {
+          "left": "めっちゃきれい",
+          "ng": "very beautiful",
+          "right": "It's gorgeous!",
+          "right_sub": "イッツ ゴージャス",
+          "icon": "a beautiful sunset over the sea"
+        },
+        {
+          "left": "めっちゃおいしい",
+          "ng": "very delicious",
+          "right": "It's so good!",
+          "right_sub": "イッツ ソー グッド",
+          "icon": "a steaming bowl of stew"
+        },
+        {
+          "left": "めっちゃ怒ってる",
+          "ng": "very angry",
+          "right": "I'm furious!",
+          "right_sub": "アイム フュリアス",
+          "icon": "an angry character with steam from its head"
+        },
+        {
+          "left": "めっちゃうれしい",
+          "ng": "very happy",
+          "right": "I'm thrilled!",
+          "right_sub": "アイム スリルド",
+          "icon": "a character jumping with confetti"
+        },
+        {
+          "left": "めっちゃ汚い",
+          "ng": "very dirty",
+          "right": "It's filthy!",
+          "right_sub": "イッツ フィルシー",
+          "icon": "a muddy pair of boots"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "bg": "A cozy New York street with yellow taxis and brownstone buildings in autumn",
+      "ask": "つい使うのどれ？"
+    }
+  ],
+  "caption": "very cold、very big…very ばかりだと、子どもっぽく聞こえるかも。\n大人の英語は「1語で強い言葉」に言いかえます。\n9つのうち、いくつ言えた？\n\n✕ very cold → ○ freezing\n✕ very big → ○ huge\n✕ very delicious → ○ so good（delicious はもともと強い言葉なので very をつけないのが自然）\n\n💬 つい very を使っちゃうのはどれ？コメントで\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#英単語",
+    "#英語やり直し",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/10 7時台・pop・つかみ「それ、子どもっぽいかも」×very の言いかえ】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 very cold などは間違いではないので、「very ばかりだと子どもっぽく聞こえる」という言い方にした（画像の ✕ は「言いかえるともっと自然」の意味）。plans の例 I'm fine.→Pretty good. は 11/30 の vs で使用済みなので入れていない。 【Geminiレビュー後の直し】（12/6〜8のレビューを反映）コメントの問いを自分ごとに。"
+}

@@ -1,0 +1,99 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-12",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "外国人がハマる日本のお菓子Tier表",
+  "slides": [
+    {
+      "layout": "tier",
+      "kicker": "独断のTier表｜おみやげ編",
+      "title": "外国人がハマる<br>日本の<span class=\"hl\">お菓子</span>Tier表",
+      "bubble": "買い物の満足度\n1位はお菓子",
+      "bg": "a softly blurred Japanese snack aisle with colorful packages",
+      "tiers": [
+        {
+          "rank": "S",
+          "label": "箱買いレベル",
+          "items": [
+            {
+              "name": "抹茶味",
+              "icon": "green matcha flavored chocolate and cookies",
+              "note": "何でも抹茶に"
+            },
+            {
+              "name": "ご当地限定味",
+              "icon": "colorful regional snack boxes with local fruits",
+              "note": "その土地だけ"
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "label": "ハマる",
+          "items": [
+            {
+              "name": "季節限定味",
+              "icon": "pink cherry blossom flavored sweets",
+              "note": "春は桜味"
+            },
+            {
+              "name": "グミ",
+              "icon": "a pile of colorful chewy gummy candies",
+              "note": "かたさが選べる"
+            },
+            {
+              "name": "駄菓子",
+              "icon": "a basket of small cheap Japanese candies",
+              "note": "10円から"
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "label": "通好み",
+          "items": [
+            {
+              "name": "せんべい",
+              "icon": "round soy sauce rice crackers",
+              "note": "しょうゆ味"
+            },
+            {
+              "name": "ラムネ菓子",
+              "icon": "small white tablet candies in a tube",
+              "note": "シュワッと"
+            }
+          ]
+        },
+        {
+          "rank": "C",
+          "label": "最初はびっくり",
+          "items": [
+            {
+              "name": "あんこ",
+              "icon": "sweet red bean paste in a small bowl",
+              "note": "豆が甘い！？"
+            },
+            {
+              "name": "わさび味",
+              "icon": "green wasabi flavored crackers",
+              "note": "お菓子なのに"
+            }
+          ]
+        }
+      ],
+      "note": "※海外の反応をもとにした独断のランクです",
+      "ask": "あなたのSはどれ？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "外国人旅行者がいちばん満足した買い物は「お菓子」（観光庁の調査）。そこで、海外の人がハマる日本のお菓子を独断でTier表にしました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nSは抹茶味と、その土地でしか買えないご当地限定味。\nCは「最初はびっくり」枠。豆を甘く煮たあんこは「豆なのに甘い！？」と驚かれる定番です。\n\n💬 外国人の友だちにあげたいお菓子は？\n\n※独断です\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本のお菓子",
+    "#おみやげ",
+    "#ティア表",
+    "#駄菓子"
+  ],
+  "review_notes": "【リールだけの投稿・12/12 18時台・Tier表】確認日 2026-12-05。独断のTier表。商品名・会社名は出していない。「買い物の満足度1位はお菓子」は12/7 7時の買い物ランキングと同じ観光庁「インバウンド消費動向調査」2025年（最も満足した購入商品：菓子類19.1%） https://www.mlit.go.jp/kankocho/content/002003329.pdf 。駄菓子「10円から」は今も10円の商品があることから（値上がりしているので気になるなら「安い！」に）。おにぎりの具Tier・冬グッズTier・駅Tierとは重ねていない"
+}

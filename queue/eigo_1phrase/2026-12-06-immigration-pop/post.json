@@ -1,0 +1,91 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-06",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：入国審査の危ない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜入国審査",
+      "bubble": "一緒に行く人に\n送ってあげて",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>入国審査の言いかえ8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "出張で来ました",
+          "ng": "I'm here to work.",
+          "right": "I'm here on business.",
+          "right_sub": "アイム ヒア オン ビズネス",
+          "icon": "a businessperson with a briefcase at an airport counter"
+        },
+        {
+          "left": "友だちの家に泊まる",
+          "ng": "I'll live with my friend.",
+          "right": "I'm staying with a friend.",
+          "right_sub": "アイム ステイイング ウィズ ア フレンド",
+          "icon": "a cozy house with a guest suitcase at the door"
+        },
+        {
+          "left": "友だちの店を手伝う",
+          "ng": "I'll help at his shop.",
+          "right": "I'm just visiting.",
+          "right_sub": "アイム ジャスト ヴィジティング",
+          "icon": "a small shop counter with an apron on a hook"
+        },
+        {
+          "left": "お菓子持ってます",
+          "ng": "No.（持ってるのに）",
+          "right": "I have some snacks.",
+          "right_sub": "アイ ハヴ サム スナックス",
+          "icon": "rice crackers and candy in an open suitcase"
+        },
+        {
+          "left": "泊まる所",
+          "ng": "Not decided.",
+          "right": "At the 〇〇 Hotel.",
+          "right_sub": "アット ザ 〇〇 ホテル",
+          "icon": "a hotel building with a key card"
+        },
+        {
+          "left": "帰りの便",
+          "ng": "I don't know.",
+          "right": "I fly back on the 20th.",
+          "right_sub": "アイ フライ バック オン ザ トゥエンティース",
+          "icon": "an airplane ticket with a calendar"
+        },
+        {
+          "left": "聞き取れない",
+          "ng": "Yes, yes.（わからないのに）",
+          "right": "Sorry, could you repeat that?",
+          "right_sub": "ソーリー クッジュー リピート ザット",
+          "icon": "a confused traveler with question marks at a counter"
+        },
+        {
+          "left": "現金はいくら？",
+          "ng": "A lot!",
+          "right": "About 500 dollars.",
+          "right_sub": "アバウト ファイヴハンドレッド ダラーズ",
+          "icon": "a few dollar bills in a wallet"
+        }
+      ],
+      "note": "※アメリカの例。国により決まりは違います。読みは目安です",
+      "sub": "うっかり一言で、別室行きになることも",
+      "bg": "A bright airport immigration hall with passport control booths",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "ヒヤッとした？"
+    }
+  ],
+  "caption": "入国審査の英語、「とりあえず Yes」で答えていませんか？\nアメリカの入国審査で、言い方ひとつで誤解されやすい8つをまとめました。\n8つのうち、いくつ言えた？\n\n✕ I'm here to work.（働きに来た＝就労と受け取られるかも）→ ○ I'm here on business.\n✕ I'll live with my friend.（住む？）→ ○ I'm staying with a friend.\n✕ Yes, yes.（わかってないのに）→ ○ Sorry, could you repeat that?\n\n食べ物は持っていたら申告が基本。アメリカでは、申告しなかった農産物は没収され、罰金になることもあります（CBPの案内）。1万ドルを超える現金も申告が必要です。ESTAでは就労はできません。国や時期で決まりが変わるので、出発前に公式サイトで確認してください。\n\n💬 入国審査でヒヤッとしたことある？コメントで\n📤 年末年始に海外へ行く人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#入国審査",
+    "#海外旅行英語",
+    "#旅行英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・12/6 7時台・pop・つかみ「それ、危ないかも」×入国審査】【枠の設計】今週は7時と21時を「言いかえN選」シリーズ、18時を【次のシリーズ探し】に固定。10個のつかみは7時（危ない・伝わってない・恥ずかしい・子どもっぽい・10年前）と21時（日本人だけ・失礼・上から目線・怒ってる・ネイティブは言わない）に1回ずつ、残りの7時・21時の各2本は比較用にいつもの「通じません」。同じ時間帯どうしで比べてください。 事実の確認（2026-12-05確認）：ESTAで認められるのは観光・商談・会議など、就労は不可（外務省 海外安全HP https://www.anzen.mofa.go.jp/c_info/ESTA.html ）。農産物は申告が必要、申告しないと没収・初回でも最大1,000ドルの民事罰（CBP https://www.cbp.gov/travel/clearing-cbp/bringing-agricultural-products-united-states ）。1万ドルを超える現金は申告（CBP https://www.cbp.gov/travel/international-visitors/kbyg/money ）。「友だちの店を手伝う」は無給でも就労とみなされうる、という一般的な注意として入れた（個別の判断は場合による）。画像は「危ないかも」の言い方にとどめ、断定はキャプションで公式の案内として書いた。「別室行き」は誇張気味の言い方なので、気になれば「質問が増えることも」に。 【Geminiレビュー後の直し】吹き出しを「一緒に行く人に送ってあげて」（送る動機）に、フォローの帯を旅行向けに、コメントの問いを体験談に。題のつかみ「それ、危ないかも」は比較のため据え置き。"
+}

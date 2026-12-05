@@ -1,0 +1,97 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-09",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "「気をつけます」は逆効果 ミス報告の言いかえ9選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜怒られ方が変わる",
+      "bubble": "同じミスでも\n評価が変わる",
+      "title": "<span class=\"hl\">「気をつけます」</span>は逆効果<br>ミス報告の言いかえ9選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "再発防止",
+          "ng": "気をつけます",
+          "right": "チェック表を作ります",
+          "right_sub": "気持ちでなく仕組みで",
+          "icon": "a clipboard with a checklist"
+        },
+        {
+          "left": "第一声",
+          "ng": "あの、ちょっと問題が…",
+          "right": "〇〇でミスがありました",
+          "right_sub": "結論から先に言う",
+          "icon": "a red flag on a small pole"
+        },
+        {
+          "left": "原因を聞かれて",
+          "ng": "〇〇さんに言われたので",
+          "right": "私の確認不足でした",
+          "right_sub": "人のせいにしない",
+          "icon": "a checklist with one unchecked box"
+        },
+        {
+          "left": "影響を伝える",
+          "ng": "たぶん大丈夫です",
+          "right": "影響は〇件、〇〇です",
+          "right_sub": "数と範囲をはっきり",
+          "icon": "a bar chart with a magnifying glass"
+        },
+        {
+          "left": "対応を聞かれて",
+          "ng": "どうしましょう…",
+          "right": "〇〇で直す案があります",
+          "right_sub": "案を1つ持っていく",
+          "icon": "a wrench and a light bulb"
+        },
+        {
+          "left": "謝るとき",
+          "ng": "すみませんすみません…",
+          "right": "申し訳ありません。今後は〇〇します",
+          "right_sub": "謝るのは短く、対策を長く",
+          "icon": "a person bowing politely, simple icon"
+        },
+        {
+          "left": "報告のタイミング",
+          "ng": "直してから言います",
+          "right": "先に報告して直します",
+          "right_sub": "隠すと二度目のミスになる",
+          "icon": "a stopwatch with a small exclamation mark"
+        },
+        {
+          "left": "理由を言うとき",
+          "ng": "忙しくて…",
+          "right": "確認の手順を飛ばしました",
+          "right_sub": "事情でなく、原因を言う",
+          "icon": "a broken chain link"
+        },
+        {
+          "left": "後日",
+          "ng": "（何も言わない）",
+          "right": "その後、問題ありません",
+          "right_sub": "最後まで報告して完了",
+          "icon": "a green check mark in a circle"
+        }
+      ],
+      "note": "※大きなミスほど、早く・正直に。言い方より速さが大事です",
+      "ask": "言ったことあるのは？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "ミスして落ちこんでいる後輩に送ってあげて。\nミスそのものより、報告の仕方で評価は変わります。上司がほしいのは、謝罪の長さではなく「何が起きて、どう直すか」です。\n\n✅ 第一声は結論から「〇〇でミスがありました」\n✅ 「気をつけます」ではなく、仕組みで再発防止\n✅ 直してからではなく、先に報告する\n\nミスはだれでもします。報告の仕方は、今日から変えられます。\n言ったことあるのはどれ？番号でコメントしてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#報連相",
+    "#言い換え",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【Geminiレビュー後に修正（12/5）】12/7メール回の指摘（「それ、〜」の題が続くと飽きる・具体的なNGワードで始める方が止まる）を受けて、表紙を「「気をつけます」は逆効果 ミス報告の言いかえ9選」に変え、表紙の言葉の行を1行目に出した。コメントは番号で答えられる形に。\n【言いかえ表の試し】英語で届いている「言いかえN選」の表（pop）の仕事版。左に場面、✕にやりがちな言い方、右に言いかえ、小さい字に理由。今週の検証「言いかえ表と vs のどちらが届くか」の1本。【話題の出どころ】知恵袋・noteで「仕事でミスした 報告の仕方」「上司に怒られない謝り方」が定番の悩み。ビジネスメディアの「報連相」記事も人気。数字・制度の話はないので出典なし。ここに実体験を一言（ミス報告で救われた・失敗した話）もよいです"
+}

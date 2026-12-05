@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-11",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "エンリョノカタマリ（鍋の最後の1個を誰も取らないのはこいつが座ってるから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "025",
+      "name": "エンリョノカタマリ",
+      "latin": "Verecundia ultima",
+      "group": "大皿に棲む遠慮獣のなかま",
+      "hook_top": "鍋の最後の1個<br>誰も取らないのは",
+      "hook_bottom": "こいつが座ってる。",
+      "feature": "大皿の最後の1個に化け<br>みんなの<b>遠慮</b>を食べて育つ",
+      "ochi": "電気を消した瞬間<br>箸が全員分ささる。",
+      "ask": "最後の1個を取れる人は🙋",
+      "voice": [
+        "鍋の最後の1個、誰も取らないのは、こいつが座ってる。",
+        "エンリョノカタマリ。大皿の最後の1個に化け、みんなの遠慮を、食べて育つ。",
+        "電気を消した瞬間、箸が全員分ささる。"
+      ],
+      "plate": "a small round dumpling-shaped creature sitting alone on a big empty plate, shy downcast eyes, blushing cheeks, tiny stubby legs",
+      "scene": "a Japanese hot pot party table with friends, one small shy dumpling creature sitting alone on a big plate in the center, chopsticks hovering around it"
+    }
+  ],
+  "caption": "忘年会でいつも最後の1個が残るグループに送ってあげて。\n\n虚構図鑑 No.025「エンリョノカタマリ」\n大皿の最後の1個に化けて、みんなの遠慮を食べて育つ。電気を消した瞬間、箸が全員分ささる。\n\n🙋 最後の1個を迷わず取れる人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#忘年会",
+    "#虚構図鑑"
+  ],
+  "review_notes": "【当たり狙い】忘年会・鍋の季節×「遠慮のかたまり」（関西で言われる呼び名）。グループに送りたくなる型。オチは「電気を消すと箸が何本も刺さる」という昔からある小ばなしに乗せた。【動画】本人のGemini動画つき（12/5）。\n【動画】Geminiアプリ用の指示文（場面の絵から作る）：The locked-off camera remains perfectly still as several pairs of chopsticks hover around the shy dumpling creature, inching closer and pulling back. The creature glances left and right, blushing. Continuous, seamless shot.\n【日付の移動】12/5、ハミガキノコリ（動画あり）を12/10 21時に入れたため1日うしろへ移動（No.023→025）。"
+}
