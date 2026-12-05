@@ -4,10 +4,13 @@
   "zoom": [
     1
   ],
-  "rendered_at": "2026-12-05T09:21:03+09:00",
+  "rendered_at": "2026-12-05T14:38:47+09:00",
   "reel_seconds": 9.49,
   "zukan": {
-    "art": [],
+    "art": [
+      "plate-a-small-round-dumpling-shaped-creature-sitting-a-fcb0b5.jpg",
+      "scene-a-japanese-hot-pot-party-table-with-friends-one-73f946.jpg"
+    ],
     "opener": "",
     "code": "a0f1a4b00e6e"
   }
