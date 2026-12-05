@@ -1,13 +1,13 @@
 {
   "account": "kyokou_zukan",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "type": "reel_only",
   "post_hour_jst": 21,
   "title": "アズカッテオク（子どもの頃のお年玉が戻ってこないのはこいつが預かったから）",
   "slides": [
     {
       "layout": "zukan",
-      "no": "027",
+      "no": "029",
       "name": "アズカッテオク",
       "latin": "Strena custodita",
       "group": "財布に棲む預かり獣のなかま",
@@ -25,7 +25,7 @@
       "scene": "a Japanese living room on New Year's Day, a small red-and-white money envelope creature politely taking an envelope from a child's hands in the center"
     }
   ],
-  "caption": "お年玉を「預かっておく」と言われた子どもだった人に送ってあげて。\n\n虚構図鑑 No.027「アズカッテオク」\n親の財布に住み、お年玉を「預かっておく」と言って持っていく。大人になると、今度は自分の口から言う。\n\n🙋 あのお年玉、まだ返ってきてない人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "caption": "お年玉を「預かっておく」と言われた子どもだった人に送ってあげて。\n\n虚構図鑑 No.029「アズカッテオク」\n親の財布に住み、お年玉を「預かっておく」と言って持っていく。大人になると、今度は自分の口から言う。\n\n🙋 あのお年玉、まだ返ってきてない人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
   "hashtags": [
     "#あるある",
     "#架空生物",
@@ -33,5 +33,5 @@
     "#お年玉",
     "#虚構図鑑"
   ],
-  "review_notes": "【当たり狙い】「お年玉は預かっておく」は世代を問わない定番のあるある。親・きょうだいに送られやすい。21時の動画は未作成（opener.mp4 が無ければ静止画のつかみで投稿される）。\n【動画】Geminiアプリ用の指示文（場面の絵から作る）：The locked-off camera remains perfectly still as the envelope creature gently slides the envelope out of the child's hands and tucks it into its own body, then gives a tiny polite bow. Continuous, seamless shot."
+  "review_notes": "【当たり狙い】「お年玉は預かっておく」は世代を問わない定番のあるある。親・きょうだいに送られやすい。21時の動画は未作成（opener.mp4 が無ければ静止画のつかみで投稿される）。\n【動画】Geminiアプリ用の指示文（場面の絵から作る）：The locked-off camera remains perfectly still as the envelope creature gently slides the envelope out of the child's hands and tucks it into its own body, then gives a tiny polite bow. Continuous, seamless shot.\n【日付の移動】12/5、ハミガキノコリ（動画あり）を12/10 21時に入れたため1日うしろへ移動（No.027→029）。12/13 7時は次の週次で No.028 にする。"
 }
