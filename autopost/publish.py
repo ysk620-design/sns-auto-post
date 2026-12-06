@@ -183,13 +183,23 @@ def publish_reel_only(cfg: dict, post: posts.Post, now, dry_run: bool = False) -
         print(f"・{handle}: 同じリールがすでにInstagramにあるので、記録だけ更新します")
         reel_id = existing["id"]
     else:
+        cover_url = ""
+        cover = post.folder / "cover.jpg"
+        if cfg.get("grid_cover") and cover.exists():
+            # プロフィールの一覧に出す表紙（autopost/gridcover.py）。置き場所に届かなければ表紙なしで出す
+            cover_url = raw(cover)
+            try:
+                wait_reachable(cover_url)
+            except Exception as e:  # noqa: BLE001
+                print(f"・表紙の画像に届かないので、表紙なしで出します（{e}）")
+                cover_url = ""
         try:
-            reel_id = client.publish_reel(post.folder / "reel.mp4", caption, True)
+            reel_id = client.publish_reel(post.folder / "reel.mp4", caption, True, cover_url=cover_url)
         except InstagramError as e:
             print(f"・直接アップロードに失敗したので、URL方式で再試行します（{e}）")
             url = raw(post.folder / "reel.mp4")
             wait_reachable(url)
-            reel_id = client.publish_reel_url(url, caption, True)
+            reel_id = client.publish_reel_url(url, caption, True, cover_url=cover_url)
     record = {
         "kind": "reel_only",
         "reel_media_id": reel_id,

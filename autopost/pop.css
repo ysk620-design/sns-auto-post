@@ -185,3 +185,26 @@
 .vsr .ok i{background:var(--hot)}
 .vsr span{min-width:0;text-wrap:balance}
 .vsverdict{align-self:center;background:var(--ink);color:#ffd23f;font-weight:900;font-size:calc(40px*var(--k));padding:10px 26px;border-radius:20px;text-align:center;line-height:1.3;box-shadow:0 8px 18px rgba(0,0,0,.2)}
+
+/* 落ち着いた配色（accounts/*.json の "pop_tone": "calm"）。tiles・tier を pop の表と同じ紺・赤・白にそろえる。
+   プロフィールの一覧で小さく見たときに、色がうるさくならず、正解の英語が一番目立つようにする */
+.ppcalm .pptiles{background:rgba(255,255,255,.90);border-radius:32px;padding:calc(12px*var(--k));box-shadow:0 12px 30px rgba(0,0,0,.18);gap:calc(10px*var(--k))}
+.ppcalm .ppt{border:2px solid #e3e9f3;box-shadow:none;border-radius:20px}
+.ppcalm .ppt h3{background:transparent;color:var(--ink);font-size:calc(31px*var(--k));padding:8px 10px 0;justify-content:center}
+.ppcalm .ppt h3 i{background:var(--ink);color:#fff}
+.ppcalm .ppt .pic{background-color:transparent;min-height:calc(100px*var(--k));margin:4px 10px 0}
+.ppcalm .ppt .a{background:none;color:#7d8597;font-weight:700;font-size:calc(22px*var(--k));padding:0 6px;margin-top:2px;line-height:1.25}
+.ppcalm .ppt .a i{font-style:normal;color:var(--hot);font-weight:900;margin-right:4px}
+.ppcalm .ppt .b{color:var(--hot);font-weight:900;font-size:calc(31px*var(--k)*var(--s,1));line-height:1.15;margin:2px 6px 10px;min-height:2.3em;letter-spacing:-.01em}
+.pptlist{flex:1 1 auto;display:flex;flex-direction:column;gap:calc(10px*var(--k));background:rgba(255,255,255,.92);border-radius:32px;padding:calc(14px*var(--k)) 14px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.tlg2{display:flex;border-radius:20px;overflow:hidden;border:2px solid #e3e9f3;background:#fff;min-height:0}
+.tlg2.top{border:4px solid var(--hot);background:#fff7f5}
+.tlg2 .rk{flex:0 0 calc(150px*var(--k));display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--c);color:#fff;padding:6px}
+.tlg2 .rk b{font-size:calc(92px*var(--k));font-weight:900;line-height:1}
+.tlg2 .rk small{font-size:calc(24px*var(--k));font-weight:800;line-height:1.25;margin-top:4px;text-align:center}
+.tli{flex:1;display:flex;flex-direction:column;min-width:0}
+.tlr{flex:1 1 0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(6px*var(--k)) 26px;min-height:0}
+.tlr+.tlr{border-top:2px dashed #e3e9f3}
+.tlr b{font-size:calc(54px*var(--k)*var(--s,1));font-weight:900;color:var(--ink);line-height:1.1;letter-spacing:-.01em;white-space:nowrap}
+.tlg2.top .tlr b{color:var(--hot)}
+.tlr span{font-size:calc(30px*var(--k));font-weight:800;color:#6b7385;line-height:1.2;text-align:right}

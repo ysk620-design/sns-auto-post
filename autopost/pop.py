@@ -23,6 +23,8 @@ layout:
          ダメな側・right が良い側。icon は同じキャラクターの説明＋表情やポーズ） / rows（3〜6行。各 {ng, ok}） /
          verdict（一番下の結論ひとこと） / note / follow / bg / ask
 
+落ち着いた配色: accounts/*.json に "pop_tone": "calm" があると、tiles・tier を pop の表と同じ紺・赤・白にする
+（tiles は正解の英語を赤い大きな字に、tier は絵のマス目ではなく1行に1フレーズの表になる）。
 共通: title の「10選」「TOP10」の数字は自動で大きくなる。<span class="hl">…</span> は強調色の文字になる。
 icon / bg は英語の短い説明（例 "an empty wallet with a moth flying out"）。同じ説明の絵は使い回す。
 """
@@ -35,6 +37,7 @@ from . import art
 TIER_COLORS = {"S": "#f2b705", "A": "#ff5a5f", "B": "#ff9f1c", "C": "#2ec4b6", "D": "#3a86ff", "E": "#8e7dbe"}
 TILE_COLORS = ["#ff5c8a", "#ff8a00", "#2bb673", "#2f80ed", "#9b51e0", "#00a8c6", "#eb5757", "#27ae60", "#f2994a",
                "#56ccf2", "#bb6bd9", "#6fcf97"]
+CALM_TIERS = ["var(--ink)", "#56627c", "#8a93a6", "#aab1bf", "#c3c8d2"]
 _NUM_RE = re.compile(r"(\d+)(?=選)|(?<=TOP)(\d+)")
 
 
@@ -92,7 +95,8 @@ def _frame(b, s: dict, kind: str, inner: str) -> str:
     hot = t.get("hot", "#e5322d")
     uri = art.bg_uri(s, b.data, b.cfg)
     bg = f'<div class="ppbg" style="background-image:url({uri})"></div>' if uri else '<div class="ppbg none"></div>'
-    return (f'<section class="s pp pp-{kind}" style="--ink:{ink};--hot:{hot};--brand:{t["main"]}">{bg}'
+    calm = " ppcalm" if b.cfg.get("pop_tone") == "calm" else ""
+    return (f'<section class="s pp pp-{kind}{calm}" style="--ink:{ink};--hot:{hot};--brand:{t["main"]}">{bg}'
             f'<div class="ppwrap">{inner}</div></section>')
 
 
@@ -127,13 +131,20 @@ def pop(b, i: int, s: dict) -> str:
 def tiles(b, i: int, s: dict) -> str:
     esc = b.esc
     cols = int(s.get("cols", 3))
+    calm = b.cfg.get("pop_tone") == "calm"
     cells = ""
     for k, t in enumerate(s["tiles"], 1):
-        color = TILE_COLORS[(k - 1) % len(TILE_COLORS)]
+        color = "var(--ink)" if calm else TILE_COLORS[(k - 1) % len(TILE_COLORS)]
         icon = art.icon_uri(t.get("icon"), b.cfg)
         pic = f'<div class="pic" style="background-image:url({icon})"></div>' if icon else '<div class="pic none"></div>'
-        a = f'<span class="a">{esc(t["a"])}</span>' if t.get("a") else ""
-        bb = f'<span class="b">{esc(t["b"])}</span>' if t.get("b") else ""
+        if calm:
+            # 落ち着いた配色：✕（直訳）は灰色の小さな字、◯（正解の英語）を赤い大きな字にする（pop の表と同じ見せ方）
+            a = f'<span class="a"><i>✕</i>{esc(t["a"])}</span>' if t.get("a") else ""
+            ok = re.sub(r"^\s*[◯○〇]\s*", "", str(t.get("b") or ""))
+            bb = f'<span class="b">{esc(ok)}</span>' if ok else ""
+        else:
+            a = f'<span class="a">{esc(t["a"])}</span>' if t.get("a") else ""
+            bb = f'<span class="b">{esc(t["b"])}</span>' if t.get("b") else ""
         cells += (f'<div class="ppt" style="--c:{color}"><h3><i>{k}</i><span>{esc(t["label"])}</span></h3>'
                   f'{pic}{a}{bb}</div>')
     summary = ""
@@ -148,6 +159,8 @@ def tiles(b, i: int, s: dict) -> str:
 
 def tier(b, i: int, s: dict) -> str:
     esc = b.esc
+    if b.cfg.get("pop_tone") == "calm":
+        return _tier_list(b, s)
     rows = ""
     for t in s["tiers"]:
         rank = str(t.get("rank", ""))
@@ -161,6 +174,24 @@ def tier(b, i: int, s: dict) -> str:
         rows += f'<div class="pptr" style="--c:{color}"><div class="rk"><b>{esc(rank)}</b>{label}</div><div class="its">{items}</div></div>'
     note = f'<p class="ppnote box">{esc(s["note"])}</p>' if s.get("note") else ""
     body = f'<div class="pptier fitbox">{rows}</div>{note}'
+    return _frame(b, s, "tier", _head(b, s) + body + _foot(b, s, s.get("ask") or "あなたの1位はどれ？"))
+
+
+def _tier_list(b, s: dict) -> str:
+    """落ち着いた配色のティア表：絵のマス目ではなく、1行に1つ（英語を大きく・意味を右に）の表にする。
+    段ごとに左の帯（S は強調色、下の段ほど紺→灰色）でまとめる。行の高さは項目の数に合わせる。"""
+    esc = b.esc
+    groups = ""
+    for n, t in enumerate(s["tiers"]):
+        items = t.get("items") or []
+        color = "var(--hot)" if n == 0 else CALM_TIERS[min(n - 1, len(CALM_TIERS) - 1)]
+        label = f'<small>{esc(t["label"])}</small>' if t.get("label") else ""
+        rows = "".join(
+            f'<div class="tlr"><b>{esc(it["name"])}</b><span>{esc(it.get("note", ""))}</span></div>' for it in items)
+        groups += (f'<div class="tlg2{" top" if n == 0 else ""}" style="--c:{color};flex-grow:{max(1, len(items))}">'
+                   f'<div class="rk"><b>{esc(str(t.get("rank", "")))}</b>{label}</div><div class="tli">{rows}</div></div>')
+    note = f'<p class="ppnote">{esc(s["note"])}</p>' if s.get("note") else ""
+    body = f'<div class="pptlist fitbox">{groups}{note}</div>'
     return _frame(b, s, "tier", _head(b, s) + body + _foot(b, s, s.get("ask") or "あなたの1位はどれ？"))
 
 

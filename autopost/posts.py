@@ -97,6 +97,10 @@ def render_hash(data: dict, account_cfg: dict) -> str:
         "matome_follow": account_cfg.get("matome_follow"),
         "template": template_fingerprint(),
     }
+    if account_cfg.get("pop_tone"):
+        payload["pop_tone"] = account_cfg["pop_tone"]
+    if account_cfg.get("grid_cover"):
+        payload["grid_cover"] = {"on": True, "data": data.get("grid_cover"), "code": _fingerprint(("gridcover.py",))}
     if any(isinstance(s, dict) and s.get("layout") in art.POP_LAYOUTS for s in data.get("slides") or []):
         # 絵（アイコン・背景）があとからできたら作り直す
         payload["art"] = art.state(data, account_cfg)

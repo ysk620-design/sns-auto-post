@@ -18,7 +18,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from . import art, config, posts, story, templates
+from . import art, config, gridcover, posts, story, templates
 
 # 文字が多くて枠からはみ出すときは、少しずつ縮小して収める
 FIT_JS = """
@@ -124,6 +124,12 @@ async def render_posts(items: list[tuple[Path, dict, dict]]) -> list[str]:
             sections = await page.query_selector_all("section.s")
             for i, el in enumerate(sections, 1):
                 await el.screenshot(path=str(folder / f"slide{i:02d}.jpg"), type="jpeg", quality=92)
+            old_cover = folder / "cover.jpg"
+            if old_cover.exists():
+                old_cover.unlink()
+            if gridcover.wanted(data, cfg):
+                # プロフィールの一覧に出す、大きな文字だけの表紙（投稿するときにリールの表紙にする）
+                await gridcover.render(page, folder, data, cfg)
             info = {
                 "hash": posts.render_hash(data, cfg),
                 "slides": len(sections),

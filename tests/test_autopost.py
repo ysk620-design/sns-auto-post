@@ -367,6 +367,30 @@ class PopTest(unittest.TestCase):
                 "items": [{"left": f"日本語{i}", "right": "No way!", "right_sub": "ノー ウェイ",
                            "icon": "a surprised little character"} for i in range(n)]}
 
+    def test_grid_cover_text(self):
+        from autopost import gridcover
+        pop = self._pop()
+        pop["title"] = 'それ、<span class="hl">通じません</span><br>飲み会の言いかえ9選'
+        pop["items"][0]["ng"] = "Dry cup!"
+        pop["items"][0]["right"] = "Cheers!"
+        d = gridcover.derive(self._post(pop))
+        self.assertEqual(d["kicker"], "それ、<em>通じません</em>")
+        self.assertEqual(d["main"], "飲み会<br>の言いかえ")
+        self.assertEqual((d["num"], d["ng"], d["ok"]), ("9", "Dry cup!", "Cheers!"))
+        tiles = {"layout": "tiles", "title": "そのまま言うと通じない<br>スマホの英語9選",
+                 "tiles": [{"label": "SNS", "a": "通じにくい", "b": "◯ social media"},
+                           {"label": "マナーモード", "a": "manner mode＝？", "b": "◯ silent mode"}]}
+        d = gridcover.derive(self._post(tiles))
+        self.assertEqual((d["main"], d["ng"], d["ok"]), ("スマホ<br>の英語", "manner mode", "silent mode"))
+        tier = {"layout": "tier", "title": "「了解！」の英語<br>使いやすさTier表",
+                "tiers": [{"rank": "S", "items": [{"name": "Sure!"}]}, {"rank": "C", "items": [{"name": "Roger."}]}]}
+        d = gridcover.derive(self._post(tier))
+        self.assertEqual((d["main"], d["num"], d["ng"], d["ok"]), ("「了解！」<br>の英語", "", "Roger.", "Sure!"))
+        self.assertIsNone(gridcover.derive(self._post({"layout": "vs", "title": "A vs B"})))
+        self.assertIsNone(gridcover.derive({**self._post(pop), "grid_cover": False}))
+        self.assertTrue(gridcover.wanted(self._post(pop), self.cfg))
+        self.assertFalse(gridcover.wanted(self._post(pop), {**self.cfg, "grid_cover": False}))
+
     def test_validate_pop_tiles_tier(self):
         self.assertEqual(validate.validate_post(self._post(self._pop()), self.accounts), [])
         tiles = {"layout": "tiles", "title": "日本では無料", "cols": 3, "summary": {"label": "合計", "big": "0円"},

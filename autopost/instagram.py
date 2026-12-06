@@ -103,22 +103,27 @@ class Client:
         self.wait_ready(cid)
         return self.publish(cid)
 
-    def publish_reel(self, video_path: Path, caption: str, share_to_feed: bool = False) -> str:
-        """動画ファイルを直接Metaにアップロードしてリールを投稿する（画像の置き場所が不要な方式）。"""
-        res = self._call("POST", f"{self.ig_user_id}/media", {
+    def publish_reel(self, video_path: Path, caption: str, share_to_feed: bool = False, cover_url: str = "") -> str:
+        """動画ファイルを直接Metaにアップロードしてリールを投稿する（画像の置き場所が不要な方式）。
+        cover_url を渡すと、その画像をリールの表紙（プロフィールの一覧に出る絵）にする。"""
+        params = {
             "media_type": "REELS", "upload_type": "resumable", "caption": caption,
             "share_to_feed": "true" if share_to_feed else "false",
-        })
+        }
+        if cover_url:
+            params["cover_url"] = cover_url
+        res = self._call("POST", f"{self.ig_user_id}/media", params)
         cid = res["id"]
         uri = res.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{self.version}/{cid}"
         self._upload(uri, Path(video_path))
         self.wait_ready(cid, timeout=900, interval=10)
         return self.publish(cid)
 
-    def publish_reel_url(self, video_url: str, caption: str, share_to_feed: bool = False) -> str:
+    def publish_reel_url(self, video_url: str, caption: str, share_to_feed: bool = False, cover_url: str = "") -> str:
         """ネット上の動画URLからリールを投稿する（直接アップロードがうまくいかないときの予備）。"""
+        extra = {"cover_url": cover_url} if cover_url else {}
         cid = self.create_container(media_type="REELS", video_url=video_url, caption=caption,
-                                    share_to_feed="true" if share_to_feed else "false")
+                                    share_to_feed="true" if share_to_feed else "false", **extra)
         self.wait_ready(cid, timeout=900, interval=10)
         return self.publish(cid)
 
