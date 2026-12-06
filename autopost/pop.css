@@ -185,3 +185,18 @@
 .vsr .ok i{background:var(--hot)}
 .vsr span{min-width:0;text-wrap:balance}
 .vsverdict{align-self:center;background:var(--ink);color:#ffd23f;font-weight:900;font-size:calc(40px*var(--k));padding:10px 26px;border-radius:20px;text-align:center;line-height:1.3;box-shadow:0 8px 18px rgba(0,0,0,.2)}
+
+/* 落ち着いた配色（accounts/*.json の "pop_tone": "calm"）。tiles・tier を pop の表と同じ紺・赤・白にそろえる。
+   プロフィールの一覧で小さく見たときに、色がうるさくならず、正解の英語が一番目立つようにする */
+.ppcalm .pptiles{background:rgba(255,255,255,.90);border-radius:32px;padding:calc(12px*var(--k));box-shadow:0 12px 30px rgba(0,0,0,.18);gap:calc(10px*var(--k))}
+.ppcalm .ppt{border:2px solid #e3e9f3;box-shadow:none;border-radius:20px}
+.ppcalm .ppt h3{background:transparent;color:var(--ink);font-size:calc(31px*var(--k));padding:8px 10px 0;justify-content:center}
+.ppcalm .ppt h3 i{background:var(--ink);color:#fff}
+.ppcalm .ppt .pic{background-color:transparent;min-height:calc(100px*var(--k));margin:4px 10px 0}
+.ppcalm .ppt .a{background:none;color:#7d8597;font-weight:700;font-size:calc(22px*var(--k));padding:0 6px;margin-top:2px;line-height:1.25}
+.ppcalm .ppt .a i{font-style:normal;color:var(--hot);font-weight:900;margin-right:4px}
+.ppcalm .ppt .b{color:var(--hot);font-weight:900;font-size:calc(31px*var(--k)*var(--s,1));line-height:1.15;margin:2px 6px 10px;min-height:2.3em;letter-spacing:-.01em}
+.ppcalm .pptr{border:2px solid #e3e9f3;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.ppcalm .pptr:first-child{border:4px solid var(--hot);background:#fff4f2}
+.ppcalm .ppit span{font-size:calc(30px*var(--k)*var(--s,1))}
+.ppcalm .pptr:first-child .ppit span{color:var(--hot)}
