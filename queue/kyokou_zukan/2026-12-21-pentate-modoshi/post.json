@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-21",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ペンタテモドシ（ペン立てに書けないペンが戻ってるのは、こいつが戻したから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "045",
+      "name": "ペンタテモドシ",
+      "latin": "Calamus redux",
+      "group": "ペン立てに棲むもどし獣のなかま",
+      "hook_top": "ペン立てに<br>書けないペンが戻ってるのは",
+      "hook_bottom": "こいつが戻した。",
+      "feature": "書けなくなったペンを<br><b>こっそりペン立てに</b>戻す",
+      "ochi": "捨てようとすると<br>1回だけ書ける。",
+      "ask": "捨てられない人は🙋",
+      "voice": [
+        "ペン立てに、書けないペンが戻ってるのは、こいつが戻した。",
+        "ペンタテモドシ。書けなくなったペンを、こっそりペン立てに戻す。",
+        "捨てようとすると、1回だけ書ける。"
+      ],
+      "plate": "a tiny round creature with a soft ink-blue body, ink-stained little hands and round glasses, hugging a ballpoint pen",
+      "scene": "an office desk at year-end with a cup full of pens, a tiny ink-blue creature with round glasses in the center sliding a ballpoint pen into the pen cup"
+    }
+  ],
+  "caption": "デスクのペン立てがパンパンな人に送ってあげて。\n\n虚構図鑑 No.045「ペンタテモドシ」\n書けなくなったペンを、こっそりペン立てに戻している。捨てようとすると、なぜか1回だけ書ける。\n\n🙋 書けないペンが捨てられない人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#文房具",
+    "#虚構図鑑"
+  ],
+  "review_notes": "年末の大掃除・デスク整理の時期。【動画】21時の動画回（12/6に先に作った。動画待ち）。\n【動画】Geminiアプリ用の指示文（場面の絵から作る）：The locked-off camera remains perfectly still as the creature slides the pen back into the pen cup, pats it twice, then glances at the camera and tiptoes away. Continuous, seamless shot.\n【図鑑番号】12/21 7時の分をまだ作っていないので、7時を1つ前の番号として045にしてある（週次の投稿づくりで番号がずれたら直す）。"
+}

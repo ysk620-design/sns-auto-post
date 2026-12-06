@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-18",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "シメテカラ（鍵を閉めた瞬間に忘れ物を思い出すのは、こいつのしわざ）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "039",
+      "name": "シメテカラ",
+      "latin": "Memoria post seram",
+      "group": "玄関に棲むささやき獣のなかま",
+      "hook_top": "鍵を閉めた瞬間<br>忘れ物を思い出すのは",
+      "hook_bottom": "こいつのしわざ。",
+      "feature": "ドアノブに住み<br>鍵が<b>カチッ</b>と鳴ると耳元でささやく",
+      "ochi": "戻ると何を忘れたか<br>忘れている。",
+      "ask": "今朝やられた人は🙋",
+      "voice": [
+        "鍵を閉めた瞬間、忘れ物を思い出すのは、こいつのしわざ。",
+        "シメテカラ。ドアノブに住み、鍵がカチッと鳴ると、耳元でささやく。",
+        "戻ると、何を忘れたか、忘れている。"
+      ],
+      "plate": "a tiny round brass-colored creature with big ears, one raised finger and a mischievous smile, sitting on a door handle",
+      "scene": "a Japanese apartment door from the outside, a key in the lock, a tiny brass-colored big-eared creature in the center sitting on the door handle"
+    }
+  ],
+  "caption": "いつも家を出てから引き返す友だちに送ってあげて。\n\n虚構図鑑 No.039「シメテカラ」\nドアノブに住んでいて、鍵がカチッと鳴った瞬間に耳元で忘れ物をささやく。戻ったときには、何を忘れたかを忘れている。\n\n🙋 今朝やられた人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#忘れ物",
+    "#虚構図鑑"
+  ],
+  "review_notes": "【動画】21時の動画回（12/6に先に作った。動画待ち）。\n【動画】Geminiアプリ用の指示文（場面の絵から作る）：The locked-off camera remains perfectly still as the creature leans toward the camera from the door handle, cups its hands around its mouth and whispers, then points back at the door. Continuous, seamless shot.\n【図鑑番号】12/18 7時の分をまだ作っていないので、7時を1つ前の番号として039にしてある（週次の投稿づくりで番号がずれたら直す）。"
+}
