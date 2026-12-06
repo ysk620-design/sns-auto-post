@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ナラビコミ（自分が並んだ列だけ進まないのは、こいつのせいだから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "037",
+      "name": "ナラビコミ",
+      "latin": "Mora ordinis",
+      "group": "レジに棲むおそ足獣のなかま",
+      "hook_top": "自分が並んだ列だけ<br>進まないのは",
+      "hook_bottom": "こいつのせい。",
+      "feature": "<b>選んだ列</b>の先頭にすわり<br>お金をゆっくり数える",
+      "ochi": "隣の列に移ると<br>一緒についてくる。",
+      "ask": "列を移って負けた人は🙋",
+      "voice": [
+        "自分が並んだ列だけ、進まないのは、こいつのせい。",
+        "ナラビコミ。選んだ列の先頭にすわり、お金をゆっくり数える。",
+        "隣の列に移ると、一緒についてくる。"
+      ],
+      "plate": "a small round fluffy brown creature like a sloth rolled into a ball, with heavy-lidded sleepy eyes, holding one coin in its tiny paws",
+      "scene": "a busy Japanese supermarket checkout lane at the end of the year, a small fluffy brown sloth-like creature sitting on the checkout counter in the center, slowly counting coins one by one"
+    }
+  ],
+  "caption": "年末の買い出しに行く人に送ってあげて。\n\n虚構図鑑 No.037「ナラビコミ」\n選んだ列の先頭にすわって、お金をゆっくり数えている。隣の列に移ると、一緒についてくる。\n\n🙋 列を移って負けたことある人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#年末",
+    "#虚構図鑑"
+  ],
+  "review_notes": "年末の買い出しの時期。特定のお店は出していない（絵にもロゴを入れない）。【動画】21時の動画回（12/6に先に作った。動画待ち）。\n【動画】Geminiアプリ用の指示文（場面の絵から作る）：The locked-off camera remains perfectly still as the creature slowly counts coins one by one on the checkout counter, then loses count, scratches its head, and starts again from the first coin. Continuous, seamless shot.\n【図鑑番号】12/17 7時の分をまだ作っていないので、7時を1つ前の番号として037にしてある（週次の投稿づくりで番号がずれたら直す）。"
+}

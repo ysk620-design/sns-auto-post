@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-15",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ハシカクシ（セロハンテープの端が見つからないのは、こいつが隠したから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "033",
+      "name": "ハシカクシ",
+      "latin": "Abscondita extremitas",
+      "group": "文房具に棲むかくれ獣のなかま",
+      "hook_top": "セロハンテープの<br>端が見つからないのは",
+      "hook_bottom": "こいつが隠した。",
+      "feature": "テープの端に<b>ぴったり張りつき</b><br>巻きの色に化ける",
+      "ochi": "爪でカリカリすると<br>反対側に逃げる。",
+      "ask": "爪でカリカリした人は🙋",
+      "voice": [
+        "セロハンテープの端が見つからないのは、こいつが隠した。",
+        "ハシカクシ。テープの端にぴったり張りつき、巻きの色に化ける。",
+        "爪でカリカリすると、反対側に逃げる。"
+      ],
+      "plate": "a tiny flat translucent creature like a thin strip of clear tape, with two small shiny eyes and tiny hands, clinging to a roll of clear adhesive tape",
+      "scene": "a desk with wrapping paper and a gift box in December, a roll of clear tape in the center with a tiny flat translucent creature with two shiny eyes pressed onto the end of the tape"
+    }
+  ],
+  "caption": "プレゼントを包んでる人に送ってあげて。\n\n虚構図鑑 No.033「ハシカクシ」\nテープの端にぴったり張りついて、巻きの色に化けている。爪でカリカリ探すと、反対側へ逃げていく。\n\n🙋 爪でカリカリしたことある人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#クリスマスプレゼント",
+    "#虚構図鑑"
+  ],
+  "review_notes": "クリスマスのプレゼント包装・年末の荷造りの時期。【動画】21時の動画回（12/6に先に作った。動画待ち）。\n【動画】Geminiアプリ用の指示文（場面の絵から作る）：A slow push-in toward the tape roll as the tiny creature presses the tape end flat with both hands, then melts into the roll until only its two shiny eyes blink. Continuous, seamless shot.\n【図鑑番号】12/15 7時の分をまだ作っていないので、7時を1つ前の番号として033にしてある（週次の投稿づくりで番号がずれたら直す）。"
+}
