@@ -37,7 +37,8 @@
 本人が Gemini アプリで動画を作り、投稿フォルダに `opener.mp4` として置くと、つかみに動画を使う。**横長（16:9）のまま切らずに画面の中央に置き、上下の余白に文字を入れる**（2026-11-28〜）。動画を入れたい回は review_notes に「【動画】Geminiアプリ用の指示文：…」を英語で書いておく。
 
 動画の指示文の決まり（11/29にWebの動画プロンプトの記事を10件以上調べてまとめた）：
-- **挿絵（plate）か場面の絵から動画にする**。そのとき指示文は**動きとカメラだけ**書く。絵に写っている見た目を言い直さない（言い直すと絵とずれる）。型：「The camera [動き] as the creature [動作]. [補足]」
+- **本人は指示文を貼るだけで作る**（絵は添付しない。12/6、動きだけの指示文を貼ったら、見た目が伝わらずホラー風の別の生き物になった）。なので指示文は**それだけで完結**させる。型：「Create a horizontal 16:9 video. [場面（scene）]. The creature looks like this: [見た目（plate）]. The camera [動き] as the creature [動作]. Cute, friendly and a little funny, not scary. Photorealistic, like real smartphone footage. Continuous, seamless shot.」
+- Geminiアプリでは先に「動画」を選んでから貼る（選ばないと、指示文の書き直し案が文章で返ってくる）
 - **1コマ目から生き物が見えていて、もう動いている**。近づいてくる・暗いところから出てくる、の前置きを入れない。一番おもしろい動きを最初に置く（つかみの1.6秒で伝わるように）
 - **カメラは1つだけ**。基本は「The locked-off camera remains perfectly still」か「slow push-in」。パン・回り込み・手ぶれを重ねない（画面がガタつく）
 - 横長で作る（16:9）。動画の中に文字・字幕を入れない（上下の余白にこちらで入れる）
