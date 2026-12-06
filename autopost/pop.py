@@ -23,6 +23,8 @@ layout:
          ダメな側・right が良い側。icon は同じキャラクターの説明＋表情やポーズ） / rows（3〜6行。各 {ng, ok}） /
          verdict（一番下の結論ひとこと） / note / follow / bg / ask
 
+落ち着いた配色: accounts/*.json に "pop_tone": "calm" があると、tiles・tier を pop の表と同じ紺・赤・白にする
+（tiles は正解の英語を赤い大きな字に、tier は絵のマス目ではなく1行に1フレーズの表になる）。
 共通: title の「10選」「TOP10」の数字は自動で大きくなる。<span class="hl">…</span> は強調色の文字になる。
 icon / bg は英語の短い説明（例 "an empty wallet with a moth flying out"）。同じ説明の絵は使い回す。
 """
