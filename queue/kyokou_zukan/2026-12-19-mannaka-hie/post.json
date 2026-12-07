@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-19",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "マンナカヒエ（温めた料理の真ん中だけ冷たいのは、こいつが抱いてるから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "041",
+      "name": "マンナカヒエ",
+      "latin": "Frigus centrale",
+      "group": "電子レンジに棲む冷え獣のなかま",
+      "hook_top": "温めた料理の<br>真ん中だけ冷たいのは",
+      "hook_bottom": "こいつが抱いてる。",
+      "feature": "料理の<b>真ん中</b>にもぐり<br>冷たさを抱えてまるくなる",
+      "ochi": "1分足すと<br>外側だけ熱々になる。",
+      "ask": "真ん中冷たかった人は🙋",
+      "voice": [
+        "温めた料理の、真ん中だけ冷たいのは、こいつが抱いてる。",
+        "マンナカヒエ。料理の真ん中にもぐり、冷たさを抱えて、まるくなる。",
+        "1分足すと、外側だけ熱々になる。"
+      ],
+      "plate": "a tiny round icy-blue creature with frosty fur and sleepy eyes, curled up and hugging a small ice cube",
+      "scene": "inside a lit microwave, a plate of leftover curry rice on the turntable, a tiny icy-blue frosty creature curled up in the center of the food"
+    }
+  ],
+  "caption": "レンチンを毎回やり直す人に送ってあげて。\n\n虚構図鑑 No.041「マンナカヒエ」\n料理の真ん中にもぐりこんで、冷たさを抱えてまるくなっている。もう1分足すと、外側だけが熱々になる。\n\n🙋 真ん中だけ冷たかったことある人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#電子レンジ",
+    "#虚構図鑑"
+  ],
+  "review_notes": "【動画】21時の動画回（12/6に先に作った。動画待ち）。\n【動画】Geminiアプリ用の指示文（貼るだけで作れる版。「動画」を選んでから貼る）：Create a horizontal 16:9 video. Inside a lit microwave, a plate of leftover curry rice on the turntable, a tiny icy-blue frosty creature curled up in the center of the food. The creature looks like this: a tiny round icy-blue creature with frosty fur and sleepy eyes, curled up and hugging a small ice cube. A slow push-in toward the plate as it turns on the microwave turntable, while the creature in the center hugs its ice cube tighter, shivers, and lets out a small frosty puff of breath. Cute, friendly and a little funny, not scary. Photorealistic, like real smartphone footage. Continuous, seamless shot.\n【図鑑番号】12/19 7時の分をまだ作っていないので、7時を1つ前の番号として041にしてある（週次の投稿づくりで番号がずれたら直す）。"
+}
