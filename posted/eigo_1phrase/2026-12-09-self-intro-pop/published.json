@@ -1,0 +1,11 @@
+{
+  "kind": "reel_only",
+  "reel_media_id": "18110157158324271",
+  "reel_permalink": "https://www.instagram.com/reel/DgtCo1XCiCb/",
+  "posted_at": "2026-12-09T07:08:48+09:00",
+  "reel_only_date": "2026-12-09",
+  "image_commit": "9dc1287a6a894fa6e19c106bd3b1d82c10e9dec7",
+  "reel_seconds": 7.0,
+  "layout": "pop",
+  "story_error": "Instagram APIエラー（HTTP 400）: The requested resource does not exist（code=24, subcode=2207006）"
+}
