@@ -4,14 +4,14 @@
   "zoom": [
     1
   ],
-  "rendered_at": "2026-12-06T21:25:44+09:00",
-  "reel_seconds": 8.71,
+  "rendered_at": "2026-12-07T22:25:21+09:00",
+  "reel_seconds": 11.5,
   "zukan": {
     "art": [
       "plate-a-small-round-fluffy-brown-creature-like-a-sloth-a519f7.jpg",
       "scene-a-busy-japanese-supermarket-checkout-at-year-end-090162.jpg"
     ],
-    "opener": "",
+    "opener": "080e3e39dc3b",
     "code": "a0f1a4b00e6e"
   }
 }
