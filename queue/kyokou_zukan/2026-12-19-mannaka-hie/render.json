@@ -4,14 +4,14 @@
   "zoom": [
     1
   ],
-  "rendered_at": "2026-12-06T22:04:09+09:00",
-  "reel_seconds": 9.26,
+  "rendered_at": "2026-12-08T12:26:35+09:00",
+  "reel_seconds": 11.5,
   "zukan": {
     "art": [
       "plate-a-tiny-round-icy-blue-creature-with-frosty-fur-a-c6bcc4.jpg",
       "scene-inside-a-lit-microwave-a-plate-of-leftover-curry-8cd0c5.jpg"
     ],
-    "opener": "",
+    "opener": "a5a5a335b902",
     "code": "a0f1a4b00e6e"
   }
 }
