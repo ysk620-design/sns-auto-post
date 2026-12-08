@@ -38,6 +38,8 @@
 
 動画の指示文の決まり（11/29にWebの動画プロンプトの記事を10件以上調べてまとめた）：
 - **本人は指示文を貼るだけで作る**（絵は添付しない。12/6、動きだけの指示文を貼ったら、見た目が伝わらずホラー風の別の生き物になった）。なので指示文は**それだけで完結**させる。型：「Create a horizontal 16:9 video. [場面（scene）]. The creature looks like this: [見た目（plate）]. The camera [動き] as the creature [動作]. Cute, friendly and a little funny, not scary. Photorealistic, like real smartphone footage. Continuous, seamless shot.」
+- **生き物はひと目で違う形・素材にする**（12/8 本人「クオリティが低い」。「小さくて丸くてもこもこ・目が大きい」ばかりで色違いの似た子になっていた）。テーマの物に寄せた形（鉄アレイ・インクのしずく・真ちゅう・ゼリーなど）にする
+- 本人には1本ごとにGeminiの新しいチャットで作ってもらう（同じチャットだと前の子に引っぱられる）
 - Geminiアプリでは先に「動画」を選んでから貼る（選ばないと、指示文の書き直し案が文章で返ってくる）
 - **1コマ目から生き物が見えていて、もう動いている**。近づいてくる・暗いところから出てくる、の前置きを入れない。一番おもしろい動きを最初に置く（つかみの1.6秒で伝わるように）
 - **カメラは1つだけ**。基本は「The locked-off camera remains perfectly still」か「slow push-in」。パン・回り込み・手ぶれを重ねない（画面がガタつく）
