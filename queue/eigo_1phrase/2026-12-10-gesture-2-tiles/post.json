@@ -3,13 +3,13 @@
   "date": "2026-12-10",
   "type": "reel_only",
   "post_hour_jst": 18,
-  "title": "1枚まとめ：海外で誤解されるジェスチャー 第2弾",
+  "title": "1枚まとめ：海外で誤解されるジェスチャー 第2弾（数え方・手刀・左手）",
   "slides": [
     {
       "layout": "tiles",
       "kicker": "第2弾｜海外旅行の前に",
       "bubble": "指の数え方\nちがうの知ってた？",
-      "title": "日本人が海外で<span class=\"hl\">やらかす</span><br>ジェスチャー9選",
+      "title": "指の数え方も？海外で<br><span class=\"hl\">やらかす</span>ジェスチャー 第2弾",
       "cols": 3,
       "tiles": [
         {
@@ -25,14 +25,14 @@
           "icon": "a person walking past with a hand chopping gesture"
         },
         {
-          "label": "手を合わせて「ごめん」",
+          "label": "拝んで「ごめん」",
           "a": "お祈りに見えることも",
           "b": "◯ Sorry! と言葉で",
           "icon": "two hands pressed together"
         },
         {
           "label": "目をそらして話す",
-          "a": "自信がない・不誠実に見られがち",
+          "a": "自信がなく見られがち",
           "b": "◯ 相手の目を見て話す",
           "icon": "two cartoon faces looking at each other"
         },
@@ -44,7 +44,7 @@
         },
         {
           "label": "口に手を当てて笑う",
-          "a": "何か隠しているように見えることも",
+          "a": "何か隠していそうに見える",
           "b": "◯ そのまま笑ってOK",
           "icon": "a cheerful character laughing openly"
         },
@@ -56,7 +56,7 @@
         },
         {
           "label": "左手で物を渡す",
-          "a": "インドや中東などで失礼とされる",
+          "a": "インドや中東で失礼とされる",
           "b": "◯ 右手か両手で渡す",
           "icon": "a hand politely handing over a small gift box"
         },
