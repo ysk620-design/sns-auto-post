@@ -171,7 +171,8 @@ def publish_reel_only(cfg: dict, post: posts.Post, now, dry_run: bool = False) -
         use_hook = post.data.get("reel_hook") or str(post.date) in (cfg.get("reel_hook_days") or [])
         hook = post.data["slides"][0] if use_hook else None
         reel.make_still_reel(image, post.folder / "reel.mp4", seconds=seconds, follow=cfg.get("reel_follow") or "",
-                             theme=cfg.get("theme"), hook=hook, title=post.data.get("title", ""))
+                             theme=cfg.get("theme"), hook=hook, title=post.data.get("title", ""),
+                             save=cfg.get("reel_save") or "")
     commit_and_push(f"画像を準備: {handle}/{post.id}")
     sha = git("rev-parse", "HEAD")
     raw = lambda f: f"https://raw.githubusercontent.com/{repo_slug()}/{sha}/{f.relative_to(ROOT).as_posix()}"  # noqa: E731

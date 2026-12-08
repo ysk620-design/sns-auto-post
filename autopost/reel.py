@@ -255,7 +255,7 @@ def still_seconds(cfg: dict, day) -> float:
 FOLLOW_SECONDS = 1.6  # 最後の何秒にフォローのお誘いを出すか
 
 
-def follow_banner(text: str, theme: dict | None, out: Path) -> Path:
+def follow_banner(text: str, theme: dict | None, out: Path, lead: str = "フォローすると") -> Path:
     """リールの最後に重ねる「フォローすると…」の帯（透明の 1080×1920 の画像）。
     黒い締めの画面にすると「終わった」と思われて離れられるので、本文の上に帯を重ねるだけにする。"""
     from PIL import Image, ImageDraw, ImageFont
@@ -270,7 +270,7 @@ def follow_banner(text: str, theme: dict | None, out: Path) -> Path:
     d.rounded_rectangle((x0 + 8, y0 + 12, x1 + 8, y1 + 12), 40, fill=(0, 0, 0, 90))
     d.rounded_rectangle((x0, y0, x1, y1), 40, fill=main, outline=soft, width=8)
     small = ImageFont.truetype(font_path, 50)
-    d.text(((x0 + x1) // 2, y0 + 66), "フォローすると", font=small, fill="#ffffff", anchor="mm")
+    d.text(((x0 + x1) // 2, y0 + 66), lead, font=small, fill="#ffffff", anchor="mm")
     big = _fit_font(d, text, font_path, 78, 44, x1 - x0 - 80)
     d.text(((x0 + x1) // 2, y0 + 172), text, font=big, fill=soft, anchor="mm")
     img.save(out)
@@ -325,8 +325,9 @@ def still_hook(slide: dict, title: str, theme: dict, out: Path, background: Path
 
 
 def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS, follow: str = "",
-                    theme: dict | None = None, hook: dict | None = None, title: str = "") -> Path:
+                    theme: dict | None = None, hook: dict | None = None, title: str = "", save: str = "") -> Path:
     """縦長の1枚画像（1080×1920）をBGM付きのリールにする。follow があれば、最後に「フォローすると〇〇」の帯を重ねる。
+    save があれば、フォローの帯の直前の1.6秒に「保存して見返してね」の帯を重ねる（accounts/*.json の reel_save。保存はおすすめに乗りやすい）
     hook（1枚目のスライド）があれば、最初の1.5秒に大きな数字のつかみ画面を出してから表に切りかえる（表を見せる時間は変えない）"""
     import numpy as np
     from scipy.io import wavfile
@@ -337,6 +338,8 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
 
     if hook:
         seconds += HOOK_SECONDS
+    if save:
+        seconds += FOLLOW_SECONDS  # 表を読む時間を削らないように、保存の帯の分だけ長くする
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         bgm = music.bgm_array(Path(image).parent.name, seconds, 1.0, mood="bright")
@@ -349,6 +352,13 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
         base = "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2"
         inputs = ["-loop", "1", "-i", str(image), "-i", str(tmp / "bgm.wav")]
         chain, last, n = [f"[0:v]{base}[b0]"], "b0", 2
+        if save:
+            follow_banner(save, theme, tmp / "save.png", lead="あとで使えるように")
+            inputs += ["-loop", "1", "-i", str(tmp / "save.png")]
+            end = max(0.0, seconds - (FOLLOW_SECONDS if follow else 0.0))
+            start = max(0.0, end - FOLLOW_SECONDS)
+            chain.append(f"[{n}:v]format=rgba[s];[{last}][s]overlay=0:0:enable='between(t,{start:.2f},{end:.2f})'[b0s]")
+            last, n = "b0s", n + 1
         if follow:
             follow_banner(follow, theme, tmp / "follow.png")
             inputs += ["-loop", "1", "-i", str(tmp / "follow.png")]
