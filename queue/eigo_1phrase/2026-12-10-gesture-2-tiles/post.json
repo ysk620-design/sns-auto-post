@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-10",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：海外で誤解されるジェスチャー 第2弾",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "第2弾｜海外旅行の前に",
+      "bubble": "指の数え方\nちがうの知ってた？",
+      "title": "日本人が海外で<span class=\"hl\">やらかす</span><br>ジェスチャー9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "指で数を数える",
+          "a": "親指から折ると伝わりにくい",
+          "b": "◯ 指を1本ずつ立てて数える",
+          "icon": "a hand counting by raising fingers one by one"
+        },
+        {
+          "label": "手刀で前を横切る",
+          "a": "「すみません」と伝わらない",
+          "b": "◯ Excuse me. と言う",
+          "icon": "a person walking past with a hand chopping gesture"
+        },
+        {
+          "label": "手を合わせて「ごめん」",
+          "a": "お祈りに見えることも",
+          "b": "◯ Sorry! と言葉で",
+          "icon": "two hands pressed together"
+        },
+        {
+          "label": "目をそらして話す",
+          "a": "自信がない・不誠実に見られがち",
+          "b": "◯ 相手の目を見て話す",
+          "icon": "two cartoon faces looking at each other"
+        },
+        {
+          "label": "おじぎしながら握手",
+          "a": "弱い握手は頼りなく見えがち",
+          "b": "◯ 目を見てしっかり握る",
+          "icon": "two hands in a firm handshake"
+        },
+        {
+          "label": "口に手を当てて笑う",
+          "a": "何か隠しているように見えることも",
+          "b": "◯ そのまま笑ってOK",
+          "icon": "a cheerful character laughing openly"
+        },
+        {
+          "label": "足の裏を人に向ける",
+          "a": "タイや中東などで失礼とされる",
+          "b": "◯ 足は床につけて座る",
+          "icon": "a pair of shoes neatly on the floor"
+        },
+        {
+          "label": "左手で物を渡す",
+          "a": "インドや中東などで失礼とされる",
+          "b": "◯ 右手か両手で渡す",
+          "icon": "a hand politely handing over a small gift box"
+        },
+        {
+          "label": "人を指さす",
+          "a": "失礼に感じる国が多い",
+          "b": "◯ 手のひらで示す",
+          "icon": "an open palm gesturing politely to the side"
+        }
+      ],
+      "note": "※国・地域や人によって受け取り方は違います",
+      "ask": "やってたのどれ？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside",
+      "follow": "フォローで、海外で困らない英語とマナーを毎日"
+    }
+  ],
+  "caption": "前回の「やらかすジェスチャー」、たくさん見てもらえたので第2弾です。\n指の数え方、手刀で前を横切る、手を合わせて「ごめん」…日本ではふつうのしぐさも、海外では伝わらないことがあります。\n9つのうち、いくつ知ってた？\n\n✕ 親指から折って数える → ○ 指を1本ずつ立てる\n✕ 手刀で「すみません」→ ○ Excuse me. と言う\n✕ 手を合わせて「ごめん」→ ○ Sorry! と言葉で\n\n足の裏や左手は、タイ・中東・インドなどで失礼とされることがあると言われています。国や人によって受け取り方は違うので、迷ったら言葉で伝えるのが安心です。\n\n💬 やってたのはどれ？番号でコメント\n📤 海外旅行に行く友だちに送ってあげて\n📌 保存して旅行の前に見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行",
+    "#ジェスチャー",
+    "#異文化コミュニケーション",
+    "#海外旅行英語"
+  ],
+  "review_notes": "【続編】12/7 18時「日本人が海外でやらかすジェスチャー9選」（次のシリーズ探しの枠）が2日目まで伸び続けたので、2〜3日以内の同じ18時の探し枠（12/10）に第2弾を差し込んだ（もとの DM の回は12/13 18時へ移動）。前回の9個（裏ピース・手まねき・顔の前で手を振る・OKサイン・鼻を指す・親指・頭をなでる・腕で×・鼻をすする）とは重ねていない。どれも旅行ガイドや異文化マナーで広く言われている例（足の裏＝タイ・中東、左手＝インド・中東、指さし、アイコンタクト、握手の強さ、数の数え方）。国や人で差があるので note とキャプションに「〜とされる」「〜と言われています」を入れた。探し枠で伸びたので、accounts/eigo_1phrase.md のとおり、次の週から2本目のシリーズにする候補"
+}
