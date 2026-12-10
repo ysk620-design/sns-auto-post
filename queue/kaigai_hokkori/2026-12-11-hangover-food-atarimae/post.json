@@ -1,0 +1,88 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-11",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第18弾 世界の二日酔いごはん",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第18弾｜風邪ごはんの続き",
+      "bubble": "しじみ汁は\n日本だけ？",
+      "title": "朝から<span class=\"hl\">ピクルス汁</span>!?<br>世界の二日酔いごはん",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a bowl of Japanese miso soup with small freshwater clams",
+          "a": "しじみの味噌汁",
+          "b": "飲んだ翌朝の定番"
+        },
+        {
+          "label": "韓国",
+          "icon": "a steaming bowl of Korean hangover soup with bean sprouts",
+          "a": "ヘジャンクク",
+          "b": "名前が「酔いざましスープ」"
+        },
+        {
+          "label": "メキシコ",
+          "icon": "a bowl of red Mexican tripe soup with lime and oregano",
+          "a": "メヌード",
+          "b": "牛の胃袋のスープ"
+        },
+        {
+          "label": "トルコ",
+          "icon": "a bowl of creamy Turkish tripe soup with garlic and lemon",
+          "a": "胃袋のスープ",
+          "b": "夜中まで開いている専門店も"
+        },
+        {
+          "label": "ポーランド",
+          "icon": "a jar of dill pickles and a small glass of pickle brine",
+          "a": "ピクルスの汁",
+          "b": "そのまま飲む"
+        },
+        {
+          "label": "ドイツ",
+          "icon": "rolled pickled herring fillets with onion on a plate",
+          "a": "ニシンの酢漬け",
+          "b": "「二日酔いの朝ごはん」"
+        },
+        {
+          "label": "イギリス",
+          "icon": "a full English breakfast plate with eggs, bacon, sausage and beans",
+          "a": "朝ごはんフルセット",
+          "b": "卵・ベーコン・豆を全部"
+        },
+        {
+          "label": "ベトナム",
+          "icon": "a bowl of Vietnamese beef pho with herbs and lime",
+          "a": "フォー",
+          "b": "朝から熱いスープ"
+        },
+        {
+          "label": "ペルー",
+          "icon": "a small glass of milky citrus fish marinade with chili",
+          "a": "セビーチェの汁",
+          "b": "「トラのミルク」と呼ぶ"
+        }
+      ],
+      "summary": {
+        "label": "9か国のうち",
+        "big": "5か国が熱いスープ"
+      },
+      "note": "※国・地域・家庭によって違います。お酒は20歳から。医学的な効き目の話ではありません",
+      "ask": "あなたの二日酔いごはんは？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "二日酔いにピクルスの汁!? 日本ならしじみの味噌汁ですが、世界の人は二日酔いの朝に何を食べているのでしょう？\nこのシリーズ、毎日1本ずつ出しています。前回の「世界の風邪ごはん」をたくさん見てもらえたので、続きは忘年会シーズンの二日酔い編です。\n\n韓国はその名も「酔いざましスープ」のヘジャンクク、メキシコとトルコは胃袋のスープ。\nポーランドではピクルスの漬け汁をそのまま飲み、ペルーではセビーチェの汁を「トラのミルク」と呼んで飲むことも。\nアジアも中南米も、弱ったら熱いスープ派が多いんです。\n\n💬 あなたの二日酔いごはんは？\n\n※国や家庭によって違います。お酒は20歳から\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#二日酔い",
+    "#忘年会",
+    "#世界の料理",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【続編】12/8 7時「世界の風邪ごはん」（第15弾）が2日目も伸びたため、2〜3日以内の枠（12/11 7時）に第2弾を差し込み（12/9夜）。もとの子育て編は12/13 7時へ移動。切り口を変えた：風邪→忘年会シーズンの二日酔い。風邪ごはんの中身（おかゆ・チキンスープなど）とは重ねていない。確認日 2026-12-09。各国の料理は旅行・食のメディアで「二日酔いの定番」としてよく紹介されるもの：韓 해장국／墨 menudo／土 işkembe çorbası／波 sok z ogórków kiszonych（ピクルスの漬け汁）／独 Rollmops（Katerfrühstück）／英 full English breakfast／越 phở／秘 leche de tigre。参考：https://www.nationalgeographic.com/travel/article/nine-hangover-cures-from-around-the-world 、https://guide.michelin.com/en/article/features/hangover-cures-from-around-the-world 、https://www.lonelyplanet.com/articles/hangover-cures 。数字は使っていない（summary の「5か国」は表の中の数：日本・韓国・メキシコ・トルコ・ベトナム）。効き目をうたう書き方はしていない（note に明記）。お酒の話なので note とキャプションに「お酒は20歳から」"
+}
