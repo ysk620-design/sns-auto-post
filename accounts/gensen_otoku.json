@@ -1,6 +1,6 @@
 {
   "handle": "gensen_otoku",
-  "name": "厳選お得｜子育て家計のお金図鑑",
+  "name": "申請しないと0円｜損しないお金",
   "ig_user_id": "17841471132423675",
   "token_secret": "IG_TOKEN_GENSEN_OTOKU",
   "enabled": true,
@@ -22,7 +22,7 @@
     "accent_soft": "#efc75e",
     "muted": "#8f998f"
   },
-  "matome_follow": "フォローで、子育てのお得を毎日1枚",
+  "matome_follow": "フォローで、申請しないと0円のお金を毎日",
   "art": {
     "style": "clay",
     "backgrounds": [
@@ -34,5 +34,6 @@
   "reel_only_seconds": [
     7
   ],
-  "reel_follow": "損しないお金が毎日わかる"
+  "reel_follow": "申請しないと0円のお金が毎日わかる",
+  "reel_save": "保存して申請を忘れずに"
 }
