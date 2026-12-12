@@ -16,6 +16,13 @@
       ],
       "items": [
         {
+          "left": "ここで止めて",
+          "ng": "Stop here!",
+          "right": "You can drop me here.",
+          "right_sub": "ユー キャン ドロップ ミー ヒア",
+          "icon": "a taxi stopping at a street corner"
+        },
+        {
           "left": "タクシー乗り場は？",
           "ng": "Where is taxi place?",
           "right": "Where's the taxi stand?",
@@ -65,13 +72,6 @@
           "icon": "a winding road with a small car"
         },
         {
-          "left": "ここで止めて",
-          "ng": "Stop here!",
-          "right": "You can drop me here.",
-          "right_sub": "ユー キャン ドロップ ミー ヒア",
-          "icon": "a taxi stopping at a street corner"
-        },
-        {
           "left": "おつりはいいです",
           "ng": "I don't need change.",
           "right": "Keep the change.",
@@ -93,5 +93,5 @@
     "#タクシー",
     "#それ通じません英語"
   ],
-  "review_notes": "【検証：旅行】【リールだけ・12/14 7時台・pop・つかみ「それ、通じません」×タクシー】Is this the fastest way? は「遠回りしてない？」を責めずに聞ける言い方。Keep the change. の場面で、21時以降のお会計の回とおつりの表現は重ねていない。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+  "review_notes": "【検証：旅行】【リールだけ・12/14 7時台・pop・つかみ「それ、通じません」×タクシー】Is this the fastest way? は「遠回りしてない？」を責めずに聞ける言い方。Keep the change. の場面で、21時以降のお会計の回とおつりの表現は重ねていない。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。\n【Geminiのレビューで直した点】いちばん意外な「Stop here!は命令に聞こえる」を1番目に"
 }

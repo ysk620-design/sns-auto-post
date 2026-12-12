@@ -8,13 +8,13 @@
     {
       "layout": "vs",
       "kicker": "仕事納めの前の週で差がつく",
-      "title": "冬休みに<br><span class=\"hl\">仕事の連絡が来る人</span>と来ない人",
+      "title": "冬休みに<br><span class=\"hl\">仕事の電話が鳴る人</span>と鳴らない人",
       "left": {
-        "label": "連絡が来る人",
+        "label": "電話が鳴る人",
         "icon": "a young Japanese office worker with short black hair and a navy suit, looking at a ringing smartphone at home in pajamas, shocked"
       },
       "right": {
-        "label": "連絡が来ない人",
+        "label": "鳴らない人",
         "icon": "a young Japanese office worker with short black hair and a navy suit, relaxing under a kotatsu with a mug and a calm smile, peaceful"
       },
       "rows": [
@@ -56,5 +56,5 @@
     "#年末年始",
     "#シゴトの差"
   ],
-  "review_notes": "季節の vs（仕事納め）。12/5の仕事納め vs（最終日のふるまい：机の片づけ・不在の連絡・年明けの3つ・ふり返り）、12/8の師走 vs（年内の締切から逆算）とは行を重ねず、「休み中に連絡が来ないための前の週の段取り」に絞った。【話題の出どころ】Xで毎年「年末年始の休み中に上司から連絡」「休み中のチャット通知」がしんどいあるあるとして話題になる。数字・制度の話はないので出典なし"
+  "review_notes": "季節の vs（仕事納め）。12/5の仕事納め vs（最終日のふるまい：机の片づけ・不在の連絡・年明けの3つ・ふり返り）、12/8の師走 vs（年内の締切から逆算）とは行を重ねず、「休み中に連絡が来ないための前の週の段取り」に絞った。【話題の出どころ】Xで毎年「年末年始の休み中に上司から連絡」「休み中のチャット通知」がしんどいあるあるとして話題になる。数字・制度の話はないので出典なし\n【Geminiのレビューで直した点】題を「連絡が来る人」から、絵が浮かぶ「仕事の電話が鳴る人と鳴らない人」に。vs の形は今週の検証（季節の vs）のため残した"
 }
