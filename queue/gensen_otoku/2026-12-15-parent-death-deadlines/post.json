@@ -1,0 +1,74 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-15",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "親が亡くなったら期限で消える手続き（相続放棄は3か月）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "申請しないと0円｜親が亡くなったら②",
+      "bubble": "兄弟にも\n送っておいて",
+      "title": "親が亡くなったら<br><span class=\"hl\">期限</span>で消える手続き",
+      "big_label": "借金も引きつがないための相続放棄は",
+      "big": "3<small>か月</small>",
+      "sub": "過ぎると、プラスもマイナスも全部引きつぐことに",
+      "head": [
+        "手続き",
+        "期限"
+      ],
+      "items": [
+        {
+          "left": "相続放棄",
+          "right": "3か月",
+          "left_sub": "亡くなったと知った日から・家庭裁判所",
+          "icon": "a gavel on a wooden desk"
+        },
+        {
+          "left": "親の確定申告（準確定申告）",
+          "right": "4か月",
+          "left_sub": "払いすぎた税金が戻ることも",
+          "icon": "a tax form with a pen"
+        },
+        {
+          "left": "相続税の申告",
+          "right": "10か月",
+          "left_sub": "かからない家も多い",
+          "icon": "a calculator and documents"
+        },
+        {
+          "left": "葬祭費・死亡一時金",
+          "right": "2年",
+          "left_sub": "前回の「申請しないと0円」",
+          "icon": "a white chrysanthemum flower"
+        },
+        {
+          "left": "家の名義変更（相続登記）",
+          "right": "3年",
+          "left_sub": "2024年から義務・過料10万円以下",
+          "icon": "a small house with a key"
+        },
+        {
+          "left": "遺族年金",
+          "right": "5年",
+          "left_sub": "さかのぼれるのは5年まで",
+          "icon": "a pension book with a small coin"
+        }
+      ],
+      "arrow": false,
+      "note": "※期限の数え方は手続きごとに違います。相続放棄は「相続があったと知った日」から。2026年12月時点",
+      "bg": "A bright and cozy Japanese living room with sunlight and green plants",
+      "ask": "知ってた人は🙋で",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "親が亡くなったら、期限を過ぎると取り返せない手続きがあります。いちばん短いのは相続放棄の3か月。\n前回の「親が亡くなったら申請しないと0円のお金」をたくさん保存してもらえたので、その続きです。\n\n✅ 相続放棄：3か月（過ぎると借金も引きつぐことに）\n✅ 準確定申告：4か月（払いすぎた税金が戻ることも）\n✅ 相続税の申告：10か月\n✅ 相続登記：3年（2024年4月から義務。過料は10万円以下）\n✅ 遺族年金：5年まで\n\nいざという時はバタバタして、気づいたら過ぎていることも。今のうちに家族で共有しておくと安心です。\n\n⚠️ 期限の数え方は手続きごとに違います。くわしくは家庭裁判所・税務署・法務局・年金事務所へ\n\n💬 知ってた？コメントで教えてね\nいざという時のために、兄弟や家族にも送っておいてね\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#申請しないと損",
+    "#相続",
+    "#相続放棄",
+    "#親のこと",
+    "#お金の手続き"
+  ],
+  "review_notes": "【続編】【当たり狙い】12/10 22時「親が亡くなったら申請しないと0円のお金」が2日目も伸びて保存が多かったので、2〜3日以内の枠（12/15 22時）に続きを入れた（12/12夜）。もとの失業手当の回は12/20 22時へ移動。切り口を「もらえるお金」から「期限で消える手続き」に変えた。確認日 2026-12-12。相続放棄3か月（民法915条・裁判所 https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_13/index.html ）／準確定申告 4か月（国税庁 https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2022.htm ）／相続税の申告 10か月（国税庁 https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4205.htm ）／相続登記の義務化 2024年4月1日から・3年以内・正当な理由なく怠ると10万円以下の過料（法務省 https://www.moj.go.jp/MINJI/minji05_00435.html ）／遺族年金の時効5年（日本年金機構）／葬祭費・死亡一時金の2年は前回の回の出典どおり。"
+}
