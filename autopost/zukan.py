@@ -245,7 +245,7 @@ def section_html(b, s: dict) -> str:
     """templates.py から呼ぶ。最後の画面（オチ）を slide01 に、ほかの画面は zx として同じHTMLに入れる。"""
     cfg = b.cfg
     plate = s.get("_plate_uri") or (_uri(plate_path(s["plate"].strip())) if s.get("plate") else "")
-    follow = s.get("follow") or cfg.get("matome_follow") or "フォローで月・水・金、新種がとどく"
+    follow = s.get("follow") or cfg.get("matome_follow") or "フォローで火・金・土・日、新種がとどく"
     credit = (cfg.get("reel") or {}).get("credit") or CREDIT_DEFAULT
     ask = f'👻 {_esc(s.get("ask"))}<br>' if s.get("ask") else ""
     final = (f'<section class="s zk">{_page(s, cfg, plate)}<div class="zochi">{_esc(s.get("ochi"))}</div>'
