@@ -12,11 +12,11 @@
 - **動画だけで出す**（本人と決定。静止画の回は伸びず、挿絵の Gemini 代ももったいないため）。`accounts/kyokou_zukan.json` の `"video_only": true`
   - Gemini の挿絵・場面の絵は**作らない**（`plate`・`scene` は書くが、動画の指示文の材料として使うだけ）。図鑑のページの絵は、つかみの動画の1コマを自動で使う
   - **opener.mp4 が無い回は投稿されない**（予定日を過ぎても queue に残るだけ）。動画が間に合わなければ日付を後ろにずらす
-- **週3本：月・水・金の21時**（`post_hour_jst` 21）。7時の回はやめた
-- 図鑑番号は投稿される順に続き番号（12/14 スキマチ＝No.027から）
+- **週4本：火・金・土・日の21時**（`post_hour_jst` 21。12/12 本人の希望で土日を入れた）。7時の回はやめた
+- 図鑑番号は投稿される順に続き番号（12/13 スキマチ＝No.027から）
 - 動画は本人が Gemini アプリで作る。指示文は「Create a vertical 9:16 video. 場面. The creature looks like this: 見た目. 動き. Cute, friendly and a little funny, not scary. Photorealistic, like real smartphone footage. Continuous, seamless shot.」の形で、貼るだけで作れるようにする（絵は添付しない）。1メッセージに1本ずつ渡す
 - 何本か作った動画をつなげたいときは、`opener.mp4`・`opener2.mp4`・`opener3.mp4` … と置くと順につなげて1本にする（最大24秒）
-- 週次の投稿づくりでは、虚構図鑑は月・水・金の分だけ作る
+- 週次の投稿づくりでは、虚構図鑑は火・金・土・日の分だけ作る
 
 ## 市場調査でわかったこと（傾向だけ）
 
