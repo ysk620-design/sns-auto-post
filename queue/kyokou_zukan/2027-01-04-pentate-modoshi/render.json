@@ -1,17 +1,14 @@
 {
-  "hash": "90925794667d9d73",
+  "hash": "3d245e4a01e20f5f",
   "slides": 1,
   "zoom": [
     1
   ],
-  "rendered_at": "2026-12-12T10:53:28+09:00",
+  "rendered_at": "2026-12-12T16:04:02+09:00",
   "reel_seconds": 8.69,
   "zukan": {
-    "art": [
-      "plate-a-little-creature-shaped-like-a-glossy-drop-of-d-ce344c.jpg",
-      "scene-an-office-desk-at-year-end-with-a-cup-full-of-pe-f4941b.jpg"
-    ],
+    "art": [],
     "opener": "",
-    "code": "4abaa42afa41"
+    "code": "ff9c894d8e71"
   }
 }

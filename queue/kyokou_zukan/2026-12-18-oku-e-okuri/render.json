@@ -1,17 +1,14 @@
 {
-  "hash": "299c57de4eea2a05",
+  "hash": "b186729954fe1b6f",
   "slides": 1,
   "zoom": [
     1
   ],
-  "rendered_at": "2026-12-12T10:52:21+09:00",
+  "rendered_at": "2026-12-12T16:02:19+09:00",
   "reel_seconds": 11.5,
   "zukan": {
-    "art": [
-      "plate-a-small-chubby-pale-blue-creature-with-frosty-fu-71cda6.jpg",
-      "scene-inside-a-lit-japanese-home-fridge-a-small-chubby-6846b2.jpg"
-    ],
+    "art": [],
     "opener": "1ff4d9c8fe66",
-    "code": "4abaa42afa41"
+    "code": "ff9c894d8e71"
   }
 }

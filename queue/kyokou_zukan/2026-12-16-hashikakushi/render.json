@@ -1,17 +1,14 @@
 {
-  "hash": "967bf1203257ecdf",
+  "hash": "cdc4e0e76bd86d40",
   "slides": 1,
   "zoom": [
     1
   ],
-  "rendered_at": "2026-12-12T10:52:04+09:00",
+  "rendered_at": "2026-12-12T16:02:01+09:00",
   "reel_seconds": 11.5,
   "zukan": {
-    "art": [
-      "plate-a-tiny-flat-translucent-creature-like-a-thin-str-da10bd.jpg",
-      "scene-a-desk-with-gift-wrapping-in-december-in-the-cen-ec9914.jpg"
-    ],
+    "art": [],
     "opener": "c07e9329f03a",
-    "code": "4abaa42afa41"
+    "code": "ff9c894d8e71"
   }
 }

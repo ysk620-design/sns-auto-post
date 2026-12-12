@@ -1,17 +1,14 @@
 {
-  "hash": "a8f65e53a73fd7a7",
+  "hash": "8a58df8591461ddb",
   "slides": 1,
   "zoom": [
     1
   ],
-  "rendered_at": "2026-12-12T10:52:54+09:00",
+  "rendered_at": "2026-12-12T16:02:52+09:00",
   "reel_seconds": 11.5,
   "zukan": {
-    "art": [
-      "plate-a-tiny-round-brass-colored-creature-with-big-ear-970276.jpg",
-      "scene-a-japanese-apartment-door-from-the-outside-a-key-07d353.jpg"
-    ],
+    "art": [],
     "opener": "3915804d8d66",
-    "code": "4abaa42afa41"
+    "code": "ff9c894d8e71"
   }
 }
