@@ -4,6 +4,7 @@ on:
   schedule:
     # 毎時17分に確認して、各アカウントの投稿時間（accounts/*.json の post_hour_jst）なら投稿する
     - cron: "17 * * * *"
+    - cron: "47 * * * *"  # GitHubの定時実行が飛ぶことがあるので、30分ずらしてもう1回確認する（12/12）
   workflow_dispatch:
     inputs:
       account:
