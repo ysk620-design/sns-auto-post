@@ -4,6 +4,7 @@
   "ig_user_id": "17841469960174360",
   "token_secret": "IG_TOKEN_KYOKOU_ZUKAN",
   "enabled": true,
+  "video_only": true,
   "post_hour_jst": 21,
   "post_window_hours": 3,
   "series": "虚構図鑑",
@@ -32,9 +33,6 @@
     "hot": "#c8402f"
   },
   "matome_follow": "フォローで毎日1種、新種がとどく",
-  "art": {
-    "style": "clay"
-  },
   "reel_only_seconds": [
     7
   ]

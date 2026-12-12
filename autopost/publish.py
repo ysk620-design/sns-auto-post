@@ -134,6 +134,9 @@ def find_due_reel_only(accounts: dict, now, only: str = "", force: bool = False,
         for post in posts.list_queue(handle, root):
             if post.data.get("type") != "reel_only" or not post.date or post.date > today:
                 continue
+            if cfg.get("video_only") and not (post.folder / "opener.mp4").exists():
+                print(f"⏭ {handle}: {post.id} はつかみの動画（opener.mp4）が無いので投稿しません（動画だけのアカウント）")
+                continue
             hour = int(post.data.get("post_hour_jst", 0))
             if force or dry_run or post.date < today or now.hour >= hour:
                 due.append((cfg, post))

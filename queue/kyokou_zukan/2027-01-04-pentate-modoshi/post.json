@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ペンタテモドシ（ペン立てに書けないペンが戻ってるのは、こいつが戻したから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "036",
+      "name": "ペンタテモドシ",
+      "latin": "Calamus redux",
+      "group": "ペン立てに棲むもどし獣のなかま",
+      "hook_top": "ペン立てに<br>書けないペンが戻ってるのは",
+      "hook_bottom": "こいつが戻した。",
+      "feature": "書けなくなったペンを<br><b>こっそりペン立てに</b>戻す",
+      "ochi": "捨てようとすると<br>1回だけ書ける。",
+      "ask": "捨てられない人は🙋",
+      "voice": [
+        "ペン立てに、書けないペンが戻ってるのは、こいつが戻した。",
+        "ペンタテモドシ。書けなくなったペンを、こっそりペン立てに戻す。",
+        "捨てようとすると、1回だけ書ける。"
+      ],
+      "plate": "a little creature shaped like a glossy drop of dark-blue ink, wobbly liquid body, big round glasses, two thin arms, leaving tiny ink dots where it steps",
+      "scene": "an office desk at year-end with a cup full of pens, a glossy dark-blue ink-drop creature with round glasses in the center sliding a ballpoint pen into the cup"
+    }
+  ],
+  "caption": "デスクのペン立てがパンパンな人に送ってあげて。\n\n虚構図鑑 No.036「ペンタテモドシ」\n書けなくなったペンを、こっそりペン立てに戻している。捨てようとすると、なぜか1回だけ書ける。\n\n🙋 書けないペンが捨てられない人はコメントで教えて\n📖 フォローで毎日1種、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#文房具",
+    "#虚構図鑑"
+  ],
+  "review_notes": "年末の大掃除・デスク整理の時期。【動画】21時の動画回（12/6に先に作った。動画待ち）。\n【動画】Geminiアプリ用の指示文（貼るだけで作れる版。「動画」を選んでから貼る）：Create a horizontal 16:9 video. An office desk at year-end with a cup full of pens, a glossy dark-blue ink-drop creature with round glasses in the center sliding a ballpoint pen into the cup. The creature looks like this: a little creature shaped like a glossy drop of dark-blue ink, wobbly liquid body, big round glasses, two thin arms, leaving tiny ink dots where it steps. The locked-off camera remains perfectly still as the creature slides the pen back into the pen cup, pats it twice, then glances at the camera and wobbles away, leaving tiny ink dots. Cute, friendly and a little funny, not scary. Photorealistic, like real smartphone footage. Continuous, seamless shot.\n【日付の移動】12/12、週3本（月・水・金の21時）にしたため2027-01-04へ（No.045→036）。"
+}
