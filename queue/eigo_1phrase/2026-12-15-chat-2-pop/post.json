@@ -1,0 +1,96 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-15",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：チャットで伝わらない英語 第2弾",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜チャット・メッセージ",
+      "bubble": "海外の友だちとの\nやりとりに",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>チャットの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "今から行く",
+          "ng": "I go from now.",
+          "right": "On my way!",
+          "right_sub": "オン マイ ウェイ",
+          "icon": "a cute character walking with a smartphone"
+        },
+        {
+          "left": "ちょっと遅れる",
+          "ng": "I will be late a little.",
+          "right": "Running a bit late!",
+          "right_sub": "ラニング ア ビット レイト",
+          "icon": "a running clock with little legs"
+        },
+        {
+          "left": "着いた",
+          "ng": "I arrived.",
+          "right": "I'm here!",
+          "right_sub": "アイム ヒア",
+          "icon": "a location pin with a small flag"
+        },
+        {
+          "left": "寝落ちしてた",
+          "ng": "I slept falling.",
+          "right": "I fell asleep, sorry!",
+          "right_sub": "アイ フェル アスリープ ソーリー",
+          "icon": "a sleeping character with a smartphone on the pillow"
+        },
+        {
+          "left": "スタンプ送るね",
+          "ng": "I'll send a stamp.",
+          "right": "I'll send a sticker.",
+          "right_sub": "アイル センド ア スティッカー",
+          "icon": "a cute smiling chat sticker"
+        },
+        {
+          "left": "あとで連絡する",
+          "ng": "I'll contact you later.",
+          "right": "I'll text you later.",
+          "right_sub": "アイル テクスト ユー レイター",
+          "icon": "a smartphone with a small chat bubble"
+        },
+        {
+          "left": "楽しみにしてる",
+          "ng": "I'm enjoying it.",
+          "right": "Can't wait!",
+          "right_sub": "キャント ウェイト",
+          "icon": "a calendar with a heart marked on a day"
+        },
+        {
+          "left": "今、電話できる？",
+          "ng": "Can you phone now?",
+          "right": "You free to call?",
+          "right_sub": "ユー フリー トゥ コール",
+          "icon": "a smartphone ringing with sound waves"
+        },
+        {
+          "left": "写真送って",
+          "ng": "Send me picture.",
+          "right": "Send me the pics!",
+          "right_sub": "センド ミー ザ ピックス",
+          "icon": "a smartphone with photos flying out"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、使える英語を毎日1枚",
+      "ask": "いつも何て送ってる？"
+    }
+  ],
+  "caption": "海外の友だちとのチャット、「楽しみにしてる！」を I'm enjoying it. と送っていませんか？\nメッセージでよく使う短い言い方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I'm enjoying it. → ○ Can't wait!（楽しみ！）\n✕ I'll send a stamp. → ○ I'll send a sticker.\n✕ I go from now. → ○ On my way!\n\n💬 いくつ言えたかコメントで\n📤 海外の友だちがいる人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#英語チャット",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行以外】【リールだけ・12/15 7時台・pop・つかみ「それ、伝わってない」×チャット】第2弾。12/10「怒ってると思われるチャット英語」（わかった・何でもいい・大丈夫・返事まだ？など）・12/11 SNS・12/13 DM（返信遅れてごめん・またね）とは重ねていない。「スタンプ」は LINE などのスタンプ（英語では sticker）。11/23 カルーセル「シール」とは別の日本語。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

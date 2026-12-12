@@ -1,0 +1,75 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-19",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：「お疲れさま」「よろしく」を場面別に",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜英語にない日本語",
+      "bubble": "1つの英語に\n訳せない！",
+      "title": "「お疲れ」「よろしく」は<br><span class=\"hl\">場面で変わる</span>英語9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "長旅の人に",
+          "b": "How was your flight?",
+          "icon": "an airplane landing with a smiling character"
+        },
+        {
+          "label": "社内チャットの最初",
+          "b": "Hi!（あいさつだけでOK）",
+          "icon": "a laptop with a chat window"
+        },
+        {
+          "label": "帰ってきた家族に",
+          "b": "How was your day?",
+          "icon": "a cute character coming home through a door"
+        },
+        {
+          "label": "試験が終わった友だち",
+          "b": "You made it!",
+          "icon": "a student character jumping with joy"
+        },
+        {
+          "label": "遅くまで残る同僚に",
+          "b": "Don't stay too late!",
+          "icon": "an office desk with a lamp at night"
+        },
+        {
+          "label": "メールの最後に",
+          "b": "Thanks in advance!",
+          "icon": "an email envelope with a small heart"
+        },
+        {
+          "label": "〇〇によろしく",
+          "b": "Say hi to her for me!",
+          "icon": "a cute character waving with a speech bubble"
+        },
+        {
+          "label": "頼みごとをして",
+          "b": "I'm counting on you!",
+          "icon": "two hands doing a fist bump"
+        },
+        {
+          "label": "新しいチームで",
+          "b": "Excited to work with you!",
+          "icon": "a group of cute characters with a small flag"
+        }
+      ],
+      "note": "※場面によって、ほかの言い方もあります",
+      "ask": "どれ使ってみたい？",
+      "follow": "フォローで、使える英語を毎日1枚"
+    }
+  ],
+  "caption": "「お疲れさま」「よろしく」、英語にぴったり1つの言葉はありません。\nだから、場面ごとに言い方を変えるのがコツ。9つの場面で、何て言うかまとめました。\n\n長旅の人に「お疲れさま」→ How was your flight?\n帰ってきた家族に「お疲れ」→ How was your day?\n「〇〇によろしく」→ Say hi to her for me!\n\n💬 どの場面がいちばん使えそう？コメントで\n📤 英語を勉強している友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#ビジネス英語",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/19 18時台・tiles】初期の投稿 #01 お疲れさま（Good work today! / Thanks for today. / You did a great job! / See you tomorrow! / Have a good evening!）・#03 よろしくお願いします・11/29 の「お疲れさま！」「よろしくね（初対面）」・12/1 の「来年もよろしく」とは別の場面にした（「場面別に9通り」の切り口）。#03 の中身は posted にないので、重なりがないか念のため確認してください。tiles の ✕ の行は使っていない。"
+}

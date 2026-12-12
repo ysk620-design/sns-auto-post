@@ -1,0 +1,76 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-18",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：SNSの英語の略語",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜SNS・チャット",
+      "bubble": "「www」は\n通じません",
+      "title": "<span class=\"hl\">「idk」</span>読める？<br>SNSの英語略語9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "笑",
+          "a": "www は通じない",
+          "b": "lol（laughing out loud）",
+          "icon": "a laughing face with tears of joy"
+        },
+        {
+          "label": "え、マジ？",
+          "b": "omg（oh my god）",
+          "icon": "a shocked face with wide eyes"
+        },
+        {
+          "label": "正直に言うと",
+          "b": "tbh（to be honest）",
+          "icon": "a character with a hand on its heart"
+        },
+        {
+          "label": "わかんない",
+          "b": "idk（I don't know）",
+          "icon": "a character shrugging with a question mark"
+        },
+        {
+          "label": "ところで",
+          "b": "btw（by the way）",
+          "icon": "a chat bubble with a small arrow turning"
+        },
+        {
+          "label": "冗談だよ",
+          "b": "jk（just kidding）",
+          "icon": "a winking face"
+        },
+        {
+          "label": "あきれた…",
+          "b": "smh（shaking my head）",
+          "icon": "a character shaking its head"
+        },
+        {
+          "label": "リアルで",
+          "b": "irl（in real life）",
+          "icon": "two cute characters meeting in a park"
+        },
+        {
+          "label": "参考までに",
+          "b": "fyi（for your information）",
+          "icon": "a small note with an exclamation mark"
+        }
+      ],
+      "note": "※親しい人とのやりとり向け。仕事のメールでは使わないのが無難です",
+      "ask": "いくつ読めた？",
+      "follow": "フォローで、使える英語を毎日1枚"
+    }
+  ],
+  "caption": "海外の人の投稿やコメントにある「idk」「tbh」、読めますか？\nSNSやチャットでよく見る英語の略語をまとめました。9つのうち、いくつ読めた？\n\n笑 → lol（www は通じない）\nわかんない → idk\n正直に言うと → tbh\n\n略語はくだけた言い方なので、友だちとのやりとりで使うのがおすすめ。仕事のメールでは避けるのが無難です。\n\n💬 いくつ読めたかコメントで\n📤 海外の推しを追っている友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#英語スラング",
+    "#SNS英語",
+    "#英語フレーズ",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/18 18時台・tiles】12/11「10年前の英語」・12/12 若者スラング（lowkey・slay・bet・sus など）・12/8 ゲームの brb・GG・12/15 チャット②（今週）とは重ねていない。「ほんとそれ（ikr）」は12/5 の「ほんとそれ」と同じ日本語なので入れていない。ハッシュタグは英語スラングの回に合わせた。"
+}

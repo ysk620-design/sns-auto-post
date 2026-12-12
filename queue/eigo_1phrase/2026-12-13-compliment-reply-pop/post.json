@@ -1,0 +1,89 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-13",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：褒められたときの返しの英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜褒められたときの返し",
+      "bubble": "謙遜しすぎ\nかもしれない",
+      "title": "それ、<span class=\"hl\">失礼かも</span><br>褒められたときの言いかえ8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "お口に合ってよかった",
+          "ng": "Glad it fit your mouth.",
+          "right": "Glad you liked it!",
+          "right_sub": "グラッド ユー ライクト イット",
+          "icon": "a warm bowl of homemade stew"
+        },
+        {
+          "left": "お世辞でしょ？",
+          "ng": "It's lip service.",
+          "right": "You're too kind!",
+          "right_sub": "ユア トゥー カインド",
+          "icon": "a cute character smiling with a sparkle"
+        },
+        {
+          "left": "まだまだです",
+          "ng": "Not yet, not yet.",
+          "right": "I'm working on it!",
+          "right_sub": "アイム ワーキング オンニット",
+          "icon": "a cute character practicing with a notebook"
+        },
+        {
+          "left": "（服）安物です",
+          "ng": "It's a cheap thing.",
+          "right": "Thanks! It was a steal.",
+          "right_sub": "サンクス イット ワズ ア スティール",
+          "icon": "a stylish jacket on a hanger with a small price tag"
+        },
+        {
+          "left": "あなたこそ！",
+          "ng": "You too are.",
+          "right": "Right back at you!",
+          "right_sub": "ライト バック アッチュー",
+          "icon": "two cute characters pointing at each other and smiling"
+        },
+        {
+          "left": "照れるなあ",
+          "ng": "I'm shy.",
+          "right": "You're making me blush!",
+          "right_sub": "ユア メイキング ミー ブラッシュ",
+          "icon": "a cute character with pink cheeks"
+        },
+        {
+          "left": "みんなのおかげです",
+          "ng": "It's everyone's power.",
+          "right": "It was a team effort.",
+          "right_sub": "イット ワズ ア チーム エフォート",
+          "icon": "a group of cute characters giving a high five"
+        },
+        {
+          "left": "そう言われると嬉しい",
+          "ng": "I'm happy you say so.",
+          "right": "That means a lot!",
+          "right_sub": "ザット ミーンズ ア ロット",
+          "icon": "a small glowing heart in two hands"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、使える英語を毎日1枚",
+      "ask": "なんて返してた？"
+    }
+  ],
+  "caption": "褒められたとき、つい「いえいえ、全然…」と返していませんか？\n英語では、否定するより「ありがとう」で受け取るのが自然です。褒められたときの返し方をまとめました。\n8つのうち、いくつ言えた？\n\n✕ It's lip service. → ○ You're too kind!（お世辞でしょ？）\n✕ It's a cheap thing. → ○ Thanks! It was a steal.（安かったの）\n✕ Glad it fit your mouth. → ○ Glad you liked it!（お口に合ってよかった）\n\n日本語の謙遜をそのまま訳すと、「褒めてくれた相手の言葉を否定する」ように聞こえることがあります。まず Thanks! と受け取ってから、一言足すと会話が続きます。\n\n💬 いくつ言えたかコメントで\n📤 謙遜しがちな友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#褒め言葉",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行以外】【リールだけ・12/13 21時台・pop・つかみ「それ、失礼かも」×褒められたとき】12/6「（褒められて）いえいえ=Aw, thank you!」・12/7 の褒め言葉（褒める側）・12/13 18時 DM の「英語勉強中です」とは重ねていない（「まだまだです」は I'm working on it に）。リップサービスは和製英語（英語の lip service は「口先だけの約束」）。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。\n【Geminiのレビューで直した点】いちばん笑える直訳（Glad it fit your mouth.／lip service）を上に。文字が多く68%に縮んでいたので「たまたまです」を外して8選に。題の形は今週の検証（旅行とそれ以外の比べっこ）のため変えていない"
+}

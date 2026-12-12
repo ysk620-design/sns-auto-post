@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-19",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界のお弁当",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜お弁当編",
+      "sub": "毎日1本。世界のお昼のお弁当箱をのぞいたら",
+      "bubble": "日本は\nキャラ弁",
+      "title": "お弁当を<span class=\"hl\">振って</span>食べる国!?<br>世界のお弁当",
+      "bg": "a softly blurred school desk at lunchtime with lunch boxes",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a cute character bento with rice shaped like a bear face",
+          "a": "キャラ弁",
+          "b": "ごはんでキャラクターの顔"
+        },
+        {
+          "label": "韓国",
+          "icon": "a metal lunch box being shaken with the lid on",
+          "a": "振るお弁当",
+          "b": "ふたをしてシャカシャカ混ぜる"
+        },
+        {
+          "label": "インド",
+          "icon": "stacked round metal lunch tins carried on a bicycle",
+          "a": "届くお弁当",
+          "b": "家の手作りを配達人が職場へ"
+        },
+        {
+          "label": "アメリカ",
+          "icon": "a peanut butter and jelly sandwich in a paper lunch bag",
+          "a": "PB&Jサンド",
+          "b": "ピーナツバターとジャム"
+        },
+        {
+          "label": "ドイツ",
+          "icon": "a lunch box with a dark bread sandwich and an apple",
+          "a": "パンのサンド",
+          "b": "お弁当箱にパンだけの日も"
+        },
+        {
+          "label": "イギリス",
+          "icon": "a lunch box with a sandwich, crisps and an apple",
+          "a": "サンドとポテチ",
+          "b": "りんごを添えるのが定番"
+        },
+        {
+          "label": "ブラジル",
+          "icon": "a metal lunch box filled with rice, beans and meat",
+          "a": "マルミッタ",
+          "b": "ごはんと豆を詰めた弁当箱"
+        },
+        {
+          "label": "台湾",
+          "icon": "a round railway lunch box with a fried pork chop on rice",
+          "a": "排骨弁当",
+          "b": "駅で買う豚カツのせごはん"
+        },
+        {
+          "label": "フランス",
+          "icon": "a school cafeteria tray with a warm lunch and cheese",
+          "a": "学校は食堂",
+          "b": "お弁当は少なめ。温かいランチ"
+        }
+      ],
+      "note": "※地域・家庭・学校によって違います",
+      "ask": "思い出のおかずは？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "お弁当を振って食べる国がある!? 世界のお弁当箱をのぞいてみました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n韓国では、ふたをしたお弁当箱をシャカシャカ振って混ぜて食べるお弁当が昔なつかしの人気メニュー。\nインドのムンバイでは、家で作ったお弁当を配達人が職場まで届けてくれます。\nドイツはパンだけの日もあり、フランスの学校は食堂で温かいランチが多め。\n日本のキャラ弁は、海外の人に「食べるのがもったいない」と言われがちです。\n\n💬 お弁当の思い出のおかずは？\n\n※地域・家庭・学校によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#お弁当",
+    "#キャラ弁",
+    "#世界のお弁当",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/19 18時台・世界の〇〇（plans の「お弁当」）】確認日 2026-12-12。韓国の흔들어 도시락（振って混ぜる弁当）、ムンバイのダッバーワーラー（弁当配達）、米国の PB&J、ドイツの Pausenbrot、英国の packed lunch、ブラジルの marmita、台湾の台鉄弁当（排骨飯）、フランスの学校の cantine は一般的な説明。ダッバーワーラーの配達数などの数字は使っていない。サービス編の「お弁当の温め」、コンビニ編の「お弁当とお箸」とは別の切り口"
+}

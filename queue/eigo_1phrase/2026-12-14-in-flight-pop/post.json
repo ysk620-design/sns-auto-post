@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-14",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：機内で通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜飛行機の中",
+      "bubble": "「I'm fish.」\n言ってない？",
+      "title": "それ、<span class=\"hl\">通じません</span><br>機内の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "（魚と肉）魚で",
+          "ng": "I'm fish.",
+          "right": "Fish, please.",
+          "right_sub": "フィッシュ プリーズ",
+          "icon": "an airplane meal tray with fish and rice"
+        },
+        {
+          "left": "そこ、私の席です",
+          "ng": "You are sitting my seat.",
+          "right": "I think you're in my seat.",
+          "right_sub": "アイ スィンク ユア イン マイ スィート",
+          "icon": "an airplane seat with a seat number"
+        },
+        {
+          "left": "席を替わりませんか",
+          "ng": "Change seat, please.",
+          "right": "Could we swap seats?",
+          "right_sub": "クッド ウィー スワップ スィーツ",
+          "icon": "two airplane seats with a curved arrow"
+        },
+        {
+          "left": "（トイレへ）通して",
+          "ng": "Please pass me.",
+          "right": "Can I get by?",
+          "right_sub": "キャナイ ゲット バイ",
+          "icon": "a narrow airplane aisle"
+        },
+        {
+          "left": "毛布ください",
+          "ng": "Give me blanket.",
+          "right": "Could I get a blanket?",
+          "right_sub": "クダイ ゲッタ ブランケット",
+          "icon": "a folded soft blue blanket"
+        },
+        {
+          "left": "気分が悪い",
+          "ng": "My feeling is bad.",
+          "right": "I feel sick.",
+          "right_sub": "アイ フィール スィック",
+          "icon": "a cute character looking pale with a paper bag"
+        },
+        {
+          "left": "画面が動かない",
+          "ng": "Monitor is stopping.",
+          "right": "My screen is frozen.",
+          "right_sub": "マイ スクリーン イズ フロウズン",
+          "icon": "a seatback screen with a frozen picture"
+        },
+        {
+          "left": "ペンを貸して",
+          "ng": "Please lend me pen.",
+          "right": "Can I borrow a pen?",
+          "right_sub": "キャナイ バロウ ア ペン",
+          "icon": "a pen and an arrival card"
+        },
+        {
+          "left": "あとどれくらい？",
+          "ng": "How long is rest?",
+          "right": "How much longer?",
+          "right_sub": "ハウ マッチ ロンガー",
+          "icon": "an airplane flying over clouds with a small clock"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "機内で困った？",
+      "bg": "A view from an airplane window above fluffy clouds at sunset"
+    }
+  ],
+  "caption": "機内食で「Chicken or fish?」と聞かれて「I'm fish.」…それ、「私は魚です」になっています。\n飛行機の中でそのまま使える英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I'm fish. → ○ Fish, please.\n✕ You are sitting my seat. → ○ I think you're in my seat.\n✕ Please pass me. → ○ Can I get by?（ちょっと通して）\n\n💬 いくつ言えたかコメントで\n📤 年末年始に飛行機に乗る友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行英語",
+    "#機内英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行】【リールだけ・12/14 21時台・pop・つかみ「それ、通じません」×機内】12/4 空港の回（窓側・通路側・機内持ち込み・席を倒しても？）と重ねていない。I'm fish. は「私は魚です」と聞こえる有名な言い間違い（店員の Chicken or fish? には I'll have the fish. も自然）。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

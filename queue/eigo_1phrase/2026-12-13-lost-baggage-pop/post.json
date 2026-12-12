@@ -1,0 +1,90 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-13",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：ロストバゲージで伝わらない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜荷物が出てこない！",
+      "bubble": "年末に海外へ行く\n友だちに送って",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>ロストバゲージの言いかえ8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "荷物の窓口はどこ？",
+          "ng": "Where is baggage counter?",
+          "right": "Where's baggage services?",
+          "right_sub": "ウェアズ バゲッジ サーヴィスィズ",
+          "icon": "an airport baggage service desk with a small suitcase"
+        },
+        {
+          "left": "必要な物の代金は？",
+          "ng": "Please pay my shopping.",
+          "right": "Do you cover essentials?",
+          "right_sub": "ドゥ ユー カヴァー エセンシャルズ",
+          "icon": "a toothbrush, a t-shirt and a receipt"
+        },
+        {
+          "left": "紛失届を出したい",
+          "ng": "I want to make lost paper.",
+          "right": "I'd like to file a report.",
+          "right_sub": "アイド ライク トゥ ファイル ア リポート",
+          "icon": "a clipboard with a form and a pen"
+        },
+        {
+          "left": "これが荷物の控えです",
+          "ng": "This is baggage receipt.",
+          "right": "Here's my claim tag.",
+          "right_sub": "ヒアズ マイ クレイム タッグ",
+          "icon": "a paper luggage tag with a barcode"
+        },
+        {
+          "left": "受付番号をください",
+          "ng": "Give me the number.",
+          "right": "What's my reference number?",
+          "right_sub": "ワッツ マイ レファレンス ナンバー",
+          "icon": "a small ticket with a number on it"
+        },
+        {
+          "left": "いつ戻ってくる？",
+          "ng": "When will it come?",
+          "right": "When will I get it back?",
+          "right_sub": "ウェン ウィル アイ ゲット イット バック",
+          "icon": "a suitcase with a small clock and a question mark"
+        },
+        {
+          "left": "ホテルに届けて",
+          "ng": "Please carry to my hotel.",
+          "right": "Can you send it to my hotel?",
+          "right_sub": "キャン ユー センディット トゥ マイ ホテル",
+          "icon": "a delivery van carrying a suitcase to a hotel"
+        },
+        {
+          "left": "キャスターが取れた",
+          "ng": "The caster is broken.",
+          "right": "A wheel broke off.",
+          "right_sub": "ア ウィール ブロウク オフ",
+          "icon": "a suitcase with one wheel rolling away"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "荷物なくした経験ある？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "空港で荷物が出てこない…ロストバゲージのとき、英語で言えますか？\n年末年始の海外旅行の前に、空港の窓口でそのまま使える言い方をまとめました。\n8つのうち、いくつ言えた？\n\n✕ I want to make lost paper. → ○ I'd like to file a report.\n✕ When will it come? → ○ When will I get it back?\n✕ Please pay my shopping. → ○ Do you cover essentials?（必要な物の代金は出る？）\n\n荷物が届くまでに買った着替えや日用品の代金は、航空会社が負担してくれることがあります（会社・路線・条件で違います）。レシートは捨てずに、窓口でまず聞いてみてください。受付番号と控え（claim tag）は荷物が戻るまで大事に持っておきましょう。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#ロストバゲージ",
+    "#海外旅行英語",
+    "#空港英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【検証：旅行】【リールだけ・12/13 7時台・pop・つかみ「それ、伝わってない」×ロストバゲージ】12/4 空港の回の「荷物が出てこない（My bag is missing.）」「手荷物受取所」とは重ねず、出てこなかった後の窓口の手続きにしぼった。「必要な物の代金」は航空会社によって扱いが違うので画像では質問の形（Do you cover essentials?）にし、キャプションに「会社・条件で違う」を入れた。参考：米国運輸省 Lost, Delayed, or Damaged Baggage https://www.transportation.gov/lost-delayed-or-damaged-baggage （2026-12-12確認。遅れた荷物の合理的な出費を航空会社が負担する場合がある旨）。ここに実体験を一言（荷物が出てこなかった・遅れた経験）があると強い。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。\n【Geminiのレビューで直した点】文字が多く68%に縮んでいたので「目印に赤いリボン」を外して8選に。お金に関わる「必要な物の代金は？」を2番目に上げた"
+}

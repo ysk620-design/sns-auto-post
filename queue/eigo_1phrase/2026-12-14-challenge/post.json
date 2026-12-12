@@ -1,0 +1,112 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-14",
+  "type": "carousel",
+  "title": "チャレンジする",
+  "reel_title": "「挑戦する」英語で言える？",
+  "slides": [
+    {
+      "layout": "cover",
+      "top": "「来年こそ〇〇に挑戦！」を",
+      "ng": "I'll challenge it.",
+      "bottom": "って言ってない？",
+      "sub": "challenge は「異議を唱える・勝負を挑む」。<br>ネイティブには<b>「え、何に文句があるの？」</b><br>正解は<span class=\"hl\">場面で6つ</span>"
+    },
+    {
+      "layout": "callout",
+      "style": "ng",
+      "label": "✕ 直訳しがち",
+      "title": "I'll challenge the marathon.",
+      "body": "マラソンに異議を唱えます。（？）",
+      "note": "challenge は「（決定などに）異議を唱える」「（人に）勝負を挑む」という意味。何かに挑戦するは try や give it a shot で言うのが自然です。"
+    },
+    {
+      "layout": "cards",
+      "title": "やってみる！",
+      "cards": [
+        [
+          "I'll give it a try!",
+          "やってみる！"
+        ],
+        [
+          "I'll give it a shot.",
+          "挑戦してみるよ"
+        ]
+      ]
+    },
+    {
+      "layout": "cards",
+      "title": "新しいことに挑戦",
+      "cards": [
+        [
+          "I'm trying something new.",
+          "新しいことに挑戦中"
+        ],
+        [
+          "I want to try surfing.",
+          "サーフィンに挑戦したい"
+        ]
+      ],
+      "note": "「〜に挑戦する」は try ＋やること。try running a marathon のように使います。"
+    },
+    {
+      "layout": "cards",
+      "title": "思いきって挑戦",
+      "cards": [
+        [
+          "I took the plunge!",
+          "思いきってやってみた！"
+        ],
+        [
+          "Nothing to lose!",
+          "ダメもとだよ！"
+        ]
+      ],
+      "note": "take the plunge は「思いきって飛びこむ」。転職・留学・告白などに。"
+    },
+    {
+      "layout": "table",
+      "title": "「挑戦する」早見表",
+      "rows": [
+        [
+          "やってみる",
+          "I'll give it a try!"
+        ],
+        [
+          "挑戦してみる",
+          "I'll give it a shot."
+        ],
+        [
+          "新しいことに挑戦中",
+          "I'm trying something new."
+        ],
+        [
+          "〜に挑戦したい",
+          "I want to try 〜."
+        ],
+        [
+          "思いきってやった",
+          "I took the plunge!"
+        ],
+        [
+          "ダメもと",
+          "Nothing to lose!"
+        ]
+      ]
+    },
+    {
+      "layout": "quiz",
+      "question": "「来年は英語に挑戦する！」<br>A. I'll challenge English.<br>B. I'll give English a try.<br>どっち？",
+      "cta": "📌 保存して、明日さっそく使おう<br>👤 フォローで、通じる英語が毎日1つ身につく"
+    }
+  ],
+  "caption": "「〇〇に挑戦する」を I'll challenge it. と言っていませんか？\n\n✕ I'll challenge it.（「異議を唱える」に聞こえることも）\n○ I'll give it a try!\n○ I want to try surfing.（〜に挑戦したい）\n○ I took the plunge!（思いきってやってみた）\n\n来年の目標を英語で言いたい人に。場面ごとの言い方をまとめました。\n\n💬 AかBか、コメントで\n📤 来年なにかに挑戦する友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#直訳しがちな英語"
+  ],
+  "review_notes": "【カルーセル・12/14 7時台】md の「カルーセルは週3本（月・水・金）」に合わせた3本の1本目。challenge は動詞だと「異議を唱える・勝負を挑む」が中心（challenge yourself のような言い方はある）。「〜に挑戦する」は try ＋動名詞・名詞が自然。年末なので、クイズを来年の目標にした。【実体験】ここに「来年挑戦したいこと」を一言入れると強い。\n【Geminiのレビューで直した点】表紙を年末らしい「来年こそ〇〇に挑戦！」に。クイズを2択にしてコメントしやすく"
+}

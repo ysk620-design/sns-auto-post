@@ -1,0 +1,89 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第29弾 電車②新幹線編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第29弾｜電車②新幹線",
+      "bubble": "電車編の続き\n今回は新幹線",
+      "title": "新幹線の<span class=\"hl\">E席</span>は<br>富士山の特等席",
+      "bg": "a softly blurred bullet train passing Mount Fuji on a clear winter day",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "E席",
+          "icon": "a train window seat with a view of Mount Fuji",
+          "a": "日本：富士山が見える側",
+          "b": "海外：「席で景色を選べる！」"
+        },
+        {
+          "label": "F席がない",
+          "icon": "a row of train seats with letters A to E",
+          "a": "日本：A〜Eの5列",
+          "b": "海外：「Fはどこ？」"
+        },
+        {
+          "label": "特大荷物",
+          "icon": "a large suitcase in a reserved luggage space on a train",
+          "a": "日本：大きい荷物は予約",
+          "b": "海外：「スーツケースに予約？」"
+        },
+        {
+          "label": "地震で止まる",
+          "icon": "a bullet train braking smoothly with a warning light",
+          "a": "日本：揺れの前にブレーキ",
+          "b": "海外：「先に止まるの？」"
+        },
+        {
+          "label": "数分おき",
+          "icon": "a busy bullet train platform with trains lined up",
+          "a": "日本：東京駅から数分おき",
+          "b": "海外：「地下鉄みたい」"
+        },
+        {
+          "label": "きっぷ2枚",
+          "icon": "two train tickets going into a ticket gate at once",
+          "a": "日本：重ねて改札に通す",
+          "b": "海外：「2枚同時に!?」"
+        },
+        {
+          "label": "自由席",
+          "icon": "a train car with open seats and a smiling traveler",
+          "a": "日本：予約なしの車両も",
+          "b": "海外：「全席予約じゃない？」"
+        },
+        {
+          "label": "車掌のおじぎ",
+          "icon": "a train conductor bowing at the door of a train car",
+          "a": "日本：車両の出入りで",
+          "b": "海外：「誰に向けて？」"
+        },
+        {
+          "label": "車内で食事",
+          "icon": "a traveler eating a bento box at a train seat",
+          "a": "日本：席で弁当を食べる",
+          "b": "海外：「電車で食べていいの？」"
+        }
+      ],
+      "summary": {
+        "label": "1964年の開業から",
+        "big": "乗客の死亡事故0"
+      },
+      "note": "※路線・列車によって違います。時期によって全席指定の列車もあります",
+      "ask": "新幹線はA席派？E席派？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "新幹線のE席は、富士山が見える特等席。海外の人が新幹線で驚く「当たり前」をまとめました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n電車編・駅編に続いて、今回は新幹線しばりです。\n東海道新幹線は東京から大阪へ向かうとき、右側の窓（E席）から富士山。座席はA〜Eで、「F席はどこ？」と探す人も。\n乗り換えのときは、きっぷを2枚重ねて改札に通せます。\n大きなスーツケースは予約が必要な路線もあるので、旅行のときは気をつけて。\n\n💬 新幹線はA席派？E席派？\n\n※路線・列車によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#新幹線",
+    "#富士山",
+    "#東海道新幹線",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/17 7時台・日本では当たり前 第29弾（plans の「電車②」）】確認日 2026-12-12。電車Tier（遅延証明書・清掃7分・指差し確認・早発のおわび・整列乗車・発車メロディ・回る座席・駅弁・満員電車・女性専用車）、駅Tier、サービス編の「新幹線の座席（回る）」とは重ねず、場所を「新幹線」にしぼった。E席＝東海道新幹線の下り（東京→新大阪）で富士山側の窓（普通車は A〜E の5列）。特大荷物スペースの予約は東海道・山陽・九州新幹線（3辺合計160cm超〜250cm）。地震の早期検知で揺れが届く前にブレーキをかける仕組み（JR各社が導入）。summary の「1964年の開業から乗客の死亡事故0」は、列車事故による乗客の死亡事故がないという一般的な説明（JR東海などの紹介）。【要確認】年末年始ののぞみ全席指定は今年の運用を確かめていないので、note は「時期によって全席指定の列車も」とぼかした。今週の検証（7時の回）"
+}

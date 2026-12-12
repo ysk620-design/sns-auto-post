@@ -1,0 +1,90 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の大みそかの勝負下着",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜大みそか編",
+      "sub": "毎日1本。年越しの瞬間に何を着る？",
+      "bubble": "日本は\n新しい下着？",
+      "title": "大みそかは<span class=\"hl\">赤いパンツ</span>!?<br>世界の年越しの勝負服",
+      "bg": "a softly blurred city with New Year fireworks and confetti",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a neatly folded brand new white underwear with a pine sprig",
+          "a": "新しい下着",
+          "b": "元日に新品をおろす家も"
+        },
+        {
+          "label": "イタリア",
+          "icon": "red underwear hanging with a gold ribbon",
+          "a": "赤い下着",
+          "b": "幸運を願って大みそかに"
+        },
+        {
+          "label": "スペイン",
+          "icon": "red underwear wrapped as a gift box",
+          "a": "赤い下着",
+          "b": "人からもらうと縁起がいい説も"
+        },
+        {
+          "label": "トルコ",
+          "icon": "red underwear and red ribbon at a New Year market stall",
+          "a": "赤い下着",
+          "b": "新年の運を願って"
+        },
+        {
+          "label": "メキシコ",
+          "icon": "red and yellow underwear side by side",
+          "a": "色で願いを選ぶ",
+          "b": "赤は恋、黄色はお金"
+        },
+        {
+          "label": "コロンビア",
+          "icon": "a person happily running around the block with a suitcase",
+          "a": "黄色い下着",
+          "b": "スーツケースで近所を一周も"
+        },
+        {
+          "label": "アルゼンチン",
+          "icon": "pink underwear wrapped as a present",
+          "a": "ピンクの下着",
+          "b": "プレゼントされると縁起がいい"
+        },
+        {
+          "label": "チリ",
+          "icon": "yellow underwear with a gold coin and a small suitcase",
+          "a": "黄色い下着",
+          "b": "幸運とお金を願って"
+        },
+        {
+          "label": "フィリピン",
+          "icon": "a family wearing polka dot clothes at midnight",
+          "a": "水玉の服",
+          "b": "丸い形はお金のしるし"
+        }
+      ],
+      "summary": {
+        "label": "9か国のうち",
+        "big": "3か国が赤"
+      },
+      "note": "※地域・家庭によって違います。いずれも言い伝えです",
+      "ask": "年越しに決まりごとある？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "大みそかは赤いパンツで年越し!? イタリアやスペイン、トルコでは、新年の幸運を願って赤い下着を着ける習慣があります。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nメキシコは色で願いを選ぶ派。赤は恋、黄色はお金。\nコロンビアでは黄色い下着に加えて、0時にスーツケースを持って近所を一周すると「旅行に行ける年になる」と言われています。\nフィリピンは丸い形がお金のしるしなので水玉の服。日本でも、元日に新しい下着をおろす家があります。\n\n💬 年越しに決まりごとある？\n\n※地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#大みそか",
+    "#年越し",
+    "#縁起かつぎ",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/17 18時台・世界の〇〇（plans の「大みそか」）】確認日 2026-12-12。12/4 の「世界の年越しの風習」（スペインのぶどう・ブラジルの白い服・デンマークのジャンプなど）と重ならないよう、切り口を「年越しに着るもの（下着の色）」にしぼった。イタリア・スペイン・トルコの赤い下着、メキシコの色の意味、コロンビアの黄色い下着とスーツケース、アルゼンチンのピンクの下着（人からもらう）、チリの黄色い下着、フィリピンの水玉は、年越しの風習としてよく紹介されるもの。日本の「元日に新しい下着をおろす」は縁起かつぎとして言われる家庭の習慣。表紙の「赤いパンツ」はつかみ（中身は下着の習慣そのもの）。数字は使っていない（summary は表の中の数）"
+}

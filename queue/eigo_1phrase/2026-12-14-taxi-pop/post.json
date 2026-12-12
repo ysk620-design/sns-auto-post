@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-14",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：タクシーで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜海外のタクシー",
+      "bubble": "空港から\nホテルまでの英語",
+      "title": "それ、<span class=\"hl\">通じません</span><br>タクシーの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "ここで止めて",
+          "ng": "Stop here!",
+          "right": "You can drop me here.",
+          "right_sub": "ユー キャン ドロップ ミー ヒア",
+          "icon": "a taxi stopping at a street corner"
+        },
+        {
+          "left": "タクシー乗り場は？",
+          "ng": "Where is taxi place?",
+          "right": "Where's the taxi stand?",
+          "right_sub": "ウェアズ ザ タクシー スタンド",
+          "icon": "a yellow taxi waiting at a curb"
+        },
+        {
+          "left": "（地図で）ここまで",
+          "ng": "Please go here.",
+          "right": "Can you take me here?",
+          "right_sub": "キャン ユー テイク ミー ヒア",
+          "icon": "a smartphone showing a map with a pin"
+        },
+        {
+          "left": "だいたいいくら？",
+          "ng": "How much about?",
+          "right": "Roughly how much?",
+          "right_sub": "ラフリー ハウ マッチ",
+          "icon": "a few coins and bills"
+        },
+        {
+          "left": "メーターを使って",
+          "ng": "Please use meter.",
+          "right": "Can you use the meter?",
+          "right_sub": "キャン ユー ユーズ ザ ミーター",
+          "icon": "a taxi meter with glowing numbers"
+        },
+        {
+          "left": "トランク開けて",
+          "ng": "Open the trunk.",
+          "right": "Could you pop the trunk?",
+          "right_sub": "クッジュー ポップ ザ トランク",
+          "icon": "an open car trunk with a suitcase"
+        },
+        {
+          "left": "急いでます",
+          "ng": "I'm hurry.",
+          "right": "I'm in a hurry.",
+          "right_sub": "アイム イン ア ハリー",
+          "icon": "a cute character running with a watch"
+        },
+        {
+          "left": "遠回りしてない？",
+          "ng": "Are you going far way?",
+          "right": "Is this the fastest way?",
+          "right_sub": "イズ ディス ザ ファステスト ウェイ",
+          "icon": "a winding road with a small car"
+        },
+        {
+          "left": "おつりはいいです",
+          "ng": "I don't need change.",
+          "right": "Keep the change.",
+          "right_sub": "キープ ザ チェインジ",
+          "icon": "a hand giving coins with a smile"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "タクシーで困った？",
+      "bg": "A cozy New York street with yellow taxis and brownstone buildings in autumn"
+    }
+  ],
+  "caption": "海外のタクシー、乗ってから行き先や料金を英語で言えますか？\n空港からホテルまで、そのまま使える言い方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Where is taxi place? → ○ Where's the taxi stand?\n✕ Stop here!（言い方がきつく聞こえることも）→ ○ You can drop me here.\n✕ Are you going far way? → ○ Is this the fastest way?\n\nチップの習慣や配車アプリの使い方は国によって違います。\n\n💬 いくつ言えたかコメントで\n📤 旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行英語",
+    "#タクシー",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行】【リールだけ・12/14 7時台・pop・つかみ「それ、通じません」×タクシー】Is this the fastest way? は「遠回りしてない？」を責めずに聞ける言い方。Keep the change. の場面で、21時以降のお会計の回とおつりの表現は重ねていない。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。\n【Geminiのレビューで直した点】いちばん意外な「Stop here!は命令に聞こえる」を1番目に"
+}

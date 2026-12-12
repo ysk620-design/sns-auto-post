@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-18",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界のお正月のおやつ",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜お正月のおやつ編",
+      "sub": "毎日1本。新年に食べる、当たりつきのお菓子も",
+      "bubble": "当たったら\n1年ラッキー",
+      "title": "当たりは<span class=\"hl\">コイン</span><br>世界のお正月のおやつ",
+      "bg": "a softly blurred festive table with New Year cakes and candles",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a bowl of sweet red bean soup with grilled mochi",
+          "a": "鏡開きのおしるこ",
+          "b": "1月11日ごろに"
+        },
+        {
+          "label": "フランス",
+          "icon": "a golden puff pastry cake with a paper crown on top",
+          "a": "ガレット・デ・ロワ",
+          "b": "中の小さな人形が当たり"
+        },
+        {
+          "label": "ギリシャ",
+          "icon": "a round cake with a gold coin peeking out of a slice",
+          "a": "ヴァシロピタ",
+          "b": "コインが当たると幸運"
+        },
+        {
+          "label": "メキシコ",
+          "icon": "a ring-shaped sweet bread decorated with dried fruit",
+          "a": "ロスカ",
+          "b": "人形が当たると2月にごちそう係"
+        },
+        {
+          "label": "オランダ",
+          "icon": "a plate of round fried doughnuts dusted with powdered sugar",
+          "a": "オリボル",
+          "b": "大みそかの揚げドーナツ"
+        },
+        {
+          "label": "ノルウェー",
+          "icon": "a tall tower cake made of stacked almond rings",
+          "a": "クランセカーケ",
+          "b": "輪を積み重ねた塔のケーキ"
+        },
+        {
+          "label": "中国",
+          "icon": "a slice of sticky brown rice cake on a plate",
+          "a": "年糕（ニェンガオ）",
+          "b": "「年々高く」の縁起菓子"
+        },
+        {
+          "label": "ベトナム",
+          "icon": "a square sticky rice cake wrapped in green leaves",
+          "a": "バインチュン",
+          "b": "もち米の四角いちまき"
+        },
+        {
+          "label": "スコットランド",
+          "icon": "a dark fruit cake wrapped in pastry",
+          "a": "ブラックバン",
+          "b": "フルーツを生地で包んだケーキ"
+        }
+      ],
+      "note": "※地域・家庭によって違います。食べる時期も国によって違います",
+      "ask": "お正月の甘いものといえば？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "ケーキにコインや人形が入ってる!? 世界には、新年に「当たりつき」のお菓子を食べる国があります。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nフランスのガレット・デ・ロワは、中の小さな人形が当たった人がその日の王さま。\nギリシャのヴァシロピタは、切り分けたケーキからコインが出た人が1年ラッキー。\nメキシコのロスカは、人形が当たった人が2月のお祝いでタマレスをふるまう係に。\n日本は、鏡開きのおしるこ。\n\n💬 お正月の甘いものといえば？\n\n※地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#お正月",
+    "#ガレットデロワ",
+    "#世界のお菓子",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/18 18時台・世界の〇〇（plans の「お正月料理」）】確認日 2026-12-12。お正月料理は12/12のお正月編（おせち・鏡もち）と12/4の年越し（韓国のトックク・イタリアのレンズ豆など）と重なるので、切り口を「新年のおやつ（当たりつきのお菓子）」にした。ガレット・デ・ロワ（1月6日の公現祭）、ヴァシロピタ（1月1日）、ロスカ・デ・レジェス（1月6日。人形が当たった人が2月2日にタマレスをふるまう）、オランダの oliebollen、ノルウェーの kransekake、中国の年糕（年高と同じ音）、ベトナムのテトの bánh chưng、スコットランドの black bun は一般的な説明。鏡開きは1月11日が多い（地域で違う）。数字は使っていない"
+}

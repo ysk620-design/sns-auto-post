@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-16",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "「了解です」だけの人 チャットの返事 言いかえ8選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "第2弾｜Slack・Teamsの返事",
+      "bubble": "それ、ちゃんと\n伝わってる？",
+      "title": "<span class=\"hl\">「了解です」</span>だけの人<br>チャットの返事 言いかえ8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "依頼されたとき",
+          "ng": "了解です",
+          "right": "承知しました、〇日までに出します",
+          "right_sub": "期限まで返すと相手が安心",
+          "icon": "a chat bubble with a calendar"
+        },
+        {
+          "left": "急ぎと言われた",
+          "ng": "りょうかいです！",
+          "right": "承知しました、今から着手します",
+          "right_sub": "いつ始めるかまで言う",
+          "icon": "a running shoe with speed lines"
+        },
+        {
+          "left": "資料を共有された",
+          "ng": "了解です（読んでない）",
+          "right": "拝見しました、〇〇だけ質問です",
+          "right_sub": "読んだ証拠を一言",
+          "icon": "an open document with a question mark"
+        },
+        {
+          "left": "日程が決まった",
+          "ng": "了解ですー",
+          "right": "〇日10時、承知しました",
+          "right_sub": "日時をくり返すと聞き違いが防げる",
+          "icon": "a calendar with a pin on one date"
+        },
+        {
+          "left": "注意された",
+          "ng": "了解です…",
+          "right": "承知しました、次から〇〇します",
+          "right_sub": "次にどうするかを返す",
+          "icon": "a lightbulb with an upward arrow"
+        },
+        {
+          "left": "2つ頼まれた",
+          "ng": "了解です",
+          "right": "2点とも承知しました",
+          "right_sub": "片方の見落としを防ぐ",
+          "icon": "two check boxes both ticked"
+        },
+        {
+          "left": "わからない点がある",
+          "ng": "了解です（実は不明）",
+          "right": "承知しました、1点だけ確認です",
+          "right_sub": "わかったふりが一番あぶない",
+          "icon": "a puzzle with one missing piece"
+        },
+        {
+          "left": "全体への連絡",
+          "ng": "（既読スルー）",
+          "right": "リアクションで「見た」を伝える",
+          "right_sub": "既読だけでは相手に見えない",
+          "icon": "a thumbs up emoji reaction"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "「了解です」だけ派？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "チャットの返事が「了解です」だけになりがちな同期に送ってあげて。\nチャットの言いかえ第2弾です。「了解です」だけだと、相手は「本当に伝わった？いつやる？」がわかりません。一言足すだけで、仕事ができる人の返事になります。\n\n✅ 「了解です」→「承知しました、〇日までに出します」\n✅ 「了解ですー」→「〇日10時、承知しました」\n✅ 「了解です（実は不明）」→「承知しました、1点だけ確認です」\n\nあなたは「了解です」だけ派？一言足す派？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "言いかえ表（pop）。チャットの「了解」②。12/8の敬語の回（了解しました→承知しました＝言葉づかいの話）、12/10のチャットの回（「。」・りょ・既読放置・あざす）と切り口を変え、「了解です」の一言で終わらせず、期限・着手・確認を足す返し方にした。「全体への連絡」は12/10の「既読のまま放置（1対1）」と別の場面（グループ）。【話題の出どころ】Xで「『了解です』だけの返事はモヤる」「Slackのリアクション文化」が定期的に話題になり、ビジネスメディアでもチャットの返事の書き方が定番。数字・制度の話はないので出典なし"
+}

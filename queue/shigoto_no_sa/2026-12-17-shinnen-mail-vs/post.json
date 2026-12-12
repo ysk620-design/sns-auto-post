@@ -1,0 +1,60 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "新年メールで覚えられる人とスルーされる人",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "年賀状・新年のメールで差がつく",
+      "title": "新年メールで<br><span class=\"hl\">覚えられる人</span>とスルーされる人",
+      "left": {
+        "label": "スルーされる人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, copying and pasting the same email on a laptop with a bored face"
+      },
+      "right": {
+        "label": "覚えられる人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, typing a personal message on a laptop with a warm smile, new year decorations nearby"
+      },
+      "rows": [
+        {
+          "ng": "全員に同じ文面",
+          "ok": "相手ごとに一言足す"
+        },
+        {
+          "ng": "「本年もよろしく」だけ",
+          "ok": "昨年の具体的なお礼"
+        },
+        {
+          "ng": "1月半ばに送る",
+          "ok": "仕事始めの週に送る"
+        },
+        {
+          "ng": "長文で近況報告",
+          "ok": "5行で終わらせる"
+        },
+        {
+          "ng": "プライベートの話",
+          "ok": "今年の抱負を一言"
+        },
+        {
+          "ng": "返信を求める",
+          "ok": "「返信不要」とそえる"
+        }
+      ],
+      "verdict": "覚えられるのは「具体的な一言」",
+      "ask": "年賀状、まだ出してる？",
+      "follow": "フォローで、20代の仕事の差を毎日"
+    }
+  ],
+  "caption": "新年のあいさつメールを用意している同期に送ってあげて。\n年明けは、同じようなあいさつメールが一気に届きます。覚えられる人は、定型文に「その人だけの一言」を足しています。\n\n✅ 「昨年は〇〇の件で大変助かりました」と具体的にお礼を書く\n✅ 仕事始めの週に、5行くらいで短く送る\n✅ 「ご返信には及びません」とそえると、相手の手間が減る\n\n年賀状、まだ出してる？メール派？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#年賀状",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "季節の vs（年賀状・新年メール）。12/11の年末年始のあいさつ pop（言葉の正しさ：元旦・本年・松の内）とは切り口を変え、「覚えられる中身と出し方」にした（行の言葉は重ねていない。「去年」を避けて「昨年」にした）。【話題の出どころ】12月にXで「年賀状じまい」「仕事の年賀状はもういらない？」が話題になり、ビジネスメディアでも新年のあいさつメールの例文記事が定番。数字・制度の話はないので出典なし"
+}

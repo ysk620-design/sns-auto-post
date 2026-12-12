@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-14",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の寒い日のあったか飲みもの",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜冬の飲みもの編",
+      "sub": "毎日1本。寒い日に世界で飲まれている1杯",
+      "bubble": "日本は\n甘酒",
+      "title": "<span class=\"hl\">コーラを温める</span>国!?<br>世界のあったか飲みもの",
+      "bg": "a softly blurred cozy winter window with steaming mugs",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a cup of warm white amazake with ginger",
+          "a": "甘酒",
+          "b": "「飲む点滴」とも呼ばれる"
+        },
+        {
+          "label": "香港",
+          "icon": "a hot cola in a cup with lemon slices and ginger",
+          "a": "ホットコーラ",
+          "b": "レモンとしょうがを入れて"
+        },
+        {
+          "label": "ドイツ",
+          "icon": "a mug of steaming mulled wine at a Christmas market",
+          "a": "グリューワイン",
+          "b": "クリスマス市の定番（大人）"
+        },
+        {
+          "label": "スウェーデン",
+          "icon": "a small cup of glogg with raisins and almonds",
+          "a": "グロッグ",
+          "b": "レーズンとアーモンド入り"
+        },
+        {
+          "label": "トルコ",
+          "icon": "a cup of creamy salep with cinnamon on top",
+          "a": "サーレップ",
+          "b": "ランの根の粉でとろとろ"
+        },
+        {
+          "label": "インド",
+          "icon": "a clay cup of spiced masala chai",
+          "a": "マサラチャイ",
+          "b": "スパイスと牛乳で煮る"
+        },
+        {
+          "label": "韓国",
+          "icon": "a glass cup of yuzu citron tea with fruit peel",
+          "a": "ゆず茶",
+          "b": "ゆずのジャムをお湯で"
+        },
+        {
+          "label": "メキシコ",
+          "icon": "a mug of thick warm corn drink with cinnamon",
+          "a": "アトーレ",
+          "b": "とうもろこしのとろみ飲料"
+        },
+        {
+          "label": "ロシア",
+          "icon": "a copper mug of hot honey spice drink",
+          "a": "スビテン",
+          "b": "はちみつとスパイス"
+        }
+      ],
+      "note": "※地域・家庭によって違います。お酒入りの飲みものは20歳から",
+      "ask": "冬に飲みたいのはどれ？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "コーラを温めて飲む国がある!? 世界の「寒い日のあったか飲みもの」を集めました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n香港では、コーラにレモンとしょうがを入れて温める「ホットコーラ」が風邪っぽいときの定番。\nトルコのサーレップは、ランの根の粉で作るとろとろの甘いミルク。メキシコのアトーレは、とうもろこしでとろみをつけた飲みものです。\n日本の甘酒は「飲む点滴」とも呼ばれます。\n\n💬 冬に飲みたいのはどれ？\n\n※お酒入りの飲みものは20歳から\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#ホットドリンク",
+    "#甘酒",
+    "#世界の飲み物",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/14 18時台・世界の〇〇（plans の「寒い日の飲みもの」）】確認日 2026-12-12。12/8 の風邪ごはん（ロシアのラズベリージャムの紅茶・インドのターメリックミルク・スコットランドのホットトディ）とは別の飲みものにした。香港の熱檸樂（ホットコーラ＋レモン＋しょうが）、トルコの salep、メキシコの atole、ロシアの сбитень、スウェーデンの glögg、ドイツの Glühwein は一般的な説明。甘酒の「飲む点滴」は通称（効き目はうたっていない）。グリューワイン・グロッグはお酒なので note とキャプションに20歳から。数字は使っていない"
+}

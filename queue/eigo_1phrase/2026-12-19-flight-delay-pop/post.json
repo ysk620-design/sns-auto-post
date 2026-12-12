@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-19",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：飛行機の欠航・遅延で危ない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜飛行機が飛ばない！",
+      "bubble": "年末の空港で\n焦らないために",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>欠航・遅延の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "欠航になった",
+          "ng": "My flight is stopped.",
+          "right": "My flight got canceled.",
+          "right_sub": "マイ フライト ゴット キャンセルド",
+          "icon": "an airport board with a red canceled light"
+        },
+        {
+          "left": "遅れてますか？",
+          "ng": "Is it late?",
+          "right": "Is the flight delayed?",
+          "right_sub": "イズ ザ フライト ディレイド",
+          "icon": "an airplane with a small clock"
+        },
+        {
+          "left": "次の便に変えて",
+          "ng": "Change next flight.",
+          "right": "Can you rebook me?",
+          "right_sub": "キャン ユー リブック ミー",
+          "icon": "a plane ticket with a circular arrow"
+        },
+        {
+          "left": "乗り継ぎに遅れる",
+          "ng": "I can't be in time.",
+          "right": "I'll miss my connection.",
+          "right_sub": "アイル ミス マイ コネクション",
+          "icon": "two airplanes with a broken dotted line"
+        },
+        {
+          "left": "乗り遅れた",
+          "ng": "I was late for plane.",
+          "right": "I missed my flight.",
+          "right_sub": "アイ ミスト マイ フライト",
+          "icon": "a cute character running after a plane"
+        },
+        {
+          "left": "搭乗口が変わった？",
+          "ng": "Gate is changed?",
+          "right": "Did the gate change?",
+          "right_sub": "ディド ザ ゲイト チェインジ",
+          "icon": "an airport gate sign with an arrow"
+        },
+        {
+          "left": "食事券はもらえる？",
+          "ng": "Food ticket, please.",
+          "right": "Do I get a meal voucher?",
+          "right_sub": "ドゥ アイ ゲッタ ミール ヴァウチャー",
+          "icon": "a meal voucher with a fork and knife"
+        },
+        {
+          "left": "ホテルは用意される？",
+          "ng": "Please prepare hotel.",
+          "right": "Do I get a hotel room?",
+          "right_sub": "ドゥ アイ ゲッタ ホテル ルーム",
+          "icon": "a hotel bed with a small airplane"
+        },
+        {
+          "left": "払い戻ししたい",
+          "ng": "Please pay back.",
+          "right": "I'd like a refund.",
+          "right_sub": "アイド ライク ア リファンド",
+          "icon": "money returning to a wallet"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "欠航にあったことある？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "年末年始の空港で、飛行機が欠航・遅延…英語で言えますか？\n振替・食事券・ホテル・払い戻しまで、窓口でそのまま使える言い方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Change next flight. → ○ Can you rebook me?\n✕ I can't be in time. → ○ I'll miss my connection.\n✕ Food ticket, please. → ○ Do I get a meal voucher?\n\n食事券やホテルが出るかどうかは、航空会社・国・欠航の理由（天気など）によって違います。もらえるとは限らないので、窓口で聞いてみるのがいちばんです。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に飛行機に乗る人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#空港英語",
+    "#海外旅行英語",
+    "#旅行英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行】【リールだけ・12/19 21時台・pop・つかみ「それ、危ないかも」×欠航・遅延】12/4 空港の回（乗り継ぎです・搭乗口・荷物が出てこない・時差ボケ）と重ねていない（「搭乗口が変わった？」は「搭乗口」の単語ではなく文として新しい。12/4 の「乗り継ぎです」とも別）。食事券・ホテルは条件で違うので画像では質問の形にして、キャプションに「とは限らない」を入れた。参考：米国運輸省 Fly Rights https://www.transportation.gov/airconsumer/fly-rights （2026-12-12確認）。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

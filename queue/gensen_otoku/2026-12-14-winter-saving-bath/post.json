@@ -1,0 +1,103 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-14",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "冬の節約、お風呂と台所で年間の差は約22倍（資源エネルギー庁の試算）",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "家計の比べっこ｜冬のお風呂・台所",
+      "bubble": "お風呂は\n続けて入って！",
+      "title": "同じ節約でも<br>1年で<span class=\"hl\">約22倍</span>の差",
+      "big_label": "続けて入浴と、便座の洗浄水を弱に、1年の差は",
+      "big": "約22<small>倍</small>",
+      "sub": "10個全部やると年約2.6万円",
+      "items": [
+        {
+          "name": "続けて入浴",
+          "value": "年6,530円",
+          "num": 6530,
+          "note": "追い焚きしない",
+          "icon": "a Japanese bathtub with steam rising"
+        },
+        {
+          "name": "食洗機に変える",
+          "value": "年6,470円",
+          "num": 6470,
+          "note": "手洗いからまとめ洗いへ",
+          "icon": "a dishwasher full of clean plates"
+        },
+        {
+          "name": "ポット保温OFF",
+          "value": "年3,330円",
+          "num": 3330,
+          "note": "長く使わないときプラグを抜く",
+          "icon": "an electric hot water pot on a counter"
+        },
+        {
+          "name": "シャワー1分短く",
+          "value": "年3,190円",
+          "num": 3190,
+          "note": "ガス代＋水道代",
+          "icon": "a shower head with flowing water"
+        },
+        {
+          "name": "冷蔵庫を中に",
+          "value": "年1,910円",
+          "num": 1910,
+          "note": "設定を強→中",
+          "icon": "a white refrigerator in a kitchen"
+        },
+        {
+          "name": "食器洗い38℃",
+          "value": "年1,430円",
+          "num": 1430,
+          "note": "給湯40℃→38℃",
+          "icon": "a kitchen sink with a sponge and dishes"
+        },
+        {
+          "name": "詰め込まない",
+          "value": "年1,360円",
+          "num": 1360,
+          "note": "冷蔵庫の中身を半分に",
+          "icon": "an open refrigerator with neatly arranged food"
+        },
+        {
+          "name": "便座のふた",
+          "value": "年770円",
+          "num": 770,
+          "note": "使わないときは閉める",
+          "icon": "a toilet with a closed heated seat lid"
+        },
+        {
+          "name": "便座の温度",
+          "value": "年580円",
+          "num": 580,
+          "note": "設定を中→弱に",
+          "icon": "a toilet with a closed heated seat lid"
+        },
+        {
+          "name": "洗浄水の温度",
+          "value": "年300円",
+          "num": 300,
+          "note": "設定を中→弱に",
+          "icon": "a toilet control panel with buttons"
+        }
+      ],
+      "note": "※資源エネルギー庁「省エネポータルサイト」の試算。条件（湯の量・使う時間など）で変わる",
+      "bg": "A bright and cozy Japanese living room with sunlight and green plants",
+      "ask": "どれならできそう？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "同じ冬の節約でも、1年で約22倍の差があります。家族が続けてお風呂に入るだけで年6,530円、便座の洗浄水の温度を下げるのは年300円。\n資源エネルギー庁の「省エネポータルサイト」の試算から、お風呂・台所・トイレの節約を、1年で減る金額の順に並べました。\n\n✅ いちばん効くのは「お風呂は間隔をあけずに入る」（追い焚きしない）\n✅ 電気ポットの保温をやめると年3,330円\n✅ シャワーを1分短くで年3,190円（ガス代＋水道代）\n✅ 10個全部やると年約2.6万円\n\n冬はお湯を使う量が増える季節。まずはお風呂の順番を決めて、続けて入るところから。\n\n⚠️ 金額は国の試算の条件（200Lの湯・1日1回など）での目安。家の設備や使い方で変わります。\n\n💬 どれならできそう？コメントで教えてね\n光熱費が気になる家族にも送ってあげて\n\n📌 保存して、あとで見返してね\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#節約",
+    "#光熱費",
+    "#冬の節約",
+    "#家計管理",
+    "#ガス代"
+  ],
+  "review_notes": "確認日 2026-12-12。出典：資源エネルギー庁 省エネポータルサイト「風呂・トイレ」 https://www.enecho.meti.go.jp/category/saving_and_new/saving/general/howto/bathtoilet/index.html （入浴は間隔をあけずに 6,530円（200Lの湯が2時間で4.5℃下がり1日1回追い焚き）、シャワー1分短縮 3,190円、便座のふた 770円、便座の温度 580円、洗浄水の温度 300円）、「キッチン」 https://www.enecho.meti.go.jp/category/saving_and_new/saving/general/howto/kitchen/ （食器洗い乾燥機 6,470円、電気ポットのプラグを抜く 3,330円、冷蔵庫 強→中 1,910円、給湯40→38℃ 1,430円、詰め込みすぎない 1,360円）。いずれも年間の節約額。【計算】6,530÷300＝21.8→約22倍。合計25,870円→約2.6万円。【確認してほしい点】①キッチンのページは金額の『円』が省略されている（文脈から円と判断）②単価の前提はページに書かれていない③11/29『暖房1時間の電気代』・12/2『加湿器』と同じ光熱費の比べっこだが、今回は『使い方で年いくら』の切り口。12/16に暖房編を出す。"
+}

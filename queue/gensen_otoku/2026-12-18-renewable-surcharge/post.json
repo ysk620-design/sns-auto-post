@@ -1,0 +1,75 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-18",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "電気代に上乗せで毎月払っているお金（再エネ賦課金・2026年度は年約2万円）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "2026年に変わったお金｜電気代の明細",
+      "bubble": "明細の下の方\n見てみて",
+      "title": "電気代に上乗せ<br><span class=\"hl\">知らずに払っている</span>お金",
+      "big_label": "月400kWh使う家は、1年で",
+      "big": "20,064<small>円</small>",
+      "sub": "再エネ賦課金｜2026年度は1kWh 4.18円（前年3.98円）",
+      "head": [
+        "電気の使い方（月）",
+        "1年で払う額"
+      ],
+      "items": [
+        {
+          "left": "800kWh（オール電化など）",
+          "right": "約4.0万円",
+          "left_sub": "月約3,344円",
+          "icon": "a modern all-electric kitchen with an induction stove"
+        },
+        {
+          "left": "500kWh",
+          "right": "約2.5万円",
+          "left_sub": "月2,090円",
+          "icon": "a family living room with many electric appliances"
+        },
+        {
+          "left": "400kWh（国の標準）",
+          "right": "20,064円",
+          "left_sub": "月1,672円",
+          "icon": "an electricity meter on a house wall"
+        },
+        {
+          "left": "300kWh",
+          "right": "約1.5万円",
+          "left_sub": "月1,254円",
+          "icon": "an electricity meter on a house wall"
+        },
+        {
+          "left": "200kWh",
+          "right": "約1.0万円",
+          "left_sub": "月836円",
+          "icon": "a small apartment room with a desk lamp"
+        },
+        {
+          "left": "前の年度より（400kWh）",
+          "right": "＋960円",
+          "left_sub": "2025年度は年19,104円",
+          "icon": "a rising arrow on a small chart"
+        }
+      ],
+      "rank": true,
+      "arrow": false,
+      "note": "※2026年5月検針分〜2027年4月検針分。明細の「再エネ発電賦課金」の欄で確認できる",
+      "bg": "A warm wooden kitchen table with a piggy bank and notebooks in soft morning light",
+      "ask": "明細、見たことある？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "電気代に上乗せで、知らずに払っているお金があります。月400kWh使う家なら1年で20,064円。\n「再エネ賦課金（再生可能エネルギー発電促進賦課金）」は、電気を使う全員が、使った量に応じて払うお金。2026年度は1kWhあたり4.18円で、前の年度（3.98円）より上がりました。\n\n✅ 2026年5月検針分〜2027年4月検針分の電気代にかかる\n✅ 全国一律・どの電力会社でも同じ単価\n✅ 使う量が多い家ほど多く払う（オール電化で月800kWhなら年約4万円）\n\n減らす方法は、使う電気を減らすことだけ。電気代の明細の「再エネ発電賦課金」の欄を一度見てみてね。\n\n⚠️ 冬の国の電気代の値引き（12月〜2月使用分）とは別の話です。\n\n💬 明細の賦課金、いくらだった？コメントで教えてね\n電気代が高いと悩んでいる家族にも送ってあげて\n\n📌 保存して、あとで見返してね\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#電気代",
+    "#再エネ賦課金",
+    "#節約",
+    "#家計管理",
+    "#2026年から"
+  ],
+  "review_notes": "確認日 2026-12-12。出典：経済産業省「2026年度の賦課金単価を設定します」 https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html （1kWhあたり4.18円、2026年5月検針分〜2027年4月検針分、月400kWhの家で月1,672円・年20,064円）、2025年度 https://www.meti.go.jp/press/2024/03/20250321006/20250321006.html （3.98円、月1,592円・年19,104円）。【計算】4.18円×800kWh＝3,344円/月→40,128円/年。×500＝2,090→25,080。×300＝1,254→15,048。×200＝836→10,032。20,064−19,104＝960円。【確認してほしい点】①申請でもらうお金ではなく『取られるお金』の回（8時の『2026年に変わったお金』として）②11/23に国の電気・ガス代の値引きのカルーセルがあったが、別の制度。"
+}

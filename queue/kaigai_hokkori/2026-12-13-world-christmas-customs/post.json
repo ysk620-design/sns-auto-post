@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-13",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の変わったクリスマスの過ごし方",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜クリスマス編",
+      "sub": "毎日1本。料理の次は、変わった過ごし方",
+      "bubble": "日本は\n恋人の日？",
+      "title": "<span class=\"hl\">うんちの丸太</span>!?<br>世界の変わったクリスマス",
+      "bg": "a softly blurred snowy European Christmas market at night",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a young couple under a Christmas illumination tunnel",
+          "a": "恋人と過ごす日",
+          "b": "海外は家族で過ごす日が多い"
+        },
+        {
+          "label": "スペイン",
+          "icon": "a smiling wooden log with a red hat and a blanket",
+          "a": "うんちする丸太",
+          "b": "カタルーニャの「カガティオ」"
+        },
+        {
+          "label": "アイスランド",
+          "icon": "a person reading a book with hot cocoa by a Christmas tree",
+          "a": "本を贈る",
+          "b": "イブの夜はみんなで読書"
+        },
+        {
+          "label": "ノルウェー",
+          "icon": "brooms hidden in a closet on Christmas Eve",
+          "a": "ほうきを隠す",
+          "b": "魔女に盗まれないように"
+        },
+        {
+          "label": "ベネズエラ",
+          "icon": "people roller skating on a street at dawn",
+          "a": "ローラースケート",
+          "b": "朝のミサへすべって行く"
+        },
+        {
+          "label": "ウクライナ",
+          "icon": "a sparkling spider web ornament on a Christmas tree",
+          "a": "クモの巣の飾り",
+          "b": "幸運を呼ぶ言い伝え"
+        },
+        {
+          "label": "オーストリア",
+          "icon": "a furry horned Christmas monster with a bell, cartoon style",
+          "a": "悪魔クランプス",
+          "b": "悪い子をこらしめに来る"
+        },
+        {
+          "label": "フィリピン",
+          "icon": "giant colorful star-shaped lanterns lighting a street",
+          "a": "巨大ランタン",
+          "b": "「パロル」が街を照らす"
+        },
+        {
+          "label": "フィンランド",
+          "icon": "a wooden sauna with snow outside on Christmas Eve",
+          "a": "イブにサウナ",
+          "b": "身を清めてから祝う"
+        }
+      ],
+      "note": "※国・地域・家庭によって違います。カガティオはスペインのカタルーニャ地方の習慣",
+      "ask": "クリスマスは誰と過ごす？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "丸太が「うんち」でお菓子を出す!? 世界には、日本人が聞くとびっくりするクリスマスの過ごし方があります。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nスペインのカタルーニャ地方では、顔のついた丸太「カガティオ」を棒でたたくと、お菓子が出てくる（という設定）。\nアイスランドはイブに本を贈って夜は読書、ノルウェーは魔女に盗まれないようにほうきを隠します。\nそして日本は「恋人と過ごす日」。海外では家族と過ごす日なので、これも驚かれるポイントです。\n\n💬 クリスマスは誰と過ごす？\n\n※国・地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#クリスマス",
+    "#世界のクリスマス",
+    "#海外の行事",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/13 18時台・世界の〇〇（plans の「クリスマスの食べもの」）】確認日 2026-12-12。12/5 の「世界のクリスマスの定番料理」（シュトーレン・パネトーネ・ブッシュドノエルなど）と、12/2 の「世界のプレゼントを届ける人」（シンタクラース・ベファーナ・ユール・ラッズなど）と重なるため、食べものではなく「変わった過ごし方」に切り口を変えた。各国の習慣は旅行・文化のメディアでよく紹介されるもの（カタルーニャの Caga Tió、アイスランドの Jólabókaflóð、ノルウェーのほうき隠し、カラカスのローラースケートでミサ、ウクライナのクモの巣の飾り、オーストリアのクランプス、フィリピンのパロル、フィンランドのクリスマスサウナ）。「うんち」はユーモアとして表紙に（子ども向けの習慣で、現地でも笑いの種）。数字は使っていない"
+}

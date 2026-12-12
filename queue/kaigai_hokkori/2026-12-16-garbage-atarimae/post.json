@@ -1,0 +1,89 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-16",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第27弾 ゴミ出し編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第27弾｜ゴミ出し編",
+      "bubble": "外国人が最初に\nつまずくのがコレ",
+      "title": "ゴミを<span class=\"hl\">45種類</span>に分ける町!?<br>日本のゴミ出し",
+      "bg": "a softly blurred clean Japanese residential street in the morning",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "曜日で分ける",
+          "icon": "a weekly calendar with icons of different garbage types",
+          "a": "日本：燃える日・プラの日",
+          "b": "海外：まとめて出せる国も"
+        },
+        {
+          "label": "ゴミカレンダー",
+          "icon": "a garbage collection calendar stuck on a fridge with a magnet",
+          "a": "日本：冷蔵庫に貼る",
+          "b": "海外：「カレンダーが要るの？」"
+        },
+        {
+          "label": "指定のゴミ袋",
+          "icon": "semi-transparent city garbage bags tied neatly",
+          "a": "日本：市の袋を買う町も",
+          "b": "海外：「袋が有料？」"
+        },
+        {
+          "label": "ボトルの分別",
+          "icon": "a plastic bottle separated into bottle, cap and label",
+          "a": "日本：本体・キャップ・ラベル",
+          "b": "海外：「3つに分けるの？」"
+        },
+        {
+          "label": "洗ってから出す",
+          "icon": "a person rinsing a plastic food tray at a sink",
+          "a": "日本：プラ容器はすすぐ",
+          "b": "海外：「ゴミを洗う？」"
+        },
+        {
+          "label": "粗大ゴミ",
+          "icon": "an old chair with a small paid sticker on it",
+          "a": "日本：予約してシールを貼る",
+          "b": "海外：「家具に切手？」"
+        },
+        {
+          "label": "朝に出す",
+          "icon": "a person carrying a garbage bag at sunrise",
+          "a": "日本：収集日の朝に",
+          "b": "海外：前の晩に出す国も"
+        },
+        {
+          "label": "カラスよけ",
+          "icon": "a green net covering garbage bags with a crow nearby",
+          "a": "日本：ネットをかぶせる",
+          "b": "海外：「カラスと戦ってる？」"
+        },
+        {
+          "label": "街のゴミ箱",
+          "icon": "a spotless Japanese street with no trash cans",
+          "a": "日本：ほとんどない",
+          "b": "海外：「なのにきれい！」"
+        }
+      ],
+      "summary": {
+        "label": "徳島県上勝町の分別は",
+        "big": "45種類"
+      },
+      "note": "※自治体によって違います。上勝町は「45分別」（町の取り組みの紹介より）",
+      "ask": "あなたの町は何分別？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "ゴミを45種類に分ける町がある!? 日本に住み始めた外国人が最初につまずくのが、ゴミ出しのルールです。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n燃えるゴミ・プラ・びん缶…と曜日で分けて、冷蔵庫にはゴミ出しカレンダー。ペットボトルは本体・キャップ・ラベルの3つに。\n粗大ゴミは予約してシールを貼る、プラ容器は洗ってから出す。\n徳島県の上勝町では、なんと45種類に分けています。街にゴミ箱がほとんどないのにきれいなのも、海外の人には不思議なんだとか。\n\n💬 あなたの町は何分別？\n\n※自治体によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#ゴミ分別",
+    "#ゴミ出し",
+    "#上勝町",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/16 7時台・日本では当たり前 第27弾（plans の「ゴミ出し」）】確認日 2026-12-12。上勝町の45分別：nippon.com「ゼロ・ウェイスト運動」https://www.nippon.com/ja/guide-to-japan/gu900038/?pnum=1 （9品目から始まり45分別まで増えたと紹介）。マナー編の「ゴミを持ち帰る」、困りごとランキングの「ごみ箱が少ない」とは見せ方を変えた（街のゴミ箱は「なのにきれい」の驚きとして）。ドイツなど分別が細かい国もあるので、「まとめて出せる国も」の言い方にした。今週の検証（7時の回）"
+}

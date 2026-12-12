@@ -1,0 +1,85 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-15",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "日本では当たり前 第26弾 コンビニ②食べもの編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第26弾｜コンビニ②",
+      "bubble": "前回はサービス\n今回は食べもの",
+      "title": "<span class=\"hl\">ゆで卵</span>に二度見!?<br>日本のコンビニ飯",
+      "bg": "a softly blurred bright Japanese convenience store interior at night",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "塩味のゆで卵",
+          "icon": "two boiled eggs in their shells in a small pack",
+          "a": "日本：殻の中まで塩味",
+          "b": "海外：「どうやって味を？」"
+        },
+        {
+          "label": "冷凍食品",
+          "icon": "a steaming bowl of fried rice next to a frozen food bag",
+          "a": "日本：お店の味を冷凍で",
+          "b": "海外：「レンジでこの味？」"
+        },
+        {
+          "label": "中華まん",
+          "icon": "fluffy steamed buns in a glass steamer case",
+          "a": "日本：レジ横で蒸してる",
+          "b": "海外：蒸し器のある店は珍しい"
+        },
+        {
+          "label": "スイーツ",
+          "icon": "a small cream cake and pudding cup in plastic containers",
+          "a": "日本：毎週のように新作",
+          "b": "海外：「ケーキ屋さん？」"
+        },
+        {
+          "label": "サラダチキン",
+          "icon": "sliced tender chicken breast in a pouch",
+          "a": "日本：そのまま食べる鶏むね",
+          "b": "海外：「たんぱく質の神」"
+        },
+        {
+          "label": "焼き芋",
+          "icon": "a roasted sweet potato in a paper bag",
+          "a": "日本：冬はレジ横で",
+          "b": "海外：「お芋がおやつ？」"
+        },
+        {
+          "label": "バナナ1本",
+          "icon": "a single banana in a small bag",
+          "a": "日本：1本から買える",
+          "b": "海外：房で買うのがふつう"
+        },
+        {
+          "label": "1人分のおかず",
+          "icon": "small single-serving packs of Japanese side dishes on a shelf",
+          "a": "日本：小さいパックで1人分",
+          "b": "海外：「量がちょうどいい」"
+        },
+        {
+          "label": "焼きそばパン",
+          "icon": "a hot dog bun stuffed with fried noodles",
+          "a": "日本：パンに焼きそば",
+          "b": "海外：「炭水化物に炭水化物!?」"
+        }
+      ],
+      "note": "※店・地域によって違います。商品は時期で変わります",
+      "ask": "コンビニで毎回買うのは？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "殻の中まで塩味のゆで卵に二度見…!? 海外の人が日本のコンビニで驚く「食べもの」の当たり前。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n前回のコンビニ編はサービス（支払い・宅配便など）でしたが、今回は食べもの編です。\nお店の味がレンジでそのまま出てくる冷凍食品、レジ横で蒸している中華まん、冬は焼き芋。\n殻の中まで塩味のゆで卵や、バナナが1本から買えるのも驚かれるポイント。\n焼きそばパンは「炭水化物に炭水化物!?」と二度見されがちです。\n\n💬 コンビニで毎回買うのは？\n\n※店・地域によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#コンビニ",
+    "#コンビニグルメ",
+    "#冷凍食品",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/15 22時台・日本では当たり前 第26弾（plans の「コンビニ」）】確認日 2026-12-12。12/5 のコンビニ編はサービス（公共料金・ATM・宅配便・からあげ・コーヒーなど）だったので、今回は「食べもの」に切り口を変えた（題も「冷凍食品が本気すぎる」）。11/29 サービス編の「お弁当の温め」、たまごサンド（漫画・Tier）、おにぎり（Tier・漫画）、おでん（冬編）は入れていない。数字は使っていない。塩味のゆで卵（殻つきで中まで塩味）は大手コンビニの定番商品。今週の検証（22時の回）の対象\n【Geminiのレビュー（2回目）で直した点】題をいちばん驚かれる「ゆで卵」にして1マス目に移動。サービス編と近い「カップ麺のお湯」を「1人分のおかず」に差し替え（おでんは過去回にあるので使わない）"
+}

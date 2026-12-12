@@ -1,0 +1,103 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-16",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "暖房の使い方で1年の差は約6.6倍（電気カーペット・エアコン・こたつ・ファンヒーター）",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "家計の比べっこ｜冬の暖房の使い方",
+      "bubble": "カーペットは\n「中」で！",
+      "title": "暖房の使い方で<br>1年<span class=\"hl\">約6.6倍</span>の差",
+      "big_label": "電気カーペットを強→中と、石油暖房を1℃下げる、1年の差は",
+      "big": "約6.6<small>倍</small>",
+      "sub": "いちばん効くのは電気カーペットの温度",
+      "items": [
+        {
+          "name": "カーペット強→中",
+          "value": "年5,770円",
+          "num": 5770,
+          "note": "3畳用・1日5時間",
+          "icon": "a cozy heated carpet in a living room"
+        },
+        {
+          "name": "カーペット2畳",
+          "value": "年2,790円",
+          "num": 2790,
+          "note": "3畳用→広さに合う2畳用",
+          "icon": "a cozy heated carpet in a living room"
+        },
+        {
+          "name": "ガス暖房1h短く",
+          "value": "年2,150円",
+          "num": 2150,
+          "note": "ガスファンヒーター",
+          "icon": "a gas fan heater in a room"
+        },
+        {
+          "name": "エアコン1℃下げ",
+          "value": "年1,650円",
+          "num": 1650,
+          "note": "21℃→20℃・1日9時間",
+          "icon": "a white wall air conditioner blowing warm air"
+        },
+        {
+          "name": "こたつ強→中",
+          "value": "年1,520円",
+          "num": 1520,
+          "note": "1日5時間",
+          "icon": "a Japanese kotatsu table with a blanket"
+        },
+        {
+          "name": "石油暖房1h短く",
+          "value": "年1,470円",
+          "num": 1470,
+          "note": "石油ファンヒーター",
+          "icon": "a kerosene fan heater in a room"
+        },
+        {
+          "name": "ガス暖房1℃下げ",
+          "value": "年1,320円",
+          "num": 1320,
+          "note": "21℃→20℃",
+          "icon": "a gas fan heater in a room"
+        },
+        {
+          "name": "エアコン1h短く",
+          "value": "年1,260円",
+          "num": 1260,
+          "note": "設定20℃で",
+          "icon": "a white wall air conditioner blowing warm air"
+        },
+        {
+          "name": "こたつに上掛け",
+          "value": "年1,010円",
+          "num": 1010,
+          "note": "上掛け＋敷布団",
+          "icon": "a Japanese kotatsu table with a blanket"
+        },
+        {
+          "name": "石油暖房1℃下げ",
+          "value": "年880円",
+          "num": 880,
+          "note": "21℃→20℃",
+          "icon": "a kerosene fan heater in a room"
+        }
+      ],
+      "note": "※資源エネルギー庁「省エネポータルサイト」の試算（外気温6℃など）。家や機種で変わる",
+      "bg": "A bright and cozy Japanese living room with sunlight and green plants",
+      "ask": "どの暖房使ってる？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "暖房の使い方で、1年の節約額に約6.6倍の差があります。電気カーペットを「強」→「中」にするだけで年5,770円。\n資源エネルギー庁の「省エネポータルサイト」の試算から、暖房の使い方の節約を、1年で減る金額の順に並べました。\n\n✅ いちばん効くのは電気カーペットの温度（強→中で年5,770円）\n✅ 部屋に合った大きさ（3畳用→2畳用）で年2,790円\n✅ エアコンは21℃→20℃で年1,650円\n✅ こたつは上掛けと敷布団を使うと年1,010円\n\n我慢するより、設定を1つ変える方がラク。まずは自分の家の暖房の「強」を「中」にしてみてね。\n\n⚠️ 金額は国の試算の条件（外気温6℃・1日9時間など）での目安。寒さを我慢しすぎないで、体調を優先してね。\n\n💬 どの暖房を使ってる？コメントで教えてね\n冬の電気代が高い家族にも送ってあげて\n\n📌 保存して、あとで見返してね\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#節約",
+    "#暖房",
+    "#冬の節約",
+    "#電気代",
+    "#家計管理"
+  ],
+  "review_notes": "確認日 2026-12-12。出典：資源エネルギー庁 省エネポータルサイト「空調」 https://www.enecho.meti.go.jp/category/saving_and_new/saving/general/howto/airconditioning/index.html （エアコン2.2kW・外気温6℃・1日9時間：21→20℃ 約1,650円、1時間短縮 約1,260円。電気カーペット 3畳→2畳 約2,790円、強→中 約5,770円（1日5時間）。こたつ 上掛け＋敷布団 約1,010円、強→中 約1,520円。ガスファンヒーター 21→20℃ 約1,320円、1時間短縮 約2,150円。石油ファンヒーター 21→20℃ 約880円、1時間短縮 約1,470円）。いずれも年間。【計算】5,770÷880＝6.56→約6.6倍。【確認してほしい点】①11/29『暖房1時間の電気代』（機種ごとの1時間の電気代）と同じ暖房の話題。今回は『使い方・設定で年いくら』の切り口②12/14のお風呂・台所編と同じ出典・同じ形の第2弾。"
+}

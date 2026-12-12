@@ -1,0 +1,89 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-14",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "日本では当たり前 第24弾 年賀状・お年玉編（細かいルール）",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第24弾｜年賀状・お年玉",
+      "bubble": "今年の受付は\n12月20日から",
+      "title": "年賀状に<span class=\"hl\">くじ</span>付き!?<br>海外が驚く年末年始",
+      "bg": "a softly blurred Japanese New Year table with postcards and small red envelopes",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "お年玉くじ",
+          "icon": "a New Year postcard with a lottery number at the bottom",
+          "a": "日本：はがきにくじ",
+          "b": "海外：「はがきで当たるの？」"
+        },
+        {
+          "label": "年賀状の受付",
+          "icon": "a red Japanese mailbox with a stack of postcards",
+          "a": "日本：12/20から受付",
+          "b": "12/27までに出すと元日に"
+        },
+        {
+          "label": "喪中はがき",
+          "icon": "a quiet gray postcard with a small flower",
+          "a": "日本：喪中は年賀状を休む",
+          "b": "海外：「先に知らせるカード？」"
+        },
+        {
+          "label": "寒中見舞い",
+          "icon": "a winter greeting card with snow and camellia",
+          "a": "日本：出しそびれたら冬に",
+          "b": "海外：「季節のあいさつ状？」"
+        },
+        {
+          "label": "年賀状じまい",
+          "icon": "a last New Year postcard with a gentle thank you mood",
+          "a": "日本：「最後です」と知らせる",
+          "b": "海外：「終わりを宣言？」"
+        },
+        {
+          "label": "ポチ袋",
+          "icon": "small colorful Japanese money envelopes",
+          "a": "日本：小さな袋に入れる",
+          "b": "中国：赤い封筒「紅包」"
+        },
+        {
+          "label": "新札",
+          "icon": "crisp new banknotes being placed in an envelope",
+          "a": "日本：新しいお札を用意",
+          "b": "海外：「お札の新旧を気にする？」"
+        },
+        {
+          "label": "韓国のお年玉",
+          "icon": "a Korean child in hanbok bowing deeply to grandparents",
+          "a": "韓国：深いお辞儀のあと",
+          "b": "「セベットン」と呼ぶ"
+        },
+        {
+          "label": "親が預かる",
+          "icon": "a mother smiling and holding a child's money envelope",
+          "a": "日本：「預かっとくね」",
+          "b": "海外：「それ、返ってくる？」"
+        }
+      ],
+      "summary": {
+        "label": "元日に届けるなら",
+        "big": "12/27投函まで"
+      },
+      "note": "※日本郵便の案内（2027年用）。お年玉の習慣は家庭によって違います",
+      "ask": "お年玉、親に預けてた？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "年賀状にくじが付いてる!? 海外の人が驚く、日本の年賀状とお年玉の細かいルール。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n2027年用の年賀状は、今年は12月20日から受付。元日に届けるなら12月27日までに出すのが目安です。\n喪中なら年賀状を休んで先に知らせる、出しそびれたら寒中見舞い。海外の人には「ルールが多い！」と驚かれます。\nお年玉は中国では赤い封筒「紅包」、韓国では深いお辞儀のあとにもらう「セベットン」。\nそして日本の子どもあるある、「預かっとくね」。\n\n💬 お年玉、親に預けてた？\n\n※受付日は日本郵便の案内（2027年用）です\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#年賀状",
+    "#お年玉",
+    "#年末年始",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/14 22時台・日本では当たり前 第24弾（plans の「年賀状・お年玉」）】確認日 2026-12-12。12/2 の冬編（年賀状のマス）と 12/12 のお正月編（お年玉のマス）と重ならないよう、切り口を「細かいルール」（くじ・受付・喪中・寒中見舞い・年賀状じまい・ポチ袋・新札・親が預かる）にした。【要確認】2027年用の年賀状の引き受けは 2026年12月20日（日）から、元日に届けるには12月27日（日）までの差し出しが目安（例年の12/15より遅い）。日本郵便 https://www.post.japanpost.jp/question/140.html 。「親が預かる」はあるあるとして見せている。紅包・セベットン（세뱃돈）は一般的な説明。今週の検証（22時の回）の対象"
+}

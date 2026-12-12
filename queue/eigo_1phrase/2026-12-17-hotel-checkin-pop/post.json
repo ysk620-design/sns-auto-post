@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：ホテルのチェックインで通じない英語（ホテル第2弾）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜ホテルのチェックイン",
+      "bubble": "着いてすぐ\n使う英語",
+      "title": "それ、<span class=\"hl\">通じません</span><br>チェックインの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "予約しています",
+          "ng": "I'm reserving.",
+          "right": "I have a reservation.",
+          "right_sub": "アイ ハヴ ア レザヴェイション",
+          "icon": "a hotel reception bell on a desk"
+        },
+        {
+          "left": "早めに入れますか？",
+          "ng": "Can I enter early?",
+          "right": "Can I check in early?",
+          "right_sub": "キャナイ チェックイン アーリー",
+          "icon": "a hotel key card with a sunrise"
+        },
+        {
+          "left": "朝食付きですか？",
+          "ng": "Breakfast attached?",
+          "right": "Is breakfast included?",
+          "right_sub": "イズ ブレックファスト インクルーディッド",
+          "icon": "a breakfast plate with eggs and toast"
+        },
+        {
+          "left": "デポジットって何？",
+          "ng": "What is deposit?",
+          "right": "What's the deposit for?",
+          "right_sub": "ワッツ ザ デポズィット フォー",
+          "icon": "a credit card with a small lock"
+        },
+        {
+          "left": "写真と部屋が違う",
+          "ng": "Different from photo.",
+          "right": "This isn't what I booked.",
+          "right_sub": "ディス イズント ワット アイ ブックト",
+          "icon": "a hotel room photo next to a messy room"
+        },
+        {
+          "left": "枕をもう1つ",
+          "ng": "Pillow one more.",
+          "right": "Can I get an extra pillow?",
+          "right_sub": "キャナイ ゲッタン エクストラ ピロウ",
+          "icon": "two fluffy white pillows"
+        },
+        {
+          "left": "金庫が開かない",
+          "ng": "Safe box doesn't open.",
+          "right": "The safe won't open.",
+          "right_sub": "ザ セイフ ウォウント オウプン",
+          "icon": "a small hotel safe with a closed door"
+        },
+        {
+          "left": "掃除はいらないです",
+          "ng": "No cleaning, please.",
+          "right": "No housekeeping, thanks.",
+          "right_sub": "ノウ ハウスキーピング サンクス",
+          "icon": "a do not disturb sign hanging on a doorknob"
+        },
+        {
+          "left": "近くでおすすめは？",
+          "ng": "Recommend shop near?",
+          "right": "Any good places nearby?",
+          "right_sub": "エニー グッド プレイスィズ ニアバイ",
+          "icon": "a small map with a few star pins"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "ホテルで何て言う？",
+      "bg": "A cozy hotel lobby with a reception desk and warm lights"
+    }
+  ],
+  "caption": "海外のホテルに着いて「予約しています」、英語で言えますか？\nチェックインのときにそのまま使える言い方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I'm reserving. → ○ I have a reservation.\n✕ Breakfast attached? → ○ Is breakfast included?\n✕ What is deposit? → ○ What's the deposit for?\n\nデポジット（保証金）はカードで一時的に押さえられ、あとで戻ることが多いですが、金額や戻る時期はホテルによって違います。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に旅行する人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#ホテル英語",
+    "#旅行英語",
+    "#海外旅行英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行】【リールだけ・12/17 7時台・pop・つかみ「それ、通じません」×チェックイン】ホテル第2弾。12/8 ホテルのトラブル（お湯・カードキー・エアコン・トイレ・Wi-Fi・タオル・隣がうるさい・部屋を変えたい・遅めのチェックアウト）と11/26 旅行（フロント・荷物を預かって・鍵の閉め出し）、ネイティブ度テストのモーニングコールとは重ねず、チェックインの場面に切り口を変えた。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

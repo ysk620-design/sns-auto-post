@@ -1,0 +1,85 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-18",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第31弾 子どもだけでも安心編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第31弾｜子どもだけ編",
+      "bubble": "海外の親が\n二度見する",
+      "title": "小学生が<span class=\"hl\">夜</span>に電車で帰宅!?<br>海外の親が驚くこと",
+      "bg": "a softly blurred Japanese residential street with kids walking home at dusk",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "塾の帰り",
+          "icon": "a Japanese elementary school kid with a bag on a train at night",
+          "a": "日本：夜に小学生が電車",
+          "b": "海外：「迎えに行かないの？」"
+        },
+        {
+          "label": "ひとりで留守番",
+          "icon": "a child reading a book alone in a living room",
+          "a": "日本：小学生でもよくある",
+          "b": "米国：年齢の目安がある州も"
+        },
+        {
+          "label": "鍵っ子",
+          "icon": "a house key on a string around a child's neck",
+          "a": "日本：首から家の鍵",
+          "b": "海外：「鍵を子どもに!?」"
+        },
+        {
+          "label": "防犯ブザー",
+          "icon": "a small safety alarm hanging from a school backpack",
+          "a": "日本：ランドセルにつける",
+          "b": "海外：「子ども全員が？」"
+        },
+        {
+          "label": "見守り隊",
+          "icon": "a friendly elderly volunteer with a yellow flag at a crosswalk",
+          "a": "日本：通学路に近所の人",
+          "b": "海外：「ボランティアで毎朝？」"
+        },
+        {
+          "label": "子どもだけで公園",
+          "icon": "kids playing tag in a small Japanese park without adults",
+          "a": "日本：友だちと遊びに",
+          "b": "海外：大人がつくのがふつうの国も"
+        },
+        {
+          "label": "ひとりで習い事",
+          "icon": "a kid with a swim bag getting on a city bus",
+          "a": "日本：バスで習い事へ",
+          "b": "海外：送り迎えがふつう"
+        },
+        {
+          "label": "放課後の校庭",
+          "icon": "children playing on a school playground after class",
+          "a": "日本：放課後も遊べる",
+          "b": "海外：終わったらすぐ帰る学校も"
+        },
+        {
+          "label": "キッズ携帯",
+          "icon": "a small simple phone for kids with a strap",
+          "a": "日本：GPSつき子ども用",
+          "b": "海外：「最初の携帯が専用？」"
+        }
+      ],
+      "note": "※地域・家庭によって違います。安全のルールは家庭で決めてください",
+      "ask": "ひとり留守番は何歳から？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "小学生が夜、ひとりで電車に乗って帰る!? 日本では見慣れた光景ですが、海外の親は二度見するそうです。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n塾の帰りに電車、習い事にはバス。首から家の鍵をさげた「鍵っ子」に、ランドセルには防犯ブザー。\nアメリカには、子どもだけで留守番させてよい年齢の目安がある州もあります。\n通学路で毎朝見守ってくれる近所の人たちも、海外の人には「町ぐるみ」の安心に見えるんだとか。\n\n💬 ひとりで留守番したのは何歳から？\n\n※地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#子育て",
+    "#治安",
+    "#小学生",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/18 7時台・日本では当たり前 第31弾（plans の「子どもだけでも安心」）】確認日 2026-12-12。学校編の「子どもだけで登校」、安心10選の「子どもだけで電車」、子育て編の「子ども110番の家」、漫画「はじめてのおつかい」と重ねないよう、切り口を「放課後・夜・家」にしぼった（塾の帰り・留守番・鍵っ子など）。夕方のチャイムは12/16の漫画で使うので入れていない。米国の留守番の年齢：法律やガイドラインで目安を示す州がある（州ごとに違う）ので「目安がある州も」の言い方。数字は使っていない。今週の検証（7時の回）。ここに実体験を一言（鍵っ子だった・塾の帰りなど）"
+}
