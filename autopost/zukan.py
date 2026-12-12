@@ -200,6 +200,7 @@ def section_html(b, s: dict) -> str:
 
 # 動画があるときの字幕の画面（横長の動画は縦に切らず、真ん中に置く。上下の帯に文字）
 VIDEO_TOP = 656  # 動画（1080×608）を置く高さ
+VTOP, VBOTTOM = 560, 620  # 縦長の動画のとき、上下の文字の帯の高さ
 CAP_CSS = f"""
 .zcap{{position:relative;width:1080px;height:1920px;overflow:hidden;background:transparent}}
 .zcap .bt,.zcap .bb{{position:absolute;left:0;right:0;background:radial-gradient(ellipse at 30% 20%,#f6ead0 0%,#ead7b0 70%,#dcc394 100%)}}
@@ -221,6 +222,18 @@ CAP_CSS = f"""
 .zcap .ak{{font-size:44px;margin-top:34px}}
 .zcap .tz{{font-size:46px;color:#7a5a36}}
 .zcap .fo{{position:absolute;left:20px;right:20px;bottom:34px;text-align:center;font-size:24px;color:#7a5a36;font-family:{FONT_SANS}}}
+/* 縦長の動画（9:16）のとき：動画を全面に出し、上下だけ暗くして白い文字を重ねる */
+.zcap.v .bt,.zcap.v .bb{{background:transparent;border:0}}
+.zcap.v .bt{{height:{VTOP}px;background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.45) 70%,rgba(0,0,0,0))}}
+.zcap.v .bb{{top:{1920 - VBOTTOM}px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.5) 30%,rgba(0,0,0,.78))}}
+.zcap.v .ct{{top:130px;bottom:60px}}
+.zcap.v .cb{{top:80px;bottom:110px}}
+.zcap.v .ct,.zcap.v .cb,.zcap.v .tg{{color:#fff;text-shadow:0 0 14px #000,0 4px 0 #000,0 -2px 0 #000,3px 0 0 #000,-3px 0 0 #000}}
+.zcap.v .h2{{color:#ffe14a}}
+.zcap.v .ft b{{color:#ffe14a}}
+.zcap.v .lt,.zcap.v .gp,.zcap.v .tz{{color:#f2e3c4}}
+.zcap.v .fc,.zcap.v .fo{{color:#f2e3c4;border-color:#f2e3c4}}
+.zcap.v .oc{{text-shadow:none}}
 """
 
 
@@ -233,8 +246,10 @@ def _caps_html(s: dict, cfg: dict, ask: str, follow: str, credit: str) -> str:
     name = f'{grp}<div class="nm">{_esc(s.get("name"))}</div>{latin}'
 
     def cap(key, top, bottom):
-        return (f'<section class="zx zcap" data-zx="{key}"><div class="bt">{top_tag}<div class="ct">{top}</div></div>'
-                f'<div class="bb"><div class="cb">{bottom}</div>{foot}</div></section>')
+        return "".join(
+            f'<section class="zx zcap{cls}" data-zx="{key}{suf}"><div class="bt">{top_tag}<div class="ct">{top}</div></div>'
+            f'<div class="bb"><div class="cb">{bottom}</div>{foot}</div></section>'
+            for cls, suf in (("", ""), (" v", "v")))
 
     c1 = cap("cap1", f'<div class="h1">{_esc(s.get("hook_top"))}</div><div class="h2">{_esc(s.get("hook_bottom"))}</div>',
              '<div class="tz">この生き物の正体は…</div>')
@@ -420,6 +435,19 @@ def _video_seconds(path: Path) -> float:
     return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 8.0
 
 
+def _is_portrait(path: Path) -> bool:
+    """動画が縦長（9:16 など）かどうか。"""
+    from .reel import ffmpeg_exe
+
+    r = subprocess.run([ffmpeg_exe(), "-i", str(path)], capture_output=True, text=True)
+    m = re.search(r"Video:.*?(\d{2,5})x(\d{2,5})", r.stderr)
+    if not m:
+        return False
+    w, h = int(m.group(1)), int(m.group(2))
+    rot = re.search(r"rotat\w*\D*(-?90|270)", r.stderr)
+    return (h > w) != bool(rot)
+
+
 PAGE_SECONDS = 2.0  # 動画のあとに図鑑のページを見せる秒数
 VIDEO_MAX = 9.0
 
@@ -453,17 +481,22 @@ def make_video_reel(folder: Path, data: dict, cfg: dict, final_png: Path, caps: 
         tmp = Path(tmp)
         wavfile.write(tmp / "audio.wav", SR, (mix * 32767).astype(np.int16))
         hold = max(0.0, vend - vlen)
+        if _is_portrait(opener):  # 縦長の動画は全面に出す
+            fit = "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
+            place = ""
+        else:  # 横長の動画は切らずに真ん中へ
+            fit = "scale=1080:608:force_original_aspect_ratio=increase,crop=1080:608,setsar=1"
+            place = f",pad=1080:1920:0:{VIDEO_TOP}:color=0x2b2118"
         vid = (f"[0:v]trim=start={vstart:.2f}:duration={vlen:.2f},setpts=PTS-STARTPTS,"
-               f"scale=1080:608:force_original_aspect_ratio=increase,crop=1080:608,setsar=1,fps={FPS}"
+               f"{fit},fps={FPS}"
                + (f",tpad=stop_mode=clone:stop_duration={hold:.2f}" if hold > 0 else "") +
-               f",pad=1080:1920:0:{VIDEO_TOP}:color=0x2b2118[v0];"
+               f"{place}[v0];"
                f"[v0][1:v]overlay=0:0:enable='lt(t,{t2:.2f})'[v1];"
                f"[v1][2:v]overlay=0:0:enable='between(t,{t2:.2f},{t3:.2f})'[v2];"
                f"[v2][3:v]overlay=0:0:enable='gte(t,{t3:.2f})',format=yuv420p,trim=duration={vend:.2f}[main];"
                f"[4:v]scale=1080:1920,setsar=1,fps={FPS},trim=duration={PAGE_SECONDS},format=yuv420p[pg];"
                f"[5:v]trim=start={vstart:.2f}:duration={LOOP},setpts=PTS-STARTPTS,"
-               f"scale=1080:608:force_original_aspect_ratio=increase,crop=1080:608,setsar=1,fps={FPS},"
-               f"pad=1080:1920:0:{VIDEO_TOP}:color=0x2b2118[l0];[l0][1:v]overlay=0:0,format=yuv420p[lp];"
+               f"{fit},fps={FPS}{place}[l0];[l0][1:v]overlay=0:0,format=yuv420p[lp];"
                f"[main][pg][lp]concat=n=3:v=1:a=0[out];[6:a]loudnorm=I=-14:TP=-1.5:LRA=11[au]")
         cmd = [ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(opener),
                "-loop", "1", "-i", str(caps[0]), "-loop", "1", "-i", str(caps[1]), "-loop", "1", "-i", str(caps[2]),
@@ -489,8 +522,9 @@ async def render_extras(page, folder: Path, data: dict, cfg: dict) -> float:
         final = folder / "slide01.jpg"
         if (folder / OPENER).exists():
             caps = []
+            suf = "v" if _is_portrait(folder / OPENER) else ""
             for k in ("cap1", "cap2", "cap3"):
-                el = await page.query_selector(f'section.zx[data-zx="{k}"]')
+                el = await page.query_selector(f'section.zx[data-zx="{k}{suf}"]')
                 await el.screenshot(path=str(tmp / f"{k}.png"), omit_background=True)
                 caps.append(tmp / f"{k}.png")
             return make_video_reel(folder, data, cfg, final, caps, folder / "reel.mp4")
