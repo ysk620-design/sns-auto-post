@@ -1,10 +1,10 @@
 {
-  "hash": "da59c72b0b0b97cd",
+  "hash": "11c2841d1f7cecf8",
   "slides": 1,
   "zoom": [
     1
   ],
-  "rendered_at": "2026-12-08T12:26:35+09:00",
+  "rendered_at": "2026-12-12T10:53:11+09:00",
   "reel_seconds": 11.5,
   "zukan": {
     "art": [
@@ -12,6 +12,6 @@
       "scene-inside-a-lit-microwave-a-plate-of-leftover-curry-8cd0c5.jpg"
     ],
     "opener": "a5a5a335b902",
-    "code": "a0f1a4b00e6e"
+    "code": "4abaa42afa41"
   }
 }
