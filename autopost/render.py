@@ -116,7 +116,10 @@ async def render_posts(items: list[tuple[Path, dict, dict]]) -> list[str]:
                 problems += await build.render_story(browser, folder, data, cfg)
                 make_preview(folder)
                 continue
-            await page.set_content(templates.build_html(data, cfg), wait_until="load")
+            from . import zukan as _zk
+
+            html_data = _zk.with_frame(folder, data) if _zk.is_zukan(data) else data
+            await page.set_content(templates.build_html(html_data, cfg), wait_until="load")
             await page.evaluate("document.fonts.ready")
             fit = await page.evaluate(FIT_JS)
             for old in folder.glob("slide*.jpg"):

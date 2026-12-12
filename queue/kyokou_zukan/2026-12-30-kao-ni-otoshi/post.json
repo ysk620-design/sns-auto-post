@@ -1,0 +1,37 @@
+{
+  "account": "kyokou_zukan",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "カオニオトシ（寝ながらスマホを見ると顔に落ちてくるのは、こいつが押したから）",
+  "slides": [
+    {
+      "layout": "zukan",
+      "no": "034",
+      "name": "カオニオトシ",
+      "latin": "Lapsus telephoni",
+      "group": "寝室に棲むおとし獣のなかま",
+      "hook_top": "寝ながらスマホが<br>顔に落ちてくるのは",
+      "hook_bottom": "こいつが押した。",
+      "feature": "スマホの<b>上のふち</b>にすわり<br>腕がつかれた頃に押す",
+      "ochi": "落ちた瞬間<br>目がさえて眠れない。",
+      "ask": "顔に落とした人は🙋",
+      "voice": [
+        "寝ながら、スマホが顔に落ちてくるのは、こいつが押した。",
+        "カオニオトシ。スマホの上のふちにすわり、腕がつかれた頃に、押す。",
+        "落ちた瞬間、目がさえて眠れない。"
+      ],
+      "plate": "a tiny heavy creature shaped like a round gray iron kettlebell, smooth matte metal body, smug sleepy face, stubby arms, small handle on its head",
+      "scene": "a dim bedroom at night, a person in bed holding a glowing smartphone above the face, a tiny gray kettlebell-shaped creature sitting on the phone's top edge"
+    }
+  ],
+  "caption": "寝る前にずっとスマホ見てる人に送ってあげて。\n\n虚構図鑑 No.034「カオニオトシ」\nスマホの上のふちにすわって、腕がつかれてきた頃にそっと押す。落ちた瞬間に目がさえて、もう眠れない。\n\n🙋 顔に落としたことある人はコメントで教えて\n📖 フォローで月・水・金、新種がとどく\n\n※この図鑑に載っている生き物は、すべて創作です\nナレーション：VOICEVOX:冥鳴ひまり",
+  "hashtags": [
+    "#あるある",
+    "#架空生物",
+    "#創作",
+    "#寝る前",
+    "#虚構図鑑"
+  ],
+  "review_notes": "【当たり狙い】「寝ながらスマホを顔に落とす」は年代を問わない定番のあるある。21時（寝る前）に出すのも合う。【動画】本人のGemini動画つき（縦長、12/12）。\n【日付の移動】12/12、週3本（月・水・金の21時）にしたため2026-12-30へ（No.043→034）。"
+}

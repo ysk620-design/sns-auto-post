@@ -76,7 +76,7 @@ def scene_path(desc: str, root: Path | None = None) -> Path:
 
 def wanted(data: dict) -> list[tuple[str, str, Path]]:
     s = slide_of(data)
-    if not s:
+    if not s or video_only(data):
         return []
     out = []
     if isinstance(s.get("plate"), str) and s["plate"].strip():
@@ -121,9 +121,72 @@ def ensure(items: list[dict], log=print) -> int:
     return made
 
 
+def openers(folder: Path) -> list[Path]:
+    """つかみの動画。opener.mp4 に続けて opener2.mp4・opener3.mp4 … を置くと、順につなげて1本にする。"""
+    first = folder / OPENER
+    if not first.exists():
+        return []
+    more = sorted((p for p in folder.glob("opener[0-9]*.mp4")), key=lambda p: int(re.sub(r"\D", "", p.stem) or 0))
+    return [first] + more
+
+
 def opener_digest(folder: Path) -> str:
-    p = folder / OPENER
-    return hashlib.sha256(p.read_bytes()).hexdigest()[:12] if p.exists() else ""
+    h = hashlib.sha256()
+    for p in openers(folder):
+        h.update(p.read_bytes())
+    return h.hexdigest()[:12] if openers(folder) else ""
+
+
+def video_only(data: dict) -> bool:
+    """動画だけで出すアカウント（accounts/*.json の "video_only": true）。Gemini の挿絵・場面の絵は作らない。"""
+    try:
+        return bool(config.load_accounts().get(data.get("account", ""), {}).get("video_only"))
+    except Exception:
+        return False
+
+
+def with_frame(folder: Path, data: dict) -> dict:
+    """挿絵の画像が無いときは、つかみの動画の1コマを図鑑のページの絵に使う（HTMLを作るときだけの写し）。"""
+    import copy
+
+    s = slide_of(data)
+    if not s:
+        return data
+    plate = plate_path(s["plate"].strip()) if s.get("plate") else None
+    clips = openers(folder)
+    if (plate and plate.exists()) or not clips:
+        return data
+    from .reel import ffmpeg_exe
+
+    out = Path(tempfile.mkdtemp()) / "frame.jpg"
+    at = max(0.0, min(_video_seconds(clips[0]) * 0.6, 6.0))
+    subprocess.run([ffmpeg_exe(), "-y", "-loglevel", "error", "-ss", f"{at:.2f}", "-i", str(clips[0]),
+                    "-frames:v", "1", "-q:v", "3", str(out)], check=False)
+    if not out.exists():
+        return data
+    data = copy.deepcopy(data)
+    slide_of(data)["_plate_uri"] = _uri(out)
+    return data
+
+
+def _joined_opener(folder: Path) -> Path:
+    """つかみの動画が何本かあるときは、向き（縦・横）をそろえて1本につなげる。"""
+    clips = openers(folder)
+    if len(clips) == 1:
+        return clips[0]
+    from .reel import ffmpeg_exe
+
+    w, h = (1080, 1920) if _is_portrait(clips[0]) else (1920, 1080)
+    out = Path(tempfile.mkdtemp()) / "joined.mp4"
+    parts = "".join(f"[{i}:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps={FPS}[c{i}];"
+                    for i in range(len(clips)))
+    cat = "".join(f"[c{i}]" for i in range(len(clips))) + f"concat=n={len(clips)}:v=1:a=0[v]"
+    cmd = [ffmpeg_exe(), "-y", "-loglevel", "error"]
+    for c in clips:
+        cmd += ["-i", str(c)]
+    cmd += ["-filter_complex", parts + cat, "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(out)]
+    subprocess.run(cmd, check=True)
+    return out
 
 
 def code_fingerprint() -> str:
@@ -181,8 +244,8 @@ def _page(s: dict, cfg: dict, plate: str) -> str:
 def section_html(b, s: dict) -> str:
     """templates.py から呼ぶ。最後の画面（オチ）を slide01 に、ほかの画面は zx として同じHTMLに入れる。"""
     cfg = b.cfg
-    plate = _uri(plate_path(s["plate"].strip())) if s.get("plate") else ""
-    follow = s.get("follow") or cfg.get("matome_follow") or "フォローで毎日1種、新種がとどく"
+    plate = s.get("_plate_uri") or (_uri(plate_path(s["plate"].strip())) if s.get("plate") else "")
+    follow = s.get("follow") or cfg.get("matome_follow") or "フォローで月・水・金、新種がとどく"
     credit = (cfg.get("reel") or {}).get("credit") or CREDIT_DEFAULT
     ask = f'👻 {_esc(s.get("ask"))}<br>' if s.get("ask") else ""
     final = (f'<section class="s zk">{_page(s, cfg, plate)}<div class="zochi">{_esc(s.get("ochi"))}</div>'
@@ -450,6 +513,7 @@ def _is_portrait(path: Path) -> bool:
 
 PAGE_SECONDS = 2.0  # 動画のあとに図鑑のページを見せる秒数
 VIDEO_MAX = 9.0
+VIDEO_MAX_JOINED = 24.0  # 何本かつなげたときの上限
 
 
 def make_video_reel(folder: Path, data: dict, cfg: dict, final_png: Path, caps: list, out_path: Path) -> float:
@@ -467,9 +531,10 @@ def make_video_reel(folder: Path, data: dict, cfg: dict, final_png: Path, caps: 
         voice_cfg.setdefault(k, v)
     voices = [tts.speak(t, voice_cfg) for t in voice_lines(s)]
     lens = [_wav_seconds(v) for v in voices]
-    opener = folder / OPENER
+    opener = _joined_opener(folder)
     vstart = 0.0  # 動画は最初から見せる
-    vlen = min(VIDEO_MAX, max(3.0, _video_seconds(opener) - vstart))
+    vmax = VIDEO_MAX if len(openers(folder)) == 1 else VIDEO_MAX_JOINED
+    vlen = min(vmax, max(3.0, _video_seconds(opener) - vstart))
     # 字幕と読み上げの区切り（1つ目の声のあとに2つ目、2つ目のあとにオチ）
     t1 = 0.15
     t2 = max(1.8, t1 + lens[0] + 0.25)

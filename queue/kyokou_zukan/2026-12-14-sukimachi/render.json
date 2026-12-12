@@ -1,17 +1,14 @@
 {
-  "hash": "5b4b8c9f4418b4a6",
+  "hash": "2c44b10f631929f5",
   "slides": 1,
   "zoom": [
     1
   ],
-  "rendered_at": "2026-12-12T10:51:48+09:00",
+  "rendered_at": "2026-12-12T16:09:29+09:00",
   "reel_seconds": 11.5,
   "zukan": {
-    "art": [
-      "plate-a-small-round-smooth-beige-creature-the-size-of-e6b13e.jpg",
-      "scene-a-japanese-apartment-front-door-from-the-hallway-8decb6.jpg"
-    ],
+    "art": [],
     "opener": "e36988772a94",
-    "code": "4abaa42afa41"
+    "code": "963025fd0027"
   }
 }
