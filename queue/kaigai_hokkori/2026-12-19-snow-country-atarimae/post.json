@@ -1,0 +1,89 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-19",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第33弾 雪国編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第33弾｜雪国編",
+      "bubble": "日本の半分は\n豪雪地帯",
+      "title": "雪国の信号は<span class=\"hl\">縦</span>向き<br>理由わかる？",
+      "bg": "a softly blurred snowy Japanese town street with tall snow banks",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "縦の信号",
+          "icon": "a vertical traffic light covered with snow",
+          "a": "日本：雪が積もりにくい形",
+          "b": "海外：「信号が立ってる！」"
+        },
+        {
+          "label": "矢印の標識",
+          "icon": "red and white arrow signs hanging above a snowy road edge",
+          "a": "日本：道の端を教える",
+          "b": "海外：「空から矢が？」"
+        },
+        {
+          "label": "雪下ろし",
+          "icon": "a person shoveling thick snow off a house roof",
+          "a": "日本：屋根の雪を下ろす",
+          "b": "海外：「屋根の上で作業？」"
+        },
+        {
+          "label": "雪吊り",
+          "icon": "a pine tree protected by ropes in a cone shape in a snowy garden",
+          "a": "日本：木を縄で守る",
+          "b": "海外：「木のテント？」"
+        },
+        {
+          "label": "かまくら",
+          "icon": "a glowing snow hut with kids inside at night",
+          "a": "日本：雪の家で遊ぶ",
+          "b": "海外：「中でおもちを焼く？」"
+        },
+        {
+          "label": "ワイパー立て",
+          "icon": "a parked car in snow with its wipers raised up",
+          "a": "日本：凍らないよう立てる",
+          "b": "海外：「車がバンザイ」"
+        },
+        {
+          "label": "ママさんダンプ",
+          "icon": "a big snow pusher shovel full of snow",
+          "a": "日本：押して雪を運ぶ",
+          "b": "海外：「ソリみたいな道具？」"
+        },
+        {
+          "label": "流雪溝",
+          "icon": "people pushing snow into a water channel beside a road",
+          "a": "日本：水路に雪を流す",
+          "b": "海外：「道の横に雪の川？」"
+        },
+        {
+          "label": "夜中の除雪",
+          "icon": "a snowplow clearing a street at night under lights",
+          "a": "日本：朝までに除雪車",
+          "b": "海外：「起きたら道がある」"
+        }
+      ],
+      "summary": {
+        "label": "日本の国土のうち豪雪地帯は",
+        "big": "約51％"
+      },
+      "note": "※地域によって違います。豪雪地帯の割合は国土交通省より",
+      "ask": "雪国あるある、ある？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "信号が縦になっている町がある!? 海外の人が日本の雪国で驚く当たり前。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n雪が積もりにくいように縦長になった信号、道の端を教える矢印の標識、木を縄で守る雪吊り。\n朝起きたら、夜中のうちに除雪車が道をあけてくれています。\n実は日本の国土の約51％が「豪雪地帯」。世界でもこんなに人が住む雪の多い国は珍しいと言われています。\n\n💬 雪国あるある、ある？\n\n※地域によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#雪国",
+    "#豪雪地帯",
+    "#雪国あるある",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/19 7時台・日本では当たり前 第33弾（plans の「雪国」）】確認日 2026-12-12。豪雪地帯は国土の約51％（人口の約15％）：国土交通省 https://www.mlit.go.jp/kokudoseisaku/chisei/crd_chisei_tk_000010.html 。12/8 の冬グッズTier（消雪パイプ・灯油の配達車など）と雪が多い街ランキングとは重ねていない。キャプションの「人が住む雪の多い国は珍しいと言われています」は12/8の雪の街ランキング（日本の都市が上位）とつながる言い方。縦型信号・矢羽根（固定式視線誘導柱）・雪吊り・流雪溝は雪国の一般的な設備。今週の検証（7時の回）"
+}

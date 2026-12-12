@@ -1,0 +1,76 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-15",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：アメリカとイギリスで違う英語",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜アメリカ英語とイギリス英語",
+      "bubble": "イギリスの\nfirst floorは2階!?",
+      "title": "「1階」が通じない？<br><span class=\"hl\">米と英</span>で違う英語9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "1階",
+          "b": "米 1st floor／英 ground floor",
+          "icon": "a small building with floors and an arrow at the bottom"
+        },
+        {
+          "label": "エレベーター",
+          "b": "米 elevator／英 lift",
+          "icon": "an elevator with open doors"
+        },
+        {
+          "label": "地下鉄",
+          "b": "米 subway／英 the Tube",
+          "icon": "a subway train coming out of a tunnel"
+        },
+        {
+          "label": "列に並ぶ",
+          "b": "米 wait in line／英 queue",
+          "icon": "a line of cute characters waiting"
+        },
+        {
+          "label": "ゴミ箱",
+          "b": "米 trash can／英 bin",
+          "icon": "a small trash can with a lid"
+        },
+        {
+          "label": "携帯電話",
+          "b": "米 cell phone／英 mobile",
+          "icon": "a smartphone with a small signal icon"
+        },
+        {
+          "label": "クッキー",
+          "b": "米 cookie／英 biscuit",
+          "icon": "a plate of round cookies"
+        },
+        {
+          "label": "サッカー",
+          "b": "米 soccer／英 football",
+          "icon": "a soccer ball on green grass"
+        },
+        {
+          "label": "休暇",
+          "b": "米 vacation／英 holiday",
+          "icon": "a beach chair with a sun umbrella"
+        }
+      ],
+      "note": "※ the Tube はロンドンの地下鉄の呼び名。地域や人によって違います",
+      "ask": "どっち派？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A charming street in London with red double-decker buses and old brick buildings"
+    }
+  ],
+  "caption": "イギリスのホテルで「first floor」と言われたら、それは2階のこと。\n同じ英語でも、アメリカとイギリスで言い方が違う単語をまとめました。9つのうち、いくつ知ってた？\n\nイギリスでは1階が ground floor、その上が first floor。\nアメリカの biscuit はスコーンのようなパンのことです。\nどちらで言っても通じることが多いので、旅行先に合わせて覚えるのがおすすめ。\n\n💬 アメリカ派？イギリス派？コメントで\n📤 留学したい友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#イギリス英語",
+    "#アメリカ英語",
+    "#英単語",
+    "#海外旅行英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/15 18時台・tiles】【型の試し】tiles の右側（赤い大きな字）に「米 〇〇／英 〇〇」を並べる形。左の ✕ の行は使っていない（どちらも正しい英語なので）。食べ物の回の「ポテチ＝crisps」とは重ねていない。the Tube はロンドンの地下鉄の通称（英国全体では underground とも）なので note に一言。"
+}

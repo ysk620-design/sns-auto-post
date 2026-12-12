@@ -1,0 +1,105 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-19",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "外国人が驚く日本の空港Tier表",
+  "slides": [
+    {
+      "layout": "tier",
+      "kicker": "独断のTier表｜電車・駅の次は空港",
+      "sub": "毎日1本。海外の反応をもとにした独断ランク",
+      "bubble": "荷物が\n整列して出てくる",
+      "title": "外国人が驚く<br>日本の<span class=\"hl\">空港</span>Tier表",
+      "bg": "a softly blurred Japanese airport terminal with planes outside large windows",
+      "tiers": [
+        {
+          "rank": "S",
+          "label": "神",
+          "items": [
+            {
+              "name": "荷物の整列",
+              "icon": "suitcases neatly lined up on an airport baggage carousel by a staff member",
+              "note": "取りやすく並べる"
+            },
+            {
+              "name": "手を振る見送り",
+              "icon": "airport ground staff in a row waving goodbye to a departing plane",
+              "note": "飛行機にバイバイ"
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "label": "すごい",
+          "items": [
+            {
+              "name": "トイレがきれい",
+              "icon": "a spotless shiny airport restroom",
+              "note": "世界一の評価も"
+            },
+            {
+              "name": "空港の温泉",
+              "icon": "a hot spring bath with a view of an airport runway",
+              "note": "新千歳などに"
+            },
+            {
+              "name": "空港の映画館",
+              "icon": "a small cozy movie theater with red seats",
+              "note": "新千歳にある"
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "label": "楽しい",
+          "items": [
+            {
+              "name": "展望デッキ",
+              "icon": "people watching planes from an airport observation deck",
+              "note": "飛行機が目の前"
+            },
+            {
+              "name": "空港の神社",
+              "icon": "a tiny Shinto shrine inside an airport terminal",
+              "note": "羽田にある"
+            },
+            {
+              "name": "ご当地グルメ",
+              "icon": "a bowl of miso ramen at an airport food court",
+              "note": "出発前に一杯"
+            }
+          ]
+        },
+        {
+          "rank": "C",
+          "label": "惜しい",
+          "items": [
+            {
+              "name": "都心から遠い",
+              "icon": "a long airport express train track toward a far city",
+              "note": "成田まで約1時間"
+            },
+            {
+              "name": "入国の行列",
+              "icon": "a long line of travelers at immigration counters",
+              "note": "混む時間は長い"
+            }
+          ]
+        }
+      ],
+      "note": "※海外の反応をもとにした独断のランクです",
+      "ask": "好きな空港はどこ？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "到着したらスーツケースが整列して出てくる!? 外国人が驚く日本の空港を、独断でTier表にしました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nSは、荷物を取りやすく並べてくれる係の人と、出発する飛行機に手を振って見送る地上スタッフ。\nAには、空港の温泉や映画館。新千歳空港には両方あります。\nCは「都心から遠い」と「入国の行列」。年末年始の旅行は時間に余裕を。\n\n💬 あなたの好きな空港はどこ？\n\n※独断です\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#空港",
+    "#羽田空港",
+    "#新千歳空港",
+    "#ティア表"
+  ],
+  "review_notes": "【リールだけの投稿・12/19 22時台・Tier表（今週の1本。plans どおり）】確認日 2026-12-12。独断のTier表で、数字の比べっこではない。電車Tier・駅Tier（コインロッカー・ICで1秒など）と重ならないものにした。新千歳空港の温泉と映画館：北海道新聞 https://www.hokkaido-np.co.jp/article/914400/ （全国初の空港温泉・空港内シアター）。羽田空港の神社（第1ターミナルの航空神社）。羽田空港は英国の調査会社の「世界で最も清潔な空港」に何度も選ばれている（年によって違うので「世界一の評価も」とした）。「成田まで約1時間」は都心から特急でのおおよそ。荷物を並べる係・手を振る見送りは海外のSNSでよく話題になる光景"
+}

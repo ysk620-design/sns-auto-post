@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-19",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：プレゼントの渡し方・もらい方で失礼かもしれない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜クリスマスのプレゼント",
+      "bubble": "「つまらない物」は\n言わないで",
+      "title": "それ、<span class=\"hl\">失礼かも</span><br>プレゼントの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "つまらない物ですが",
+          "ng": "It's a boring thing.",
+          "right": "Just a little something!",
+          "right_sub": "ジャスト ア リトル サムスィング",
+          "icon": "a small wrapped gift box with a ribbon"
+        },
+        {
+          "left": "気に入るといいな",
+          "ng": "Please like it.",
+          "right": "Hope you like it!",
+          "right_sub": "ホウプ ユー ライク イット",
+          "icon": "a cute character holding out a gift"
+        },
+        {
+          "left": "気を使わないで",
+          "ng": "Don't use your mind.",
+          "right": "You shouldn't have!",
+          "right_sub": "ユー シュドゥント ハヴ",
+          "icon": "a surprised character receiving a present"
+        },
+        {
+          "left": "私がもらっていいの？",
+          "ng": "Can I receive this?",
+          "right": "Is this really for me?",
+          "right_sub": "イズ ディス リアリー フォー ミー",
+          "icon": "a gift box with a small heart tag"
+        },
+        {
+          "left": "欲しかったやつ！",
+          "ng": "I wanted this thing!",
+          "right": "Just what I wanted!",
+          "right_sub": "ジャスト ワット アイ ウォンティッド",
+          "icon": "a happy character hugging a present"
+        },
+        {
+          "left": "高かったでしょ？",
+          "ng": "How much was it?",
+          "right": "That's so thoughtful!",
+          "right_sub": "ザッツ ソウ ソートフル",
+          "icon": "a warm glowing gift with sparkles"
+        },
+        {
+          "left": "ラッピングかわいい",
+          "ng": "Wrapping is cute.",
+          "right": "Love the wrapping!",
+          "right_sub": "ラヴ ザ ラッピング",
+          "icon": "a beautifully wrapped present with a bow"
+        },
+        {
+          "left": "大事に使うね",
+          "ng": "I'll use it importantly.",
+          "right": "I'll treasure it.",
+          "right_sub": "アイル トレジャー イット",
+          "icon": "a small treasure chest with a heart"
+        },
+        {
+          "left": "今度お返しするね",
+          "ng": "I must return.",
+          "right": "I owe you one!",
+          "right_sub": "アイ オウ ユー ワン",
+          "icon": "two gift boxes facing each other"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、使える英語を毎日1枚",
+      "ask": "なんて言ってた？",
+      "bg": "A cozy living room with a Christmas tree and warm lights"
+    }
+  ],
+  "caption": "プレゼントを渡すとき「つまらない物ですが」をそのまま英語にすると、「退屈な物です」に聞こえるかも。\nクリスマスのプレゼントの渡し方・もらい方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ It's a boring thing. → ○ Just a little something!\n✕ How much was it?（値段を聞くのは失礼に聞こえがち）→ ○ That's so thoughtful!\n✕ Don't use your mind. → ○ You shouldn't have!（気を使わなくていいのに）\n\n💬 いくつ言えたかコメントで\n📤 クリスマスにプレゼントを渡す人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#クリスマス英語",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行以外】【リールだけ・12/19 7時台・pop・つかみ「それ、失礼かも」×プレゼント】11/29 クリスマスの回（プレゼント交換・イルミネーション など単語）とは重ねず、渡す・もらうときの会話にした。You shouldn't have! は「そんなことしなくてよかったのに（ありがとう）」の決まり文句。I owe you one! は「借りができたね」。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：和製英語 家編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜和製英語 家編",
+      "bubble": "ベランダは\nveranda じゃない!?",
+      "title": "そのまま言うと<span class=\"hl\">通じない</span><br>家の中の英語9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "ガスコンロ",
+          "a": "gas konro＝？",
+          "b": "◯ a stove",
+          "icon": "a kitchen gas stove with a blue flame"
+        },
+        {
+          "label": "ワンルーム",
+          "a": "one room＝部屋1つ",
+          "b": "◯ a studio",
+          "icon": "a small cozy studio apartment"
+        },
+        {
+          "label": "ベランダ",
+          "a": "veranda は1階の縁側",
+          "b": "◯ a balcony",
+          "icon": "a small apartment balcony with plants"
+        },
+        {
+          "label": "フローリング",
+          "a": "flooring＝床材",
+          "b": "◯ wood floors",
+          "icon": "a shiny wooden floor"
+        },
+        {
+          "label": "ドライヤー",
+          "a": "dryer＝衣類乾燥機",
+          "b": "◯ a hair dryer",
+          "icon": "a pink hair dryer"
+        },
+        {
+          "label": "ビニール袋",
+          "a": "vinyl bag＝？",
+          "b": "◯ a plastic bag",
+          "icon": "a white plastic shopping bag"
+        },
+        {
+          "label": "チャイム",
+          "a": "chime＝鐘の音",
+          "b": "◯ a doorbell",
+          "icon": "a doorbell button next to a door"
+        },
+        {
+          "label": "電気ポット",
+          "a": "pot＝鍋",
+          "b": "◯ an electric kettle",
+          "icon": "an electric kettle with steam"
+        },
+        {
+          "label": "ホットカーペット",
+          "a": "hot carpet＝？",
+          "b": "◯ a heated rug",
+          "icon": "a warm rug with soft heat lines"
+        }
+      ],
+      "note": "※国や地域によって言い方が違うこともあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A cozy living room with a sofa and warm lights"
+    }
+  ],
+  "caption": "「ベランダ」「フローリング」「ワンルーム」…家の中の言葉、英語で言えますか？\n家の中の和製英語、9つのうちいくつ知ってた？\n\n✕ veranda → ○ a balcony（マンションの場合）\n✕ one room → ○ a studio\n✕ dryer → ○ a hair dryer（dryer だけだと衣類乾燥機）\n\nホームステイや海外の友だちとのビデオ通話で、部屋を紹介するときにも使えます。\n\n💬 いくつ知ってたかコメントで\n📤 ひとり暮らしの友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#カタカナ英語",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/17 18時台・tiles】【検証】和製英語 tiles の2本目（12/14 食べ物編と比べる）。過去のマンション・リフォーム・コンセント（カルーセル）、11/30 Tier のストーブ・ガムテープ、ホテルの回のエアコン、コンビニの回の電子レンジとは重ねていない。veranda は英語では家の1階の屋根付きの縁側・ポーチのような場所。stove は米国でコンロ（英国では cooker / hob とも）。"
+}

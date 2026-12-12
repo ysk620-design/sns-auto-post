@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：年末年始の伝わらない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜年末年始のひと言",
+      "bubble": "海外の友だちに\n送ってみて",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>年末年始の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "今年1年早かった",
+          "ng": "This year was fast.",
+          "right": "This year flew by!",
+          "right_sub": "ディス イヤー フルー バイ",
+          "icon": "a calendar with pages flying away"
+        },
+        {
+          "left": "今年もあと少し",
+          "ng": "This year is little.",
+          "right": "The year's almost over!",
+          "right_sub": "ザ イヤーズ オールモウスト オウヴァー",
+          "icon": "a calendar showing late December"
+        },
+        {
+          "left": "今年の抱負は？",
+          "ng": "What's your hofu?",
+          "right": "Any New Year's resolutions?",
+          "right_sub": "エニー ニュー イヤーズ レゾリューションズ",
+          "icon": "a notebook with a goal list and a pen"
+        },
+        {
+          "left": "来年こそ変わる！",
+          "ng": "Next year I change!",
+          "right": "New year, new me!",
+          "right_sub": "ニュー イヤー ニュー ミー",
+          "icon": "a cute character with sparkles and a fresh look"
+        },
+        {
+          "left": "年末年始は休みです",
+          "ng": "Year end is holiday.",
+          "right": "I'm off for the holidays.",
+          "right_sub": "アイム オフ フォー ザ ホリデイズ",
+          "icon": "a cute character relaxing on a sofa"
+        },
+        {
+          "left": "実家でゆっくりする",
+          "ng": "I'll relax in real house.",
+          "right": "I'm staying at my parents'.",
+          "right_sub": "アイム ステイイング アット マイ ペアレンツ",
+          "icon": "a cozy Japanese house with snow on the roof"
+        },
+        {
+          "left": "寝正月",
+          "ng": "Sleeping New Year.",
+          "right": "Just chilling at home.",
+          "right_sub": "ジャスト チリング アット ホウム",
+          "icon": "a cute character sleeping under a warm blanket"
+        },
+        {
+          "left": "福袋",
+          "ng": "a lucky bag",
+          "right": "a mystery bag",
+          "right_sub": "ア ミステリー バッグ",
+          "icon": "a red paper shopping bag with a question mark"
+        },
+        {
+          "left": "正月太りした",
+          "ng": "I became New Year fat.",
+          "right": "I put on holiday weight.",
+          "right_sub": "アイ プット オン ホリデイ ウェイト",
+          "icon": "a cute character on a bathroom scale"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、使える英語を毎日1枚",
+      "ask": "今年の抱負は？",
+      "bg": "A snowy winter street at night with warm lights"
+    }
+  ],
+  "caption": "「今年1年、早かったね」英語で言えますか？\n年末年始に海外の友だちと話すときの、短いひと言をまとめました。\n9つのうち、いくつ言えた？\n\n✕ This year was fast. → ○ This year flew by!\n✕ I'll relax in real house.（実家＝real house？）→ ○ I'm staying at my parents'.\n✕ a lucky bag → ○ a mystery bag（福袋）\n\n福袋は英語圏にない習慣なので、mystery bag に「中身がわからないお得な袋」と一言そえると伝わりやすいです。\n\n💬 いくつ言えたかコメントで\n📤 海外の友だちがいる人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#年末年始",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行以外】【リールだけ・12/17 21時台・pop・つかみ「それ、伝わってない」×年末年始】12/1 年末の回（良いお年を・今年もお世話に・来年もよろしく・忘年会・大掃除・仕事納め・帰省・年越しそば・お年玉）とは重ねていない（「帰省する」ではなく「実家でゆっくり」）。lucky bag は日本の店の英語表記でよく見るが、英語圏では通じにくい。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

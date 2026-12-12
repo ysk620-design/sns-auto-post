@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-14",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：和製英語 食べ物・飲み物編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜和製英語 食べ物編",
+      "bubble": "ウインナーは\n要注意!?",
+      "title": "そのまま頼むと<span class=\"hl\">通じない</span><br>カフェ・ごはんの英語9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "ウインナー",
+          "a": "下品な意味にも",
+          "b": "◯ a sausage",
+          "icon": "a few grilled sausages on a plate"
+        },
+        {
+          "label": "ホットケーキ",
+          "a": "通じにくい",
+          "b": "◯ pancakes",
+          "icon": "a stack of fluffy pancakes with syrup"
+        },
+        {
+          "label": "コーヒーフレッシュ",
+          "a": "fresh＝新鮮な",
+          "b": "◯ creamer",
+          "icon": "a small cup of coffee creamer next to coffee"
+        },
+        {
+          "label": "ガムシロップ",
+          "a": "gum＝ガム",
+          "b": "◯ syrup",
+          "icon": "a small jug of clear syrup next to iced coffee"
+        },
+        {
+          "label": "シーチキン",
+          "a": "sea chicken＝？",
+          "b": "◯ canned tuna",
+          "icon": "an open can of tuna"
+        },
+        {
+          "label": "ドリンクバー",
+          "a": "drink bar＝？",
+          "b": "◯ free refills",
+          "icon": "a soda fountain machine with a glass"
+        },
+        {
+          "label": "ジョッキ",
+          "a": "jockey＝騎手",
+          "b": "◯ a beer mug",
+          "icon": "a big glass beer mug with foam"
+        },
+        {
+          "label": "クリームソーダ",
+          "a": "米では別の飲み物",
+          "b": "◯ an ice cream float",
+          "icon": "a green soda float with a scoop of ice cream and a cherry"
+        },
+        {
+          "label": "生ビール",
+          "a": "raw beer＝？",
+          "b": "◯ a draft beer",
+          "icon": "a glass of draft beer being poured from a tap"
+        }
+      ],
+      "note": "※国や店によって違います",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A cozy American diner with booths and warm lights"
+    }
+  ],
+  "caption": "海外のお店で「ウインナー」と言ったら、ちょっと下品な意味に聞こえるかも…。\nカフェやレストランでつい言ってしまう和製英語、9つのうちいくつ知ってた？\n\n✕ wiener → ○ a sausage\n✕ sea chicken → ○ canned tuna\n✕ drink bar → ○ free refills（飲み放題）\n\nアメリカの cream soda はバニラ風味の炭酸飲料のことで、日本のクリームソーダとは別物です。\n\n💬 いくつ知ってたかコメントで\n📤 海外旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#カタカナ英語",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【次のシリーズ探し】【リールだけ・12/14 18時台・tiles】【検証】和製英語の tiles が探す枠でよく届くかを見る回（plans の「和製英語の tiles がよく届いたら週2本に」）。12/1「別物が出てくる食べ物」（シュークリーム・アイス・ソフトクリーム・サイダー・ハンバーグ・ピーマン・ポテチ・プリン）・ネイティブ度テストのフライドポテト・11/30 コンビニのアメリカンドッグとは重ねていない。wiener は米国でソーセージ（ホットドッグ用）の意味もあるが、俗語で男性器の意味もあるので「下品な意味にも」とした（画像に露骨な語は出していない）。シーチキンは商品名。ドリンクバーは英語の言い方が1つに決まらないので、いちばん伝わる free refills にした。"
+}

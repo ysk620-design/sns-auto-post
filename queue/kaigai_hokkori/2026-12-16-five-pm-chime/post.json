@@ -1,0 +1,104 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-16",
+  "type": "story",
+  "title": "夕方5時のチャイムと留学生",
+  "icon": "question",
+  "burst": "HUH?!",
+  "top": "毎日夕方、町が歌いだす",
+  "big": "このメロディ<br>何の合図？",
+  "big_size": 100,
+  "chat_title": "<em>夕方5時のチャイム</em>に<br>→ 海外の反応は…",
+  "art": {
+    "cast": "Lucas: a curious Brazilian exchange student in his early 20s with short curly dark hair, light brown skin, an orange hoodie and a navy backpack. The neighbor: a kind elderly Japanese woman with short gray hair, a beige cardigan and an apron. Two Japanese elementary school kids with red and black school backpacks and yellow caps.",
+    "cover": "In a small Japanese neighborhood park at sunset, Lucas stands in the center looking up in amazement at a tall pole with gray loudspeakers, one hand cupped to his ear, musical notes floating in the orange sky",
+    "end": "Lucas and the two kids wave to each other in front of a small Japanese house at dusk under a warm orange sky, everyone smiling"
+  },
+  "scenes": [
+    {
+      "title": "夕方の公園",
+      "mood": "think",
+      "say": "どこから音楽？",
+      "nar": "夕方、町じゅうのスピーカーから<br>やさしいメロディが流れてきた。",
+      "prop": "phone",
+      "art": "A small Japanese neighborhood park at sunset with a tall pole topped with gray loudspeakers; Lucas on the right looks up at the speakers with a puzzled face, holding his phone"
+    },
+    {
+      "title": "子どもたちが",
+      "mood": "wow",
+      "kid": true,
+      "say": "みんな帰っていく！",
+      "nar": "遊んでいた子どもたちが<br>「帰ろう」といっせいに走り出す。",
+      "art": "Two Japanese elementary school kids with school backpacks wave goodbye and run out of the park toward home; Lucas on the right watches with wide eyes and an open mouth"
+    },
+    {
+      "title": "ご近所さんの答え",
+      "mood": "think",
+      "clerk": "happy",
+      "look": {
+        "hair": "#9a9a9a",
+        "shirt": "#d8c3a5"
+      },
+      "say": "防災の放送なんですか？",
+      "nar": "災害のときに使う放送を、<br>毎日ためしているのだという。",
+      "art": "The elderly Japanese neighbor on the left, holding a watering can by her house gate, kindly explains while pointing at the loudspeaker pole; Lucas on the right listens, surprised, on a quiet Japanese residential street"
+    },
+    {
+      "title": "帰り道のメロディ",
+      "mood": "love",
+      "say": "ぼくも帰ろうっと",
+      "nar": "毎日同じ時間の、同じ歌。<br>いつのまにか、帰る合図になった。",
+      "prop": "bag",
+      "art": "Lucas on the right walks home along a quiet Japanese residential street at golden sunset, smiling softly, long shadows, power lines and the loudspeaker pole in the distance"
+    }
+  ],
+  "comments": [
+    ["🌏", "東京に住む書き手（ニューズレター）", "夕方のチャイムを聞くと、いつも心が落ち着く"],
+    ["🌏", "同じ書き手", "会話の途中でも止まって、その30秒を楽しむ"],
+    ["🌏", "在日外国人向けのブログ", "初めて聞くと、ちょっとびっくりするかも"],
+    ["🌏", "同じブログ", "休みの日の目覚まし時計になっていたりして"],
+    ["🌏", "英字新聞に届いた読者の質問", "大きなスピーカーから流れるあの音楽、いったい何？"]
+  ],
+  "stat": {
+    "l1": "防災無線がある市町村",
+    "n1": "9割以上",
+    "l2": "「夕焼小焼」の詩ができた年",
+    "n2": "1919年",
+    "msg": "毎日のチャイムは、いざという時の<br>放送の点検も兼ねている。",
+    "src": "出典：The Japan Times（2013年）、GaijinPot Blog"
+  },
+  "cta": "あなたの町の<br>夕方のチャイムは<br>何の曲？",
+  "reel_script": {
+    "comments": [
+      ["🌏", "東京に住む書き手", "聞くといつも心が落ち着く"],
+      ["🌏", "在日外国人向けのブログ", "初めて聞くとちょっと驚く"],
+      ["🌏", "英字新聞への読者の質問", "あの音楽はいったい何？"]
+    ],
+    "nar": [
+      "毎日夕方、町じゅうに流れるメロディ。これって何の合図？",
+      "夕方、町じゅうのスピーカーから、やさしいメロディが流れてきた。",
+      "遊んでいた子どもたちが、帰ろうと、いっせいに走り出す。",
+      "災害のときに使う放送を、毎日ためしているのだという。",
+      "毎日同じ時間の、同じ歌。いつのまにか、帰る合図になった。",
+      "東京に住む書き手は、「聞くといつも心が落ち着く」",
+      "在日外国人向けのブログは、「初めて聞くと、ちょっとびっくりするかも」",
+      "英字新聞には、「あの音楽はいったい何？」という質問も届いた。",
+      "実は防災無線は、9割以上の市町村にあるんです。曲は、ゆうやけこやけが定番。",
+      "あなたの町の夕方のチャイムは何の曲？　コメントで教えてね。"
+    ]
+  },
+  "caption": "毎日夕方になると、町じゅうのスピーカーから流れるメロディ。海外から来た人には「町が歌いだした!?」と不思議に聞こえるそうです。\n正体は、災害のときに使う防災無線の毎日の点検。それが子どもたちの「帰る合図」になっています。\n\n東京に住む書き手いわく「夕方のチャイムを聞くと、いつも心が落ち着く。会話の途中でも止まって、その30秒を楽しむ」。\n定番の曲は「夕焼小焼」。冬は早め、夏は遅めに鳴らす町も多いんです。\n\n💬 あなたの町の夕方のチャイムは何の曲？\n📌 保存して友だちにシェア\n🌏 海外が驚いた日本のいい話を毎日お届け → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#夕焼け小焼け",
+    "#防災無線",
+    "#日本の日常",
+    "#海外のほっこり話"
+  ],
+  "sources": [
+    "The Japan Times「Dear Alice」2013年（読者 Belinda の質問：what the heck is that music?／防災行政無線は9割以上の市町村にある・毎日の点検・夕焼小焼が人気・冬は17時など） https://japantimes.co.jp/news/2013/04/16/reference/bosai-musen",
+    "GaijinPot Blog（can be quite a surprise the first time you hear it／using it as your alarm clock on lazy weekends／夕焼小焼は1919年の童謡） https://blog.gaijinpot.com/tokyo-5pm-song/",
+    "Occasionally Impervious（ZM Spalter・東京在住：I feel calmed whenever I hear the sunset chime／I've paused mid-conversation ... just to enjoy those 30 seconds） https://occasionallyimpervious.substack.com/p/the-sunset-chime-in-tokyo"
+  ],
+  "review_notes": "【カルーセル（漫画）・12/16（水）20時台・今週の1本】確認日 2026-12-12。「あるある」型の再現です。主人公ルーカス（ブラジルからの留学生）とご近所さん・子どもたちは架空で、特定の人の実話には見せていません。海外の声は実在の記事の文を短く訳したもの（だれの声か＝記事の書き手・ブログ・新聞への質問）。書き手の国籍が分からないので国旗は全部 🌏。【数字】stat の「防災無線がある市町村 9割以上」は The Japan Times（2013年）の記事の数字で、少し古い（今はさらに多いはず。気になるなら「多くの市町村」に）。「夕焼小焼」は中村雨紅の詩が1919年（大正8年）、曲は1923年。【重なり】これまでの漫画（自販機・傘・焼き芋の車など）と重ならない「町の音」の話。12/18 の子どもだけ編には夕方のチャイムを入れていない。【表紙】「まさかの」「その正体は」は使わず、問いかけ型（何の合図？）。今週の7時・22時の題とも言い回しを変えた。【読み方】「夕焼小焼（ゆうやけこやけ）」はナレーションでひらがなにした。「防災無線（ぼうさいむせん）」を確認してください。系統：町の風景・日常。ここに実体験を一言（地元のチャイムの曲など）を入れると共感が増えます。"
+}

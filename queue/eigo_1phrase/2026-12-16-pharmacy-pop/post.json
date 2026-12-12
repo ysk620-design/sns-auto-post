@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-16",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：病院・薬局で危ない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜海外の病院・薬局",
+      "bubble": "旅先で体調を\nくずしたときに",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>病院・薬局の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "卵アレルギーです",
+          "ng": "I have allergy.",
+          "right": "I'm allergic to eggs.",
+          "right_sub": "アイム アラージック トゥ エッグズ",
+          "icon": "a cracked egg with a small warning sign"
+        },
+        {
+          "left": "乗り物酔いの薬",
+          "ng": "car sick medicine",
+          "right": "motion sickness pills",
+          "right_sub": "モウション スィックネス ピルズ",
+          "icon": "a small bus with a dizzy face"
+        },
+        {
+          "left": "救急車を呼んで！",
+          "ng": "Call the ambulance car!",
+          "right": "Call an ambulance!",
+          "right_sub": "コール アン アンビュランス",
+          "icon": "a white ambulance with a red light"
+        },
+        {
+          "left": "足首をひねった",
+          "ng": "My foot is twisted.",
+          "right": "I twisted my ankle.",
+          "right_sub": "アイ トゥイスティッド マイ アンクル",
+          "icon": "an ankle with an ice pack"
+        },
+        {
+          "left": "処方せんがいる？",
+          "ng": "Can I buy without paper?",
+          "right": "Do I need a prescription?",
+          "right_sub": "ドゥ アイ ニード ア プリスクリプション",
+          "icon": "a pharmacy counter with medicine bottles"
+        },
+        {
+          "left": "1日何回飲む？",
+          "ng": "How many times drink?",
+          "right": "How often do I take it?",
+          "right_sub": "ハウ オフン ドゥ アイ テイク イット",
+          "icon": "a pill box with days of the week"
+        },
+        {
+          "left": "眠くなりますか？",
+          "ng": "Will I be sleepy?",
+          "right": "Will it make me drowsy?",
+          "right_sub": "ウィル イット メイク ミー ドラウズィー",
+          "icon": "a pill with a sleepy moon"
+        },
+        {
+          "left": "持病があります",
+          "ng": "I have an old sick.",
+          "right": "I have a medical condition.",
+          "right_sub": "アイ ハヴ ア メディカル コンディション",
+          "icon": "a medical record clipboard with a heart"
+        },
+        {
+          "left": "旅行保険に入ってます",
+          "ng": "I enter travel insurance.",
+          "right": "I have travel insurance.",
+          "right_sub": "アイ ハヴ トラヴェル インシュアランス",
+          "icon": "a passport with an insurance card"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "旅先で病院行った？",
+      "bg": "A clean bright pharmacy with shelves of medicine"
+    }
+  ],
+  "caption": "海外の薬局で「この薬、1日何回飲む？」英語で言えますか？\n薬は drink ではなく take。旅先の病院・薬局で困らない言い方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ How many times drink? → ○ How often do I take it?\n✕ I have allergy. → ○ I'm allergic to eggs.\n✕ Call the ambulance car! → ○ Call an ambulance!\n\nアレルギーや持病は、英語で書いたメモをスマホに入れておくと安心です。体の具合が悪いときは無理をせず、ホテルのフロントや保険会社の窓口にも相談してください。\n\n💬 いくつ言えたかコメントで\n📤 海外旅行に行く家族に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行英語",
+    "#病院英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行】【リールだけ・12/16 7時台・pop・つかみ「それ、危ないかも」×病院・薬局】12/3 体調の回（熱・お腹が痛い・風邪・鼻水・のど・寒気・頭痛薬・医者にみてほしい・二日酔い）と重ねず、薬局・けが・アレルギー・保険にした。12/14 機内の「気分が悪い（I feel sick.）」とも別。12/2 カタカナの回の「アレルギー」は発音の話なので、文としては新しい。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

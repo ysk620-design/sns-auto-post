@@ -1,0 +1,56 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-18",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "冬休みでお金が消える人と残る人",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "冬休みの過ごし方で差がつく",
+      "title": "冬休みで<br><span class=\"hl\">お金が消える人</span>と残る人",
+      "left": {
+        "label": "消える人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, lying on a sofa surrounded by delivery boxes and food containers, guilty face"
+      },
+      "right": {
+        "label": "残る人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, cooking at home with an apron and a happy smile, holding a small budget note"
+      },
+      "rows": [
+        {
+          "ng": "毎日出前とコンビニ",
+          "ok": "自炊する日を決める"
+        },
+        {
+          "ng": "ひまでネットを見て買う",
+          "ok": "カートに入れて1日置く"
+        },
+        {
+          "ng": "休み中にゲーム課金",
+          "ok": "課金の上限を決める"
+        },
+        {
+          "ng": "終電を逃してタクシー",
+          "ok": "帰る時間を先に決める"
+        },
+        {
+          "ng": "休みの出費を数えない",
+          "ok": "休み前に予算を決める"
+        }
+      ],
+      "verdict": "冬休みは「予算」を決めた人が勝つ",
+      "ask": "冬休みの出費、何が一番？",
+      "follow": "フォローで、会社が教えないお金の話を毎日"
+    }
+  ],
+  "caption": "冬休みにお金を使いすぎがちな同期に送ってあげて。\n長い休みは、出かけなくてもお金が減ります。原因はだいたい「ひま」と「なんとなく」。休みに入る前に予算を決めておくだけで、1月が楽になります。\n\n✅ 出前とコンビニは、自炊する日を決めて減らす\n✅ ネットで見つけた物は、カートに入れて1日置く\n✅ 休み全体の予算を先に決めておく\n\n冬休みの出費、何が一番大きい？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#お金の勉強",
+    "#節約",
+    "#20代",
+    "#冬休み",
+    "#シゴトの差"
+  ],
+  "review_notes": "季節の vs（冬休み）×年収・お金の回。12/6の「1月に口座が死ぬ人」vs（二次会・福袋・カード払い・帰省の交通費・初売り・1月の家賃）とは行を重ねず、「休み中に家で減るお金」に絞った。金額の数字は出していないので出典なし。【話題の出どころ】Xで毎年「長期休みはなぜかお金が減る」「出前で散財」のあるあるが話題になり、マネーメディアでも「年末年始の出費を抑えるコツ」が定番記事。ここに実体験を一言（休み中に増えがちな出費など）もよいです"
+}

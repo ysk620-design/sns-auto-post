@@ -1,0 +1,56 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-14",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "ボーナスで後悔する人と満足する人",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "冬のボーナスの使い道で差がつく",
+      "title": "ボーナスで<br><span class=\"hl\">後悔する人</span>と満足する人",
+      "left": {
+        "label": "後悔する人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, holding a big shopping bag with a regretful face, sweating"
+      },
+      "right": {
+        "label": "満足する人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, smiling while holding a small gift box and a notebook, satisfied"
+      },
+      "rows": [
+        {
+          "ng": "気分で高い物を買う",
+          "ok": "毎日使う物に使う"
+        },
+        {
+          "ng": "「ご褒美」が何回も",
+          "ok": "ご褒美は1つに絞る"
+        },
+        {
+          "ng": "流行りで即ポチる",
+          "ok": "1年後も使うか考える"
+        },
+        {
+          "ng": "なんとなく飲みで消える",
+          "ok": "旅行や体験に使う"
+        },
+        {
+          "ng": "使い道を決めず放置",
+          "ok": "使う・貯める・学ぶに分ける"
+        }
+      ],
+      "verdict": "満足度は「金額」より「使い道」",
+      "ask": "ボーナス、何に使う？",
+      "follow": "フォローで、会社が教えないお金の話を毎日"
+    }
+  ],
+  "caption": "ボーナスで散財しそうな同期に送ってあげて。\n冬のボーナス、気づいたら「何に使ったっけ？」になっていませんか。満足する人は、金額より使い道を先に決めています。\n\n✅ 寝具・靴・かばんなど、毎日使う物は満足が長く続く\n✅ 「自分へのご褒美」は1つに絞ると、ちゃんとうれしい\n✅ 使う・貯める・学ぶの3つに分けてから使う\n\nボーナス、何に使う予定？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#お金の勉強",
+    "#ボーナス",
+    "#20代",
+    "#貯金",
+    "#シゴトの差"
+  ],
+  "review_notes": "季節の vs（冬のボーナスの使い道）×年収・お金の回。12/1のボーナス vs（手取り8割・先に貯める・ボーナス払い・セール・NISA）とは切り口を変え、「買ったあと後悔するか」の使い道に絞った（行の言葉は重ねていない）。金額・制度の数字は出していないので出典なし。【話題の出どころ】12月はXや知恵袋で「ボーナス 何に使う」「ボーナスで買ってよかった物」が毎年話題になり、マネーメディアでも定番記事。ここに実体験を一言（ボーナスで買ってよかった物など）もよいです"
+}

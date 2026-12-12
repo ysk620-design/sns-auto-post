@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-18",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：電車・地下鉄で迷ったときに伝わらない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜電車で迷った！",
+      "bubble": "海外の地下鉄で\n迷う人へ",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>電車・地下鉄の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "ここはどこ？（地図）",
+          "ng": "Where is here?",
+          "right": "Where am I on this map?",
+          "right_sub": "ウェア アム アイ オン ディス マップ",
+          "icon": "a subway map with a small question mark"
+        },
+        {
+          "left": "何番ホーム？",
+          "ng": "Which home?",
+          "right": "Which platform?",
+          "right_sub": "ウィッチ プラットフォーム",
+          "icon": "a train platform with a big number sign"
+        },
+        {
+          "left": "どこで乗り換え？",
+          "ng": "Where is change train?",
+          "right": "Where do I transfer?",
+          "right_sub": "ウェア ドゥ アイ トランスファー",
+          "icon": "two subway lines crossing with arrows"
+        },
+        {
+          "left": "この電車、街に行く？",
+          "ng": "This train go city?",
+          "right": "Does this go downtown?",
+          "right_sub": "ダズ ディス ゴウ ダウンタウン",
+          "icon": "a subway train with a city skyline"
+        },
+        {
+          "left": "乗り過ごした",
+          "ng": "I passed my station.",
+          "right": "I missed my stop.",
+          "right_sub": "アイ ミスト マイ ストップ",
+          "icon": "a cute character looking back at a station from a train"
+        },
+        {
+          "left": "逆方向に乗っちゃった",
+          "ng": "I rode opposite.",
+          "right": "I'm going the wrong way.",
+          "right_sub": "アイム ゴウイング ザ ロング ウェイ",
+          "icon": "a train with a U-turn arrow"
+        },
+        {
+          "left": "改札が開かない",
+          "ng": "The gate is close.",
+          "right": "My ticket won't work.",
+          "right_sub": "マイ ティケット ウォウント ワーク",
+          "icon": "a ticket gate with a red light"
+        },
+        {
+          "left": "終電は何時？",
+          "ng": "What time is end train?",
+          "right": "When's the last train?",
+          "right_sub": "ウェンズ ザ ラスト トレイン",
+          "icon": "a train at night under the moon"
+        },
+        {
+          "left": "いちばん近い出口は？",
+          "ng": "Which out is near?",
+          "right": "Which exit is closest?",
+          "right_sub": "ウィッチ エグズィット イズ クロウセスト",
+          "icon": "a subway exit staircase with a green sign"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "電車で迷ったことある？",
+      "bg": "A busy subway station platform with a train arriving"
+    }
+  ],
+  "caption": "海外の地下鉄で迷って「Where is here?」…それ、意外と伝わっていません。\n電車・地下鉄で迷ったときにそのまま使える言い方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Where is here? → ○ Where am I on this map?\n✕ Which home? → ○ Which platform?（ホーム＝home は和製英語）\n✕ I passed my station. → ○ I missed my stop.\n\n改札は国によって呼び方が違い、アメリカでは turnstile、イギリスでは ticket barrier と言うことが多いです。\n\n💬 いくつ言えたかコメントで\n📤 旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行英語",
+    "#道案内英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行】【リールだけ・12/18 21時台・pop・つかみ「それ、伝わってない」×電車・地下鉄】12/9 道案内の回（道に迷いました・駅へはどう行く？・2つ目を左・信号・突き当たり など、街で道を聞く・聞かれる）と重ねず、電車・地下鉄の中で迷う場面に切り口を変えた。Where is here? は文法的に不自然で、Where am I? / Where are we? が自然。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

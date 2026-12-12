@@ -1,0 +1,72 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-14",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第23弾 冬の家編（海外にあって日本の家にないもの）",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第23弾｜冬の家編",
+      "bubble": "海外の人は\n家でTシャツ",
+      "title": "家の中で<span class=\"hl\">息が白い</span>!?<br>日本の冬の家",
+      "sub": "逆向き編：海外では当たり前、日本の家にはないもの",
+      "bg": "a softly blurred Japanese house window with frost on a winter morning",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "家じゅう暖房",
+          "icon": "a cozy house cross-section with every room warm and glowing",
+          "a": "日本：いる部屋だけ",
+          "b": "欧米：家全体を暖める国も"
+        },
+        {
+          "label": "二重窓",
+          "icon": "a thick double-glazed window with snow outside",
+          "a": "日本：1枚ガラスの家も",
+          "b": "北欧：二重・三重がふつう"
+        },
+        {
+          "label": "床暖房",
+          "icon": "a person lying on a warm heated floor in a Korean home",
+          "a": "日本：ある家はまだ少なめ",
+          "b": "韓国：オンドルが当たり前"
+        },
+        {
+          "label": "石油ストーブ",
+          "icon": "a kerosene heater with a kettle on top in a Japanese room",
+          "a": "日本：部屋で灯油を燃やす",
+          "b": "海外：「家の中で火を？」"
+        },
+        {
+          "label": "家でも厚着",
+          "icon": "a person wearing a thick sweater and scarf indoors with breath visible",
+          "a": "日本：家でも重ね着",
+          "b": "欧米：家ではTシャツの人も"
+        },
+        {
+          "label": "室温の目安",
+          "icon": "a room thermometer showing a warm temperature",
+          "a": "日本：寒くてもがまん",
+          "b": "WHO：冬は18℃以上をすすめる"
+        }
+      ],
+      "summary": {
+        "label": "WHOがすすめる冬の室温",
+        "big": "18℃以上"
+      },
+      "note": "※国・地域・家によって違います。最近は断熱のよい家も増えています",
+      "ask": "冬の家、寒い派？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "家の中で息が白い…!? 海外から来た人が日本の冬でいちばん驚くのは、外より「家の中の寒さ」なんだとか。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nヨーロッパや北米では家全体を暖める家が多く、北欧は二重・三重の窓がふつう。韓国には床から温めるオンドルがあります。\n日本は「いる部屋だけ暖める」が当たり前。部屋で灯油を燃やすストーブに驚く人もいます。\nWHOは、冬の室温を18℃以上にすることをすすめています。\n\n💬 あなたの家は、冬に寒い派？暖かい派？\n\n※国・地域・家によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本の冬",
+    "#断熱",
+    "#冬の暮らし",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/14 7時台・日本では当たり前 第23弾（plans の「冬の家」）】確認日 2026-12-12。12/2 の冬編（こたつ・カイロなど）、12/4 の家の中編、12/8 の冬グッズTier（家の中が寒い・寒い脱衣所・窓の断熱シートなど）と中身が重なるので、md の「逆向き」にした（海外では当たり前なのに日本の家にないもの）。タイルは6個（重ならないものに絞った）。WHO の住まいと健康のガイドライン（2018年）は寒い季節の室温を18℃以上にすすめている：https://www.who.int/publications/i/item/9789241550376 。オンドル（韓国の床暖房）、北欧の二重・三重窓は一般的な説明。「家でも厚着」は傾向の言い方。ここに実体験を一言（家の中で息が白かった思い出など）"
+}

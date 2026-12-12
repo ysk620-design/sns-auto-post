@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-16",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の朝ごはん",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜朝ごはん編",
+      "sub": "毎日1本。朝いちばんに世界で食べているもの",
+      "bubble": "日本は\nごはんにみそ汁",
+      "title": "パンに<span class=\"hl\">チョコの粒</span>!?<br>世界の朝ごはん",
+      "bg": "a softly blurred sunny kitchen table in the morning",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a Japanese breakfast with rice, miso soup and grilled fish",
+          "a": "ごはんとみそ汁",
+          "b": "焼き魚や納豆も"
+        },
+        {
+          "label": "オランダ",
+          "icon": "a slice of buttered bread covered with chocolate sprinkles",
+          "a": "チョコのふりかけ",
+          "b": "パンに「ハーヘルスラフ」"
+        },
+        {
+          "label": "トルコ",
+          "icon": "a table full of small plates of cheese, olives, eggs and bread",
+          "a": "小皿がずらり",
+          "b": "チーズ・オリーブ・卵など"
+        },
+        {
+          "label": "台湾",
+          "icon": "a bowl of warm soy milk with a fried dough stick",
+          "a": "朝ごはん屋",
+          "b": "豆乳と揚げパンを外で"
+        },
+        {
+          "label": "メキシコ",
+          "icon": "fried tortilla chips in red salsa with a fried egg",
+          "a": "チラキレス",
+          "b": "揚げたトルティーヤにソース"
+        },
+        {
+          "label": "エジプト",
+          "icon": "a bowl of stewed fava beans with olive oil and bread",
+          "a": "フール",
+          "b": "そら豆の煮込み"
+        },
+        {
+          "label": "オーストラリア",
+          "icon": "a slice of toast with a thin layer of dark yeast spread",
+          "a": "ベジマイト",
+          "b": "黒くてしょっぱいペースト"
+        },
+        {
+          "label": "シンガポール",
+          "icon": "kaya toast with soft boiled eggs and coffee",
+          "a": "カヤトースト",
+          "b": "ココナッツジャムと半熟卵"
+        },
+        {
+          "label": "イスラエル",
+          "icon": "a skillet of eggs poached in spicy tomato sauce with bread",
+          "a": "シャクシュカ",
+          "b": "トマトで煮込んだ卵"
+        }
+      ],
+      "note": "※地域・家庭によって違います",
+      "ask": "朝はパン派？ごはん派？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "パンにチョコの粒をたっぷり!? 世界の朝ごはんを9か国で比べました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nオランダでは、バターをぬったパンにチョコのふりかけ「ハーヘルスラフ」をかけるのが朝の定番。\nトルコは小皿がずらりと並ぶ朝ごはん、台湾は朝ごはん屋さんで豆乳と揚げパン。\nイスラエルでは、トマトソースで卵を煮込んだシャクシュカを鍋ごと。\n日本のごはんとみそ汁も、海外の人には「朝から夕食みたい」と驚かれます。\n\n💬 朝はパン派？ごはん派？\n\n※地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#朝ごはん",
+    "#世界の朝ごはん",
+    "#朝食",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/16 18時台・世界の〇〇（plans の「朝ごはん」）】確認日 2026-12-12。12/11 の二日酔いごはん（英国の朝ごはんフルセット・ベトナムのフォー）とは重ねていない。オランダの hagelslag、トルコの kahvaltı、台湾の豆漿と油條、メキシコの chilaquiles、エジプトの ful medames、オーストラリアのベジマイト、シンガポールのカヤトースト、イスラエルの shakshukaは一般的な説明。数字は使っていない。同じ日の20時は漫画（夕方のチャイム）"
+}

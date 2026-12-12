@@ -1,0 +1,90 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-15",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の縁起物",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜縁起物編",
+      "sub": "毎日1本。新年の前に。世界の幸運のしるし",
+      "bubble": "日本は\n招き猫",
+      "title": "<span class=\"hl\">ブタ</span>が幸運のしるし!?<br>世界の縁起物",
+      "bg": "a softly blurred festive table with small lucky charms",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a white beckoning lucky cat raising its paw",
+          "a": "招き猫",
+          "b": "右手はお金、左手は人を招く"
+        },
+        {
+          "label": "ドイツ",
+          "icon": "a pink marzipan pig with a four-leaf clover",
+          "a": "幸運のブタ",
+          "b": "新年にブタのお菓子を贈る"
+        },
+        {
+          "label": "イギリス",
+          "icon": "a horseshoe hung above a door with the ends up",
+          "a": "馬の蹄鉄",
+          "b": "U字の形で幸運をためる"
+        },
+        {
+          "label": "トルコ",
+          "icon": "a blue glass evil eye amulet",
+          "a": "ナザールボンジュウ",
+          "b": "青い目玉が悪いものをはね返す"
+        },
+        {
+          "label": "イタリア",
+          "icon": "a small red horn-shaped charm",
+          "a": "赤い角のお守り",
+          "b": "ナポリの「コルニチェッロ」"
+        },
+        {
+          "label": "チェコ",
+          "icon": "a shiny carp fish scale in a wallet",
+          "a": "鯉のうろこ",
+          "b": "財布に入れるとお金が増える"
+        },
+        {
+          "label": "中国",
+          "icon": "a red diamond-shaped paper with a lucky character hung upside down",
+          "a": "逆さの「福」",
+          "b": "「福が来る」と同じ音"
+        },
+        {
+          "label": "ブラジル",
+          "icon": "colorful thin ribbons tied around a wrist",
+          "a": "願いのリボン",
+          "b": "3回結んで、切れたら願いがかなう"
+        },
+        {
+          "label": "韓国",
+          "icon": "a cute pig sleeping on a cloud in a dream bubble",
+          "a": "ブタの夢",
+          "b": "見たら宝くじを買う人も"
+        }
+      ],
+      "summary": {
+        "label": "9か国のうち",
+        "big": "2か国がブタ"
+      },
+      "note": "※地域によって言い伝えは違います",
+      "ask": "持っている縁起物は？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "ドイツではブタが幸運のしるし!? 新年の前に、世界の縁起物を集めました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nドイツでは新年にブタの形のお菓子を贈り、韓国ではブタの夢を見たら宝くじを買う人も。\nチェコでは、クリスマスに食べる鯉のうろこを財布に入れるとお金が増えるそう。\n中国の「福」の字を逆さに貼るのは、「逆さ（倒）」と「来る（到）」が同じ音だから。日本の招き猫は、右手を上げるとお金、左手なら人を招くと言われています。\n\n💬 あなたが持っている縁起物は？\n\n※地域によって言い伝えは違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#縁起物",
+    "#招き猫",
+    "#お守り",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/15 18時台・世界の〇〇（plans の「縁起物」）】確認日 2026-12-12。12/4 の「世界の年越しの風習」（ぶどう・レンズ豆・ザクロなど）とは重ねず、「もの（縁起物）」にした。ドイツの Glücksschwein（マジパンのブタ）、英国の蹄鉄（U字を上に向けて幸運をためる）、トルコの nazar boncuğu、ナポリの cornicello、チェコのクリスマスの鯉のうろこ、中国の倒福（倒＝到）、ブラジルのボンフィンのリボン（fita do Bonfim）、韓国のブタの夢（돼지꿈）は一般的な説明。招き猫の右手・左手の意味は諸説あるので「と言われています」。summary は表の中の数（ドイツ・韓国）"
+}

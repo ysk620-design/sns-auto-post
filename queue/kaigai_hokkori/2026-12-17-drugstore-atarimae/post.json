@@ -1,0 +1,85 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "日本では当たり前 第30弾 病院②薬局編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第30弾｜病院②薬局",
+      "bubble": "病院編の続き\n今回は薬局",
+      "title": "外国人が<span class=\"hl\">目薬</span>を爆買い!?<br>日本の薬局の当たり前",
+      "bg": "a softly blurred bright Japanese drugstore aisle",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "目薬",
+          "icon": "small colorful eye drop bottles",
+          "a": "日本：スーッと冷たい",
+          "b": "海外：おみやげに大人気"
+        },
+        {
+          "label": "湿布",
+          "icon": "a white pain relief patch on a shoulder",
+          "a": "日本：貼る薬が定番",
+          "b": "海外：塗る薬が多い国も"
+        },
+        {
+          "label": "冷却シート",
+          "icon": "a child with a cooling gel sheet on the forehead",
+          "a": "日本：熱でおでこに貼る",
+          "b": "海外：「頭に何を貼ってる？」"
+        },
+        {
+          "label": "薬の袋",
+          "icon": "a pharmacy paper bag with printed instructions",
+          "a": "日本：飲み方つきの袋",
+          "b": "米国：オレンジのボトルが多い"
+        },
+        {
+          "label": "粉薬",
+          "icon": "a small paper packet of powdered medicine",
+          "a": "日本：子どもに粉の薬",
+          "b": "海外：シロップや錠剤が多い"
+        },
+        {
+          "label": "院外の薬局",
+          "icon": "a small pharmacy next to a clinic",
+          "a": "日本：病院の前に薬局",
+          "b": "海外：スーパーの中の薬局も"
+        },
+        {
+          "label": "総合かぜ薬",
+          "icon": "a box of cold medicine with a cup of water",
+          "a": "日本：1箱でいろいろ効く",
+          "b": "海外：症状ごとに選ぶ国も"
+        },
+        {
+          "label": "漢方薬",
+          "icon": "herbal medicine powder in a small dish with dried herbs",
+          "a": "日本：病院で出ることも",
+          "b": "海外：「伝統薬を医者が？」"
+        },
+        {
+          "label": "ドラッグストア",
+          "icon": "a drugstore shelf with snacks, cosmetics and medicine",
+          "a": "日本：薬もお菓子も",
+          "b": "海外：「スーパーより安い？」"
+        }
+      ],
+      "note": "※国・薬局・医療機関によって違います。薬は説明どおりに使ってください",
+      "ask": "いつも家にある薬は？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "外国人が目薬をまとめ買い!? 海外の人が日本の薬局・ドラッグストアで驚く当たり前。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n病院編の続きは、薬局編です。\nスーッと冷たい目薬はおみやげに大人気。熱が出たらおでこに冷却シート、肩こりには湿布。\n病院でもらった薬は、飲み方が印刷された袋で。病院で漢方薬が出ることにも驚かれます。\nドラッグストアは薬だけでなくお菓子や食品まで安くて、「スーパーより安い？」という声も。\n\n💬 いつも家にある薬は？\n\n※国・薬局・医療機関によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#ドラッグストア",
+    "#目薬",
+    "#日本のおみやげ",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/17 22時台・日本では当たり前 第30弾（plans の「病院②」）】確認日 2026-12-12。12/7 の病院編（予約なしで受診・窓口の3割・健康診断・入院の長さ・お薬手帳・院内コンビニ）と、12/13 子育て編の「子どもの医療費」とは重ねず、場所を「薬局・ドラッグストア」にしぼった。数字は使っていない。目薬が訪日客のおみやげとして人気なのは旅行メディアでよく紹介される話（「爆買い」は表紙のつかみ）。漢方薬の一部は保険で処方される。米国の処方薬はオレンジ色のボトルで渡されることが多い。今週の検証（22時の回）の対象"
+}

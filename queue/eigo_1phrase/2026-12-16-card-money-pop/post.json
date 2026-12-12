@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-16",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：カードが使えない・両替で伝わらない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜カードが使えない！",
+      "bubble": "海外でいちばん\n焦るやつ",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>カード・両替の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "カードが通らない",
+          "ng": "My card can't pass.",
+          "right": "My card got declined.",
+          "right_sub": "マイ カード ゴット ディクラインド",
+          "icon": "a credit card with a red X on a card reader"
+        },
+        {
+          "left": "もう1回通して",
+          "ng": "Once more, please.",
+          "right": "Can you try it again?",
+          "right_sub": "キャン ユー トライ イット アゲイン",
+          "icon": "a card reader with a circular arrow"
+        },
+        {
+          "left": "別のカードで",
+          "ng": "Other card, OK?",
+          "right": "Let me try another card.",
+          "right_sub": "レット ミー トライ アナザー カード",
+          "icon": "two credit cards fanned out"
+        },
+        {
+          "left": "暗証番号を忘れた",
+          "ng": "I forgot secret number.",
+          "right": "I forgot my PIN.",
+          "right_sub": "アイ フォーガット マイ ピン",
+          "icon": "a keypad with a question mark"
+        },
+        {
+          "left": "ATMに吸われた",
+          "ng": "My card doesn't come back.",
+          "right": "The ATM ate my card!",
+          "right_sub": "ズィ エイティーエム エイト マイ カード",
+          "icon": "an ATM machine with a surprised face"
+        },
+        {
+          "left": "お金をおろしたい",
+          "ng": "I want to lower money.",
+          "right": "I need to get cash.",
+          "right_sub": "アイ ニード トゥ ゲット キャッシュ",
+          "icon": "an ATM with bills coming out"
+        },
+        {
+          "left": "細かくしてほしい",
+          "ng": "Make it small, please.",
+          "right": "Can I get smaller bills?",
+          "right_sub": "キャナイ ゲット スモーラー ビルズ",
+          "icon": "a big bill turning into several small bills"
+        },
+        {
+          "left": "手数料はかかる？",
+          "ng": "How much commission money?",
+          "right": "Is there a fee?",
+          "right_sub": "イズ ゼア ア フィー",
+          "icon": "a coin with a small plus sign"
+        },
+        {
+          "left": "現地のお金で払う",
+          "ng": "Local money, please.",
+          "right": "In local currency, please.",
+          "right_sub": "イン ロウカル カーレンスィ プリーズ",
+          "icon": "a card machine screen with two currency buttons"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "カードで困った？",
+      "bg": "A busy shopping street abroad with small shops and warm lights"
+    }
+  ],
+  "caption": "海外でカードが使えない…そのとき英語で言えますか？\nATM・両替・お店のレジで、焦ったときにそのまま使える言い方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ My card can't pass. → ○ My card got declined.\n✕ I want to lower money. → ○ I need to get cash.\n✕ My card doesn't come back. → ○ The ATM ate my card!（ATMに吸われた）\n\n海外のカード払いで「日本円で払うか、現地のお金で払うか」を聞かれたら、現地のお金を選ぶ方が手数料の上乗せが少ないことが多いと言われています（カード会社によって違います）。\n\n💬 いくつ言えたかコメントで\n📤 旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#旅行英語",
+    "#両替",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行】【リールだけ・12/16 21時台・pop・つかみ「それ、伝わってない」×カード・両替】11/26 旅行の回の「両替したい（change money）」・11/30 コンビニの回の「カード使えますか」「タッチ決済」とは重ねていない。The ATM ate my card! は実際によく使う口語。「現地のお金で払う方がよいことが多い」（いわゆる DCC）は一般的な旅行の注意としてキャプションだけに入れ、「カード会社によって違う」を添えた（具体的な率の数字は書いていない）。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

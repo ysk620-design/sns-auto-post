@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-18",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：入国審査で危ない英語 第2弾（職業・税関）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜入国審査②",
+      "bubble": "一緒に行く人に\n送ってあげて",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>入国・税関の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "（職業）主婦です",
+          "ng": "I'm a housekeeper.",
+          "right": "I'm a stay-at-home mom.",
+          "right_sub": "アイム ア ステイアットホウム マム",
+          "icon": "a cute mother character with an apron and a smile"
+        },
+        {
+          "left": "（職業）定年退職",
+          "ng": "I'm a retire.",
+          "right": "I'm retired.",
+          "right_sub": "アイム リタイアド",
+          "icon": "a relaxed older character in a garden chair"
+        },
+        {
+          "left": "薬を持っています",
+          "ng": "I have drugs.",
+          "right": "I have some medicine.",
+          "right_sub": "アイ ハヴ サム メディスン",
+          "icon": "a small pouch with medicine and a prescription"
+        },
+        {
+          "left": "申告する物はない",
+          "ng": "No problem!",
+          "right": "Nothing to declare.",
+          "right_sub": "ナッシング トゥ ディクレア",
+          "icon": "an airport customs desk with a green sign"
+        },
+        {
+          "left": "滞在は1週間",
+          "ng": "One week maybe.",
+          "right": "For a week.",
+          "right_sub": "フォー ア ウィーク",
+          "icon": "a calendar with seven days marked"
+        },
+        {
+          "left": "一人旅です",
+          "ng": "I'm one person.",
+          "right": "I'm traveling alone.",
+          "right_sub": "アイム トラヴェリング アロウン",
+          "icon": "a cute character with a backpack and a map"
+        },
+        {
+          "left": "新婚旅行です",
+          "ng": "Honeymoon travel.",
+          "right": "We're on our honeymoon.",
+          "right_sub": "ウィア オン アワ ハニームーン",
+          "icon": "two cute characters with a heart and suitcases"
+        },
+        {
+          "left": "帰りの便もあります",
+          "ng": "I have back ticket.",
+          "right": "I have a return ticket.",
+          "right_sub": "アイ ハヴ ア リターン ティケット",
+          "icon": "a plane ticket with a return arrow"
+        },
+        {
+          "left": "通訳をお願いできる？",
+          "ng": "Japanese, please.",
+          "right": "Can I get an interpreter?",
+          "right_sub": "キャナイ ゲッタン インタープリター",
+          "icon": "two chat bubbles with a small globe"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "入国審査で焦った？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "入国審査で「職業は？」と聞かれて「I'm a housekeeper.（主婦です）」…それ、「家政婦です＝働きに来た」と思われるかも。\n入国審査と税関で誤解されない答え方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I'm a housekeeper. → ○ I'm a stay-at-home mom.\n✕ I have drugs.（違法な薬に聞こえることも）→ ○ I have some medicine.\n✕ No problem! → ○ Nothing to declare.（申告する物はない）\n\n持っていく薬は、国によって持ち込みの決まりがあります。処方薬は元の容器のまま、英語の処方せんや説明書があると安心です（行き先の国の公式情報で確認してください）。答えは短く、正直にが基本です。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#入国審査",
+    "#海外旅行英語",
+    "#空港英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【検証：旅行】【リールだけ・12/18 7時台・pop・つかみ「それ、危ないかも」×入国・税関】12/6 入国審査の回（当たった回の第2弾）。前回の8行（出張・友だちの家・店を手伝う・お菓子・泊まる所・帰りの便の日付・聞き取れない・現金）とは重ねず、職業・薬・税関の申告にした（「帰りの便もあります」は前回の「帰りの便（日付）」と近いので、復習1行あつかい）。housekeeper は「家政婦・ハウスキーパー」の意味。drugs は薬全般にも使うが、空港では違法薬物に聞こえることもあるので medicine / medication が安心。参考：CBP Prohibited and Restricted Items https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items （2026-12-12確認。薬は元の容器・処方せん、申告の案内）。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}

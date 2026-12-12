@@ -1,0 +1,97 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-14",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "「もしもし」で減点 仕事の電話の言いかえ9選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜電話が苦手な人へ",
+      "bubble": "電話が怖い20代、\n実はかなり多い",
+      "title": "<span class=\"hl\">「もしもし」</span>で減点<br>仕事の電話の言いかえ9選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "電話に出る",
+          "ng": "もしもし",
+          "right": "はい、〇〇社の△△です",
+          "right_sub": "第一声で社名と名前",
+          "icon": "an office desk phone ringing"
+        },
+        {
+          "left": "名前が聞き取れない",
+          "ng": "えっ？もう一回…",
+          "right": "恐れ入ります、お名前をもう一度",
+          "right_sub": "聞き返すのは失礼じゃない",
+          "icon": "an ear with small sound waves"
+        },
+        {
+          "left": "取りつぐとき",
+          "ng": "ちょっと待ってください",
+          "right": "少々お待ちください",
+          "right_sub": "保留ボタンも忘れずに",
+          "icon": "a hold button glowing on a phone"
+        },
+        {
+          "left": "担当が電話中",
+          "ng": "今ほかの電話に出てて…",
+          "right": "あいにく別の電話に出ております",
+          "right_sub": "くだけた言い方は社外で目立つ",
+          "icon": "two phones side by side"
+        },
+        {
+          "left": "折り返しの提案",
+          "ng": "またかけてもらえますか",
+          "right": "折り返しお電話いたしましょうか",
+          "right_sub": "こちらからかけるのが基本",
+          "icon": "a curved arrow around a phone"
+        },
+        {
+          "left": "番号を聞く",
+          "ng": "番号教えてください",
+          "right": "お電話番号をうかがえますか",
+          "right_sub": "「念のため」で角が立たない",
+          "icon": "a memo pad with phone numbers"
+        },
+        {
+          "left": "伝言を受けた",
+          "ng": "わかりました、伝えます",
+          "right": "〇〇に申し伝えます",
+          "right_sub": "最後に自分の名前を名乗る",
+          "icon": "a sticky note on a computer screen"
+        },
+        {
+          "left": "声が聞こえない",
+          "ng": "聞こえないんですけど",
+          "right": "お電話が少し遠いようです",
+          "right_sub": "相手のせいにしない言い方",
+          "icon": "a phone with a weak signal icon"
+        },
+        {
+          "left": "切るとき",
+          "ng": "はーい（ガチャ）",
+          "right": "失礼いたします",
+          "right_sub": "相手が切ってから静かに置く",
+          "icon": "a phone receiver placed gently"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "電話、得意？苦手？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "電話が鳴るとドキッとする同期に送ってあげて。\n仕事の電話は、決まった言い方を覚えてしまえば怖くありません。最初の一言と最後の一言だけでも、印象はかなり変わります。\n\n✅ 「もしもし」→「はい、〇〇社の△△です」\n✅ 「またかけてもらえますか」→「折り返しお電話いたしましょうか」\n✅ 「聞こえないんですけど」→「お電話が少し遠いようです」\n\n電話、得意？苦手？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "言いかえ表（pop）。電話の場面。12/8の敬語の回の「社外の電話で〇〇はただいま席を外しています」とは別の場面だけにした。【話題の出どころ】Xで「電話が怖い若手（電話恐怖症）」が定期的に話題になり、ビジネスメディアでも「若手の電話対応 NGワード」が定番記事。知恵袋にも「会社の電話 もしもし はダメ？」の質問が多い。bubble の「かなり多い」は調査の数字ではなく、話題になっている傾向の言い方（気になる場合は「苦手な人、多いです」などに）。数字・制度の話はないので出典なし"
+}

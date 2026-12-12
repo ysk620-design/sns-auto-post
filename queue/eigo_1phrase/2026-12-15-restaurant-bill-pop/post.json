@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-15",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：レストランのお会計とチップで失礼にならない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜レストランのお会計とチップ",
+      "bubble": "チップで\n毎回あせる人へ",
+      "title": "それ、<span class=\"hl\">失礼かも</span><br>お会計の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "別々に払います",
+          "ng": "Separately pay.",
+          "right": "Separate checks, please.",
+          "right_sub": "セパレット チェックス プリーズ",
+          "icon": "two small receipts side by side"
+        },
+        {
+          "left": "チップ込みですか？",
+          "ng": "Is chip included?",
+          "right": "Is the tip included?",
+          "right_sub": "イズ ザ ティップ インクルーディッド",
+          "icon": "a receipt with a few coins on top"
+        },
+        {
+          "left": "チップはいくら？",
+          "ng": "How much chip?",
+          "right": "How much should I tip?",
+          "right_sub": "ハウ マッチ シュダイ ティップ",
+          "icon": "a tip jar with coins"
+        },
+        {
+          "left": "席で払えますか？",
+          "ng": "Can I pay at seat?",
+          "right": "Can I pay at the table?",
+          "right_sub": "キャナイ ペイ アット ザ テイブル",
+          "icon": "a restaurant table with a card machine"
+        },
+        {
+          "left": "計算が違うかも",
+          "ng": "Calculation is wrong.",
+          "right": "I think there's a mistake.",
+          "right_sub": "アイ スィンク ゼアズ ア ミステイク",
+          "icon": "a receipt with a magnifying glass"
+        },
+        {
+          "left": "これ頼んでない",
+          "ng": "I don't order this.",
+          "right": "I didn't order this.",
+          "right_sub": "アイ ディドゥント オーダー ディス",
+          "icon": "a plate of food with a small question mark"
+        },
+        {
+          "left": "この料金は何？",
+          "ng": "What is this money?",
+          "right": "What's this charge for?",
+          "right_sub": "ワッツ ディス チャージ フォー",
+          "icon": "a receipt with one line circled"
+        },
+        {
+          "left": "お水（無料の）を",
+          "ng": "Water, please.",
+          "right": "Can I get tap water?",
+          "right_sub": "キャナイ ゲット タップ ウォーター",
+          "icon": "a glass of water from a jug"
+        },
+        {
+          "left": "残りを持ち帰りたい",
+          "ng": "Can I take out the rest?",
+          "right": "Can I get a box?",
+          "right_sub": "キャナイ ゲッタ ボックス",
+          "icon": "a takeout box with leftovers"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "チップで迷った？",
+      "bg": "A cozy restaurant with warm lights and wooden tables"
+    }
+  ],
+  "caption": "海外のレストランのお会計、チップを「chip」と言っていませんか？（chip はポテトチップスの意味に）\nお会計とチップで迷わない言い方をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Is chip included? → ○ Is the tip included?\n✕ I don't order this. → ○ I didn't order this.\n✕ Water, please. → ○ Can I get tap water?（水道水なら無料のことが多い）\n\nチップの習慣や相場は国・お店で大きく違います（チップがいらない国も、サービス料が最初から入っているお店もあります）。迷ったら Is the tip included? と聞くのがいちばん確実です。\n\n💬 いくつ言えたかコメントで\n📤 旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#レストラン英語",
+    "#海外旅行英語",
+    "#チップ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：旅行】【リールだけ・12/15 21時台・pop・つかみ「それ、失礼かも」×お会計】11/24 お店の回（お会計お願いします・割り勘・ごちそうさま・持ち帰りで）と12/2 注文の回とは重ねていない（「持ち帰りで」ではなく「残りを持ち帰り」）。tap water は国やお店で無料かどうかが違うので、キャプションは「〜ことが多い」。チップの相場の数字は国で違うので入れていない。 【検証】今週の英語の検証（plans/2026-12-13.md）：7時・21時の pop 14本を、旅行で困る場面10本・それ以外4本に分けた。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の同じ形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は両方のグループに散らした（12/12の判定どおり、つかみでは差が出ないので場面だけを比べる）。"
+}
