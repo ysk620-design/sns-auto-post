@@ -117,7 +117,19 @@ jobs:
             exit 0
           fi
           git commit -m "スライド画像を作成"
-          git push
+          # 実行中にほかのマージやプッシュでブランチが進むと push が拒否されるので、
+          # 最新を取り込んで3回までやり直す
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "プッシュが拒否されました。最新を取り込んでやり直します（${i}回目）"
+            if ! { git fetch -q --depth=50 origin "$GITHUB_REF_NAME" && git rebase FETCH_HEAD; }; then
+              git rebase --abort 2>/dev/null || true
+              echo "::warning::最新の変更と画像がぶつかったので、この実行の保存は見送ります（後から走る実行で作り直されます）"
+              exit 0
+            fi
+          done
+          echo "::error::3回やり直してもプッシュできませんでした"
+          exit 1
 
       - name: プルリクエストに投稿プレビューを貼る
         if: github.event_name == 'push' && github.ref_name != 'main'
