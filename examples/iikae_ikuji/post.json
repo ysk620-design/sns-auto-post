@@ -1,0 +1,93 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-20",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "子どもへの声かけ言いかえ（早くして編）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "それ、逆効果かも｜第1弾",
+      "title": "毎朝言ってる<br>「<span class=\"hl\">早くして！</span>」<br>言いかえ10選",
+      "bubble": "怒る回数が\n減る言い方",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "早くして！",
+          "right": "長い針が6で出発ね",
+          "right_sub": "時間を目で見せる",
+          "icon": "a child's wall clock with a big hand pointing at six"
+        },
+        {
+          "left": "何回言ったらわかるの",
+          "right": "どうしたら覚えられる？",
+          "right_sub": "責めずに一緒に考える",
+          "icon": "a parent and child thinking together with a light bulb"
+        },
+        {
+          "left": "走らないで！",
+          "right": "ここは歩こうね",
+          "right_sub": "「しないで」より「してほしいこと」",
+          "icon": "small footprints walking on a path"
+        },
+        {
+          "left": "ダメ！",
+          "right": "〇〇ならいいよ",
+          "right_sub": "できることを示す",
+          "icon": "a green check mark sign held by a small hand"
+        },
+        {
+          "left": "泣かないの",
+          "right": "悔しかったんだね",
+          "right_sub": "気持ちに名前をつける",
+          "icon": "a small child hugging a teddy bear with a tear"
+        },
+        {
+          "left": "すごいね！",
+          "right": "最後までやったね",
+          "right_sub": "結果より過程をほめる",
+          "icon": "a finished child's puzzle with a small star"
+        },
+        {
+          "left": "片付けなさい",
+          "right": "赤と青どっちから？",
+          "right_sub": "選ばせると動きやすい",
+          "icon": "a red toy box and a blue toy box side by side"
+        },
+        {
+          "left": "お兄ちゃんでしょ",
+          "right": "手伝ってくれて助かった",
+          "right_sub": "役割より行動を認める",
+          "icon": "an older child holding a baby bottle helping"
+        },
+        {
+          "left": "もう置いてくよ！",
+          "right": "あと3回すべったら帰ろう",
+          "right_sub": "おどしより見通し",
+          "icon": "a playground slide with three small flags"
+        },
+        {
+          "left": "ちゃんとして",
+          "right": "靴をそろえようね",
+          "right_sub": "何をするか具体的に",
+          "icon": "a pair of small kids shoes neatly lined up"
+        }
+      ],
+      "note": "※子育ての本や専門家がよくすすめる言い方の一例。合う言い方は子どもによって違います",
+      "ask": "どれ言っちゃってる？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor"
+    }
+  ],
+  "caption": "「早くして！」を言わずに済んだ朝、ありますか？\n毎朝つい言ってしまう一言を、子どもが動きやすい言い方に言いかえました。\n\n✕ 早くして！ → ○ 長い針が6になったら出発ね\n✕ 走らないで！ → ○ ここは歩こうね\n✕ 泣かないの → ○ 悔しかったんだね\n\n「しないで」より「してほしいこと」を伝えると、子どもは動きやすいと言われています。合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言っちゃってる？番号で教えてください\n📌 保存して、明日の朝つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#ワーママ"
+  ],
+  "review_notes": "【見本】新アカウントの1本目の形。言いかえ表（pop）。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる"
+}

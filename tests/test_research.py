@@ -42,6 +42,21 @@ class ResearchTest(unittest.TestCase):
         self.assertFalse(ng["ok"])
         self.assertIn("Invalid user id", ng["error"])
 
+    def test_parse_hashtags(self):
+        self.assertEqual(research.parse_hashtags("#子育て, 声かけ、#子育て 育児"), ["子育て", "声かけ", "育児"])
+        self.assertEqual(len(research.parse_hashtags(",".join(f"t{i}" for i in range(9)))), research.MAX_HASHTAGS)
+
+    def test_collect_hashtags(self):
+        class Fake:
+            def _call(self, method, path, params):
+                if path == "ig_hashtag_search":
+                    return {"data": [{"id": "h1"}]} if params["q"] == "ok" else {"data": []}
+                return {"data": [{"id": "m1", "like_count": 3}]}
+        out = research.collect_hashtags(Fake(), "me", ["ok", "none"])["hashtags"]
+        self.assertTrue(out[0]["ok"])
+        self.assertEqual(out[0]["media"][0]["id"], "m1")
+        self.assertFalse(out[1]["ok"])
+
     @unittest.skipUnless(shutil.which("openssl"), "openssl がない")
     def test_encrypt_roundtrip(self):
         with tempfile.TemporaryDirectory() as tmp:

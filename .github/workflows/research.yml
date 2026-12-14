@@ -8,11 +8,11 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "research（他アカウント調査）か insights（自分のアカウントの分析）"
+        description: "research（他アカウント調査）・insights（自分のアカウントの分析）・hashtags（ハッシュタグの人気投稿）"
         required: false
         default: "research"
       targets:
-        description: "調べるユーザーネーム（カンマ区切り。ログには出ません。insights では不要）"
+        description: "調べるユーザーネーム、hashtags ではハッシュタグ（カンマ区切り。ログには出ません。insights では不要）"
         required: false
         default: ""
       pubkey:
