@@ -1,0 +1,42 @@
+name: 投稿の見張り
+
+# GitHub の定時実行（schedule）は混んでいると何時間も飛ぶので、1つのジョブが5時間半動き続けて
+# 15分おきに投稿するものがあるか確かめ、あれば publish.yml を起動する。
+# 終わる前に自分をもう一度起動するので途切れない。鎖が切れても下の cron が動いたときにまた始まる。
+# 仕組みの説明は autopost/watch.py の先頭。公開リポジトリなので Actions の時間はかからない（無料）。
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write   # publish.yml と watch.yml を起動するため
+
+concurrency:
+  group: watch
+  cancel-in-progress: false   # 見張り中に来た分は待たせて、終わったらすぐ次が始まる
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # 「トークンが登録されているか」の判定に使うだけ（見張りは投稿しない）
+      IG_TOKEN_EIGO_1PHRASE: ${{ secrets.IG_TOKEN_EIGO_1PHRASE }}
+      IG_TOKEN_GENSEN_OTOKU: ${{ secrets.IG_TOKEN_GENSEN_OTOKU }}
+      IG_TOKEN_SHIGOTO_NO_SA: ${{ secrets.IG_TOKEN_SHIGOTO_NO_SA }}
+      IG_TOKEN_KYOKOU_ZUKAN: ${{ secrets.IG_TOKEN_KYOKOU_ZUKAN }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: 15分おきに確認して、投稿するものがあれば publish を起動
+        run: python -m autopost.watch

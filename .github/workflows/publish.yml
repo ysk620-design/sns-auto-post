@@ -5,6 +5,7 @@ on:
     # 毎時17分に確認して、各アカウントの投稿時間（accounts/*.json の post_hour_jst）なら投稿する
     - cron: "17 * * * *"
     - cron: "47 * * * *"  # GitHubの定時実行が飛ぶことがあるので、30分ずらしてもう1回確認する（12/12）
+    # 定時実行は1日1〜2回しか動かない日もあるので、主役は見張りジョブ（watch.yml）が15分おきに起動する分（12/14）
   workflow_dispatch:
     inputs:
       account:
@@ -12,9 +13,9 @@ on:
         required: false
         default: ""
       mode:
-        description: "dry-run＝投稿せずに内容の確認だけ / now＝時間に関係なく今すぐ投稿"
+        description: "dry-run＝投稿せずに内容の確認だけ / now＝時間に関係なく今すぐ投稿 / auto＝定時と同じ（投稿時間なら投稿。見張りジョブが使う）"
         type: choice
-        options: [dry-run, now]
+        options: [dry-run, now, auto]
         default: dry-run
 
 permissions:

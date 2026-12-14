@@ -65,7 +65,7 @@
 - 投稿のPRは本人がマージする。音楽ファイルはコミットしない
 - Instagramをスクレイピング・自動操作しない（競合はスクショか business discovery のAPIだけ）。自動いいね・自動コメントはしない
 - 子どもの年齢・顔はぼかす。ideas.md は公開。紹介URL（アメックスなど）は投稿に載せない
-- 手順の細かい落とし穴：`gh workflow run` は使えない（REST で dispatch）。research-data は `git fetch -f` で取る。queue に不正な投稿が1つでもあると全部の画像づくりが止まる。publish は1時間ごとで40分ほど遅れることがあり、3時間の枠を過ぎた投稿は飛ばされる
+- 手順の細かい落とし穴：`gh workflow run` は使えない（REST で dispatch）。research-data は `git fetch -f` で取る。queue に不正な投稿が1つでもあると全部の画像づくりが止まる。GitHub の定時実行は飛ぶことがある（12/11〜12/13は1日1〜2回しか動かなかった）ので、見張りジョブ（watch.yml、15分おき・自分で起動し直す）が publish を起動する。それでも投稿が止まっていたら、Actions の「投稿の見張り」が動いているか確かめ、止まっていれば REST で watch.yml を dispatch する。3時間の枠を過ぎた投稿は飛ばされる
 
 ## 7. 本人の好み（やり取り）
 
