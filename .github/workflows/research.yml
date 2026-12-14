@@ -30,6 +30,10 @@ on:
         description: "insights で集める日数（最大28）"
         required: false
         default: "7"
+      end_offset_days:
+        description: "insights の期間の終わりを何日前にするか（フォロー数が確定していない直近の日を外す。最大7）"
+        required: false
+        default: "0"
 
 permissions:
   contents: write

@@ -170,6 +170,8 @@ def collect_hashtags(client: Client, ig_user_id: str, tags: list[str], limit: in
 # ---------- 自分のアカウントのインサイト ----------
 
 MEDIA_METRICS = ["reach", "saved", "shares", "views", "total_interactions", "likes", "comments"]
+# 投稿ごとのフォロー・プロフィール訪問（種類によっては取れない。取れないものは insight_errors に入る）
+FOLLOW_METRICS = ["follows", "profile_visits"]
 REEL_METRICS = ["ig_reels_avg_watch_time"]
 ACCOUNT_METRICS = ["reach", "views", "profile_views", "accounts_engaged", "total_interactions",
                    "follows_and_unfollows", "profile_links_taps"]
@@ -209,8 +211,9 @@ def _metrics(client: Client, path: str, metrics: list[str], extra: dict | None =
     return vals, errs
 
 
-def collect_insights(client: Client, ig_user_id: str, days: int, now: datetime) -> dict:
-    until = int(now.timestamp())
+def collect_insights(client: Client, ig_user_id: str, days: int, now: datetime, end_offset_days: int = 0) -> dict:
+    """end_offset_days：期間の終わりを何日前にするか（follower_count が確定していない直近の日を外すため）"""
+    until = int(now.timestamp()) - end_offset_days * 86400
     since = until - days * 86400
     profile = client._call("GET", ig_user_id, {"fields": "username,followers_count,follows_count,media_count"})
     period = {"period": "day", "metric_type": "total_value", "since": since, "until": until}
@@ -221,11 +224,11 @@ def collect_insights(client: Client, ig_user_id: str, days: int, now: datetime) 
         account["reach_by_follow_type"] = _values(resp).get("reach")
     except InstagramError as e:
         account_errors["reach_by_follow_type"] = str(e)[:160]
-    try:  # フォロワー数の日ごとの増減（直近30日まで）
+    try:  # 日ごとの新しいフォロー数（直近30日まで）。日は米国太平洋時間の区切りで、end_time（UTC）はその日の終わり
         resp = client._call("GET", f"{ig_user_id}/insights", {"metric": "follower_count", "period": "day",
                                                                "since": max(since, until - 29 * 86400),
                                                                "until": until})
-        account["follower_count_daily"] = [(v.get("end_time", "")[:10], v.get("value"))
+        account["follower_count_daily"] = [(v.get("end_time", ""), v.get("value"))
                                            for d in resp.get("data") or [] for v in d.get("values") or []]
     except InstagramError as e:
         account_errors["follower_count_daily"] = str(e)[:160]
@@ -238,7 +241,7 @@ def collect_insights(client: Client, ig_user_id: str, days: int, now: datetime) 
         ts = datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
         if ts.timestamp() < since - 7 * 86400:  # 報告期間の少し前までの投稿も、伸び続けていることがあるので見る
             continue
-        metrics = MEDIA_METRICS + (REEL_METRICS if m.get("media_product_type") == "REELS" else [])
+        metrics = MEDIA_METRICS + FOLLOW_METRICS + (REEL_METRICS if m.get("media_product_type") == "REELS" else [])
         m["insights"], errs = _metrics(client, f"{m['id']}/insights", metrics)
         if errs:
             m["insight_errors"] = errs
@@ -246,16 +249,18 @@ def collect_insights(client: Client, ig_user_id: str, days: int, now: datetime) 
     return {**profile, "account": account, "account_errors": account_errors, "media": media}
 
 
-def run_insights(days: int) -> dict:
+def run_insights(days: int, end_offset_days: int = 0) -> dict:
     now = datetime.now().astimezone()
-    out = {"fetched_at": config.now_jst().isoformat(timespec="seconds"), "days": days, "accounts": []}
+    out = {"fetched_at": config.now_jst().isoformat(timespec="seconds"), "days": days,
+           "end_offset_days": end_offset_days, "accounts": []}
     for handle, cfg in config.load_accounts().items():
         token = config.get_token(cfg)
         if not cfg.get("enabled", True) or not token or not cfg.get("ig_user_id"):
             continue
         try:
             out["accounts"].append({"ok": True, **collect_insights(Client(token, cfg["ig_user_id"]),
-                                                                   cfg["ig_user_id"], days, now)})
+                                                                   cfg["ig_user_id"], days, now,
+                                                                   end_offset_days)})
         except InstagramError as e:
             out["accounts"].append({"ok": False, "username": handle, "error": str(e)[:300]})
     return out
@@ -276,7 +281,8 @@ def run_collect(out_dir: Path) -> int:
             print("::error::pubkey（公開鍵）を入力してください")
             return 1
         days = max(1, min(int(inputs.get("days") or 7), 28))
-        result = run_insights(days)
+        offset = max(0, min(int(inputs.get("end_offset_days") or 0), 7))
+        result = run_insights(days, offset)
         encrypt(gzip.compress(json.dumps(result, ensure_ascii=False).encode()), pub_pem, out_dir)
         ok = sum(1 for a in result["accounts"] if a["ok"])
         _write_meta(out_dir, inputs, pub_pem, len(result["accounts"]), ok)
