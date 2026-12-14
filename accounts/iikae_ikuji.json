@@ -1,0 +1,40 @@
+{
+  "handle": "iikae_ikuji",
+  "name": "言いかえ育児｜子どもに伝わる声かけ",
+  "ig_user_id": "",
+  "token_secret": "IG_TOKEN_IIKAE_IKUJI",
+  "enabled": false,
+  "post_hour_jst": 21,
+  "post_window_hours": 3,
+  "series": "言いかえ育児",
+  "reel": {
+    "enabled": false,
+    "delay_days": 1,
+    "post_hour_jst": 12,
+    "post_window_hours": 3,
+    "share_to_feed": false
+  },
+  "theme": {
+    "main": "#3d5a80",
+    "base": "#fffaf3",
+    "accent": "#ee6c4d",
+    "accent_soft": "#ffd6a5",
+    "muted": "#98a6b8",
+    "ink": "#293241",
+    "hot": "#e63946"
+  },
+  "matome_follow": "フォローで、伝わる声かけを毎日",
+  "reel_follow": "子どもに伝わる言いかえが毎日わかる",
+  "reel_save": "保存して明日の朝つかってね",
+  "art": {
+    "style": "clay",
+    "backgrounds": [
+      "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "A warm Japanese genkan entrance with small kids shoes in the morning light",
+      "A sunny Japanese park playground in soft afternoon light"
+    ]
+  },
+  "reel_only_seconds": [
+    7
+  ]
+}

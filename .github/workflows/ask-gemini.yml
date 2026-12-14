@@ -1,0 +1,35 @@
+name: Geminiに文書を点検してもらう
+
+# 数字の集め方の決まり（docs/metrics.md）を変えたプルリクエストで、Gemini に定義の点検を頼み、コメントで返す。
+
+on:
+  pull_request:
+    paths:
+      - "docs/metrics.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Gemini に点検してもらう
+        run: python -m autopost.ask_gemini docs/metrics.md > /tmp/answer.md
+
+      - name: プルリクエストにコメントする
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr comment ${{ github.event.pull_request.number }} --repo ${{ github.repository }} --body-file /tmp/answer.md
