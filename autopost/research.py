@@ -170,7 +170,7 @@ def collect_hashtags(client: Client, ig_user_id: str, tags: list[str], limit: in
 # ---------- 自分のアカウントのインサイト ----------
 
 MEDIA_METRICS = ["reach", "saved", "shares", "views", "total_interactions", "likes", "comments"]
-# 投稿ごとのフォロー・プロフィール訪問（種類によっては取れない。取れないものは insight_errors に入る）
+# 投稿ごとのフォロー・プロフィール訪問。リールは API が対応していない（2026-12 に確認、#100 エラー）ので、リール以外だけで取る
 FOLLOW_METRICS = ["follows", "profile_visits"]
 REEL_METRICS = ["ig_reels_avg_watch_time"]
 ACCOUNT_METRICS = ["reach", "views", "profile_views", "accounts_engaged", "total_interactions",
@@ -241,7 +241,8 @@ def collect_insights(client: Client, ig_user_id: str, days: int, now: datetime, 
         ts = datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
         if ts.timestamp() < since - 7 * 86400:  # 報告期間の少し前までの投稿も、伸び続けていることがあるので見る
             continue
-        metrics = MEDIA_METRICS + FOLLOW_METRICS + (REEL_METRICS if m.get("media_product_type") == "REELS" else [])
+        reel = m.get("media_product_type") == "REELS"
+        metrics = MEDIA_METRICS + (REEL_METRICS if reel else FOLLOW_METRICS)
         m["insights"], errs = _metrics(client, f"{m['id']}/insights", metrics)
         if errs:
             m["insight_errors"] = errs
