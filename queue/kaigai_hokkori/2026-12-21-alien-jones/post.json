@@ -35,7 +35,7 @@
       "title": "本当の理由は",
       "mood": "love",
       "say": "日本は第2のふるさと",
-      "nar": "大学で歌舞伎を学び、来日のたびに観劇。<br>月岡芳年の浮世絵を34枚持っている。",
+      "nar": "大学で歌舞伎を学び、<br>来日のたびに劇場へ通う。",
       "art": "Inside a traditional Japanese kabuki theater, the tall man seen from behind sits in the audience on the right, watching colorful kabuki actors on a bright stage with painted scenery"
     },
     {
@@ -69,14 +69,14 @@
     ]
   ],
   "stat": {
-    "l1": "演じた職業",
-    "n1": "70以上",
-    "l2": "シリーズ",
-    "n2": "第95弾",
-    "msg": "CMを作る人たちと働くのが<br>とても楽しい、と本人は語っている。",
-    "src": "出典：nippon.com（2020年）、TRILL（2026年）、シネマトゥデイ（2008年）"
+    "l1": "集めた月岡芳年の浮世絵",
+    "n1": "34枚",
+    "l2": "日本に来る回数",
+    "n2": "年2回",
+    "msg": "「CMを作る人たちと働くのが<br>とても楽しい」と本人は語っている。",
+    "src": "出典：女性セブン（2013年）、シネマトゥデイ（2008年）"
   },
-  "cta": "宇宙人ジョーンズの<br>いちばん好きな<br>職業はどれ？",
+  "cta": "このCM、<br>見たことある人は<br>☕でコメントしてね",
   "reel_script": {
     "comments": [
       [
@@ -104,8 +104,8 @@
       "アメリカの記者は、「本人が心から楽しんでいるのが伝わる」",
       "同じ記者は、「日本を本当に知っている人だと感じる」",
       "アメリカのカルチャー誌は、「そりゃ長年続けるわけだ」",
-      "実はシリーズは第95弾。本人は、作る人たちと働くのがとても楽しいと語っています。",
-      "宇宙人ジョーンズの、いちばん好きな職業はどれ？　コメントで教えてね。"
+      "実は浮世絵を34枚も集めるほどの日本好き。CMを作る人たちと働くのがとても楽しいと語っています。",
+      "このCM、見たことある人は、コーヒーの絵文字でコメントしてね。"
     ]
   },
   "sources": [
@@ -117,7 +117,7 @@
     "Kotaku（Brian Ashcraft、2012年／2022年更新）：genuinely seems to enjoy doing them／knows more about Japan than simply how to order good sushi／Some of the commercials are even kind of touching https://kotaku.com/this-man-loves-japan-his-name-is-tommy-lee-jones-5936480",
     "The A.V. Club（2019-05-01）：No wonder Jones has remained loyal to Boss for so long https://www.avclub.com/tommy-lee-jones-remains-committed-to-his-calling-as-the-1834445682"
   ],
-  "caption": "『メン・イン・ブラック』『逃亡者』のアカデミー賞俳優トミー・リー・ジョーンズが、缶コーヒーのCMで宇宙人ジョーンズを演じて約20年。なぜ日本のCMを続けるのか、本人の言葉をたどると…\n大学で歌舞伎を学び、浮世絵を集め、「日本は第2のふるさと」と語るほどの日本好きでした。\n\nアメリカの記者いわく「無表情なのに、本人が心から楽しんでいるのが伝わる」。\n本人も「あのCMを作っている人たちと働くのはとても楽しい」と話しています（2008年のインタビュー）。\n\n💬 宇宙人ジョーンズのいちばん好きな職業はどれ？\n📌 保存して友だちにシェア\n🌏 海外が驚いた日本のいい話を毎日お届け → @kaigai_hokkori",
+  "caption": "『メン・イン・ブラック』『逃亡者』のアカデミー賞俳優トミー・リー・ジョーンズが、缶コーヒーのCMで宇宙人ジョーンズを演じて約20年。なぜ日本のCMを続けるのか、本人の言葉をたどると…\n大学で歌舞伎を学び、浮世絵を集め、「日本は第2のふるさと」と語るほどの日本好きでした。\n\nアメリカの記者いわく「無表情なのに、本人が心から楽しんでいるのが伝わる」。\n本人も「あのCMを作っている人たちと働くのはとても楽しい」と話しています（2008年のインタビュー）。\n\n💬 このCM、見たことある人は☕でコメントしてね\n📌 保存して友だちにシェア\n🌏 海外が驚いた日本のいい話を毎日お届け → @kaigai_hokkori",
   "hashtags": [
     "#海外の反応",
     "#トミーリージョーンズ",
