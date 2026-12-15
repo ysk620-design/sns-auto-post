@@ -1,0 +1,129 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-21",
+  "type": "story",
+  "title": "ハリウッド俳優が日本のCMに20年出る理由",
+  "icon": "coffee",
+  "burst": "WHY?!",
+  "top": "アカデミー賞俳優が…",
+  "big": "日本のCMを<br>20年やめない理由",
+  "big_size": 96,
+  "chat_title": "<em>宇宙人ジョーンズ</em>を<br>20年続ける理由に→ 海外は…",
+  "art": {
+    "cast": "The man: a tall older man in a dark suit and dark tie, always shown from behind or as a dark silhouette, his face never visible. The film crew: a few cheerful Japanese staff in casual work clothes with cameras, lights and clipboards.",
+    "cover": "At dusk on a Tokyo street, the tall man in a dark suit seen from behind, holding a plain unlabeled coffee can, looking up at a tiny glowing UFO in the orange sky over the city",
+    "end": "The tall man seen from behind sitting on a bench at sunset next to a plain unbranded Japanese vending machine, a plain coffee can beside him, the Japanese film crew waving warmly in the distance"
+  },
+  "scenes": [
+    {
+      "title": "宇宙人役に大抜擢",
+      "mood": "think",
+      "prop": "coffee",
+      "say": "セリフは全部、日本語",
+      "nar": "2006年、缶コーヒーのCMで<br>地球を調べる宇宙人の役に。",
+      "art": "On a Japanese film set made to look like an ordinary office, the tall man stands on the right seen from behind, facing cameras and lights while the cheerful Japanese crew gives a thumbs up"
+    },
+    {
+      "title": "職業は70以上",
+      "mood": "happy",
+      "prop": "question",
+      "say": "好きなのは斬られ役の侍",
+      "nar": "侍、タクシー運転手、相撲の行司…<br>20年で第95弾まで続いている。",
+      "art": "A backstage costume rack full of Japanese work costumes: samurai armor, a taxi driver cap, a sumo referee robe, a white doctor coat; the tall man on the right, seen from behind, reaches for the samurai armor"
+    },
+    {
+      "title": "本当の理由は",
+      "mood": "love",
+      "say": "日本は第2のふるさと",
+      "nar": "大学で歌舞伎を学び、<br>来日のたびに劇場へ通う。",
+      "art": "Inside a traditional Japanese kabuki theater, the tall man seen from behind sits in the audience on the right, watching colorful kabuki actors on a bright stage with painted scenery"
+    },
+    {
+      "title": "年に2回の“帰国”",
+      "mood": "happy",
+      "say": "日本に住んでいるのと同じ",
+      "nar": "京都で観光、北海道で釣り、<br>沖縄でダイビング。",
+      "art": "The tall man seen from behind, now in a casual jacket, fly fishing in a clear river in Hokkaido with snowy mountains, on the right side of the panel, peaceful and happy posture"
+    }
+  ],
+  "comments": [
+    [
+      "🇺🇸",
+      "アメリカのゲーム・カルチャーサイトの記者",
+      "無表情なのに、本人が心から楽しんでいるのが伝わる"
+    ],
+    [
+      "🇺🇸",
+      "同じ記者",
+      "お寿司の頼み方どころじゃなく、日本を知っている人だと感じる"
+    ],
+    [
+      "🇺🇸",
+      "同じ記者",
+      "じーんとくる回まである"
+    ],
+    [
+      "🇺🇸",
+      "アメリカのカルチャー誌",
+      "そりゃ長年このCMを続けるわけだ"
+    ]
+  ],
+  "stat": {
+    "l1": "集めた月岡芳年の浮世絵",
+    "n1": "34枚",
+    "l2": "日本に来る回数",
+    "n2": "年2回",
+    "msg": "「CMを作る人たちと働くのが<br>とても楽しい」と本人は語っている。",
+    "src": "出典：女性セブン（2013年）、シネマトゥデイ（2008年）"
+  },
+  "cta": "このCM、<br>見たことある人は<br>☕でコメントしてね",
+  "reel_script": {
+    "comments": [
+      [
+        "🇺🇸",
+        "アメリカの記者",
+        "本人が心から楽しんでいるのが伝わる"
+      ],
+      [
+        "🇺🇸",
+        "同じ記者",
+        "日本を本当に知っている人だと感じる"
+      ],
+      [
+        "🇺🇸",
+        "アメリカのカルチャー誌",
+        "そりゃ長年続けるわけだ"
+      ]
+    ],
+    "nar": [
+      "アカデミー賞俳優が、日本の缶コーヒーのCMを20年やめない。いったいなぜ？",
+      "2006年、地球を調べる宇宙人の役に。セリフはぜんぶ日本語。",
+      "さむらい、タクシー運転手、すもうの行司。演じた職業は70以上。",
+      "大学で歌舞伎を学び、日本は第2のふるさとだと語っている。",
+      "年に2回の来日。日本に住んでいるのと同じだと笑う。",
+      "アメリカの記者は、「本人が心から楽しんでいるのが伝わる」",
+      "同じ記者は、「日本を本当に知っている人だと感じる」",
+      "アメリカのカルチャー誌は、「そりゃ長年続けるわけだ」",
+      "実は浮世絵を34枚も集めるほどの日本好き。CMを作る人たちと働くのがとても楽しいと語っています。",
+      "このCM、見たことある人は、コーヒーの絵文字でコメントしてね。"
+    ]
+  },
+  "sources": [
+    "nippon.com（2020-10-05）宇宙人ジョーンズ15年目・福里真一さん：2006年開始、70以上の職業、日本語だけを話す、無表情が宇宙人らしいと起用 https://www.nippon.com/ja/japan-topics/b00139/",
+    "TRILL（2026-10-22）：2006年4月開始、2026年2月の新作が第95弾 https://trilltrill.jp/articles/5085910",
+    "シネマトゥデイ（2008-06-18）本人：あのCMを作っている人たちと働くのはとっても楽しい／歌舞伎や能を観る／好きなのは斬られ役の侍の回 https://www.cinematoday.jp/news/N0014216",
+    "シネマトゥデイ（2012-05-08）本人：日本は第2のふるさと／MIB3のプロモーションは日本だけ https://www.cinematoday.jp/news/N0041773",
+    "NEWSポストセブン（女性セブン 2013年8月）本人：大学で歌舞伎を学んだ、来日したら必ず観る、月岡芳年『月百姿』34点所有、年2回来日で日本に住んでいるのと同じ、京都・北海道の釣り・沖縄のダイビング https://www.news-postseven.com/archives/20130818_204948.html",
+    "Kotaku（Brian Ashcraft、2012年／2022年更新）：genuinely seems to enjoy doing them／knows more about Japan than simply how to order good sushi／Some of the commercials are even kind of touching https://kotaku.com/this-man-loves-japan-his-name-is-tommy-lee-jones-5936480",
+    "The A.V. Club（2019-05-01）：No wonder Jones has remained loyal to Boss for so long https://www.avclub.com/tommy-lee-jones-remains-committed-to-his-calling-as-the-1834445682"
+  ],
+  "caption": "『メン・イン・ブラック』『逃亡者』のアカデミー賞俳優トミー・リー・ジョーンズが、缶コーヒーのCMで宇宙人ジョーンズを演じて約20年。なぜ日本のCMを続けるのか、本人の言葉をたどると…\n大学で歌舞伎を学び、浮世絵を集め、「日本は第2のふるさと」と語るほどの日本好きでした。\n\nアメリカの記者いわく「無表情なのに、本人が心から楽しんでいるのが伝わる」。\n本人も「あのCMを作っている人たちと働くのはとても楽しい」と話しています（2008年のインタビュー）。\n\n💬 このCM、見たことある人は☕でコメントしてね\n📌 保存して友だちにシェア\n🌏 海外が驚いた日本のいい話を毎日お届け → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#トミーリージョーンズ",
+    "#宇宙人ジョーンズ",
+    "#親日家",
+    "#海外のほっこり話"
+  ],
+  "review_notes": "【当たり狙い】本人のアイデア。【漫画・12/21（月）20時台・来週の1本】実話。ふきだし・ナレーションの本人の言葉は、インタビュー記事の言葉を短くしたもの（作った発言はなし。出典は sources）。確認日 2026-12-15。絵は本人がGeminiで作った6コマ（assets/story/f6d2a3d60f66。後ろ姿・横顔のみで正面の顔なし、ロゴ・商品名なし）。キャプションでは実名と作品名を出し、画像には実名を出していない。【数字】第95弾は2026年2月時点（TRILL 2026-10-22）。それ以降に新作が出ていれば数字を更新。【読み方】「行司（ぎょうじ）」「月岡芳年（つきおかよしとし）」はナレーションに入れていない。"
+}
