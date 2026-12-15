@@ -1,0 +1,71 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 冬の家編 第2弾",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前｜冬の家編 第2弾",
+      "bubble": "部屋は寒いのに\nトイレは暖かい",
+      "title": "日本の冬の家<br><span class=\"hl\">トイレ</span>がいちばん暖かい!?",
+      "bg": "a softly blurred cozy Japanese bedroom with a futon on a winter night",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "窓の結露",
+          "icon": "a cold window wet with condensation drops on a winter morning",
+          "a": "日本：朝は窓がびしょびしょ",
+          "b": "海外：「家の中で雨？」"
+        },
+        {
+          "label": "窓にプチプチ",
+          "icon": "bubble wrap stuck on a window pane",
+          "a": "日本：すき間風に梱包材",
+          "b": "海外：「窓を荷造り？」"
+        },
+        {
+          "label": "電気毛布",
+          "icon": "an electric blanket with a small controller on a bed",
+          "a": "日本：布団だけ温める",
+          "b": "海外：「部屋は寒いまま？」"
+        },
+        {
+          "label": "暖房便座",
+          "icon": "a heated toilet seat with a control panel",
+          "a": "日本：便座だけ温かい",
+          "b": "海外：「トイレがいちばん暖かい」"
+        },
+        {
+          "label": "加湿器",
+          "icon": "a humidifier puffing steam in a room",
+          "a": "日本：乾燥対策に1部屋1台",
+          "b": "海外：「暖房より先に加湿？」"
+        },
+        {
+          "label": "寝る前のお風呂",
+          "icon": "a steaming Japanese bathtub at night",
+          "a": "日本：湯船で温まってから寝る",
+          "b": "欧米：シャワーだけの家も"
+        }
+      ],
+      "summary": {
+        "label": "日本の冬の暖まり方",
+        "big": "部屋より人"
+      },
+      "note": "※国・地域・家によって違います",
+      "ask": "家でいちばん寒いのは？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "前回の「日本の冬の家、海外から見るとほぼ外!?」の続きです。家全体は暖めないのに、便座・布団・湯船と、体がふれるところだけはしっかり温かい。それが日本の冬の家。\n\n✅ 暖房便座：海外から来た人が「トイレがいちばん暖かい」と驚く定番\n✅ 窓にプチプチ：すき間風と結露の対策\n✅ 寝る前のお風呂：湯船で温まってから布団へ\n\n💬 冬の家、いちばん寒いのはどこ？コメントで教えてね\n📤 冬は家でも寒い家族に送ってあげて\n📌 保存して、海外の友だちとの話のネタに\n👤 世界と日本のちがいを毎日 → @kaigai_hokkori",
+  "hashtags": [
+    "#日本では当たり前",
+    "#海外の反応",
+    "#冬の暮らし",
+    "#日本の家",
+    "#世界の文化"
+  ],
+  "review_notes": "【続編】【当たり狙い】12/14 7時「冬の家編」が2日目も大きく伸びたので、3日後の7時に第2弾（12/15夜）。もとの新幹線編は12/20 7時へ。前回（家じゅう暖房・二重窓・床暖房・石油ストーブ・家でも厚着・室温）と、12/2 冬編・12/8 冬グッズTier（こたつ・カイロ・はんてん・湯たんぽ）と重ならないものだけにした。海外の反応は特定の人の発言ではなく、よく言われる言い方として書いた。数字なし。"
+}

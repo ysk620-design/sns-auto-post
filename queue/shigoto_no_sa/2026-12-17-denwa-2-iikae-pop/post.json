@@ -1,0 +1,97 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "「〇〇さんいますか」で減点 電話の言いかえ第2弾",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜電話が苦手な人へ 第2弾",
+      "bubble": "かける側の電話、\nもっと怖くない？",
+      "title": "<span class=\"hl\">「〇〇さんいますか」</span>で減点<br>電話の言いかえ 第2弾",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "電話をかける",
+          "ng": "〇〇さんいますか",
+          "right": "△△社の□□と申します。〇〇様はいらっしゃいますか",
+          "right_sub": "先に名乗ってから",
+          "icon": "an office phone with a person dialing"
+        },
+        {
+          "left": "用件に入る前",
+          "ng": "（いきなり本題）",
+          "right": "今、お時間よろしいでしょうか",
+          "right_sub": "相手の都合をひと言",
+          "icon": "a wall clock in an office"
+        },
+        {
+          "left": "相手が名乗らない",
+          "ng": "どちら様ですか",
+          "right": "失礼ですが、どちら様でしょうか",
+          "right_sub": "「失礼ですが」をつける",
+          "icon": "a phone receiver with a question mark"
+        },
+        {
+          "left": "社外に上司の話",
+          "ng": "〇〇部長は今…",
+          "right": "部長の〇〇は…",
+          "right_sub": "社外には上司も呼び捨て",
+          "icon": "a name plate on an office desk"
+        },
+        {
+          "left": "答えがわからない",
+          "ng": "わからないです",
+          "right": "確認して折り返しご連絡いたします",
+          "right_sub": "その場で答えなくていい",
+          "icon": "a notebook with a checklist"
+        },
+        {
+          "left": "保留が長くなる",
+          "ng": "（ずっと保留）",
+          "right": "お待たせいたしました",
+          "right_sub": "長くなるなら一度戻る",
+          "icon": "a hold button glowing on a phone"
+        },
+        {
+          "left": "留守電になった",
+          "ng": "（無言で切る）",
+          "right": "△△社の□□です。改めてお電話いたします",
+          "right_sub": "名前と用件をひと言",
+          "icon": "a voicemail icon on a phone screen"
+        },
+        {
+          "left": "かけ間違いが来た",
+          "ng": "違います（ガチャ）",
+          "right": "番号をお間違えではないでしょうか",
+          "right_sub": "会社の印象も守る",
+          "icon": "a phone with a wrong number symbol"
+        },
+        {
+          "left": "切る前に確認",
+          "ng": "じゃあそういうことで",
+          "right": "念のため復唱いたします",
+          "right_sub": "日時と数字はくり返す",
+          "icon": "a memo pad with a date and time"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "かける電話、平気？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "電話をかけるのが怖い同期に送ってあげて。\n前回の「電話に出るとき」の続きで、今回は「かける側」と「困ったとき」です。最初に名乗る、最後に復唱する。この2つだけでも、相手の安心感がまったく違います。\n\n✅ 「〇〇さんいますか」→「△△社の□□と申します。〇〇様はいらっしゃいますか」\n✅ 「わからないです」→「確認して折り返しご連絡いたします」\n✅ 「じゃあそういうことで」→「念のため復唱いたします」\n\nかける電話、平気？コメントで教えてください👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【続編】【当たり狙い】12/14 21時「もしもしで減点 仕事の電話の言いかえ9選」が1日目でいつもの数倍届いたので、3日後の21時に第2弾（12/15夜）。もとの面接の回は12/20 21時へ。前回（出る・聞き返す・取りつぐ・電話中・折り返し・番号・伝言・遠い・切る）と12/8 敬語の回（席を外しています）と重ならない場面にした。「社外には自分の会社の上司も呼び捨て」は一般的なビジネスマナー。数字・制度の話はないので出典なし。"
+}

@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-17",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：機内で通じない英語 第2弾",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜飛行機の中 第2弾",
+      "bubble": "「I'm coffee.」\n言ってない？",
+      "title": "それ、<span class=\"hl\">通じません</span><br>機内の言いかえ 第2弾",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "（飲み物は）コーヒーで",
+          "ng": "I'm coffee.",
+          "right": "Coffee, please.",
+          "right_sub": "コーフィー プリーズ",
+          "icon": "a paper cup of coffee on an airplane tray table"
+        },
+        {
+          "left": "お水ください",
+          "ng": "Water give me.",
+          "right": "Could I get some water?",
+          "right_sub": "クダイ ゲット サム ウォーター",
+          "icon": "a small cup of water on an airplane tray"
+        },
+        {
+          "left": "ベジ食を頼んだ",
+          "ng": "I am vegetarian meal.",
+          "right": "I ordered a vegetarian meal.",
+          "right_sub": "アイ オーダード ア ベジテリアン ミール",
+          "icon": "an airplane meal tray with vegetables"
+        },
+        {
+          "left": "食事のとき起こして",
+          "ng": "Please wake up me at meal.",
+          "right": "Wake me for the meal, please.",
+          "right_sub": "ウェイク ミー フォー ザ ミール プリーズ",
+          "icon": "a sleeping passenger with an eye mask"
+        },
+        {
+          "left": "荷物を上げるのを手伝って",
+          "ng": "Please help my bag.",
+          "right": "Could you help me with my bag?",
+          "right_sub": "クッジュー ヘルプ ミー ウィズ マイ バッグ",
+          "icon": "a suitcase going into an overhead bin"
+        },
+        {
+          "left": "窓のシェードを閉めて",
+          "ng": "Close the window, please.",
+          "right": "Could you pull down the shade?",
+          "right_sub": "クッジュー プル ダウン ザ シェイド",
+          "icon": "an airplane window with a half-closed shade"
+        },
+        {
+          "left": "イヤホンありますか",
+          "ng": "Give me earphone.",
+          "right": "Could I get some headphones?",
+          "right_sub": "クダイ ゲット サム ヘッドフォンズ",
+          "icon": "a pair of airline headphones"
+        },
+        {
+          "left": "ベルト外していい？",
+          "ng": "Seatbelt is OK?",
+          "right": "Can I unbuckle now?",
+          "right_sub": "キャナイ アンバックル ナウ",
+          "icon": "a seatbelt sign light on an airplane ceiling"
+        },
+        {
+          "left": "乗り継ぎ間に合う？",
+          "ng": "Can I catch transfer?",
+          "right": "Will I make my connection?",
+          "right_sub": "ウィル アイ メイク マイ コネクション",
+          "icon": "an airport departure board with a small clock"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "機内で何て言ってた？",
+      "bg": "A view from an airplane window above fluffy clouds at sunset"
+    }
+  ],
+  "caption": "前回の「Chicken or fish? に I'm fish.」の続きです。飲み物を聞かれて「I'm coffee.」と言うと、「私はコーヒーです」になってしまいます。\n機内でそのまま使える英語をもう9つまとめました。\n\n✕ I'm coffee. → ○ Coffee, please.\n✕ Close the window, please. → ○ Could you pull down the shade?（飛行機の窓は開きません）\n✕ Can I catch transfer? → ○ Will I make my connection?（乗り継ぎ間に合う？）\n\n💬 いくつ言えたかコメントで\n📤 年末年始に飛行機に乗る友だちに送ってあげて\n📌 保存して、搭乗前にもう一度\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行英語",
+    "#機内英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【続編】【当たり狙い】12/14 21時「機内で通じない英語」が1日目でいつもの20倍ほど届いたので、3日後の21時に第2弾（12/15夜）。もとの年末年始の回は12/20 21時へ。前回（魚・席・替わる・通して・毛布・気分・画面・ペン・あとどれくらい）と12/4 空港の回と重ならない場面だけにした。I'll have the coffee. も自然。make my connection＝乗り継ぎに間に合う。数字・制度の話はないので出典なし。"
+}
