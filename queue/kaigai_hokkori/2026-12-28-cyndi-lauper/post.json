@@ -1,0 +1,126 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-28",
+  "type": "story",
+  "title": "震災の日に日本へ着いた歌手が帰らなかった理由",
+  "icon": "question",
+  "burst": "STAY!",
+  "top": "震災の日、日本に着いた歌手",
+  "big": "「帰らない」<br>と決めた理由",
+  "big_size": 100,
+  "chat_title": "震災の日に<em>帰らなかった歌手</em><br>→ 海外の反応は…",
+  "art": {
+    "cast": "The singer: a petite American woman in her late 50s, always shown from behind or in silhouette with her face never visible, wearing a wide-brimmed black hat, a long colorful patchwork coat and black boots. The staff: a few Japanese concert staff in black T-shirts and headsets.",
+    "cover": "At night at a Japanese airport, the singer seen from behind stands at a large window looking out at a dark runway, her suitcase beside her, a soft warm light inside",
+    "end": "On a small concert stage lit by a few warm lights, the singer seen from behind waves to a smiling Japanese audience holding up phone lights like stars"
+  },
+  "scenes": [
+    {
+      "title": "成田に降りられない",
+      "mood": "wow",
+      "prop": "bag",
+      "say": "帰っていいよ、と言われた",
+      "nar": "2011年3月11日、飛行機は成田に<br>降りられず、米軍の横田基地へ。",
+      "art": "Inside a dim airplane cabin at night, the singer seen from behind on the right looks out the small window at dark clouds, holding her hat"
+    },
+    {
+      "title": "次々と公演中止",
+      "mood": "think",
+      "say": "私は帰らない",
+      "nar": "海外のアーティストは次々と公演を中止。<br>スタッフも帰国をすすめた。",
+      "art": "In a quiet Tokyo hotel room, the singer seen from behind on the right stands firmly by the window looking at the city, while two Japanese staff on the left look at her with worried faces"
+    },
+    {
+      "title": "予定どおりの公演",
+      "mood": "love",
+      "say": "音楽が癒やしになるなら",
+      "nar": "3月16日、予定どおりステージへ。<br>会場で募金を呼びかけた。",
+      "art": "A Japanese concert hall with only a few dim stage lights, the singer seen from behind on the right singing into a microphone toward a quiet audience, a donation box at the front of the stage"
+    },
+    {
+      "title": "翌年も、その次も",
+      "mood": "happy",
+      "say": "日本を忘れないで",
+      "nar": "翌年も来日して被災地へ。津波をかぶった<br>ピアノを買い取り、直して寄付した。",
+      "art": "In a bright school music room in northern Japan, the singer seen from behind on the right gently touches a restored upright piano while smiling Japanese children gather around it"
+    }
+  ],
+  "comments": [
+    [
+      "🇺🇸",
+      "本人（2013年・東京の英字誌）",
+      "「帰っていいよ」と言われ続けた。でも、気をまぎらわせる存在になれるかもと思って残った"
+    ],
+    [
+      "🇺🇸",
+      "本人（同じインタビュー）",
+      "日本のファンと会社の人たちは、ずっと私のそばにいてくれた"
+    ],
+    [
+      "🇺🇸",
+      "本人（同じインタビュー）",
+      "1986年の武道館でトゥルー・カラーズを歌ったら、客席が歌い返してくれた"
+    ],
+    [
+      "🇺🇸",
+      "本人（2012年・東京の外国特派員協会）",
+      "世界のみなさん、日本のことを忘れないで"
+    ]
+  ],
+  "stat": {
+    "l1": "はじめての来日",
+    "n1": "1984年",
+    "l2": "最後の日本ツアー",
+    "n2": "2025年",
+    "msg": "震災のあとも、41年間<br>日本に来つづけた。",
+    "src": "出典：ココタメ（ソニー・ミュージック）、AFP（2012年）、Metropolis（2013年）"
+  },
+  "cta": "震災のとき<br>心の支えになった<br>歌はある？",
+  "reel_script": {
+    "comments": [
+      [
+        "🇺🇸",
+        "本人（2013年）",
+        "帰っていいよと言われても、私は残った"
+      ],
+      [
+        "🇺🇸",
+        "本人（2013年）",
+        "日本のファンはずっとそばにいてくれた"
+      ],
+      [
+        "🇺🇸",
+        "本人（2012年）",
+        "日本のことを忘れないで"
+      ]
+    ],
+    "nar": [
+      "震災の日に日本へ着いた歌手。なぜ帰らなかったの？",
+      "2011年3月11日。飛行機は成田に降りられず、横田基地へ。",
+      "海外のアーティストは次々と公演を中止。スタッフも帰国をすすめた。",
+      "それでも5日後、予定どおりステージへ。会場で募金を呼びかけた。",
+      "翌年も被災地へ。津波をかぶったピアノを直して寄付した。",
+      "本人は、「帰っていいよと言われても、私は残った」",
+      "「日本のファンは、ずっとそばにいてくれた」",
+      "そして、「世界のみなさん、日本のことを忘れないで」",
+      "実ははじめての来日は1984年。2025年まで、41年間日本に来つづけました。",
+      "震災のとき、心の支えになった歌はある？　コメントで教えてね。"
+    ]
+  },
+  "sources": [
+    "ウィキペディア日本語版「シンディ・ローパー」（成田に降りられず横田基地に着陸、ホテル着は翌日午前3時、スタッフが帰国を促す中3月16日から予定どおり公演、節電で照明最小限、チャリティで募金、2012年3月再来日） https://ja.wikipedia.org/wiki/シンディ・ローパー",
+    "ココタメ（シンディ・ローパーについて知っておきたい12のこと②：残ってツアー、2012年宮城で津波のピアノを買い取り修理して寄付、1984年初来日、2025年最後のジャパンツアー） https://cocotame.jp/series/110726/",
+    "AFP / Inquirer（2012-03-12 外国特派員協会：I just want to say to the world, please don't forget about Japan／I said I'd like to stay because I felt it would be a good distraction） https://entertainment.inquirer.net/33193/cyndi-lauper-calls-on-world-not-to-forget-japan",
+    "Metropolis（2013-07：People kept saying, you can go home. I felt, I'm not leaving, because maybe I could be a distraction for them／The Japanese fans and companies were great people and really stuck by me／1986 Budokan they sang it back to me） https://metropolisjapan.com/cyndi-lauper/",
+    "MUSIC LIFE CLUB（2026-02-20：もし音楽が震災の癒しになるなら、試してみようと思ったの） https://www.musiclifeclub.com/news/20260220T_05.html"
+  ],
+  "caption": "2011年3月11日、来日中の飛行機の中で震災にあったシンディ・ローパー。海外のアーティストが次々と公演を中止するなか、「帰らない」と決めました。\nこのシリーズ「海外スターと日本」、過去の回はプロフィールから。\n\n本人いわく「みんなに『帰っていいよ』と言われた。でも、少しでも気がまぎれる存在になれるかもと思って残った」。\n5日後には予定どおりステージに立ち、会場で募金を呼びかけました。翌年には被災地をたずね、津波をかぶったピアノを直して寄付しています。\n\n💬 震災のとき、心の支えになった歌はある？\n📌 保存して友だちにシェア\n🌏 海外が驚いた日本のいい話を毎日お届け → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#シンディローパー",
+    "#東日本大震災",
+    "#親日家",
+    "#海外のほっこり話"
+  ],
+  "review_notes": "【当たり狙い】本人のアイデア「海外スターシリーズ」の2本目（漫画・12/28（月）20時台。漫画は週1本なので12/21のジョーンズの次の週に）。実話。ふきだし・海外の声は本人のインタビューの言葉を短く訳したもの（作った発言はなし。出典は sources）。確認日 2026-12-15。【絵】本人がGeminiで作った6コマ（assets/story/72c07b4a36b3。後ろ姿のみで顔なし、髪は帽子で隠した）。【海外の声】ほかの人の反応ではなく本人の言葉を並べた。気になるなら海外のファンの声に差し替える。【数字】41年＝1984年の初来日から2025年の最後のジャパンツアーまで。【読み方】「横田基地（よこたきち）」"
+}
