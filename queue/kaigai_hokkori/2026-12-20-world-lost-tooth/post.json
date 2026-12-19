@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-20",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の歯が抜けたときの習慣",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜歯が抜けた編",
+      "sub": "毎日1本。子どもの歯が抜けたら、世界では何をする？",
+      "bubble": "日本は\n屋根に投げる",
+      "title": "抜けた歯を<span class=\"hl\">犬</span>にあげる国!?<br>世界の歯が抜けたとき",
+      "bg": "a softly blurred child's bedroom with a pillow and a small tooth box",
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a small baby tooth being tossed onto a tiled roof",
+          "a": "屋根か縁の下へ",
+          "b": "上の歯は下へ・下の歯は上へ"
+        },
+        {
+          "label": "アメリカ",
+          "icon": "a cute tooth fairy leaving a coin under a pillow",
+          "a": "歯の妖精",
+          "b": "枕の下に置くとお金に変わる"
+        },
+        {
+          "label": "スペイン",
+          "icon": "a cute little mouse carrying a tiny tooth",
+          "a": "ネズミのペレス",
+          "b": "ネズミがプレゼントと交換"
+        },
+        {
+          "label": "フランス",
+          "icon": "a tiny mouse peeking out from under a pillow with a coin",
+          "a": "小さなネズミ",
+          "b": "夜のうちにお金を置いていく"
+        },
+        {
+          "label": "韓国",
+          "icon": "a magpie bird sitting on a traditional roof",
+          "a": "屋根に投げる",
+          "b": "カササギに新しい歯をお願い"
+        },
+        {
+          "label": "ギリシャ",
+          "icon": "a child throwing a tooth onto a white rooftop",
+          "a": "屋根に投げる",
+          "b": "丈夫な歯が生えるように"
+        },
+        {
+          "label": "トルコ",
+          "icon": "a small tooth buried in a school garden",
+          "a": "夢の場所に埋める",
+          "b": "学校の庭なら勉強ができる子に"
+        },
+        {
+          "label": "モンゴル",
+          "icon": "a friendly dog with a small piece of meat",
+          "a": "犬にあげる",
+          "b": "肉に包んで食べさせる"
+        },
+        {
+          "label": "エジプト",
+          "icon": "a child holding a tooth up toward the bright sun",
+          "a": "太陽に投げる",
+          "b": "「新しい歯をちょうだい」"
+        }
+      ],
+      "note": "※地域・家庭によって違います",
+      "ask": "あなたの家はどうした？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "抜けた歯を、肉に包んで犬にあげる国がある!? 世界の「子どもの歯が抜けたとき」の習慣です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n日本は「上の歯は縁の下へ、下の歯は屋根へ」。韓国やギリシャも屋根に投げる仲間です。\nアメリカは枕の下に置くと歯の妖精がお金に、スペインやフランスはネズミが夜のうちにプレゼントを置いていくと言われています。\nトルコでは、なってほしい将来に合わせた場所に埋めることも。学校の庭なら勉強ができる子に、という願いです。\n\n💬 あなたの家では、抜けた歯をどうしてた？\n\n※地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#乳歯",
+    "#歯が抜けた",
+    "#子育て",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/20 18時台・世界の〇〇】確認日 2026-12-19。各国の言い伝えは一般によく紹介されている内容（米国の Tooth Fairy、スペイン・中南米の Ratoncito Pérez、フランスの la petite souris、韓国の「까치야 까치야」で屋根に投げる、ギリシャの屋根に投げる習慣、トルコの将来を願う場所に埋める習慣、モンゴルの肉に包んで犬に与える習慣、エジプトの太陽に向かって投げる習慣）。どれも地域・家庭で違う。数字は使っていない。ここに実体験を一言（子どもの歯が抜けたときの話）"
+}

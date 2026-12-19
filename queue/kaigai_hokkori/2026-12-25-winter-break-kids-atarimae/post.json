@@ -1,0 +1,85 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第38弾 冬休みの子ども編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第38弾｜冬休みの子ども編",
+      "bubble": "宿題で\n筆と墨!?",
+      "title": "冬休みの宿題に<span class=\"hl\">習字</span>!?<br>日本の子どもの冬休み",
+      "bg": "a softly blurred Japanese living room in winter with a low table",
+      "tiles": [
+        {
+          "label": "書き初め",
+          "icon": "a child writing calligraphy with a brush on white paper",
+          "a": "日本：宿題で筆と墨",
+          "b": "海外：「アートの宿題？」"
+        },
+        {
+          "label": "冬期講習",
+          "icon": "kids studying at desks in a cram school at night",
+          "a": "日本：冬休みも塾へ",
+          "b": "海外：「休みなのに勉強？」"
+        },
+        {
+          "label": "凧あげ",
+          "icon": "a traditional Japanese kite flying in a blue winter sky",
+          "a": "日本：お正月の外遊び",
+          "b": "海外：「冬に凧？」"
+        },
+        {
+          "label": "福笑い",
+          "icon": "a blindfolded child placing paper face parts on a drawing",
+          "a": "日本：目かくしで顔を作る",
+          "b": "海外：「笑いが止まらない」"
+        },
+        {
+          "label": "かるた",
+          "icon": "traditional Japanese playing cards spread on a tatami floor",
+          "a": "日本：読み札を聞いて取る",
+          "b": "海外：「反射神経のゲーム」"
+        },
+        {
+          "label": "こま回し",
+          "icon": "a wooden spinning top spinning on the floor",
+          "a": "日本：ひもで回す",
+          "b": "海外：「昔のおもちゃが現役」"
+        },
+        {
+          "label": "もちつき大会",
+          "icon": "people pounding rice cake with a wooden mallet",
+          "a": "日本：町内会で年末に",
+          "b": "海外：「みんなで作るの？」"
+        },
+        {
+          "label": "おばあちゃん家",
+          "icon": "a grandmother welcoming kids at a snowy country house",
+          "a": "日本：年末年始は帰省",
+          "b": "海外：「クリスマスと同じだね」"
+        },
+        {
+          "label": "冬休みのしおり",
+          "icon": "a school handout booklet about winter vacation rules",
+          "a": "日本：過ごし方のプリント",
+          "b": "海外：「休みにもルール？」"
+        }
+      ],
+      "note": "※学校・地域・家庭によって違います",
+      "ask": "冬休みの思い出は？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "冬休みの宿題に、筆と墨で書く「書き初め」。海外の人に話すと驚かれる、日本の子どもの冬休み。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n冬休みの宿題の定番は書き初め。休み中も塾の冬期講習に通う子も多いです。\nお正月は凧あげ・福笑い・かるた・こま回し。町内会のもちつき大会や、おばあちゃんの家への帰省も冬休みの楽しみ。\n学校からは「冬休みのしおり」で過ごし方のプリントが配られるのも、日本らしい当たり前です。\n\n💬 冬休みのいちばんの思い出は？\n\n※学校・地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#冬休み",
+    "#書き初め",
+    "#お正月遊び",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/25 7時台・日本では当たり前 第38弾（plans の「冬休みの子ども」）】数字は使っていない。どれも一般的な説明。過去の学校編・子育て編・子どもだけでも安心編（夏休みの宿題・学校の大掃除・塾の帰りなど）とはラベルも中身も重ねていない（「塾の帰り」は夜の電車の話、今回は冬期講習）。ここに実体験を一言（書き初めの思い出など）"
+}

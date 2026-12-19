@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-22",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：海外のレンタカーで危ない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜海外のレンタカー",
+      "bubble": "海外ドライブ\nする人へ",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>レンタカーの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "事故にあった",
+          "ng": "I met an accident.",
+          "right": "I was in an accident.",
+          "right_sub": "アイ ワズ イン アン アクシデント",
+          "icon": "two small cartoon cars with a tiny bump"
+        },
+        {
+          "left": "パンクした",
+          "ng": "My car is punk.",
+          "right": "I got a flat tire.",
+          "right_sub": "アイ ガット ア フラット タイア",
+          "icon": "a car with a flat tire on the roadside"
+        },
+        {
+          "left": "車をこすった",
+          "ng": "I rubbed the car.",
+          "right": "I scratched the car.",
+          "right_sub": "アイ スクラッチト ザ カー",
+          "icon": "a car door with a small scratch"
+        },
+        {
+          "left": "国際免許です",
+          "ng": "International license is.",
+          "right": "My international license.",
+          "right_sub": "マイ インターナショナル ライセンス",
+          "icon": "a small booklet driving permit with a globe"
+        },
+        {
+          "left": "オートマで",
+          "ng": "Auto, please.",
+          "right": "An automatic, please.",
+          "right_sub": "アン オートマティック プリーズ",
+          "icon": "a car gear stick with a letter-free automatic shifter"
+        },
+        {
+          "left": "保険はフルカバーで",
+          "ng": "Full insurance.",
+          "right": "Full coverage, please.",
+          "right_sub": "フル カヴァレッジ プリーズ",
+          "icon": "a shield protecting a small car"
+        },
+        {
+          "left": "満タンで返します",
+          "ng": "I return full tank.",
+          "right": "I'll bring it back full.",
+          "right_sub": "アイル ブリング イット バック フル",
+          "icon": "a fuel gauge pointing to full"
+        },
+        {
+          "left": "ガソリンスタンドは？",
+          "ng": "Where's gasoline stand?",
+          "right": "Where's a gas station?",
+          "right_sub": "ウェアズ ア ギャス ステイション",
+          "icon": "a gas station with fuel pumps"
+        },
+        {
+          "left": "車を返しに来ました",
+          "ng": "Car return.",
+          "right": "I'm returning the car.",
+          "right_sub": "アイム リターニング ザ カー",
+          "icon": "a car key handed over a counter"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "海外で運転したい？",
+      "bg": "A wide open highway through a desert landscape with a blue sky"
+    }
+  ],
+  "caption": "海外のレンタカーで「パンクした！」を My car is punk. と言ったら…ネイティブには「私の車はパンク（ロック）です」。\nレンタカーで困らない英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ My car is punk. → ○ I got a flat tire.（パンクした）\n✕ I met an accident. → ○ I was in an accident.（事故にあった）\n✕ Where's gasoline stand? → ○ Where's a gas station?（ガソリンスタンドは？）\n\n海外で運転するには、国によって国際運転免許証などが必要です。出発前に、行き先の国の決まりを公式情報で確かめてください。\n\n💬 いくつ言えたかコメントで\n📤 海外でドライブする予定の人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#レンタカー",
+    "#海外ドライブ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/22 7時台・pop・つかみ「それ、危ないかも」×レンタカー】11/26 旅行の回の「レンタカーを借りる＝rent a car」とは重ねず、借りた後の場面（事故・パンク・保険・返す）にした。punk はロック・不良の意味で、タイヤのパンクは flat tire（英 flat tyre）。gas station はアメリカの言い方（イギリスは petrol station。同じ週の18時 tiles でも触れる）。国際運転免許が必要かどうかは国ごとに違うので、キャプションで公式情報の確認を促した。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

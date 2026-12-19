@@ -1,0 +1,76 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-23",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：アメリカとイギリスで違う英語 旅・街編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜米と英で違う英語 旅・街編",
+      "bubble": "イギリスで\nreturnは往復!",
+      "title": "「往復切符」が違う？<br><span class=\"hl\">米と英</span>で違う旅の英語9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "往復切符",
+          "b": "米 round-trip／英 return",
+          "icon": "a train ticket with a round arrow"
+        },
+        {
+          "label": "片道切符",
+          "b": "米 one-way／英 single",
+          "icon": "a train ticket with a one-way arrow"
+        },
+        {
+          "label": "駐車場",
+          "b": "米 parking lot／英 car park",
+          "icon": "a parking area with a few small cars"
+        },
+        {
+          "label": "歩道",
+          "b": "米 sidewalk／英 pavement",
+          "icon": "a city sidewalk with a street lamp"
+        },
+        {
+          "label": "横断歩道",
+          "b": "米 crosswalk／英 zebra",
+          "icon": "a black and white pedestrian crossing"
+        },
+        {
+          "label": "高速道路",
+          "b": "米 highway／英 motorway",
+          "icon": "a wide highway with cars"
+        },
+        {
+          "label": "アパート",
+          "b": "米 apartment／英 flat",
+          "icon": "a brick apartment building"
+        },
+        {
+          "label": "トイレ",
+          "b": "米 restroom／英 loo",
+          "icon": "a restroom door with a simple figure symbol"
+        },
+        {
+          "label": "時刻表",
+          "b": "米 schedule／英 timetable",
+          "icon": "a train timetable board without text"
+        }
+      ],
+      "note": "※英国の横断歩道は zebra crossing。loo はくだけた言い方",
+      "ask": "どっち派？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A charming street in London with red double-decker buses and old brick buildings"
+    }
+  ],
+  "caption": "イギリスの駅で「return ticket」と言うと、往復切符のこと。\nアメリカとイギリスで言い方が違う、旅と街の英語をまとめました。9つのうち、いくつ知ってた？\n\n往復はアメリカで round-trip、イギリスで return。\n歩道はアメリカで sidewalk、イギリスで pavement。\nアメリカでトイレを借りるときは restroom が自然です。\n\n💬 いくつ知ってたかコメントで\n📤 イギリスやアメリカに行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#イギリス英語",
+    "#アメリカ英語",
+    "#旅行英語",
+    "#英単語"
+  ],
+  "review_notes": "【リールだけ・12/23 18時台・tiles・米と英 旅・街編】12/15 米英の回（地下鉄・エレベーターなど）と12/21 食べ物編と重ねていない。ガソリンは12/20 車編のマスと内容が近いので外した。 【18時 tiles】plans/2026-12-20.md の「和製英語、アメリカとイギリスで違う単語」。【今週の検証】18時の tiles が7時・21時の pop よりはっきり弱い日が続いたら、18時も旅行の pop にする。"
+}

@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-23",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の誕生日の習慣",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜誕生日編",
+      "sub": "毎日1本。ろうそくとケーキだけじゃない",
+      "bubble": "日本は\n1歳でおもち",
+      "title": "誕生日に<span class=\"hl\">鼻にバター</span>!?<br>世界の誕生日",
+      "bg": "a softly blurred birthday party table with balloons and a cake",
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a toddler carrying a big round rice cake on its back",
+          "a": "一升餅を背負う",
+          "b": "1歳の誕生日のお祝い"
+        },
+        {
+          "label": "韓国",
+          "icon": "a bowl of seaweed soup on a breakfast table",
+          "a": "わかめスープ",
+          "b": "誕生日の朝の定番"
+        },
+        {
+          "label": "中国",
+          "icon": "a bowl of very long noodles",
+          "a": "長寿麺",
+          "b": "長い麺で長生きを願う"
+        },
+        {
+          "label": "メキシコ",
+          "icon": "a birthday cake with a playful splash of cream",
+          "a": "ケーキに顔を",
+          "b": "ひと口目で顔を押しつけられる"
+        },
+        {
+          "label": "カナダ",
+          "icon": "a smiling child with a little butter on the nose",
+          "a": "鼻にバター",
+          "b": "東部の一部で、不運よけ"
+        },
+        {
+          "label": "ジャマイカ",
+          "icon": "a laughing person covered in white flour",
+          "a": "小麦粉をかける",
+          "b": "友だちが小麦粉でお祝い"
+        },
+        {
+          "label": "デンマーク",
+          "icon": "a small red and white flag in a window",
+          "a": "旗を飾る",
+          "b": "家の窓に国旗を出す"
+        },
+        {
+          "label": "ドイツ",
+          "icon": "a calendar with a crossed out day before a birthday",
+          "a": "前祝いはダメ",
+          "b": "早いおめでとうは縁起が悪い"
+        },
+        {
+          "label": "オランダ",
+          "icon": "a family hugging and congratulating each other",
+          "a": "家族にもおめでとう",
+          "b": "本人以外の家族も祝われる"
+        }
+      ],
+      "note": "※地域・家庭によって違います",
+      "ask": "誕生日の定番は？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "誕生日に鼻にバターをぬる地域がある!? 世界の誕生日の、ちょっと変わったお祝いです。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n日本では1歳の誕生日に「一升餅」を背負わせるお祝いがあります。韓国は誕生日の朝にわかめスープ、中国は長生きを願う長寿麺。\nメキシコではケーキのひと口目で顔をケーキに押しつけられ、カナダ東部の一部では鼻にバターをぬって不運よけ。\nドイツでは、誕生日の前に「おめでとう」と言うのは縁起が悪いとされています。\n\n💬 あなたの家の誕生日の定番は？\n\n※地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#誕生日",
+    "#一升餅",
+    "#誕生日パーティー",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/23 18時台・世界の〇〇】確認日 2026-12-19。どれも一般によく紹介される習慣：日本の一升餅、韓国の誕生日のわかめスープ（미역국）、中国の長寿麺、メキシコの「¡Mordida!」（ケーキに顔を押しつける）、カナダ大西洋側（ノバスコシアなど）の nose greasing、ジャマイカの flour（小麦粉をかける）、デンマークの国旗を飾る習慣、ドイツの前祝いは縁起が悪いという考え、オランダの家族にも「おめでとう」と言う習慣。数字は使っていない。ここに実体験を一言（一升餅の思い出など）"
+}

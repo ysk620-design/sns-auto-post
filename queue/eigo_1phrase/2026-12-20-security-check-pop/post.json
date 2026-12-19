@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-20",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：空港の保安検査で通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜空港の保安検査",
+      "bubble": "ボディチェックは\n通じない!?",
+      "title": "それ、<span class=\"hl\">通じません</span><br>保安検査の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "液体は入ってません",
+          "ng": "No water.",
+          "right": "No liquids in here.",
+          "right_sub": "ノウ リクウィッズ イン ヒア",
+          "icon": "a clear plastic bag with small travel bottles"
+        },
+        {
+          "left": "PCも出しますか？",
+          "ng": "PC out?",
+          "right": "Laptop out too?",
+          "right_sub": "ラップトップ アウト トゥー",
+          "icon": "a laptop in a gray airport security bin"
+        },
+        {
+          "left": "靴も脱ぎますか？",
+          "ng": "Shoes take off?",
+          "right": "Do I take off my shoes?",
+          "right_sub": "ドゥ アイ テイク オフ マイ シューズ",
+          "icon": "a pair of sneakers in a gray security bin"
+        },
+        {
+          "left": "モバイルバッテリー",
+          "ng": "a mobile battery",
+          "right": "a power bank",
+          "right_sub": "ア パワー バンク",
+          "icon": "a small portable phone charger with a cable"
+        },
+        {
+          "left": "ボディチェック",
+          "ng": "body check",
+          "right": "a pat-down",
+          "right_sub": "ア パットダウン",
+          "icon": "a security officer with a handheld metal detector"
+        },
+        {
+          "left": "金属は持ってません",
+          "ng": "No metal goods.",
+          "right": "Nothing metal on me.",
+          "right_sub": "ナッシング メタル オン ミー",
+          "icon": "a walk-through metal detector gate at an airport"
+        },
+        {
+          "left": "これ機内に持ち込める？",
+          "ng": "Can I take in this?",
+          "right": "Can I bring this on board?",
+          "right_sub": "キャナイ ブリング ディス オン ボード",
+          "icon": "a small carry-on bag with a question mark"
+        },
+        {
+          "left": "トレーをもう1つ",
+          "ng": "One more tray.",
+          "right": "Can I get another bin?",
+          "right_sub": "キャナイ ゲット アナザー ビン",
+          "icon": "a stack of gray airport security bins"
+        },
+        {
+          "left": "もうすぐ搭乗なんです",
+          "ng": "Boarding soon, hurry!",
+          "right": "My flight's boarding soon!",
+          "right_sub": "マイ フライツ ボーディング スーン",
+          "icon": "a worried character looking at a watch at the airport"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "保安検査で焦った？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "空港の保安検査で「ボディチェックしますね」と言われる前に…body check は英語ではアイスホッケーの体当たりのこと。\n保安検査で使う・聞く英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ body check → ○ a pat-down（ボディチェック）\n✕ a mobile battery → ○ a power bank（モバイルバッテリー）\n✕ Shoes take off? → ○ Do I take off my shoes?（靴も脱ぎますか？）\n\nモバイルバッテリーは預け荷物に入れられず、機内持ち込みにする決まりの航空会社がほとんどです（くわしくは利用する航空会社の案内で確認してください）。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#空港英語",
+    "#保安検査",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/20 7時台・pop・つかみ「それ、通じません」×空港の保安検査】12/4 空港の回（窓側・通路側・機内持ち込み・乗り継ぎ・搭乗口・手荷物受取所・時差ボケ）とは重ねず、保安検査だけにした。body check はアイスホッケーなどの体当たりの意味。検査で体をさわって調べるのは pat-down。power bank はアメリカ・イギリスどちらでも通じる（portable charger とも）。モバイルバッテリーを預け荷物に入れられない点は、多くの航空会社・各国の当局の決まりだが、細かい条件は会社ごとなのでキャプションで「航空会社の案内で確認」と書いた。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

@@ -1,0 +1,77 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：アメリカとイギリスで違う英語 日常編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜米と英で違う英語 日常編",
+      "bubble": "アメリカでは\n言わないで!?",
+      "title": "「消しゴム」がrubber!?<br><span class=\"hl\">米と英</span>で違う英語 日常編9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "消しゴム",
+          "a": "米では別の意味に",
+          "b": "米 eraser／英 rubber",
+          "icon": "a pink eraser on a notebook"
+        },
+        {
+          "label": "秋",
+          "b": "米 fall／英 autumn",
+          "icon": "falling autumn leaves"
+        },
+        {
+          "label": "薬局",
+          "b": "米 drugstore／英 chemist's",
+          "icon": "a small pharmacy shop with a green cross"
+        },
+        {
+          "label": "映画",
+          "b": "米 movie／英 film",
+          "icon": "a film reel and popcorn"
+        },
+        {
+          "label": "映画館",
+          "b": "米 movie theater／英 cinema",
+          "icon": "a movie theater with red seats"
+        },
+        {
+          "label": "郵便",
+          "b": "米 mail／英 post",
+          "icon": "a red mailbox"
+        },
+        {
+          "label": "懐中電灯",
+          "b": "米 flashlight／英 torch",
+          "icon": "a flashlight with a beam of light"
+        },
+        {
+          "label": "蛇口",
+          "b": "米 faucet／英 tap",
+          "icon": "a kitchen faucet with dripping water"
+        },
+        {
+          "label": "成績",
+          "b": "米 grade／英 mark",
+          "icon": "a test paper with a red circle grade"
+        }
+      ],
+      "note": "※地域や人によって違います。どちらで言っても通じることも多いです",
+      "ask": "どっち派？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A charming street in London with red double-decker buses and old brick buildings"
+    }
+  ],
+  "caption": "イギリスの rubber は「消しゴム」。でもアメリカで言うと、別の意味に聞こえてしまうかも。\nアメリカとイギリスで言い方が違う、毎日使う英語をまとめました。9つのうち、いくつ知ってた？\n\n秋はアメリカで fall、イギリスで autumn。\n懐中電灯はイギリスだと torch。\nアメリカで消しゴムを借りるときは eraser が安心です。\n\n💬 いくつ知ってたかコメントで\n📤 留学や旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#イギリス英語",
+    "#アメリカ英語",
+    "#英単語",
+    "#海外旅行英語"
+  ],
+  "review_notes": "【リールだけ・12/25 18時台・tiles・米と英 日常編】rubber はアメリカでは俗に避妊具の意味でも使われるので、画像では「米では別の意味に」とだけ書き、単語の意味は出していない（md の決まり）。12/15・12/21・12/23 の米英の回とマスは重ねていない。 【18時 tiles】plans/2026-12-20.md の「和製英語、アメリカとイギリスで違う単語」。【今週の検証】18時の tiles が7時・21時の pop よりはっきり弱い日が続いたら、18時も旅行の pop にする。"
+}

@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-22",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "「お願いできますか？」で後回し 上司・他部署への頼み方8選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜上・横への頼みごと",
+      "bubble": "頼み方ひとつで\n返事の早さが変わる",
+      "title": "<span class=\"hl\">「お願いできますか？」</span>で<br>後回し 上や横への頼み方8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "最初の一言",
+          "ng": "ちょっとお願いが…",
+          "right": "〇〇の件で1点お願いがあります",
+          "right_sub": "何の件かを先に",
+          "icon": "a sticky note with a pin"
+        },
+        {
+          "left": "期限",
+          "ng": "お手すきのときに",
+          "right": "〇日の15時までにいただけますか",
+          "right_sub": "期限がないと後回し",
+          "icon": "a calendar with a circled date"
+        },
+        {
+          "left": "理由",
+          "ng": "（理由を言わない）",
+          "right": "〇日の会議で使うためです",
+          "right_sub": "目的があると動きやすい",
+          "icon": "a whiteboard with a meeting plan"
+        },
+        {
+          "left": "量",
+          "ng": "ちょっと見てほしくて",
+          "right": "3ページ、10分ほどで見られます",
+          "right_sub": "負担の大きさを伝える",
+          "icon": "a small stack of three papers"
+        },
+        {
+          "left": "他部署に",
+          "ng": "うちの課長が言ってて",
+          "right": "〇〇のため、ご協力いただけますか",
+          "right_sub": "人の名前で押さない",
+          "icon": "two office buildings connected by a bridge"
+        },
+        {
+          "left": "上司に決めてほしい",
+          "ng": "どうしましょう？",
+          "right": "AとBならAがいいと考えています",
+          "right_sub": "案を持って頼む",
+          "icon": "two arrows pointing to A and B"
+        },
+        {
+          "left": "返事がない",
+          "ng": "（何度も同じ文を送る）",
+          "right": "〇日までに難しければ教えてください",
+          "right_sub": "逃げ道をつくる",
+          "icon": "an envelope with a clock"
+        },
+        {
+          "left": "やってもらった",
+          "ng": "ありがとうございます",
+          "right": "おかげで会議で通りました",
+          "right_sub": "結果まで伝える",
+          "icon": "a trophy with a ribbon"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "頼むの、得意？苦手？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "上司や他部署に頼みごとをすると、なぜか後回しにされる人に送ってあげて。\n頼み方で差がつくのは「何の件・いつまで・なぜ・どれくらい」の4つ。これがそろうと、相手は迷わずすぐ動けます。\n\n✅ 「お手すきのときに」→「〇日の15時までにいただけますか」\n✅ 「ちょっと見てほしくて」→「3ページ、10分ほどで見られます」\n✅ 「どうしましょう？」→「AとBならAがいいと考えています」\n\n8個のうち、やっちゃってたのはどれ？番号でコメントしてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【話題の出どころ】「お手すきの際に」は後回しにされる、という話題がビジネスメディア・Xで定番。12/19「後輩への頼み方」（下への頼み方）・12/16「相談の仕方」とは相手と場面が違う（上司・他部署へ）。言葉も重ねていない。数字・制度の話はないので出典なし"
+}

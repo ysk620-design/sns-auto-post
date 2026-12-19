@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-22",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：和製英語 服・小物編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜和製英語 服・小物編",
+      "bubble": "パーカーは\nコートのこと!?",
+      "title": "「ワンピース」で<span class=\"hl\">水着</span>が出る!?<br>和製英語 服・小物編9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "ワンピース",
+          "a": "one piece＝水着",
+          "b": "◯ a dress",
+          "icon": "a simple floral dress on a hanger"
+        },
+        {
+          "label": "パーカー",
+          "a": "parka＝厚手の上着",
+          "b": "◯ a hoodie",
+          "icon": "a gray hooded sweatshirt"
+        },
+        {
+          "label": "ノースリーブ",
+          "a": "no sleeve＝？",
+          "b": "◯ sleeveless",
+          "icon": "a sleeveless summer top"
+        },
+        {
+          "label": "Yシャツ",
+          "a": "Y-shirt＝？",
+          "b": "◯ a dress shirt",
+          "icon": "a white button-up dress shirt"
+        },
+        {
+          "label": "ピアス",
+          "a": "pierce＝穴をあける",
+          "b": "◯ earrings",
+          "icon": "a pair of small earrings"
+        },
+        {
+          "label": "ペアルック",
+          "a": "pair look＝？",
+          "b": "◯ matching outfits",
+          "icon": "two cute characters wearing matching sweaters"
+        },
+        {
+          "label": "マニキュア",
+          "a": "manicure＝手の手入れ",
+          "b": "◯ nail polish",
+          "icon": "a bottle of red nail polish"
+        },
+        {
+          "label": "ストッキング",
+          "a": "太もも丈のことも",
+          "b": "◯ pantyhose（英 tights）",
+          "icon": "a pair of sheer pantyhose"
+        },
+        {
+          "label": "キーホルダー",
+          "a": "key holder＝鍵掛け",
+          "b": "◯ a keychain",
+          "icon": "a cute keychain with a small charm"
+        }
+      ],
+      "note": "※地域や人によって違います。通じる場面もあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A cozy clothing boutique with racks of colorful clothes"
+    }
+  ],
+  "caption": "海外のお店で「ワンピースありますか？」…one piece だと水着のことだと思われるかも。\n服・小物の和製英語をまとめました。9つのうち、いくつ知ってた？\n\nワンピースは a dress。\nパーカーは hoodie（parka は厚手のフード付きの上着）。\nピアスは earrings です。\n\n💬 いくつ知ってたかコメントで\n📤 海外で買い物する予定の友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#ファッション英語",
+    "#英単語",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【リールだけ・12/22 18時台・tiles・和製英語 服・小物編】12/3 冬服の回（マフラー・トレーナー・ジャンパー・ハイネック・ニット帽・カイロ・ダウン・ジーパン・パンツ）と重ねていない。one-piece は英語で「ワンピースの水着」を指すことが多い。stockings は太もも丈のものを指すことが多く、腰までのものは pantyhose（米）/ tights（英）。 【18時 tiles】plans/2026-12-20.md の「和製英語、アメリカとイギリスで違う単語」。【今週の検証】18時の tiles が7時・21時の pop よりはっきり弱い日が続いたら、18時も旅行の pop にする。 【Geminiの指摘で直した】題を情景が浮かぶ失敗の形（ワンピースで水着が出る!?）に。"
+}

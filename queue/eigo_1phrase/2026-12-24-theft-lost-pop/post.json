@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-24",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：盗難・紛失のときに危ない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜盗まれた・なくした",
+      "bubble": "財布をすられたら\nまずこれ",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>盗まれた時の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "助けて！泥棒！",
+          "ng": "Help me! Dorobo!",
+          "right": "Help! Thief!",
+          "right_sub": "ヘルプ スィーフ",
+          "icon": "a cute character shouting with a running shadow thief"
+        },
+        {
+          "left": "財布をすられた",
+          "ng": "Wallet stealed.",
+          "right": "I got pickpocketed.",
+          "right_sub": "アイ ガット ピックポケッティッド",
+          "icon": "an empty back pocket with a wallet flying away"
+        },
+        {
+          "left": "パスポートをなくした",
+          "ng": "Passport is nothing.",
+          "right": "I lost my passport.",
+          "right_sub": "アイ ロスト マイ パスポート",
+          "icon": "an open empty bag with a question mark"
+        },
+        {
+          "left": "警察署はどこ？",
+          "ng": "Where is koban?",
+          "right": "Where's the police station?",
+          "right_sub": "ウェアズ ザ ポリース ステイション",
+          "icon": "a small police station building with a blue light"
+        },
+        {
+          "left": "被害届を出したい",
+          "ng": "Damage paper, please.",
+          "right": "I need a police report.",
+          "right_sub": "アイ ニーダ ポリース リポート",
+          "icon": "a clipboard with a report form and a pen"
+        },
+        {
+          "left": "大使館はどこ？",
+          "ng": "Where is Japan house?",
+          "right": "Where's the embassy?",
+          "right_sub": "ウェアズ ズィ エンバスィ",
+          "icon": "a grand embassy building with a flagpole"
+        },
+        {
+          "left": "カードを止めたい",
+          "ng": "Stop my card.",
+          "right": "I need to cancel my card.",
+          "right_sub": "アイ ニード トゥ キャンセル マイ カード",
+          "icon": "a credit card with a lock"
+        },
+        {
+          "left": "電車にバッグを忘れた",
+          "ng": "I forgot bag in train.",
+          "right": "I left my bag on the train.",
+          "right_sub": "アイ レフト マイ バッグ オン ザ トレイン",
+          "icon": "a bag left alone on a train seat"
+        },
+        {
+          "left": "落とし物センター",
+          "ng": "fallen thing center",
+          "right": "lost and found",
+          "right_sub": "ロスト アンド ファウンド",
+          "icon": "a box full of lost umbrellas and hats"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "旅先で何なくした？",
+      "bg": "A charming street in London with red double-decker buses and old brick buildings"
+    }
+  ],
+  "caption": "海外で財布をすられた！そのとき Help me! Dorobo! では誰にも伝わりません。\nもしもの盗難・紛失のときに、すぐ言いたい英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Wallet stealed. → ○ I got pickpocketed.（財布をすられた）\n✕ Damage paper, please. → ○ I need a police report.（被害届を出したい）\n✕ I forgot bag in train. → ○ I left my bag on the train.（電車にバッグを忘れた）\n\nパスポートをなくしたら、現地の警察で届けを出してから、日本大使館・総領事館で手続きをします（くわしくは外務省の案内で確認を）。カードはすぐ止めるのが先です。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#旅行英語",
+    "#海外旅行準備",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・12/24 7時台・pop・つかみ「それ、危ないかも」×盗難・紛失】送りたくなる（海外に行く人へ）・誰でも心配・最初の1秒で止まる（すられたら）を全部乗せた回。ロストバゲージの回（12/13・空港の荷物）とは場面を分けた（街での盗難・忘れ物）。forgot は「持ってくるのを忘れた」で、置き忘れは left。パスポート紛失の流れ（現地警察の届け→在外公館で手続き）は一般的な説明で、キャプションでは「外務省の案内で確認を」とした（公式ページは今回開いて確認していない。細かい必要書類は書いていない）。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

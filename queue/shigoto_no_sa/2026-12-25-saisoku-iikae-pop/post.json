@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "「まだですか？」で嫌われる 角が立たない催促の言いかえ8選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜返事がこないとき",
+      "bubble": "催促がうまい人は\n嫌われない",
+      "title": "<span class=\"hl\">「まだですか？」</span>で嫌われる<br>角が立たない催促8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "最初の催促",
+          "ng": "まだですか？",
+          "right": "その後いかがでしょうか",
+          "right_sub": "相手を責めない形で",
+          "icon": "an envelope with a small clock"
+        },
+        {
+          "left": "期限が近い",
+          "ng": "今日までですよね",
+          "right": "本日中にいただけると助かります",
+          "right_sub": "お願いの形にする",
+          "icon": "a calendar with today circled"
+        },
+        {
+          "left": "期限を過ぎた",
+          "ng": "（怒りながら待つ）",
+          "right": "行き違いでしたら申し訳ありません",
+          "right_sub": "逃げ道をつくる",
+          "icon": "two arrows passing each other"
+        },
+        {
+          "left": "忙しそうな相手",
+          "ng": "急ぎでお願いします",
+          "right": "〇〇だけ先にいただけますか",
+          "right_sub": "一部だけ頼む",
+          "icon": "a slice of cake on a plate"
+        },
+        {
+          "left": "何度も催促",
+          "ng": "再三お伝えしていますが",
+          "right": "念のため再送いたします",
+          "right_sub": "責める言葉は使わない",
+          "icon": "a paper airplane"
+        },
+        {
+          "left": "チャットで",
+          "ng": "？？？",
+          "right": "〇〇の件、ご確認いただけましたか",
+          "right_sub": "記号だけは圧が強い",
+          "icon": "a chat bubble with a question mark"
+        },
+        {
+          "left": "上司に",
+          "ng": "見てもらえました？",
+          "right": "〇〇の件、判断をいただけますか",
+          "right_sub": "何をしてほしいかを言う",
+          "icon": "a stamp and a document"
+        },
+        {
+          "left": "返事が来た",
+          "ng": "やっとですね",
+          "right": "ご対応ありがとうございます",
+          "right_sub": "一言多いと次が遅れる",
+          "icon": "a green check mark on an envelope"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "催促、何回までする？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "返事がこないと、つい「まだですか？」と言いたくなる人に送ってあげて。\n催促がうまい人は、相手を責めずに「何を・いつまでに」をはっきり伝える人。言い方ひとつで、相手は気持ちよく動いてくれます。年末の駆けこみの時期こそ使ってみて。\n\n✅ 「まだですか？」→「その後いかがでしょうか」\n✅ 「再三お伝えしていますが」→「念のため再送いたします」\n✅ チャットの「？？？」→「〇〇の件、ご確認いただけましたか」\n\n催促、何回までしたことある？コメントで教えてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【話題の出どころ】「角が立たない催促メール」はビジネスメディアで定番の検索ワード。12/7 メールの言いかえ（「まだでしょうか」の1行）と近い行があるので、言葉を変えた（「まだですか？」は口頭・チャットの言い方）。12/22 上や横への頼み方の「返事がない」行とも言葉を重ねていない。数字・制度の話はないので出典なし"
+}
