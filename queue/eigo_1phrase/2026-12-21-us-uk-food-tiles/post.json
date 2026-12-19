@@ -9,7 +9,7 @@
       "layout": "tiles",
       "kicker": "保存版｜米と英で違う英語 食べ物編",
       "bubble": "イギリスで\nchipsを頼むと…",
-      "title": "「ナス」が通じない？<br><span class=\"hl\">米と英</span>で違う食べ物9選",
+      "title": "「chips」でポテトが出る!?<br><span class=\"hl\">米と英</span>で違う食べ物9選",
       "cols": 3,
       "tiles": [
         {
@@ -43,14 +43,14 @@
           "icon": "a pile of colorful wrapped candies"
         },
         {
-          "label": "お会計",
-          "b": "米 the check／英 the bill",
-          "icon": "a small bill folder on a restaurant table"
+          "label": "ジャム",
+          "b": "米 jelly／英 jam",
+          "icon": "a jar of strawberry jam"
         },
         {
-          "label": "持ち帰り",
-          "b": "米 to go／英 takeaway",
-          "icon": "a paper takeout bag with a coffee cup"
+          "label": "炭酸ジュース",
+          "b": "米 soda／英 fizzy drink",
+          "icon": "a glass of fizzy soda with bubbles"
         },
         {
           "label": "前菜",
@@ -59,7 +59,7 @@
         }
       ],
       "note": "※地域や人によって違います。どちらで言っても通じることも多いです",
-      "ask": "どっち派？",
+      "ask": "何問知ってた？",
       "follow": "フォローで、そのまま通じる英語を毎日1枚",
       "bg": "A charming street in London with red double-decker buses and old brick buildings"
     }
@@ -72,5 +72,5 @@
     "#英単語",
     "#海外旅行英語"
   ],
-  "review_notes": "【リールだけ・12/21 18時台・tiles・米と英 食べ物編】12/15 米英の回（1階・エレベーター・地下鉄・列・ゴミ箱・携帯・クッキー・サッカー・休暇）の続きで、切り口を食べ物にした。12/1 食べ物の和製英語の回の「ポテチ（英 crisps）」とは別のもの（フライドポテト）。 【18時 tiles】plans/2026-12-20.md の「和製英語、アメリカとイギリスで違う単語」。【今週の検証】18時の tiles が7時・21時の pop よりはっきり弱い日が続いたら、18時も旅行の pop にする。"
+  "review_notes": "【リールだけ・12/21 18時台・tiles・米と英 食べ物編】12/15 米英の回（1階・エレベーター・地下鉄・列・ゴミ箱・携帯・クッキー・サッカー・休暇）の続きで、切り口を食べ物にした。12/1 食べ物の和製英語の回の「ポテチ（英 crisps）」とは別のもの（フライドポテト）。 【18時 tiles】plans/2026-12-20.md の「和製英語、アメリカとイギリスで違う単語」。【今週の検証】18時の tiles が7時・21時の pop よりはっきり弱い日が続いたら、18時も旅行の pop にする。 【Geminiの指摘で直した】題をナスから chips の取り違えに。食べ物ではない『お会計』『持ち帰り』（過去回と重なる）をジャム・炭酸ジュース（ポテチ・クッキーは過去回で使用済み）に差し替え。問いかけを『何問知ってた？』に。"
 }
