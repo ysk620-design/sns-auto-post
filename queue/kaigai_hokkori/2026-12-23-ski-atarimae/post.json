@@ -1,0 +1,85 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-23",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第36弾 スキー場編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第36弾｜スキー場編",
+      "bubble": "JAPOWって\n知ってる？",
+      "title": "海外から<span class=\"hl\">わざわざ</span>滑りに来る<br>スキー場の当たり前",
+      "bg": "a softly blurred snowy Japanese ski slope with a chairlift",
+      "tiles": [
+        {
+          "label": "パウダースノー",
+          "icon": "fluffy powder snow sprayed up by a skier",
+          "a": "日本：通称「JAPOW」",
+          "b": "海外：「この雪のために来た」"
+        },
+        {
+          "label": "ナイター",
+          "icon": "a ski slope lit up by bright lights at night",
+          "a": "日本：夜もライトで滑れる",
+          "b": "海外：「仕事のあとに滑れる！」"
+        },
+        {
+          "label": "帰りに温泉",
+          "icon": "an outdoor hot spring with snow around it",
+          "a": "日本：滑ったあとは温泉",
+          "b": "海外：「最高のごほうび」"
+        },
+        {
+          "label": "ゲレ食カレー",
+          "icon": "a plate of Japanese curry rice in a ski lodge",
+          "a": "日本：スキー場の定番メシ",
+          "b": "海外：「山の上のカレーがうまい」"
+        },
+        {
+          "label": "リフトの雪払い",
+          "icon": "a lift attendant brushing snow off a chairlift seat",
+          "a": "日本：係員が座面をふく",
+          "b": "海外：「お尻がぬれない！」"
+        },
+        {
+          "label": "夜行バスで日帰り",
+          "icon": "a tour bus driving through snowy mountains at dawn",
+          "a": "日本：夜に出て朝から滑る",
+          "b": "海外：「タフすぎる」"
+        },
+        {
+          "label": "ゲレンデの音楽",
+          "icon": "speakers on a pole at a ski slope with music notes",
+          "a": "日本：J-POPが流れる",
+          "b": "海外：「歌いながら滑った」"
+        },
+        {
+          "label": "スキー授業",
+          "icon": "kids in ski wear learning to ski in a line",
+          "a": "日本：雪国の学校で授業",
+          "b": "海外：「体育がスキー!?」"
+        },
+        {
+          "label": "リフト券",
+          "icon": "a ski lift pass clipped to a jacket",
+          "a": "日本：海外の大型より安め",
+          "b": "海外：「本場より安いなんて」"
+        }
+      ],
+      "note": "※スキー場・地域によって違います",
+      "ask": "スキー派？スノボ派？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "海外のスキーヤーが「JAPOW（ジャパウ）」と呼んで、わざわざ滑りに来る日本の雪。スキー場の当たり前も驚かれています。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n軽くてふかふかのパウダースノーは、北海道や東北・長野などの雪が有名。\n夜もライトで滑れるナイター、滑ったあとの温泉、山の上で食べるカレー。リフトの係員が座面の雪を払ってくれるのも日本らしさ。\nアメリカの大きなスキー場は、1日のリフト券が当日買いで200ドルを超えるところもあると言われ、日本は「本場より安い」と言われることも。\n\n💬 スキー派？スノボ派？\n\n※スキー場・地域によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#スキー場",
+    "#パウダースノー",
+    "#スノーボード",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/23 7時台・日本では当たり前 第36弾（plans の「スキー場」）】JAPOW は海外のスキーヤーが日本の雪を呼ぶ言い方として一般に使われている。米国の大型リゾートの当日券が200ドル超えになる話は報道でよく出る（時期・場所で違う）ので「〜と言われ」にした。日本のリフト券は場所で大きく違う（ニセコなどは高め）ので、画像では「海外の大型より安め」とぼかした。雪国の小学校のスキー授業は一般的な説明。過去の雪国編・冬グッズTierとは重ねていない。ここに実体験を一言（ゲレ食の思い出など）"
+}

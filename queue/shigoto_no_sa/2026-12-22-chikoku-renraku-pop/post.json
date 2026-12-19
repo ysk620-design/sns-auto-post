@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-22",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "「電車が遅れてて」だけは損 雪・遅延の遅刻連絡8選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜冬の朝の遅刻連絡",
+      "bubble": "遅れるのは仕方ない\n連絡で差がつく",
+      "title": "<span class=\"hl\">「電車が遅れてて」</span><br>だけは損 遅刻の連絡8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "最初の連絡",
+          "ng": "（着いてから言う）",
+          "right": "遅れると分かった時点で連絡",
+          "right_sub": "早いほど信頼される",
+          "icon": "a smartphone with a train icon"
+        },
+        {
+          "left": "理由",
+          "ng": "電車が遅れてて…",
+          "right": "〇〇線が雪で30分遅れています",
+          "right_sub": "路線と理由を具体的に",
+          "icon": "a train in the snow"
+        },
+        {
+          "left": "着く時間",
+          "ng": "なるべく早く行きます",
+          "right": "10時ごろに着く見込みです",
+          "right_sub": "時間がないと予定が組めない",
+          "icon": "an analog clock showing ten"
+        },
+        {
+          "left": "朝の会議",
+          "ng": "（会議に出られない）",
+          "right": "9時の会議は〇〇さんにお願いできますか",
+          "right_sub": "代わりを先に頼む",
+          "icon": "a meeting room with empty chairs"
+        },
+        {
+          "left": "見込みが変わった",
+          "ng": "（何も言わない）",
+          "right": "さらに20分遅れそうです",
+          "right_sub": "2回目の連絡も大事",
+          "icon": "a stopwatch"
+        },
+        {
+          "left": "遅延証明",
+          "ng": "もらってないです",
+          "right": "駅かWebで遅延証明をもらう",
+          "right_sub": "会社の決まりで必要なことも",
+          "icon": "a small paper ticket with a stamp"
+        },
+        {
+          "left": "着いたとき",
+          "ng": "すみません、電車が…",
+          "right": "遅れました。今から入ります",
+          "right_sub": "言い訳より、すぐ動く",
+          "icon": "a cute character walking into an office"
+        },
+        {
+          "left": "大雪の予報",
+          "ng": "（いつも通り出る）",
+          "right": "明日は早めに出ます、と前日に言う",
+          "right_sub": "前日の一言で評価が上がる",
+          "icon": "a snowman next to a calendar"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "雪の日、何分前に出る？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "雪の予報が出たら、この画像を思い出して。\n電車の遅れや雪で遅刻するのは仕方ないこと。差がつくのは連絡の早さと中身です。路線・理由・着く時間・会議の代わり。この4つがあれば、上司は安心して待てます。\n\n✅ 「電車が遅れてて…」→「〇〇線が雪で30分遅れています」\n✅ 「なるべく早く行きます」→「10時ごろに着く見込みです」\n✅ 大雪の予報の日は、前日に「明日は早めに出ます」\n\n雪の日、いつもより何分早く出る？コメントで教えてね👇\n\n⚠️ 遅延証明の要る・要らないは会社のルールで違います。\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【季節】冬の雪・遅延。12/21 21時の体調不良の休みの連絡と近いので、場面（遅刻・雪）と言葉を重ねないようにした（同じ「代わりを頼む」の考え方はあるが、言い方は別）。遅延証明は鉄道各社が駅やWebで出している一般的なもの。数字は言い方の例で、出典なし"
+}

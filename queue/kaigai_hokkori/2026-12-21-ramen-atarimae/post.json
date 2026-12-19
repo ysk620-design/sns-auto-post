@@ -1,0 +1,85 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-21",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第34弾 ラーメン屋編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第34弾｜ラーメン屋編",
+      "bubble": "替え玉って\n何のこと？",
+      "title": "注文は<span class=\"hl\">自販機</span>で!?<br>ラーメン屋の当たり前",
+      "bg": "a softly blurred small Japanese ramen shop counter with steam",
+      "tiles": [
+        {
+          "label": "食券機",
+          "icon": "a ramen meal ticket vending machine with colorful buttons",
+          "a": "日本：入口で先に買う",
+          "b": "海外：「自販機で注文するの？」"
+        },
+        {
+          "label": "替え玉",
+          "icon": "a ball of fresh noodles being added to a ramen bowl",
+          "a": "日本：麺だけおかわり",
+          "b": "海外：「スープを残す理由が分かった」"
+        },
+        {
+          "label": "紙エプロン",
+          "icon": "a paper bib apron folded on a ramen counter",
+          "a": "日本：汁はねよけを無料で",
+          "b": "海外：「赤ちゃんみたいで楽しい」"
+        },
+        {
+          "label": "麺の硬さ",
+          "icon": "noodles lifted with chopsticks above a ramen bowl",
+          "a": "日本：かため・やわめを選ぶ",
+          "b": "海外：「パスタのアルデンテ？」"
+        },
+        {
+          "label": "無料の薬味",
+          "icon": "small bowls of pickled ginger and garlic on a counter",
+          "a": "日本：紅しょうがなど入れ放題",
+          "b": "海外：「全部タダでいいの？」"
+        },
+        {
+          "label": "仕切りの席",
+          "icon": "a single ramen counter seat with wooden dividers",
+          "a": "日本：1人ずつ仕切られた席",
+          "b": "海外：「勉強机で食べるみたい」"
+        },
+        {
+          "label": "スープ完飲",
+          "icon": "an empty ramen bowl with chopsticks resting on top",
+          "a": "日本：飲み干す人も",
+          "b": "海外：「スープも料理なんだ」"
+        },
+        {
+          "label": "すすって食べる音",
+          "icon": "a cute character slurping noodles happily",
+          "a": "日本：音を立ててもOK",
+          "b": "海外：「最初は勇気がいった」"
+        },
+        {
+          "label": "ひとりでカウンター",
+          "icon": "a person eating ramen alone at a counter, relaxed",
+          "a": "日本：ひとり客がふつう",
+          "b": "海外：「ひとり外食が気まずくない」"
+        }
+      ],
+      "note": "※店によって違います",
+      "ask": "替え玉する派？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "注文が自販機!? 麺だけおかわり!? 海外の人が日本のラーメン屋で驚く当たり前。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n入口の券売機で先に食券を買い、カウンターで麺の硬さを伝える。博多のお店なら、スープを残しておいて「替え玉」で麺だけおかわり。\n紙エプロンや紅しょうが・にんにくが無料のお店も多く、ひとりでふらっと入れるのも日本のラーメン屋のいいところ。\n海外ではラーメンは「1杯数千円のごちそう」になっている国もあると言われています。\n\n💬 替え玉する派？しない派？\n\n※店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#ラーメン",
+    "#ラーメン屋",
+    "#替え玉",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【当たり狙い】ラーメンは誰でも分かる広いテーマで、ラーメン好きに送りたくなる。【リールだけの投稿・12/21 7時台・日本では当たり前 第34弾（plans の「ラーメン屋」）】数字は使っていない。食券機・替え玉・紙エプロン・麺の硬さ・無料の薬味（紅しょうが・にんにく・高菜など）・仕切りの席（味に集中するカウンター）はどれも一般的な説明で、特定の店名は出していない。過去の「麺をすする（おいしいサイン）」とは重ねないよう、ラベルを「すすって食べる音」にして b を海外の人の感想にした。キャプションの「海外では1杯数千円のごちそうの国も」は伝聞の言い方（ニューヨークなどで20ドル前後〜のラーメン店が多いとされる）。ここに実体験を一言（替え玉を頼んだ思い出など）"
+}

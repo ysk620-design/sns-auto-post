@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-24",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：和製英語 旅行・ホテル編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜和製英語 旅行・ホテル編",
+      "bubble": "ホテルで聞いても\n伝わらない!?",
+      "title": "「アメニティ」が通じない<br><span class=\"hl\">和製英語</span> 旅行・ホテル編9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "モーニングコール",
+          "a": "morning call＝？",
+          "b": "◯ a wake-up call",
+          "icon": "a hotel bedside phone and an alarm clock"
+        },
+        {
+          "label": "アメニティ",
+          "a": "amenities＝設備",
+          "b": "◯ toiletries",
+          "icon": "small hotel shampoo bottles and soap"
+        },
+        {
+          "label": "コインランドリー",
+          "a": "coin laundry＝？",
+          "b": "◯ a laundromat",
+          "icon": "a row of washing machines"
+        },
+        {
+          "label": "リュック",
+          "a": "英国寄りの言い方",
+          "b": "◯ a backpack",
+          "icon": "a colorful travel backpack"
+        },
+        {
+          "label": "キャリーケース",
+          "a": "carry case＝？",
+          "b": "◯ a rolling suitcase",
+          "icon": "a rolling suitcase with wheels"
+        },
+        {
+          "label": "ツアコン",
+          "a": "conductor＝車掌",
+          "b": "◯ a tour guide",
+          "icon": "a tour guide holding a small flag"
+        },
+        {
+          "label": "マイレージ",
+          "a": "mileage＝走行距離",
+          "b": "◯ frequent flyer miles",
+          "icon": "a small airplane with sparkling stars"
+        },
+        {
+          "label": "モーニング",
+          "a": "morning＝朝",
+          "b": "◯ a breakfast special",
+          "icon": "a breakfast plate with toast egg and coffee"
+        },
+        {
+          "label": "ホテルマン",
+          "a": "hotel man＝？",
+          "b": "◯ hotel staff",
+          "icon": "a friendly hotel staff member at a front desk"
+        }
+      ],
+      "note": "※地域や人によって違います。通じる場面もあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A cozy hotel lobby with warm lights and a big window"
+    }
+  ],
+  "caption": "ホテルで「アメニティください」…amenities は英語ではプールやジムなどの「設備」のこと。\n旅行・ホテルの和製英語をまとめました。9つのうち、いくつ知ってた？\n\nシャンプーや歯ブラシは toiletries。\nモーニングコールは wake-up call。\nリュックは rucksack（英国寄りの言い方）より backpack がよく通じます。\n\n💬 いくつ知ってたかコメントで\n📤 年末年始に旅行する友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#旅行英語",
+    "#ホテル英語",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【リールだけ・12/24 18時台・tiles・和製英語 旅行・ホテル編】11/26 旅行の回（フロント・スーツケース・ペンションなど）と同じものは入れていない。amenities はホテルでは「設備・サービス」の意味が中心（toiletries を指して使うこともある）。リュックはドイツ語由来で、英語の rucksack は主に英国。 【18時 tiles】plans/2026-12-20.md の「和製英語、アメリカとイギリスで違う単語」。【今週の検証】18時の tiles が7時・21時の pop よりはっきり弱い日が続いたら、18時も旅行の pop にする。"
+}

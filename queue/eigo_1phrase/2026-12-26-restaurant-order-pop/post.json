@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-26",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：レストランの注文で失礼かもしれない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜レストランで注文",
+      "bubble": "「Give me」は\n要注意",
+      "title": "それ、<span class=\"hl\">失礼かも</span><br>レストラン注文の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "これください",
+          "ng": "Give me this.",
+          "right": "I'll have this, please.",
+          "right_sub": "アイル ハヴ ディス プリーズ",
+          "icon": "a finger pointing at a menu"
+        },
+        {
+          "left": "すみません（呼ぶ）",
+          "ng": "Hey!",
+          "right": "Excuse me!",
+          "right_sub": "イクスキューズ ミー",
+          "icon": "a cute character raising a hand politely at a table"
+        },
+        {
+          "left": "注文お願いします",
+          "ng": "Order, please!",
+          "right": "We're ready to order.",
+          "right_sub": "ウィア レディ トゥ オーダー",
+          "icon": "a waiter holding a notepad"
+        },
+        {
+          "left": "まだ決まってない",
+          "ng": "Not decide.",
+          "right": "We need a few more minutes.",
+          "right_sub": "ウィ ニーダ フュー モア ミニッツ",
+          "icon": "a menu with a thinking face"
+        },
+        {
+          "left": "焼き加減はミディアム",
+          "ng": "Middle, please.",
+          "right": "Medium, please.",
+          "right_sub": "ミーディアム プリーズ",
+          "icon": "a juicy steak on a plate"
+        },
+        {
+          "left": "玉ねぎ抜きで",
+          "ng": "Onion out.",
+          "right": "No onions, please.",
+          "right_sub": "ノウ アニオンズ プリーズ",
+          "icon": "an onion with a small cross mark"
+        },
+        {
+          "left": "これ、シェアできる量？",
+          "ng": "How many people?",
+          "right": "Is this good for sharing?",
+          "right_sub": "イズ ディス グッド フォー シェアリング",
+          "icon": "a big plate of pasta with two forks"
+        },
+        {
+          "left": "同じものを",
+          "ng": "Same one.",
+          "right": "I'll have the same.",
+          "right_sub": "アイル ハヴ ザ セイム",
+          "icon": "two identical plates of food"
+        },
+        {
+          "left": "料理がまだ来ない",
+          "ng": "Food is not come.",
+          "right": "Our food hasn't come yet.",
+          "right_sub": "アワ フード ハズント カム イェット",
+          "icon": "an empty table with a waiting character"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "海外で何食べたい？",
+      "bg": "A cozy restaurant interior with warm lights and wooden tables"
+    }
+  ],
+  "caption": "レストランで Give me this. …「これよこせ」のように聞こえて、店員さんがムッとするかも。\nレストランで失礼にならない注文の英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Give me this. → ○ I'll have this, please.（これください）\n✕ Hey! → ○ Excuse me!（すみません（呼ぶ））\n✕ Middle, please. → ○ Medium, please.（焼き加減はミディアム）\n\n店員さんを呼ぶときは、大きな声より、目が合ったときに Excuse me! と軽く手を上げるのがスマートです。\n\n💬 いくつ言えたかコメントで\n📤 海外で食事する予定の人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#レストラン英語",
+    "#注文英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/26 7時台・pop・つかみ「それ、失礼かも」×レストランの注文】12/2 ファストフード、12/15 お会計、12/24 予約の回と重ねていない（おすすめ・シェアします・取り皿は入れていない）。Give me は親しい間柄ならあるが、店では I'll have ... / Can I get ... が無難。焼き加減の middle は通じにくく medium が正しい。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

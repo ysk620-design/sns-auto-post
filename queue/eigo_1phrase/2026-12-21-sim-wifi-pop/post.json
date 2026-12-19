@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-21",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：海外でスマホ・Wi-Fiがつながらないときの英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜海外のスマホ・Wi-Fi",
+      "bubble": "着いたら\nまずこれ！",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>海外スマホの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "ギガがなくなった",
+          "ng": "I have no giga.",
+          "right": "I ran out of data.",
+          "right_sub": "アイ ラン アウト オヴ デイタ",
+          "icon": "a smartphone with an empty battery-like data bar"
+        },
+        {
+          "left": "電波がない",
+          "ng": "No wave.",
+          "right": "I have no signal.",
+          "right_sub": "アイ ハヴ ノウ シグナル",
+          "icon": "a smartphone with no signal bars and a sad face"
+        },
+        {
+          "left": "SIMはどこで買える？",
+          "ng": "Where SIM shop?",
+          "right": "Where can I get a SIM card?",
+          "right_sub": "ウェア キャナイ ゲッタ シム カード",
+          "icon": "a tiny SIM card next to a smartphone"
+        },
+        {
+          "left": "eSIMがつながらない",
+          "ng": "eSIM is no connect.",
+          "right": "My eSIM isn't working.",
+          "right_sub": "マイ イーシム イズント ワーキング",
+          "icon": "a smartphone with a small warning triangle"
+        },
+        {
+          "left": "Wi-Fiのパスワードは？",
+          "ng": "Tell me pass.",
+          "right": "What's the Wi-Fi password?",
+          "right_sub": "ワッツ ザ ワイファイ パスワード",
+          "icon": "a cafe table with a small card showing a wifi symbol"
+        },
+        {
+          "left": "充電させてもらえる？",
+          "ng": "Please charge me.",
+          "right": "Can I charge my phone?",
+          "right_sub": "キャナイ チャージ マイ フォウン",
+          "icon": "a smartphone plugged into a wall outlet"
+        },
+        {
+          "left": "変換プラグ",
+          "ng": "a change plug",
+          "right": "a plug adapter",
+          "right_sub": "ア プラグ アダプター",
+          "icon": "a white travel plug adapter"
+        },
+        {
+          "left": "地図アプリが動かない",
+          "ng": "Map app is dead.",
+          "right": "My maps app won't load.",
+          "right_sub": "マイ マップス アップ ウォウント ロウド",
+          "icon": "a smartphone showing a map with a loading circle"
+        },
+        {
+          "left": "テザリングさせて",
+          "ng": "Tethering, please.",
+          "right": "Can I use your hotspot?",
+          "right_sub": "キャナイ ユーズ ユア ホットスポット",
+          "icon": "two smartphones sharing a wifi signal"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "海外でスマホ困った？",
+      "bg": "A cozy New York street with yellow taxis and brownstone buildings in autumn"
+    }
+  ],
+  "caption": "海外で「ギガがなくなった！」…giga は英語では通じません。\n海外旅行でスマホ・Wi-Fiが使えないときの英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I have no giga. → ○ I ran out of data.（ギガがなくなった）\n✕ Please charge me. → ○ Can I charge my phone?（充電させてもらえる？）\n✕ a change plug → ○ a plug adapter（変換プラグ）\n\nPlease charge me. は「私に料金を請求して」と聞こえることも。充電したいときは charge my phone と、何を充電するかまで言うのがコツです。\n\n💬 いくつ言えたかコメントで\n📤 海外旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#旅行英語",
+    "#海外旅行準備",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/21 7時台・pop・つかみ「それ、伝わってない」×海外のスマホ・Wi-Fi】ホテルのトラブル回（12/8）の「Wi-Fiがつながらない＝The Wi-Fi is down.」とは別の言い方・別の場面（自分のスマホ・SIM）にした。charge には「請求する」の意味がある。コンセントの言い方は自動化前の #08 で扱ったので入れていない。変換プラグは plug adapter（travel adapter とも）。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

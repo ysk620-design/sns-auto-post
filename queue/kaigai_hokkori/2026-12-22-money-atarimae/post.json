@@ -1,0 +1,85 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-22",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第35弾 お金編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第35弾｜お金編",
+      "bubble": "海外では\n断られることも",
+      "title": "120円に<span class=\"hl\">1万円札</span>OK!?<br>日本のお金の当たり前",
+      "bg": "a softly blurred Japanese shop register counter with a small tray",
+      "tiles": [
+        {
+          "label": "1万円でOK",
+          "icon": "a ten thousand yen style banknote and a small canned drink",
+          "a": "日本：120円でも1万円札",
+          "b": "海外：「大きいお札は断る店も」"
+        },
+        {
+          "label": "お金のトレー",
+          "icon": "a small blue cash tray on a shop counter with coins",
+          "a": "日本：トレーで受け渡し",
+          "b": "海外：「手渡しじゃないの？」"
+        },
+        {
+          "label": "両手でおつり",
+          "icon": "a shop clerk handing change politely with both hands",
+          "a": "日本：レシートと両手で",
+          "b": "海外：「丁寧すぎて照れる」"
+        },
+        {
+          "label": "ピンとしたお札",
+          "icon": "crisp clean banknotes in a neat stack",
+          "a": "日本：お札がきれい",
+          "b": "海外：「アイロンしたみたい」"
+        },
+        {
+          "label": "穴あき硬貨",
+          "icon": "a gold coin with a hole in the middle",
+          "a": "日本：5円・50円に穴",
+          "b": "海外：「ひもを通せる！」"
+        },
+        {
+          "label": "扇形で数える",
+          "icon": "hands fanning out banknotes to count them quickly",
+          "a": "日本：銀行員の早わざ",
+          "b": "海外：「手品みたい」"
+        },
+        {
+          "label": "2千円札",
+          "icon": "a rare banknote inside a glass display case",
+          "a": "日本：ほぼ見かけない",
+          "b": "海外：「レアすぎて記念品」"
+        },
+        {
+          "label": "浮く1円玉",
+          "icon": "a light aluminum coin floating on water in a glass",
+          "a": "日本：水に浮くほど軽い",
+          "b": "海外：「おもちゃのお金？」"
+        },
+        {
+          "label": "小銭入れ",
+          "icon": "a small leather coin purse full of coins",
+          "a": "日本：小銭がたまる",
+          "b": "海外：「硬貨の種類が多い！」"
+        }
+      ],
+      "note": "※店によって違います。1円玉はそっと置くと水に浮きます",
+      "ask": "財布に2千円札ある？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "120円のジュースに1万円札を出しても、ふつうにおつりが出る。これ、海外の人には驚きなんだとか。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nアメリカなどでは、高額のお札は「おつりがない」「偽札が心配」と断る店もあると言われています。\n日本ではお金はトレーで受け渡し、おつりはレシートと一緒に両手で。お札はピンときれいで、5円玉と50円玉には穴。\n2千円札はほとんど見かけなくなり、1円玉はそっと置くと水に浮くほど軽いアルミでできています。\n\n💬 財布に2千円札、入ってる？\n\n※店や地域によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本のお金",
+    "#お札",
+    "#硬貨",
+    "#日本では当たり前シリーズ"
+  ],
+  "review_notes": "【リールだけの投稿・12/22 7時台・日本では当たり前 第35弾（plans の「お札」）】数字の調査は使っていない。過去の「新札（日本：新しいお札を用意）」「ATM」「ポチ袋」とは重ねていない。海外で高額紙幣を断る店がある話は、米国の100ドル札などでよく言われる一般論として「〜と言われています」にした。1円玉はアルミ製で約1g、表面張力でそっと置くと水に浮く（造幣局のQ&Aなどで紹介される話）。2千円札は流通が少ない（沖縄では見かける）。ここに実体験を一言（海外で大きいお札を断られた体験があれば）"
+}

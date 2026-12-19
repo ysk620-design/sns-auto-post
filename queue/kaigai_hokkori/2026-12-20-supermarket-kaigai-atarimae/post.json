@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-20",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第1弾 スーパー編（日本にないもの）",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第1弾｜スーパー編",
+      "sub": "逆向き編：海外では当たり前、日本のスーパーにはないもの",
+      "bubble": "日本では\n立ってるよね",
+      "title": "レジの店員が<span class=\"hl\">座ってる</span>!?<br>海外のスーパーの当たり前",
+      "bg": "a softly blurred European supermarket with a checkout conveyor belt",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "座るレジ係",
+          "icon": "a cashier sitting on a chair at a supermarket checkout",
+          "a": "海外：欧州は座って打つ",
+          "b": "日本：ほとんど立ったまま"
+        },
+        {
+          "label": "ベルトのレジ",
+          "icon": "a supermarket checkout conveyor belt with groceries",
+          "a": "海外：商品をベルトに並べる",
+          "b": "日本：かごごと渡す"
+        },
+        {
+          "label": "仕切りバー",
+          "icon": "a plastic divider bar between groceries on a conveyor belt",
+          "a": "海外：前の人と区切る棒",
+          "b": "日本：「何この棒？」"
+        },
+        {
+          "label": "袋詰め係",
+          "icon": "a store worker packing groceries into paper bags",
+          "a": "海外：店員が詰めてくれる",
+          "b": "日本：自分で台に移って詰める"
+        },
+        {
+          "label": "自分で計量",
+          "icon": "a scale with a sticker printer in a fruit section",
+          "a": "海外：野菜を量ってシール",
+          "b": "日本：パック売りが多い"
+        },
+        {
+          "label": "量り売り",
+          "icon": "clear bins of nuts and cereals with scoops",
+          "a": "海外：ナッツを好きなだけ",
+          "b": "日本：袋入りが多い"
+        },
+        {
+          "label": "硬貨でカート",
+          "icon": "a shopping cart with a coin slot on the handle",
+          "a": "海外：硬貨を入れて借りる",
+          "b": "日本：そのまま使える"
+        },
+        {
+          "label": "日曜は休み",
+          "icon": "a closed supermarket door on a quiet Sunday",
+          "a": "海外：ドイツは日曜休み",
+          "b": "日本：年中無休の店も"
+        },
+        {
+          "label": "酒は別の店",
+          "icon": "a separate liquor store with bottles on shelves",
+          "a": "海外：北欧は専門店だけ",
+          "b": "日本：スーパーで買える"
+        }
+      ],
+      "note": "※国・地域・お店によって違います。日本にもあるところはあります",
+      "ask": "どれに驚いた？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "レジの店員さんが座っている!? 海外では当たり前なのに、日本のスーパーにはないもの。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n逆向き編を始めました。海外では当たり前なのに、日本にはないもの。\nヨーロッパのスーパーでは、レジ係が座って打つのがふつう。商品は自分でベルトに並べ、前の人の商品とは「仕切りバー」で区切ります。\nドイツなどではカートに硬貨を入れて借り、日曜日はスーパーもお休み。スウェーデンなどでは強いお酒は国の専門店でしか買えません。\n日本のスーパーは「立って打つ・年中無休・お酒も買える」が当たり前です。\n\n💬 いちばん驚いたのはどれ？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外のスーパー",
+    "#海外生活",
+    "#海外旅行",
+    "#海外では当たり前シリーズ"
+  ],
+  "review_notes": "【検証：逆向き編】plans の新しい試し（22時・逆向き編）。12/14 冬の家編の逆向きとは場所を変えた。確認日 2026-12-19。どれも一般的な説明：欧州（ドイツなど）のレジ係は座る、ベルトコンベアと仕切りバー（米国・欧州）、米国の bagger（袋詰め係）、欧州の野菜の計量シール、量り売り（bulk bins）、欧州のカートの硬貨（Aldi・Lidl など）、ドイツの閉店法で日曜は原則休み、スウェーデン（Systembolaget）・ノルウェー・フィンランドで一定以上のアルコールは国の専売店だけ。過去の「スーパーのカート」「バナナ1本」「ペットボトル（預かり金）」とは重ねていない"
+}

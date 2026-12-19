@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-23",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "結婚・引っ越し・出産 会社に言わないと損するお金8選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "会社が教えてくれないお金｜生活が変わったら",
+      "bubble": "言わないと\n誰も教えてくれない",
+      "title": "結婚・引っ越し・出産<br><span class=\"hl\">会社に言わないと損</span>8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "結婚した",
+          "ng": "（名字だけ変える）",
+          "right": "家族を扶養に入れられるか確認",
+          "right_sub": "条件に合えば保険料なしで入れる",
+          "icon": "two wedding rings"
+        },
+        {
+          "left": "引っ越した",
+          "ng": "住所だけ変える",
+          "right": "通勤手当の変更も申請",
+          "right_sub": "古い経路のままだと差額が出る",
+          "icon": "a moving box with a house"
+        },
+        {
+          "left": "子どもが生まれた",
+          "ng": "（産休だけ申請）",
+          "right": "家族手当があるか確認",
+          "right_sub": "会社によっては毎月出る",
+          "icon": "a baby bottle and a small sock"
+        },
+        {
+          "left": "家を借りた",
+          "ng": "（何も言わない）",
+          "right": "住宅手当・家賃補助を確認",
+          "right_sub": "条件つきの会社が多い",
+          "icon": "an apartment building with a key"
+        },
+        {
+          "left": "家族の収入が減った",
+          "ng": "（そのまま）",
+          "right": "扶養に入れられるか確認",
+          "right_sub": "会社で手続きが必要",
+          "icon": "a family of three paper figures"
+        },
+        {
+          "left": "家族が病気・介護",
+          "ng": "（ひとりで抱える）",
+          "right": "介護休業や短時間勤務を確認",
+          "right_sub": "法律で決まった制度もある",
+          "icon": "a hand holding an elderly hand"
+        },
+        {
+          "left": "資格を取った",
+          "ng": "（言わない）",
+          "right": "資格手当・合格祝い金を確認",
+          "right_sub": "申請しないと0円",
+          "icon": "a certificate with a gold seal"
+        },
+        {
+          "left": "家を買った",
+          "ng": "（何もしない）",
+          "right": "1年目は住宅ローン控除の確定申告",
+          "right_sub": "2年目からは年末調整で",
+          "icon": "a small house with a key"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "今年、何か変わった？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "今年、結婚・引っ越し・出産があった人に送ってあげて。\n生活が変わったときにもらえる手当や手続きは、自分から言わないと会社は気づけません。年末年始のあいだに、会社の規程や人事のページを一度見てみて。\n\n✅ 結婚・家族の収入が減ったら、扶養に入れられるか確認\n✅ 引っ越したら、住所だけでなく通勤手当の変更も\n✅ 家を買った1年目は、住宅ローン控除の確定申告\n\n8個のうち、知らなかったのはどれ？番号でコメントしてね👇\n\n⚠️ 家族手当・住宅手当・資格手当は会社によってあり・なし、金額が違います。扶養に入れる条件は、健康保険の規則（年収の目安など）で決まります。\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#お金の勉強",
+    "#20代",
+    "#会社員",
+    "#手取り",
+    "#シゴトの差"
+  ],
+  "review_notes": "【お金の回】生活が変わったときに会社へ届け出る手当・手続き。金額は出していない。扶養の条件（年収130万円未満が目安など）は、日本年金機構「従業員が家族を被扶養者にするとき」 https://www.nenkin.go.jp/service/kounen/tekiyo/hihokensha1/20141202.html で確認（2026-12-19）。介護休業は育児・介護休業法の制度。住宅ローン控除の1年目確定申告：国税庁 タックスアンサー No.1900 https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm （確認日 2026-12-19）。12/13「申請しないと0円 会社の制度9選」と住宅手当・資格手当が重なるが、切り口を「生活が変わったとき」にした（表紙の主役は別）。重なりが気になる場合は、住宅手当・資格手当の行を差し替えてください"
+}

@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-24",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：レストランの予約で通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜レストランの予約",
+      "bubble": "クリスマスの\nディナー前に",
+      "title": "それ、<span class=\"hl\">通じません</span><br>お店の予約の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "予約したいです",
+          "ng": "Reserve, please.",
+          "right": "I'd like to book a table.",
+          "right_sub": "アイド ライク トゥ ブック ア テイブル",
+          "icon": "a restaurant table with a small reserved card"
+        },
+        {
+          "left": "今夜7時に2人で",
+          "ng": "Two people seven.",
+          "right": "A table for two at 7?",
+          "right_sub": "ア テイブル フォー トゥー アット セヴン",
+          "icon": "a clock showing seven next to two plates"
+        },
+        {
+          "left": "予約名は鈴木です",
+          "ng": "Reservation name Suzuki.",
+          "right": "It's under Suzuki.",
+          "right_sub": "イッツ アンダー スズキ",
+          "icon": "a host holding a booking list at a restaurant door"
+        },
+        {
+          "left": "予約なしで入れる？",
+          "ng": "No reserve OK?",
+          "right": "Do you take walk-ins?",
+          "right_sub": "ドゥ ユー テイク ウォークインズ",
+          "icon": "a cute character peeking into a restaurant door"
+        },
+        {
+          "left": "待ち時間は？",
+          "ng": "Waiting time?",
+          "right": "How long is the wait?",
+          "right_sub": "ハウ ロング イズ ザ ウェイト",
+          "icon": "an hourglass next to a restaurant bench"
+        },
+        {
+          "left": "窓際の席がいい",
+          "ng": "Window side seat.",
+          "right": "Can we sit by the window?",
+          "right_sub": "キャン ウィ スィット バイ ザ ウィンドウ",
+          "icon": "a cozy table by a big window with city lights"
+        },
+        {
+          "left": "外の席で",
+          "ng": "Outside seat.",
+          "right": "Can we sit outside?",
+          "right_sub": "キャン ウィ スィット アウトサイド",
+          "icon": "a terrace table with an umbrella"
+        },
+        {
+          "left": "ドレスコードある？",
+          "ng": "Clothes rule?",
+          "right": "Is there a dress code?",
+          "right_sub": "イズ ゼア ア ドレス コウド",
+          "icon": "a bow tie and a nice dress on hangers"
+        },
+        {
+          "left": "予約を取り消したい",
+          "ng": "Reserve cancel.",
+          "right": "Can I cancel my booking?",
+          "right_sub": "キャナイ キャンセル マイ ブッキング",
+          "icon": "a calendar with a crossed-out dinner plan"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "クリスマスどこで食べる？",
+      "bg": "A cozy restaurant street at night with warm lights and Christmas decorations"
+    }
+  ],
+  "caption": "海外のレストランで「予約名は鈴木です」を Reservation name Suzuki. …それより It's under Suzuki. がずっと自然。\nレストランの予約で使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Reservation name Suzuki. → ○ It's under Suzuki.（予約名は鈴木です）\n✕ No reserve OK? → ○ Do you take walk-ins?（予約なしで入れる？）\n✕ Reserve, please. → ○ I'd like to book a table.（予約したいです）\n\n予約は reserve でも通じますが、会話では book a table がよく使われます。予約なしのお客さんは walk-in と言います。\n\n💬 いくつ言えたかコメントで\n📤 海外で食事する予定の人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#レストラン英語",
+    "#旅行英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/24 21時台・pop・つかみ「それ、通じません」×レストランの予約】クリスマスイブに合わせて予約の場面。12/15 お会計とチップ、12/26 7時の注文の回とは場面を分けた。under ＋名前は「〇〇の名前で予約」の定番。ホテルの回の I have a reservation. は入れていない。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

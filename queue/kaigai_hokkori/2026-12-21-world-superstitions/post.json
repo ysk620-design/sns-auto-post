@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-21",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の迷信",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜迷信編",
+      "sub": "毎日1本。その国の人は、つい気にしてしまう",
+      "bubble": "日本は\n夜に爪を切らない",
+      "title": "家で<span class=\"hl\">口笛</span>は貧乏に!?<br>世界の迷信",
+      "bg": "a softly blurred cozy old living room at night with a lamp",
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "nail clippers next to a moon in a night window",
+          "a": "夜に爪を切らない",
+          "b": "親の死に目に会えないと言われる"
+        },
+        {
+          "label": "ロシア",
+          "icon": "a cute character whistling inside a house with coins flying away",
+          "a": "家で口笛はダメ",
+          "b": "お金が逃げていくと言われる"
+        },
+        {
+          "label": "ブラジル",
+          "icon": "a wallet lying on the floor",
+          "a": "財布を床に置かない",
+          "b": "お金がなくなると言われる"
+        },
+        {
+          "label": "韓国",
+          "icon": "an electric fan in a closed bedroom at night",
+          "a": "扇風機をつけて寝ない",
+          "b": "体に悪いと昔から言われる"
+        },
+        {
+          "label": "イギリス",
+          "icon": "an open umbrella indoors in a living room",
+          "a": "家で傘を開かない",
+          "b": "不運を呼ぶと言われる"
+        },
+        {
+          "label": "中国",
+          "icon": "a wrapped gift box with an old clock inside",
+          "a": "時計を贈らない",
+          "b": "「最期を見送る」と同じ音"
+        },
+        {
+          "label": "イタリア",
+          "icon": "a calendar page showing the number seventeen",
+          "a": "17が不吉",
+          "b": "ローマ数字の並べかえが「死」"
+        },
+        {
+          "label": "スペイン",
+          "icon": "a calendar showing Tuesday the thirteenth",
+          "a": "火曜の13日",
+          "b": "13日の金曜ではなく火曜"
+        },
+        {
+          "label": "トルコ",
+          "icon": "a stick of chewing gum under the night sky",
+          "a": "夜にガムをかまない",
+          "b": "こわい言い伝えがある"
+        }
+      ],
+      "note": "※地域・人によって違います。言い伝えです",
+      "ask": "つい気にする迷信は？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "家の中で口笛を吹くと、お金が逃げていく!? 世界の人が、つい気にしてしまう迷信です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n日本の「夜に爪を切ってはいけない」のような言い伝えは、世界中にあります。\nロシアでは家の中の口笛、ブラジルでは床に置いた財布がお金を逃がすと言われ、イギリスでは家の中で傘を開くと不運に。\n中国では時計を贈らない、イタリアでは13ではなく17が不吉、スペインは13日の金曜ではなく火曜日。国によって「気をつける日」まで違います。\n\n💬 あなたが、つい気にしてしまう迷信は？\n\n※地域・人によって違います。言い伝えです\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#迷信",
+    "#言い伝え",
+    "#ジンクス",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/21 18時台・世界の〇〇】確認日 2026-12-19。どれも一般によく紹介される言い伝え：ロシアの家の中で口笛を吹くとお金がなくなる、ブラジルの財布を床に置くとお金がなくなる、韓国の「扇風機をつけたまま寝ると危ない」（ファン・デス。画像は「体に悪いと昔から言われる」とやわらかく書いた）、英国の室内で傘を開くと不運、中国の時計を贈らない（送鐘＝送終と同じ音）、イタリアの17（XVII を並べかえると VIXI＝生きていた）、スペイン語圏の火曜13日、トルコの夜にガムをかむと死者の肉をかむことになるという言い伝え（こわいので画像は「こわい言い伝えがある」にとどめた）。数字は使っていない"
+}

@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第6弾 クリスマス編（日本にないもの）",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第6弾｜クリスマス編",
+      "sub": "逆向き編：海外では当たり前、日本のクリスマスにはないもの",
+      "bubble": "森の香りが\nする家",
+      "title": "ツリーは<span class=\"hl\">本物の木</span>!?<br>海外のクリスマスの当たり前",
+      "bg": "a softly blurred cozy Western living room with a real Christmas tree and fireplace",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "本物のモミの木",
+          "icon": "a real fir tree tied on the roof of a car",
+          "a": "海外：生の木を買ってくる",
+          "b": "日本：組み立てるツリーが多い"
+        },
+        {
+          "label": "2週間の休み",
+          "icon": "a family relaxing by a fireplace during holidays",
+          "a": "海外：学校も会社も休み",
+          "b": "日本：25日も平日"
+        },
+        {
+          "label": "暖炉の靴下",
+          "icon": "big red stockings hanging over a fireplace",
+          "a": "海外：靴下にプレゼント",
+          "b": "日本：枕元が多い"
+        },
+        {
+          "label": "サンタにクッキー",
+          "icon": "a plate of cookies and a glass of milk by a tree",
+          "a": "海外：ミルクと一緒に置く",
+          "b": "日本：「サンタのおやつ？」"
+        },
+        {
+          "label": "家の電飾",
+          "icon": "a house fully covered with Christmas lights at night",
+          "a": "海外：家じゅうピカピカ",
+          "b": "日本：街のイルミが中心"
+        },
+        {
+          "label": "クリスマスカード",
+          "icon": "many greeting cards standing on a shelf",
+          "a": "海外：年賀状のかわり",
+          "b": "日本：年賀状の方が多い"
+        },
+        {
+          "label": "ジンジャーブレッド",
+          "icon": "a gingerbread house decorated with candy",
+          "a": "海外：お菓子の家を作る",
+          "b": "日本：ケーキが主役"
+        },
+        {
+          "label": "家族で教会",
+          "icon": "a candlelit church on Christmas Eve with snow",
+          "a": "海外：イブの夜にミサ",
+          "b": "日本：ふだん通り"
+        },
+        {
+          "label": "翌日のセール",
+          "icon": "a busy shopping street with sale bags on December 26",
+          "a": "海外：英国は26日にセール",
+          "b": "日本：26日は正月の準備"
+        }
+      ],
+      "note": "※国・地域・お店によって違います。日本にもあるところはあります",
+      "ask": "どれがやりたい？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "クリスマスツリーは、毎年本物のモミの木を買ってくる!? 海外では当たり前なのに、日本のクリスマスにはないもの。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n逆向き編を始めました。海外では当たり前なのに、日本にはないもの。\n欧米ではツリーに生のモミの木を買う家が多く、車の屋根に木を乗せて帰る光景も冬の風物詩。学校も会社も長いお休みです。\n暖炉には大きな靴下、イブの夜はサンタのためにクッキーとミルク。家じゅうを電飾で飾り、友だちにはクリスマスカード。\nイギリスでは翌日の26日は「ボクシングデー」で大きなセールの日。日本はその日から一気にお正月モードです。\n\n💬 日本でもやってみたいのはどれ？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外のクリスマス",
+    "#クリスマス",
+    "#クリスマスツリー",
+    "#海外では当たり前シリーズ"
+  ],
+  "review_notes": "【検証：逆向き編】12/24 7時の日本では当たり前 クリスマス編と対になるよう、翌日の22時に置いた。確認日 2026-12-19。どれも一般的な説明：欧米で生木のツリーを買う習慣、クリスマス休暇（学校は約2週間）、暖炉の靴下、サンタにクッキーとミルク、家の電飾、クリスマスカード、ジンジャーブレッドハウス、イブのミサ、英国の Boxing Day（12/26）のセール。過去の世界のサンタ・世界のクリスマス料理・世界の変わったクリスマス（アイスランドの本・ノルウェーのほうき など）とはラベルも中身も重ねていない"
+}

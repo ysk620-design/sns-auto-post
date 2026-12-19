@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-26",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：帰りの空港のチェックインで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜帰りの空港",
+      "bubble": "最終日に\n焦らないために",
+      "title": "それ、<span class=\"hl\">通じません</span><br>帰国の空港の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "重量オーバー？",
+          "ng": "Weight over?",
+          "right": "Is my bag overweight?",
+          "right_sub": "イズ マイ バッグ オウヴァーウェイト",
+          "icon": "a suitcase on a scale with the needle past the limit"
+        },
+        {
+          "left": "追加料金はいくら？",
+          "ng": "Add money how much?",
+          "right": "How much is the extra fee?",
+          "right_sub": "ハウ マッチ イズ ズィ エクストラ フィー",
+          "icon": "coins next to a heavy suitcase"
+        },
+        {
+          "left": "チェックインはどこ？",
+          "ng": "Check-in where?",
+          "right": "Where do I check in?",
+          "right_sub": "ウェア ドゥ アイ チェック イン",
+          "icon": "an airline check-in counter with a queue line"
+        },
+        {
+          "left": "オンラインで済ませた",
+          "ng": "Online finished.",
+          "right": "I checked in online.",
+          "right_sub": "アイ チェックト イン オンライン",
+          "icon": "a smartphone showing a boarding pass"
+        },
+        {
+          "left": "この荷物を預けたい",
+          "ng": "Please keep baggage.",
+          "right": "I'd like to check this bag.",
+          "right_sub": "アイド ライク トゥ チェック ディス バッグ",
+          "icon": "a suitcase on a check-in conveyor belt"
+        },
+        {
+          "left": "割れ物です",
+          "ng": "Breakable thing.",
+          "right": "It's fragile.",
+          "right_sub": "イッツ フラジャイル",
+          "icon": "a box with a fragile glass symbol"
+        },
+        {
+          "left": "まだ間に合いますか？",
+          "ng": "Am I OK time?",
+          "right": "Am I too late?",
+          "right_sub": "アム アイ トゥー レイト",
+          "icon": "a running character with a suitcase and a clock"
+        },
+        {
+          "left": "搭乗券をください",
+          "ng": "Boarding ticket.",
+          "right": "Can I get my boarding pass?",
+          "right_sub": "キャナイ ゲット マイ ボーディング パス",
+          "icon": "a paper boarding pass"
+        },
+        {
+          "left": "免税店はどこ？",
+          "ng": "Tax free shop?",
+          "right": "Where's duty-free?",
+          "right_sub": "ウェアズ デューティフリー",
+          "icon": "a duty-free shop with perfume and chocolates"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "お土産、買いすぎる派？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "帰りの空港で「重量オーバー？」を Weight over? …順番を変えて overweight で一発です。\n帰国の日の空港で使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Weight over? → ○ Is my bag overweight?（重量オーバー？）\n✕ Please keep baggage. → ○ I'd like to check this bag.（この荷物を預けたい）\n✕ Boarding ticket. → ○ Can I get my boarding pass?（搭乗券をください）\n\nお土産で荷物が重くなりがちな帰り。預け荷物の重さの上限は航空会社や座席の種類で違うので、出発前に確認しておくと安心です。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#空港英語",
+    "#旅行英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/26 21時台・pop・つかみ「それ、通じません」×帰国の日の空港】12/4 空港（窓側・通路側・機内持ち込み・乗り継ぎ・搭乗口・手荷物受取所・荷物が出てこない・時差ボケ）、12/20 保安検査、12/19 欠航・遅延とは重ねていない。Keep baggage は「荷物を保管して（あずかって）」の意味になり、飛行機に預けるのは check。免税店は duty-free（shop）。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

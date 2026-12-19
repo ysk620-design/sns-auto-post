@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-20",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "年明けにもらう源泉徴収票 ここだけ見ればわかる8か所",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "会社が教えてくれないお金｜年明けに配られる",
+      "bubble": "捨てる前に\n1分だけ見て",
+      "title": "年明けにもらう<br><span class=\"hl\">源泉徴収票</span> ここだけ見て8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "支払金額",
+          "ng": "手取りの合計",
+          "right": "額面の年収（税金を引く前）",
+          "right_sub": "ここが「年収いくら？」の答え",
+          "icon": "a paper slip with a big yen sign"
+        },
+        {
+          "left": "給与所得控除後の金額",
+          "ng": "よくわからない",
+          "right": "会社員の経費を引いたあと",
+          "right_sub": "額面から自動で引かれる",
+          "icon": "a calculator subtracting numbers"
+        },
+        {
+          "left": "所得控除の額の合計額",
+          "ng": "読みとばす",
+          "right": "社会保険料・扶養などの合計",
+          "right_sub": "多いほど税金が安くなる",
+          "icon": "a stack of coins getting smaller"
+        },
+        {
+          "left": "源泉徴収税額",
+          "ng": "毎月の住民税",
+          "right": "1年分の所得税",
+          "right_sub": "住民税は別。ここに入らない",
+          "icon": "a small piggy bank with a tax stamp"
+        },
+        {
+          "left": "社会保険料等の金額",
+          "ng": "会社が払った額",
+          "right": "自分の給料から引かれた額",
+          "right_sub": "年金・健康保険・雇用保険など",
+          "icon": "a shield with a heart symbol"
+        },
+        {
+          "left": "控除対象扶養親族",
+          "ng": "関係ない",
+          "right": "扶養している家族の人数",
+          "right_sub": "家族が増えたのに0なら確認",
+          "icon": "a family of three paper figures"
+        },
+        {
+          "left": "生命保険料の控除額",
+          "ng": "空欄でもいい",
+          "right": "保険に入っているなら確認",
+          "right_sub": "空欄なら出し忘れかも",
+          "icon": "an insurance document with a check box"
+        },
+        {
+          "left": "住宅借入金等特別控除",
+          "ng": "知らない",
+          "right": "住宅ローン減税の額",
+          "right_sub": "1年目は確定申告が必要",
+          "icon": "a small house with a key"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "支払金額、見たことある？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "源泉徴収票、もらってすぐ引き出しにしまっていない人に送ってあげて。\n年末調整が終わると、12月か1月の給料と一緒に配られる「源泉徴収票」。転職・ローン・確定申告で必ず使う、1年のお金の成績表です。\n\n✅ 「支払金額」＝額面の年収。手取りではない\n✅ 「源泉徴収税額」＝1年分の所得税。住民税は入っていない\n✅ 扶養・保険の欄が空欄なら、出し忘れがないか確認\n\nあなたの「支払金額」、思っていたより多かった？少なかった？コメントで教えてね👇\n\n⚠️ 配られる時期・書き方は会社によって少し違います。医療費控除などは確定申告で。\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#お金の勉強",
+    "#20代",
+    "#会社員",
+    "#手取り",
+    "#シゴトの差"
+  ],
+  "review_notes": "【お金の回】源泉徴収票の主な欄の意味（制度の名前と仕組みだけで、金額は出していない）。出典：国税庁 タックスアンサー No.1900 給与所得者で確定申告が必要な人 https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm 、源泉徴収票の様式（国税庁）。確認日 2026-12-19。住宅ローン控除は「1年目は確定申告、2年目からは年末調整」の一般的な扱い。配布時期は「年末調整のあと、12月か1月の給料と一緒」が多いが、法律上は1月31日までに交付（会社による差を caption で一言）。12/3の「給料から引かれるお金7選」とは別（明細ではなく年1回の票）"
+}

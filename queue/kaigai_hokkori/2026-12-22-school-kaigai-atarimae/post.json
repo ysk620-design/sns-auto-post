@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-22",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第3弾 学校編（日本にないもの）",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第3弾｜学校編",
+      "sub": "逆向き編：海外では当たり前、日本の学校にはないもの",
+      "bubble": "教室が\n先生の部屋",
+      "title": "先生じゃなく<span class=\"hl\">生徒</span>が移動!?<br>海外の学校の当たり前",
+      "bg": "a softly blurred American school hallway with lockers",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "教室を移動",
+          "icon": "students walking in a school hallway between classes",
+          "a": "海外：先生の教室へ行く",
+          "b": "日本：先生が教室に来る"
+        },
+        {
+          "label": "廊下のロッカー",
+          "icon": "a row of colorful lockers in a school hallway",
+          "a": "海外：自分の鍵つき",
+          "b": "日本：教室の棚やロッカー"
+        },
+        {
+          "label": "スクールバス",
+          "icon": "a yellow school bus in front of a school",
+          "a": "海外：黄色いバスで通う",
+          "b": "日本：歩いて登校が多い"
+        },
+        {
+          "label": "飛び級",
+          "icon": "a young student sitting among older students in class",
+          "a": "海外：できる子は先の学年へ",
+          "b": "日本：ほぼない"
+        },
+        {
+          "label": "留年",
+          "icon": "a report card with a red mark on a desk",
+          "a": "海外：小学校でもある国",
+          "b": "日本：義務教育ではほぼない"
+        },
+        {
+          "label": "プロム",
+          "icon": "students in dresses and suits at a school dance",
+          "a": "海外：卒業前のダンス会",
+          "b": "日本：「映画で見たやつ」"
+        },
+        {
+          "label": "長い夏休み",
+          "icon": "a calendar with a long summer vacation highlighted",
+          "a": "海外：約2〜3か月",
+          "b": "日本：約1か月半"
+        },
+        {
+          "label": "9月入学",
+          "icon": "a school year calendar starting in September",
+          "a": "海外：新学年は秋から",
+          "b": "日本：4月から"
+        },
+        {
+          "label": "私服で通学",
+          "icon": "students in casual clothes walking into school",
+          "a": "海外：中高も私服の国",
+          "b": "日本：中学から制服が多い"
+        }
+      ],
+      "note": "※国・地域・お店によって違います。日本にもあるところはあります",
+      "ask": "どれがよかった？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "授業ごとに、先生ではなく生徒が教室を移動する!? 海外では当たり前なのに、日本の学校にはないもの。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n逆向き編を始めました。海外では当たり前なのに、日本にはないもの。\nアメリカの中学・高校では、教室は「先生の部屋」。授業ごとに生徒が移動して、廊下には鍵つきの自分のロッカー。通学は黄色いスクールバスです。\nできる子は学年を飛ばす「飛び級」、反対に小学校でも留年がある国も。夏休みは2〜3か月、新学年は9月からの国が多めです。\n日本は「先生が来る・4月から・みんな一緒に進級」が当たり前。\n\n💬 海外の学校で、うらやましいのはどれ？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外の学校",
+    "#アメリカの学校",
+    "#留学",
+    "#海外では当たり前シリーズ"
+  ],
+  "review_notes": "【検証：逆向き編】確認日 2026-12-19。どれも一般的な説明（主に米国）：生徒が教室を移動する、廊下のロッカー、スクールバス、飛び級（skip a grade）、留年（retention。フランス・ドイツなどでも）、プロム、夏休み（米国は約2〜3か月、イタリアなどは約3か月）、9月入学（米・英・欧州の多く）、私服通学（米国の公立は私服が多い）。過去の学校編（上履き・給食・日直・制服・入学式など）とはラベルを重ねていない（制服・入学式の反対側の切り口）"
+}

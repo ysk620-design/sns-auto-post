@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：観光チケット・ツアーで伝わらない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜チケット・ツアー",
+      "bubble": "美術館・ツアーで\n使える",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>チケット売り場の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "大人2枚",
+          "ng": "Adult two.",
+          "right": "Two adults, please.",
+          "right_sub": "トゥー アダルツ プリーズ",
+          "icon": "two admission tickets"
+        },
+        {
+          "left": "子ども料金ある？",
+          "ng": "Child price is?",
+          "right": "Is there a kids' price?",
+          "right_sub": "イズ ゼア ア キッズ プライス",
+          "icon": "a small ticket next to a cute child character"
+        },
+        {
+          "left": "学割ある？",
+          "ng": "Student service?",
+          "right": "Any student discount?",
+          "right_sub": "エニー ステューデント ディスカウント",
+          "icon": "a student card with a small discount tag"
+        },
+        {
+          "left": "何時に閉まる？",
+          "ng": "When close?",
+          "right": "What time do you close?",
+          "right_sub": "ワット タイム ドゥ ユー クロウズ",
+          "icon": "a museum door with a clock above it"
+        },
+        {
+          "left": "日本語の音声ガイドは？",
+          "ng": "Japanese guide?",
+          "right": "Audio guide in Japanese?",
+          "right_sub": "オーディオウ ガイド イン ジャパニーズ",
+          "icon": "a pair of headphones with a small audio device"
+        },
+        {
+          "left": "予約が必要？",
+          "ng": "Reserve need?",
+          "right": "Do I need to book ahead?",
+          "right_sub": "ドゥ アイ ニード トゥ ブック アヘッド",
+          "icon": "a calendar with a ticket clipped to it"
+        },
+        {
+          "left": "集合場所はどこ？",
+          "ng": "Where gather?",
+          "right": "Where do we meet?",
+          "right_sub": "ウェア ドゥ ウィ ミート",
+          "icon": "a tour guide holding a small flag"
+        },
+        {
+          "left": "何時に戻ってくる？",
+          "ng": "What time come back?",
+          "right": "What time do we get back?",
+          "right_sub": "ワット タイム ドゥ ウィ ゲット バック",
+          "icon": "a tour bus parked in front of a hotel"
+        },
+        {
+          "left": "再入場できる？",
+          "ng": "Again enter OK?",
+          "right": "Can I come back in later?",
+          "right_sub": "キャナイ カム バック イン レイター",
+          "icon": "a hand stamp on a wrist at an entrance gate"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "どこに行ってみたい？",
+      "bg": "A grand museum entrance with stone columns and a sunny plaza"
+    }
+  ],
+  "caption": "海外の美術館で「大人2枚」を Adult two. …通じなくはないけれど、Two adults, please. で一発です。\nチケット売り場とツアーで使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Adult two. → ○ Two adults, please.（大人2枚）\n✕ Student service? → ○ Any student discount?（学割ある？）\n✕ Again enter OK? → ○ Can I come back in later?（再入場できる？）\n\n学割は国際学生証が必要なところもあります。人気の施設は予約が必須のこともあるので、行く前に公式サイトで確認を。\n\n💬 いくつ言えたかコメントで\n📤 美術館や観光地に行く予定の人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#観光英語",
+    "#旅行英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/25 21時台・pop・つかみ「それ、伝わってない」×チケット売り場・ツアー】過去にチケット・ツアーの場面はない。service は「割引・おまけ」の意味にならない（自動化前の「サービスです」の回と同じ考え方）。予約なしで入れるかは同じ週のレストランの予約（walk-in）と言い方を変えた。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}
