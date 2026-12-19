@@ -1,0 +1,112 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-21",
+  "type": "carousel",
+  "title": "お土産",
+  "reel_title": "「お土産です」英語で言える？",
+  "slides": [
+    {
+      "layout": "cover",
+      "top": "旅行帰りに「お土産です」で",
+      "ng": "This is a souvenir.",
+      "bottom": "はネイティブに違和感",
+      "sub": "souvenir は「旅の記念に買う物」。<br>ネイティブには<b>「え、記念品？」</b><br>正解は<span class=\"hl\">場面で6つ</span>"
+    },
+    {
+      "layout": "callout",
+      "style": "ng",
+      "label": "✕ 直訳しがち",
+      "title": "This is a souvenir for you.",
+      "body": "これはあなたへの記念品です。（？）",
+      "note": "souvenir は「行った場所の思い出に、自分用に買う物」というイメージが強い言葉。人に渡すなら gift や I got you something のように言うのが自然です。"
+    },
+    {
+      "layout": "cards",
+      "title": "旅先からのお土産を渡す",
+      "cards": [
+        [
+          "I got you a little something!",
+          "ちょっとしたお土産だよ！"
+        ],
+        [
+          "Brought this back from Kyoto.",
+          "京都で買ってきたよ"
+        ]
+      ]
+    },
+    {
+      "layout": "cards",
+      "title": "職場に配る",
+      "cards": [
+        [
+          "Help yourself!",
+          "ご自由にどうぞ！"
+        ],
+        [
+          "Some snacks from my trip.",
+          "旅行のお菓子です"
+        ]
+      ],
+      "note": "職場に箱のお菓子を置くときは Help yourself! がぴったり。"
+    },
+    {
+      "layout": "cards",
+      "title": "日本のお土産を海外の人に",
+      "cards": [
+        [
+          "It's a little gift from Japan.",
+          "日本からのちょっとしたプレゼント"
+        ],
+        [
+          "It's a popular snack in Japan.",
+          "日本で人気のお菓子だよ"
+        ]
+      ],
+      "note": "自分用に記念の物を買うときは I want to get a souvenir. でOK。"
+    },
+    {
+      "layout": "table",
+      "title": "「お土産です」早見表",
+      "rows": [
+        [
+          "ちょっとしたお土産",
+          "I got you a little something!"
+        ],
+        [
+          "〇〇で買ってきた",
+          "Brought this back from 〇〇."
+        ],
+        [
+          "（職場で）ご自由に",
+          "Help yourself!"
+        ],
+        [
+          "旅行のお菓子です",
+          "Some snacks from my trip."
+        ],
+        [
+          "日本からの贈り物",
+          "It's a little gift from Japan."
+        ],
+        [
+          "自分用の記念品",
+          "a souvenir"
+        ]
+      ]
+    },
+    {
+      "layout": "quiz",
+      "question": "ハワイ帰り。友だちに「お土産だよ！」<br>A. This is a souvenir.<br>B. I got you a little something!<br>どっち？",
+      "cta": "📌 保存して、明日さっそく使おう<br>👤 フォローで、通じる英語を毎日1つ"
+    }
+  ],
+  "caption": "旅行のお土産を渡すとき、This is a souvenir. と言っていませんか？\n\n✕ This is a souvenir for you.（「記念品です」のように聞こえることも）\n○ I got you a little something!\n○ Brought this back from Kyoto.（京都で買ってきたよ）\n○ Help yourself!（職場に配るとき）\n\n年末年始の旅行のあと、お土産を渡すときにどうぞ。\n\n💬 AかBか、コメントで\n📤 年末年始に旅行する友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#お土産",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#直訳しがちな英語"
+  ],
+  "review_notes": "【カルーセル・12/21 7時台】先週と同じく週1本（12/5の判定）。年末年始の旅行に合わせて「お土産」。souvenir は間違いではないが「旅の記念品（自分用・置物など）」のイメージが強く、人に渡すときは gift / I got you something が自然、という説明にした（強く「通じない」とは言っていない）。12/19 プレゼントの渡し方の pop（つまらない物ですが・気に入るといいな など）とはフレーズを重ねていない。【実体験】ここに「旅行のお土産を渡した・もらった話」を一言入れると強い。 【Geminiの指摘で直した】表紙を『って言ってない？』から、違和感を突きつける形に。"
+}

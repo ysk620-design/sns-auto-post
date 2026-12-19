@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-26",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：和製英語 文房具・パソコン編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜和製英語 文房具・仕事編",
+      "bubble": "仕事始めの前に\nチェック",
+      "title": "「ホッチキス」は通じない<br><span class=\"hl\">和製英語</span> 文房具編9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "ホッチキス",
+          "a": "人・会社の名前",
+          "b": "◯ a stapler",
+          "icon": "a red stapler"
+        },
+        {
+          "label": "シャーペン",
+          "a": "sharp pen＝？",
+          "b": "◯ a mechanical pencil",
+          "icon": "a mechanical pencil"
+        },
+        {
+          "label": "セロテープ",
+          "a": "商品名で通じにくい",
+          "b": "◯ tape（英 Sellotape）",
+          "icon": "a roll of clear tape on a dispenser"
+        },
+        {
+          "label": "ボールペン",
+          "a": "ball pen＝？",
+          "b": "◯ a pen",
+          "icon": "a ballpoint pen"
+        },
+        {
+          "label": "ノート",
+          "a": "note＝メモ",
+          "b": "◯ a notebook",
+          "icon": "a spiral notebook"
+        },
+        {
+          "label": "クリアファイル",
+          "a": "clear file＝？",
+          "b": "◯ a plastic folder",
+          "icon": "a clear plastic document folder"
+        },
+        {
+          "label": "カッター",
+          "a": "cutter＝切る道具",
+          "b": "◯ a box cutter",
+          "icon": "a small box cutter knife"
+        },
+        {
+          "label": "パソコン",
+          "a": "pasokon＝？",
+          "b": "◯ a computer",
+          "icon": "a laptop computer on a desk"
+        },
+        {
+          "label": "OL",
+          "a": "OL＝？",
+          "b": "◯ an office worker",
+          "icon": "a cute office worker character at a desk"
+        }
+      ],
+      "note": "※地域や人によって違います。通じる場面もあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A bright modern office desk with stationery and a window"
+    }
+  ],
+  "caption": "職場で「ホッチキス貸して」…Hotchkiss は英語では人や会社の名前。\n文房具・パソコンまわりの和製英語をまとめました。9つのうち、いくつ知ってた？\n\nホッチキスは stapler。\nシャーペンは mechanical pencil。\nnote は「メモ」の意味が強いので、ノートは notebook です。\n\n💬 いくつ知ってたかコメントで\n📤 外国の人と働く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#ビジネス英語",
+    "#英単語",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【リールだけ・12/26 18時台・tiles・和製英語 文房具・パソコン編】11/30 和製英語 Tier（マジック・ガムテープ・ホームページなど）、11/25 仕事の回（サラリーマン＝office worker）と同じマスは入れていない（OL は別の言葉としてマスに入れた）。ホッチキスはアメリカの銃・機械メーカーの名前が由来とされる。Sellotape は英国の商品名で、米国は Scotch tape。 【18時 tiles】plans/2026-12-20.md の「和製英語、アメリカとイギリスで違う単語」。【今週の検証】18時の tiles が7時・21時の pop よりはっきり弱い日が続いたら、18時も旅行の pop にする。"
+}

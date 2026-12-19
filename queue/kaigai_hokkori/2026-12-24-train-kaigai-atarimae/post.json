@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-24",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第5弾 駅・電車編（日本にないもの）",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第5弾｜駅・電車編",
+      "sub": "逆向き編：海外では当たり前、日本の駅・電車にはないもの",
+      "bubble": "そのまま\nホームへ",
+      "title": "駅に<span class=\"hl\">改札がない</span>!?<br>海外の電車の当たり前",
+      "bg": "a softly blurred European train station platform with a modern train",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "改札がない",
+          "icon": "an open European train station platform with no ticket gates",
+          "a": "海外：ドイツは改札なし",
+          "b": "日本：改札を通るのが当然"
+        },
+        {
+          "label": "抜き打ち検札",
+          "icon": "a ticket inspector checking tickets on a train",
+          "a": "海外：きっぷなしは罰金",
+          "b": "日本：改札でチェック"
+        },
+        {
+          "label": "刻印機",
+          "icon": "a small ticket validation machine on a station wall",
+          "a": "海外：乗る前にきっぷに刻印",
+          "b": "日本：「何の機械？」"
+        },
+        {
+          "label": "自転車ごと乗る",
+          "icon": "a bicycle parked inside a train car",
+          "a": "海外：自転車用の車両",
+          "b": "日本：袋に入れないとダメ"
+        },
+        {
+          "label": "大型犬もOK",
+          "icon": "a big dog sitting calmly on a train floor",
+          "a": "海外：犬もふつうに乗る",
+          "b": "日本：ケースに入れて"
+        },
+        {
+          "label": "24時間運行",
+          "icon": "a subway train arriving at a station late at night",
+          "a": "海外：NYの地下鉄は一晩中",
+          "b": "日本：終電がある"
+        },
+        {
+          "label": "全国タダの電車",
+          "icon": "a happy passenger on a modern tram with no ticket",
+          "a": "海外：ルクセンブルクは無料",
+          "b": "日本：「本当にタダ？」"
+        },
+        {
+          "label": "2階建てが基本",
+          "icon": "a red double decker train at a station",
+          "a": "海外：通勤電車も2階建て",
+          "b": "日本：グリーン車くらい"
+        },
+        {
+          "label": "ホームの番号",
+          "icon": "a long platform split into sections A and B",
+          "a": "海外：1つのホームにAとB",
+          "b": "日本：番線で分かれる"
+        }
+      ],
+      "note": "※国・地域・お店によって違います。日本にもあるところはあります",
+      "ask": "どれに驚いた？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "駅に改札がなくて、そのままホームへ!? 海外では当たり前なのに、日本の駅にはないもの。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n逆向き編を始めました。海外では当たり前なのに、日本にはないもの。\nドイツなどヨーロッパの多くの駅には改札がありません。そのかわり車内で抜き打ちの検札があり、きっぷがないと罰金。イタリアでは乗る前にきっぷに刻印するのを忘れずに。\n自転車ごと乗れる車両や、大型犬がふつうに乗っている電車も。ニューヨークの地下鉄は一晩中走り、ルクセンブルクは国内の電車やバスが無料です。\n日本は「改札がある・終電がある」が当たり前です。\n\n💬 いちばん驚いたのはどれ？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外の電車",
+    "#ヨーロッパ旅行",
+    "#海外旅行",
+    "#海外では当たり前シリーズ"
+  ],
+  "review_notes": "【検証：逆向き編】確認日 2026-12-19。どれも一般的な説明：ドイツなどの改札のない駅と抜き打ち検札（無賃乗車は罰金）、イタリアの刻印機（validation）、欧州の自転車持ち込み車両、欧州の多くで犬の乗車可（料金がかかる国も）、ニューヨーク地下鉄の24時間運行、ルクセンブルクは2020年3月から国内の公共交通が無料（1等車を除く）、欧州の2階建て通勤列車、欧州のホームを A・B などに分ける表示。過去の電車編・新幹線編（整列乗車・ホームドア・発車メロディ・終電ダッシュなど）とはラベルを重ねていない"
+}

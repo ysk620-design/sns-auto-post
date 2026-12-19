@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-26",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第7弾 家編（日本にないもの）",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第7弾｜家編",
+      "sub": "逆向き編：海外では当たり前、日本の家にはないもの",
+      "bubble": "イギリスでは\nふつう",
+      "title": "洗濯機が<span class=\"hl\">キッチン</span>に!?<br>海外の家の当たり前",
+      "bg": "a softly blurred bright Western kitchen with a washing machine under the counter",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "キッチンに洗濯機",
+          "icon": "a washing machine built into a kitchen counter",
+          "a": "海外：英国は台所に置く",
+          "b": "日本：脱衣所に置く"
+        },
+        {
+          "label": "乾燥機",
+          "icon": "a big clothes dryer next to a washing machine",
+          "a": "海外：米国は乾燥機で乾かす",
+          "b": "日本：外に干す家が多い"
+        },
+        {
+          "label": "ディスポーザー",
+          "icon": "a kitchen sink with a garbage disposal unit",
+          "a": "海外：生ゴミを流しで砕く",
+          "b": "日本：ある家は少なめ"
+        },
+        {
+          "label": "地下室",
+          "icon": "a cozy basement room with a sofa and laundry",
+          "a": "海外：米国の家に多い",
+          "b": "日本：ほぼない"
+        },
+        {
+          "label": "備え付け食洗機",
+          "icon": "a built-in dishwasher open with clean plates",
+          "a": "海外：最初からついている",
+          "b": "日本：手洗いの家も多い"
+        },
+        {
+          "label": "芝生の前庭",
+          "icon": "a house with a big green lawn in front",
+          "a": "海外：道に面した芝生",
+          "b": "日本：塀や駐車場"
+        },
+        {
+          "label": "間接照明だけ",
+          "icon": "a living room lit only by floor lamps and warm lights",
+          "a": "海外：天井の照明がない",
+          "b": "日本：明るいシーリングライト"
+        },
+        {
+          "label": "大きなガレージ",
+          "icon": "a wide garage with two cars and tools",
+          "a": "海外：車2台と作業場",
+          "b": "日本：駐車場1台分"
+        },
+        {
+          "label": "家でも土足",
+          "icon": "a person walking on a carpet with shoes in a living room",
+          "a": "海外：靴のまま入る家も",
+          "b": "日本：「信じられない」"
+        }
+      ],
+      "note": "※国・地域・お店によって違います。日本にもあるところはあります",
+      "ask": "どれがほしい？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "洗濯機がキッチンにある!? 海外では当たり前なのに、日本の家にはないもの。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n逆向き編を始めました。海外では当たり前なのに、日本にはないもの。\nイギリスでは洗濯機をキッチンに置くのがふつう。アメリカは洗濯物を外に干さずに乾燥機で乾かし、地下室には洗濯スペースや遊び部屋。\n生ゴミを流しで砕くディスポーザー、最初からついている食洗機、道に面した芝生の庭。ヨーロッパでは天井の照明がなく、スタンドの明かりだけの部屋も多いです。\n日本は「脱衣所に洗濯機・外に干す・明るい天井の照明」が当たり前。\n\n💬 いちばんほしいのはどれ？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外の家",
+    "#海外生活",
+    "#インテリア",
+    "#海外では当たり前シリーズ"
+  ],
+  "review_notes": "【検証：逆向き編】確認日 2026-12-19。どれも一般的な説明：英国の台所に洗濯機を置く住まい、米国の乾燥機（外干しを禁じる住宅地もある）、米国のディスポーザー・地下室・備え付け食洗機・芝生の前庭・ガレージ、欧州の天井照明のない部屋、欧米の土足の家（脱ぐ家も増えている）。12/14 冬の家編の逆向き（家じゅう暖房・二重窓・床暖房 など）とはラベルも中身も重ねていない。過去の「玄関で靴を脱ぐ」「洗濯物は外干し」とは反対側の切り口でラベルは別"
+}

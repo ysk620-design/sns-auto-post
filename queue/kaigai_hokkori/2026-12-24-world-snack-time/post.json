@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-24",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界のおやつの時間",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜おやつの時間編",
+      "sub": "毎日1本。日本は3時、では世界は？",
+      "bubble": "日本は\n3時のおやつ",
+      "title": "<span class=\"hl\">夜中</span>におやつの国も!?<br>世界のおやつの時間",
+      "bg": "a softly blurred cafe table with coffee and pastries in afternoon light",
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a clock showing three o'clock with snacks and tea",
+          "a": "3時のおやつ",
+          "b": "江戸時代の「八つ時」から"
+        },
+        {
+          "label": "スウェーデン",
+          "icon": "a cup of coffee with a cinnamon bun",
+          "a": "フィーカ",
+          "b": "コーヒーと甘いパンで休憩"
+        },
+        {
+          "label": "イギリス",
+          "icon": "a tiered stand with scones and small sandwiches and tea",
+          "a": "アフタヌーンティー",
+          "b": "紅茶とスコーンで午後に"
+        },
+        {
+          "label": "ドイツ",
+          "icon": "a slice of cake with a cup of coffee",
+          "a": "カフェとケーキ",
+          "b": "週末の午後に家族で"
+        },
+        {
+          "label": "フランス",
+          "icon": "a child eating a piece of baguette with chocolate after school",
+          "a": "グテ",
+          "b": "学校帰りの4時ごろ"
+        },
+        {
+          "label": "スペイン",
+          "icon": "a small sandwich and hot chocolate in the early evening",
+          "a": "メリエンダ",
+          "b": "夕食が遅いので夕方に"
+        },
+        {
+          "label": "インド",
+          "icon": "a small cup of milk tea with fried snacks",
+          "a": "夕方のチャイ",
+          "b": "揚げたスナックと一緒に"
+        },
+        {
+          "label": "台湾",
+          "icon": "a bowl of sweet dessert soup at a night market",
+          "a": "夜食",
+          "b": "夜市で夜中まで"
+        },
+        {
+          "label": "オーストラリア",
+          "icon": "a cup of tea and a biscuit at a work break",
+          "a": "モーニングティー",
+          "b": "午前10時ごろにも休憩"
+        }
+      ],
+      "note": "※地域・家庭によって違います",
+      "ask": "おやつは何時に？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "おやつは3時だけじゃない!? 世界の「おやつの時間」をのぞいてみました。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n日本の「3時のおやつ」は、江戸時代の「八つ時（午後2〜3時ごろ）」から来たと言われています。\nスウェーデンはコーヒーと甘いパンで休む「フィーカ」、イギリスはアフタヌーンティー、フランスの子どもは学校帰りに「グテ」。\n夕食が夜9時ごろと遅いスペインは夕方に「メリエンダ」、台湾は夜市で夜中まで夜食を楽しみます。\n\n💬 あなたのおやつは何時？\n\n※地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#おやつ",
+    "#おやつタイム",
+    "#フィーカ",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/24 18時台・世界の〇〇】確認日 2026-12-19。どれも一般によく紹介される習慣：日本の「おやつ」の語源の八つ時、スウェーデンの fika、英国の afternoon tea、ドイツの Kaffee und Kuchen、フランスの goûter（16時ごろ）、スペインの merienda（夕食が21時以降と遅い）、インドの夕方のチャイとスナック、台湾の宵夜（夜市）、オーストラリアの morning tea。12/16 世界の朝ごはんとは重ねていない。数字は「夕食が夜9時ごろ」「午前10時ごろ」のような目安だけ"
+}

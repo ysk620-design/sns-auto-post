@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-20",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：和製英語 車・ドライブ編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜和製英語 車編",
+      "bubble": "海外でレンタカー\nする人へ",
+      "title": "「ウインカー」は通じない<br><span class=\"hl\">和製英語</span> 車編9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "ガソリンスタンド",
+          "a": "通じにくい",
+          "b": "◯ a gas station",
+          "icon": "a gas station with fuel pumps"
+        },
+        {
+          "label": "ウインカー",
+          "a": "winker＝？",
+          "b": "◯ a turn signal",
+          "icon": "a car with a blinking orange turn signal"
+        },
+        {
+          "label": "バックミラー",
+          "a": "back mirror＝？",
+          "b": "◯ a rearview mirror",
+          "icon": "a car rearview mirror"
+        },
+        {
+          "label": "アクセル",
+          "a": "accel＝？",
+          "b": "◯ the gas pedal",
+          "icon": "a car gas pedal and brake pedal"
+        },
+        {
+          "label": "ボンネット",
+          "a": "米では通じにくい",
+          "b": "◯ the hood（英 bonnet）",
+          "icon": "a car with the front hood open"
+        },
+        {
+          "label": "オープンカー",
+          "a": "open car＝？",
+          "b": "◯ a convertible",
+          "icon": "a red convertible car with the top down"
+        },
+        {
+          "label": "カーナビ",
+          "a": "car navi＝？",
+          "b": "◯ a GPS",
+          "icon": "a car dashboard screen showing a map"
+        },
+        {
+          "label": "バイク",
+          "a": "bike＝自転車も",
+          "b": "◯ a motorcycle",
+          "icon": "a shiny motorcycle"
+        },
+        {
+          "label": "サイドブレーキ",
+          "a": "side brake＝？",
+          "b": "◯ the parking brake",
+          "icon": "a car parking brake lever"
+        }
+      ],
+      "note": "※英国では gas station を petrol station と言います。地域で言い方が違うことも",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A wide open highway through a desert landscape with a blue sky"
+    }
+  ],
+  "caption": "「ウインカー出して！」を英語で言うと…winker はウインクする人のこと。\n車・ドライブの和製英語をまとめました。9つのうち、いくつ知ってた？\n\nウインカーは turn signal（blinker とも）。\nバイクは英語の bike だと自転車のことも多いので、motorcycle と言うと確実です。\n海外でレンタカーを借りる前にどうぞ。\n\n💬 いくつ知ってたかコメントで\n📤 海外でドライブする予定の人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#海外ドライブ",
+    "#英単語",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【リールだけ・12/20 18時台・tiles・和製英語 車編】11/30 和製英語 Tier（ハンドル・フロントガラス・パンク・クラクションなど）と同じものは入れていない（validate のマスのかぶりもなし）。ボンネットは英国では bonnet で通じるので a に「米では通じにくい」とした。winker は英国の古い言い方として辞書に残るが、ふつうは turn signal / indicator（英）。 【18時 tiles】plans/2026-12-20.md の「和製英語、アメリカとイギリスで違う単語」。【今週の検証】18時の tiles が7時・21時の pop よりはっきり弱い日が続いたら、18時も旅行の pop にする。"
+}

@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-26",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の結婚式の変わった習慣",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜結婚式編",
+      "sub": "毎日1本。新郎はだいたい大変な目にあう",
+      "bubble": "日本は\nご祝儀を新札で",
+      "title": "新郎の<span class=\"hl\">靴を隠す</span>!?<br>世界の結婚式",
+      "bg": "a softly blurred wedding reception hall with flowers and lights",
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a white gift envelope with crisp banknotes",
+          "a": "ご祝儀は新札",
+          "b": "お祝いを前から準備した印"
+        },
+        {
+          "label": "インド",
+          "icon": "a pair of decorated groom's shoes hidden behind a curtain",
+          "a": "新郎の靴を隠す",
+          "b": "花嫁の姉妹がお礼をもらう"
+        },
+        {
+          "label": "中国",
+          "icon": "a groom knocking on a decorated red door",
+          "a": "新郎に試練",
+          "b": "花嫁の友だちがクイズで通せんぼ"
+        },
+        {
+          "label": "韓国",
+          "icon": "friends playfully lifting a groom's feet",
+          "a": "足の裏をたたく",
+          "b": "新郎への手荒いお祝い"
+        },
+        {
+          "label": "ドイツ",
+          "icon": "broken white porcelain plates on the ground",
+          "a": "前夜に皿を割る",
+          "b": "割れた破片で幸運を呼ぶ"
+        },
+        {
+          "label": "スコットランド",
+          "icon": "a laughing couple splashed with messy food",
+          "a": "新郎新婦を汚す",
+          "b": "どんな苦労も平気なように"
+        },
+        {
+          "label": "フィリピン",
+          "icon": "a bride and groom dancing with paper money pinned on clothes",
+          "a": "お札をつけて踊る",
+          "b": "新生活のお祝い金に"
+        },
+        {
+          "label": "イタリア",
+          "icon": "a groom's necktie being cut into small pieces",
+          "a": "ネクタイを切る",
+          "b": "切れはしを売ってお祝い金に"
+        },
+        {
+          "label": "ギリシャ",
+          "icon": "a bride's shoe with names written on the sole",
+          "a": "靴の裏に名前",
+          "b": "未婚の友だちの名前を書く"
+        }
+      ],
+      "note": "※地域・家庭によって違います",
+      "ask": "見たい結婚式は？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "結婚式で、花嫁の姉妹が新郎の靴を隠す国がある!? 世界の結婚式の、ちょっと変わった習慣です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nインドでは花嫁の姉妹が新郎の靴を隠して、返してほしければお礼を。中国では花嫁の友だちがドアの前でクイズを出して通せんぼ。\nドイツは結婚式の前夜に皿を割って幸運を呼び、フィリピンは新郎新婦の服にお札をつけて踊ります。\nギリシャでは花嫁の靴の裏に未婚の友だちの名前を書き、式のあと消えていた名前の人が次に結婚すると言われています。\n\n💬 いちばん見てみたい結婚式は？\n\n※地域・家庭によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#結婚式",
+    "#ウェディング",
+    "#結婚式の演出",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/26 18時台・世界の〇〇】確認日 2026-12-19。どれも一般によく紹介される習慣：日本のご祝儀は新札、インドの Joota Chupai（靴隠し）、中国の「堵門」（花嫁側が新郎に試練を出す）、韓国の新郎の足の裏をたたく習慣（동상례）、ドイツの Polterabend、スコットランドの blackening、フィリピンの money dance、イタリアの新郎のネクタイを切って売る習慣、ギリシャの花嫁の靴の裏に名前を書く習慣。地域・家庭で違う。数字は使っていない。お金編（12/22 7時）とは別の切り口（ご祝儀は「お金編」に入れていない）"
+}

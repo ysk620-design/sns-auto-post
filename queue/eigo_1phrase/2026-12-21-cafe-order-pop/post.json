@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-21",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：海外のカフェで通じない注文の英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜海外のカフェ",
+      "bubble": "アイスコーヒー\nで固まる人へ",
+      "title": "それ、<span class=\"hl\">通じません</span><br>カフェ注文の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "ショートサイズ",
+          "ng": "short size",
+          "right": "a small",
+          "right_sub": "ア スモール",
+          "icon": "a small paper coffee cup"
+        },
+        {
+          "left": "アイスコーヒー",
+          "ng": "ice coffee",
+          "right": "an iced coffee",
+          "right_sub": "アン アイスト コーヒー",
+          "icon": "a tall glass of iced coffee with a straw"
+        },
+        {
+          "left": "ミルク多めで",
+          "ng": "Milk many.",
+          "right": "Extra milk, please.",
+          "right_sub": "エクストラ ミルク プリーズ",
+          "icon": "a small pitcher of milk pouring into coffee"
+        },
+        {
+          "left": "砂糖なしで",
+          "ng": "Sugar zero.",
+          "right": "No sugar, please.",
+          "right_sub": "ノウ シュガー プリーズ",
+          "icon": "a sugar cube with a small cross mark"
+        },
+        {
+          "left": "甘さ控えめで",
+          "ng": "Sweet down.",
+          "right": "Less sweet, please.",
+          "right_sub": "レス スウィート プリーズ",
+          "icon": "a latte with a small heart and a spoon"
+        },
+        {
+          "left": "オーツミルクに変えて",
+          "ng": "Change oat milk.",
+          "right": "Can I get oat milk?",
+          "right_sub": "キャナイ ゲット オウト ミルク",
+          "icon": "a carton of oat milk next to a coffee cup"
+        },
+        {
+          "left": "デカフェある？",
+          "ng": "No caffeine coffee?",
+          "right": "Do you have decaf?",
+          "right_sub": "ドゥ ユー ハヴ ディーキャフ",
+          "icon": "a coffee cup with a sleeping moon"
+        },
+        {
+          "left": "おかわりできる？",
+          "ng": "One more free?",
+          "right": "Can I get a refill?",
+          "right_sub": "キャナイ ゲッタ リフィル",
+          "icon": "a coffee pot pouring into a mug"
+        },
+        {
+          "left": "これ、私のじゃない",
+          "ng": "This is not mine drink.",
+          "right": "I think this isn't mine.",
+          "right_sub": "アイ スィンク ディス イズント マイン",
+          "icon": "two coffee cups with different names written as scribbles"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "カフェで何頼む？",
+      "bg": "A cozy New York street with yellow taxis and brownstone buildings in autumn"
+    }
+  ],
+  "caption": "海外のカフェで「ショートサイズで」…short size は通じないことがほとんど。\nカフェの注文で困らない英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ short size → ○ a small（ショートサイズ）\n✕ Milk many. → ○ Extra milk, please.（ミルク多めで）\n✕ No caffeine coffee? → ○ Do you have decaf?（デカフェある？）\n\nサイズは small・medium・large が基本。お店ごとの呼び方があるところでも、small で通じます。\n\n💬 いくつ言えたかコメントで\n📤 カフェ好きの友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#カフェ英語",
+    "#注文英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/21 21時台・pop・つかみ「それ、通じません」×海外のカフェ】12/2 ファストフードの回（おすすめ・店内で・Mサイズ・セット・氷少なめ・辛さ控えめ・取り皿・シェア・ストロー）とは重ねていない。アイスコーヒーは iced coffee が正しい形（会話では ice coffee と聞こえることも多い）。「ショートサイズ」は一部のチェーンの呼び方で、ふつうは small。【実体験】海外のカフェで注文に困った話があれば一言。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

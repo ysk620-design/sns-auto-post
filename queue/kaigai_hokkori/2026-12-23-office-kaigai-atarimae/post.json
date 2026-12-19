@@ -1,0 +1,86 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-23",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第4弾 職場編（日本にないもの）",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第4弾｜職場編",
+      "sub": "逆向き編：海外では当たり前、日本の職場にはないもの",
+      "bubble": "夏に3週間\n休む国も",
+      "title": "有給<span class=\"hl\">5週間</span>が当たり前!?<br>海外の職場",
+      "bg": "a softly blurred bright European office with plants and big windows",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "5週間の有給",
+          "icon": "a beach umbrella and a calendar with weeks crossed out",
+          "a": "海外：フランスは年5週",
+          "b": "日本：使いきれない人も"
+        },
+        {
+          "label": "連続の夏休み",
+          "icon": "a happy worker leaving the office with a suitcase",
+          "a": "海外：2〜3週間まとめて",
+          "b": "日本：お盆の数日が多い"
+        },
+        {
+          "label": "つながらない権利",
+          "icon": "a smartphone with a crossed out work email at night",
+          "a": "海外：退社後は連絡なし",
+          "b": "日本：夜もチャットが来る"
+        },
+        {
+          "label": "上司も名前呼び",
+          "icon": "coworkers chatting casually with their boss",
+          "a": "海外：役職では呼ばない",
+          "b": "日本：「部長」と呼ぶ"
+        },
+        {
+          "label": "定時で帰る",
+          "icon": "an empty office at 5 pm with lights off",
+          "a": "海外：残る方が心配される",
+          "b": "日本：残業がふつうの職場も"
+        },
+        {
+          "label": "長いランチ",
+          "icon": "office workers enjoying a long lunch on a terrace",
+          "a": "海外：1時間以上ゆっくり",
+          "b": "日本：デスクで済ませる人も"
+        },
+        {
+          "label": "誕生日のケーキ",
+          "icon": "an office worker bringing a cake for coworkers",
+          "a": "海外：本人が持ってくる",
+          "b": "日本：「祝われる側が？」"
+        },
+        {
+          "label": "金曜の乾杯",
+          "icon": "coworkers toasting drinks in the office on Friday",
+          "a": "海外：社内で軽く1杯",
+          "b": "日本：飲み会は店で"
+        },
+        {
+          "label": "給料の交渉",
+          "icon": "two people negotiating across a desk with a contract",
+          "a": "海外：毎年自分で交渉",
+          "b": "日本：会社が決める"
+        }
+      ],
+      "note": "※国・地域・お店によって違います。日本にもあるところはあります",
+      "ask": "いちばんほしいのは？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "有給が年5週間、夏は2〜3週間まとめて休む!? 海外では当たり前なのに、日本の職場にはないもの。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n逆向き編を始めました。海外では当たり前なのに、日本にはないもの。\nフランスでは有給休暇が年5週間と法律で決まっていて、夏に2〜3週間まとめて休むのはふつう。退社後の仕事の連絡に「つながらない権利」を定めた国もあります。\n上司もファーストネームで呼び、ドイツやオランダでは誕生日の人が自分でケーキを持ってくる職場も。給料は毎年自分で交渉するのがアメリカ流です。\n日本は「部長と呼ぶ・有給を残して年を越す」が当たり前？\n\n💬 日本の職場にいちばんほしいのはどれ？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外の働き方",
+    "#有給休暇",
+    "#海外生活",
+    "#海外では当たり前シリーズ"
+  ],
+  "review_notes": "【検証：逆向き編】確認日 2026-12-19。どれも一般的な説明：フランスの年次有給休暇は年5週間（労働法典）、欧州の夏の長期休暇、フランスの「つながらない権利」（2017年の法律）、欧米のファーストネーム文化、欧州の定時退社・長い昼休み（スペイン・フランスなど）、ドイツ・オランダ・スイスなどで誕生日の本人がケーキを持参する習慣、オランダの金曜の vrijdagmiddagborrel、米国の給料交渉。過去の職場編（朝礼・名刺交換・一斉入社・有給休暇（日本：残して年を越す人も）・病気の休み など）とはラベルを重ねていない（有給は「5週間の有給」「連続の夏休み」の海外側の切り口）"
+}

@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-23",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：観光地で写真を頼むときに失礼かもしれない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜観光地で写真",
+      "bubble": "旅行の写真\nこれで安心",
+      "title": "それ、<span class=\"hl\">失礼かも</span><br>写真を頼む言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "写真撮ってもらえますか",
+          "ng": "Take my picture!",
+          "right": "Could you take our picture?",
+          "right_sub": "クッジュー テイク アワ ピクチャー",
+          "icon": "a smiling couple handing a smartphone to a stranger"
+        },
+        {
+          "left": "ここを押すだけです",
+          "ng": "Push here only.",
+          "right": "Just press this button.",
+          "right_sub": "ジャスト プレス ディス バトン",
+          "icon": "a finger pressing a camera button on a smartphone"
+        },
+        {
+          "left": "縦でお願い",
+          "ng": "Tate, please.",
+          "right": "Vertical, please.",
+          "right_sub": "ヴァーティカル プリーズ",
+          "icon": "a smartphone held upright taking a photo"
+        },
+        {
+          "left": "全身入れて",
+          "ng": "All body, please.",
+          "right": "Can you get us head to toe?",
+          "right_sub": "キャン ユー ゲット アス ヘッド トゥ トウ",
+          "icon": "two cartoon friends posing full body"
+        },
+        {
+          "left": "後ろの塔も入れて",
+          "ng": "Tower in, please.",
+          "right": "Can you get the tower in?",
+          "right_sub": "キャン ユー ゲット ザ タワー イン",
+          "icon": "a tall famous-looking clock tower behind tourists"
+        },
+        {
+          "left": "もう1枚お願い",
+          "ng": "Once more.",
+          "right": "One more, please!",
+          "right_sub": "ワン モア プリーズ",
+          "icon": "a smartphone with a camera shutter flash"
+        },
+        {
+          "left": "撮りましょうか？",
+          "ng": "Shall I take?",
+          "right": "Want me to take one?",
+          "right_sub": "ウォント ミー トゥ テイク ワン",
+          "icon": "a friendly character offering to hold a camera"
+        },
+        {
+          "left": "（人を）撮ってもいい？",
+          "ng": "I take you.",
+          "right": "Mind if I take a photo?",
+          "right_sub": "マインド イフ アイ テイク ア フォウトウ",
+          "icon": "a street performer smiling at a camera"
+        },
+        {
+          "left": "ここは撮影OK？",
+          "ng": "Photo OK?",
+          "right": "Are photos allowed here?",
+          "right_sub": "アー フォウトウズ アラウド ヒア",
+          "icon": "a museum hall with paintings and a camera icon"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "旅先の写真どう撮る？",
+      "bg": "A sunny European square with a tall clock tower and cafes"
+    }
+  ],
+  "caption": "観光地で Take my picture! …命令っぽく聞こえて、頼まれた人がムッとするかも。\n観光地で写真を頼む・撮るときの英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Take my picture! → ○ Could you take our picture?（写真撮ってもらえますか）\n✕ I take you. → ○ Mind if I take a photo?（（人を）撮ってもいい？）\n✕ Once more. → ○ One more, please!（もう1枚お願い）\n\n撮ってくれた人には Thanks so much! のひと言を。頼まれたら Want me to take one? と返すと、会話のきっかけにもなります。\n\n💬 いくつ言えたかコメントで\n📤 一緒に旅行に行く人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#旅行英語",
+    "#観光英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/23 7時台・pop・つかみ「それ、失礼かも」×観光地で写真】過去の回に写真を頼む場面はない。Take my picture! は文として正しいが、知らない人に頼むなら Could you ...? が無難（命令に聞こえやすい）。人を撮るときは相手に聞くのがマナー（Mind if I take a photo?）。【実体験】旅先で写真を頼んだ・頼まれた話があれば一言。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

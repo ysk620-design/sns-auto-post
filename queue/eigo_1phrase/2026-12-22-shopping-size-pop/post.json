@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-22",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：海外の買い物でサイズ・返品が伝わらない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜海外の買い物",
+      "bubble": "セールで\n買う前に",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>サイズと返品の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "ちょっと大きい",
+          "ng": "Little big.",
+          "right": "It's a bit big.",
+          "right_sub": "イッツ ア ビット ビッグ",
+          "icon": "an oversized t-shirt on a small cartoon character"
+        },
+        {
+          "left": "Mサイズありますか",
+          "ng": "M size is?",
+          "right": "Got this in a medium?",
+          "right_sub": "ガット ディス イン ア ミーディアム",
+          "icon": "a clothing tag with a size label shape"
+        },
+        {
+          "left": "1つ下のサイズを",
+          "ng": "Small one more.",
+          "right": "Can I try a size down?",
+          "right_sub": "キャナイ トライ ア サイズ ダウン",
+          "icon": "three folded shirts in different sizes"
+        },
+        {
+          "left": "ほかの色ある？",
+          "ng": "Other color is?",
+          "right": "Any other colors?",
+          "right_sub": "エニー アザー カラーズ",
+          "icon": "a row of sweaters in rainbow colors"
+        },
+        {
+          "left": "取り置きできる？",
+          "ng": "Can you keep?",
+          "right": "Can you hold it for me?",
+          "right_sub": "キャン ユー ホウルド イット フォー ミー",
+          "icon": "a shopping bag behind a store counter"
+        },
+        {
+          "left": "返品したい",
+          "ng": "Return, please.",
+          "right": "I'd like to return this.",
+          "right_sub": "アイド ライク トゥ リターン ディス",
+          "icon": "a shopping bag with a return arrow"
+        },
+        {
+          "left": "交換してほしい",
+          "ng": "Change, please.",
+          "right": "Can I exchange this?",
+          "right_sub": "キャナイ イクスチェインジ ディス",
+          "icon": "two shirts with circular arrows between them"
+        },
+        {
+          "left": "レシートなくした",
+          "ng": "Receipt is lost.",
+          "right": "I lost the receipt.",
+          "right_sub": "アイ ロスト ザ リスィート",
+          "icon": "a crumpled paper receipt flying away"
+        },
+        {
+          "left": "免税で買えますか",
+          "ng": "Tax free OK?",
+          "right": "Can I shop tax-free?",
+          "right_sub": "キャナイ ショップ タックスフリー",
+          "icon": "a passport next to shopping bags"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "海外で何買う？",
+      "bg": "A charming street in London with red double-decker buses and old brick buildings"
+    }
+  ],
+  "caption": "海外の買い物で「交換して」を Change, please. と言うと…両替やおつりの話と思われることも。\n海外の買い物でサイズ・返品を伝える英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Change, please. → ○ Can I exchange this?（交換してほしい）\n✕ M size is? → ○ Got this in a medium?（Mサイズありますか）\n✕ Return, please. → ○ I'd like to return this.（返品したい）\n\n返品・交換のルールはお店ごとに違います。セール品は返品できないこともあるので、レシートは捨てずにとっておくのが安心です。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外で買い物する人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#ショッピング英語",
+    "#旅行英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/22 21時台・pop・つかみ「それ、伝わってない」×買い物のサイズ・返品】11/27 買い物の回（見ているだけ・試着・バーゲン・ポイントカード・レジ・袋・ラッピング・安くなる？）とは重ねていない。change は「おつり・両替」の意味で受け取られやすい。免税は国によって仕組み（その場で免税／あとで払い戻し）が違うので、文は「免税で買えますか」の広い言い方にした。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

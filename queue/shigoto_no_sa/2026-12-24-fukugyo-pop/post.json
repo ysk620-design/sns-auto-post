@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-24",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "会社にバレて気まずい人も 副業を始める前の言い方と手続き8選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "会社が教えてくれないお金｜副業",
+      "bubble": "始める前に\n1分だけ見て",
+      "title": "副業を始める前に<br><span class=\"hl\">知らないと損</span>する8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "会社のルール",
+          "ng": "副業OKのはず",
+          "right": "就業規則の副業の決まりを読む",
+          "right_sub": "届け出が要る会社が多い",
+          "icon": "an open rule book"
+        },
+        {
+          "left": "上司への相談",
+          "ng": "（黙って始める）",
+          "right": "業務に支障のない範囲で始めたいです",
+          "right_sub": "先に言えば揉めにくい",
+          "icon": "two speech bubbles"
+        },
+        {
+          "left": "副業の中身",
+          "ng": "ちょっと副業を…",
+          "right": "週末に〇〇の仕事をします",
+          "right_sub": "競合でないことを伝える",
+          "icon": "a laptop on a weekend table"
+        },
+        {
+          "left": "所得20万円以下",
+          "ng": "申告は何もいらない",
+          "right": "所得税は不要でも住民税は申告",
+          "right_sub": "住民税の申告は別に要る",
+          "icon": "a city hall building"
+        },
+        {
+          "left": "所得が20万円超",
+          "ng": "バイト感覚でいい",
+          "right": "確定申告が必要",
+          "right_sub": "会社員でも必要になる",
+          "icon": "a tax form with a pen"
+        },
+        {
+          "left": "住民税",
+          "ng": "会社の天引きのまま",
+          "right": "副業分を「自分で納付」にできる",
+          "right_sub": "確定申告のときに選ぶ",
+          "icon": "an envelope with a yen sign"
+        },
+        {
+          "left": "経費",
+          "ng": "レシートは捨てる",
+          "right": "仕事に使った分は保管する",
+          "right_sub": "所得は売上から経費を引いた額",
+          "icon": "a box of receipts"
+        },
+        {
+          "left": "働きすぎ",
+          "ng": "毎晩深夜まで",
+          "right": "本業に響かない時間を決める",
+          "right_sub": "体調をくずすと両方失う",
+          "icon": "a moon and a clock"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "副業、やってる？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "来年こそ副業を始めたい人に、始める前に送ってあげて。\n副業で多い失敗は、稼ぐ前の「ルール」と「税金」。会社の決まりを読んで、所得が20万円を超えたら確定申告。20万円以下でも住民税の申告は別に必要です。\n\n✅ 会社の就業規則で、副業の決まり（届け出など）を確認\n✅ 副業の所得が20万円を超えたら、会社員でも確定申告\n✅ 20万円以下で確定申告しない場合も、住民税の申告は必要\n\n副業してる？してみたい？コメントで教えてね👇\n\n⚠️ 所得＝売上から経費を引いた額。給与を1か所からもらう会社員の場合の目安です。住民税の納め方は自治体の扱いもあります。\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#お金の勉強",
+    "#20代",
+    "#会社員",
+    "#手取り",
+    "#シゴトの差"
+  ],
+  "review_notes": "【お金の回】副業の手続き。出典：国税庁 タックスアンサー No.1900 給与所得者で確定申告が必要な人（給与所得・退職所得以外の所得が20万円を超える場合） https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm 、同 Q&A https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900_qa.htm （確認日 2026-12-19）。20万円以下でも住民税の申告が必要な点は、各自治体の案内（例：熊本市 https://www.city.kumamoto.jp/kiji0032124/index.html ）で一般的。住民税の「自分で納付（普通徴収）」は確定申告書で選べるが、給与所得の副業分は選べない自治体もあるので「できる」に留めた。題の「会社にバレて気まずい」は、黙って始めて揉める話。【確認してほしい点】題が少し長めです"
+}

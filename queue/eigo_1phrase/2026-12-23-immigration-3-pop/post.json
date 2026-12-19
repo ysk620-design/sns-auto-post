@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-23",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：入国審査で危ない英語 第3弾（観光・同行者・指紋）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜入国審査③",
+      "bubble": "家族の答えも\nそろえておこう",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>入国審査③の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "（目的）観光です",
+          "ng": "Sightseeing go.",
+          "right": "Sightseeing.",
+          "right_sub": "サイトスィーイング",
+          "icon": "a cute character with a camera and a map"
+        },
+        {
+          "left": "2回目です",
+          "ng": "Two times.",
+          "right": "It's my second time.",
+          "right_sub": "イッツ マイ セカンド タイム",
+          "icon": "a passport with two stamps"
+        },
+        {
+          "left": "家族と一緒です",
+          "ng": "With family people.",
+          "right": "We're together.",
+          "right_sub": "ウィア トゥゲザー",
+          "icon": "a cute family of three standing together with suitcases"
+        },
+        {
+          "left": "学生です",
+          "ng": "I'm student.",
+          "right": "I'm a student.",
+          "right_sub": "アイム ア ステューデント",
+          "icon": "a cute student character with a backpack and books"
+        },
+        {
+          "left": "会社員です",
+          "ng": "I'm a salaryman.",
+          "right": "I work for a company.",
+          "right_sub": "アイ ワーク フォー ア カンパニー",
+          "icon": "a cute office worker character with a briefcase"
+        },
+        {
+          "left": "（行き先）NY周辺です",
+          "ng": "New York around.",
+          "right": "Mostly around New York.",
+          "right_sub": "モウストリー アラウンド ニューヨーク",
+          "icon": "a map with a small pin and skyscrapers"
+        },
+        {
+          "left": "肉は入っていません",
+          "ng": "No beef.",
+          "right": "There's no meat in it.",
+          "right_sub": "ゼアズ ノウ ミート イン イット",
+          "icon": "a snack box with a small crossed-out meat icon"
+        },
+        {
+          "left": "指はここ？",
+          "ng": "Finger where?",
+          "right": "Fingers here?",
+          "right_sub": "フィンガーズ ヒア",
+          "icon": "a fingerprint scanner at an airport counter"
+        },
+        {
+          "left": "どこを見れば？",
+          "ng": "Where see?",
+          "right": "Where should I look?",
+          "right_sub": "ウェア シュッダイ ルック",
+          "icon": "a small camera on an airport immigration desk"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "入国審査、緊張する？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "入国審査で「何回目？」に Two times.…「2回」とも「2倍」とも聞こえて、話がかみ合わないことも。\n入国審査の第3弾。今回は、目的・同行者・指紋とカメラのときの答え方です。\n9つのうち、いくつ言えた？\n\n✕ With family people. → ○ We're together.（家族と一緒です）\n✕ I'm a salaryman. → ○ I work for a company.（会社員です）\n✕ No beef. → ○ There's no meat in it.（肉は入っていません）\n\n家族で行くときは We're together. と言えば、一緒に審査を受けられることが多いです（係員の指示に従ってください）。持ち込む食べ物は国ごとに決まりがあるので、行き先の公式情報で確認を。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く家族や友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#入国審査",
+    "#海外旅行英語",
+    "#空港英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/23 21時台・pop・つかみ「それ、危ないかも」×入国審査③】plans/2026-12-20.md の指定どおり「聞かれる中身を変えた続編」。①（12/6：出張・友だちの家・店を手伝う・お菓子・泊まる所・帰りの便の日付・聞き取れない・現金）、②（12/18：主婦・退職・薬・申告・1週間・一人旅・新婚旅行・帰りの便・通訳）と重ねず、今回は観光・回数・同行者・学生・会社員・行き先・食べ物の中身・指紋・カメラ。salaryman は英語ではあまり使わない和製の言い方。食べ物の持ち込みは国ごと（米国は肉製品の多くが制限）なのでキャプションで公式の確認を促した。【今週の検証】③が②の3分の1を下回ったらこのシリーズは③で止める（plans）。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

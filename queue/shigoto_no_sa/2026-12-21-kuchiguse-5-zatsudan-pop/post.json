@@ -1,0 +1,104 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-21",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "悪気ないのに「学生かな？」と思われる雑談の口ぐせ10選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "第5弾｜雑談編　エレベーターの前に",
+      "bubble": "雑談の一言で\n印象は決まる",
+      "title": "悪気ないのに<span class=\"hl\">「学生かな？」</span>と<br>思われる雑談の口ぐせ10選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "あいさつ",
+          "ng": "あ、どうも〜",
+          "right": "おはようございます、寒いですね",
+          "right_sub": "天気を一言足すだけで続く",
+          "icon": "a cute character waving hello"
+        },
+        {
+          "left": "休日を聞かれて",
+          "ng": "家でゴロゴロです",
+          "right": "家でのんびり映画を見てました",
+          "right_sub": "何をしたかを一つ",
+          "icon": "a sofa with popcorn"
+        },
+        {
+          "left": "上司の話に",
+          "ng": "へぇ〜",
+          "right": "それは知りませんでした",
+          "right_sub": "「へぇ」だけだと興味なさげ",
+          "icon": "a speech bubble with an exclamation mark"
+        },
+        {
+          "left": "出身を聞かれて",
+          "ng": "田舎です",
+          "right": "〇〇県です。〇〇が有名で",
+          "right_sub": "地名＋ひとネタ",
+          "icon": "a small map pin"
+        },
+        {
+          "left": "相手の持ち物",
+          "ng": "それ高そう〜",
+          "right": "それ、すてきですね",
+          "right_sub": "値段の話はしない",
+          "icon": "a stylish wristwatch"
+        },
+        {
+          "left": "忙しいか聞かれ",
+          "ng": "死にそうです笑",
+          "right": "少しバタバタしています",
+          "right_sub": "大げさな言葉は心配される",
+          "icon": "a stack of papers with a clock"
+        },
+        {
+          "left": "話が途切れた",
+          "ng": "（スマホを見る）",
+          "right": "最近、〇〇にハマってて",
+          "right_sub": "自分から1つ話題を出す",
+          "icon": "a smartphone face down on a table"
+        },
+        {
+          "left": "年齢の話題",
+          "ng": "もうおばさんなんで",
+          "right": "最近、体力の大事さを実感してます",
+          "right_sub": "自虐は返事に困らせる",
+          "icon": "a dumbbell and a water bottle"
+        },
+        {
+          "left": "苦手な食べ物",
+          "ng": "それ無理です",
+          "right": "それは少し苦手なんです",
+          "right_sub": "「無理」は強く聞こえる",
+          "icon": "a plate of vegetables"
+        },
+        {
+          "left": "別れぎわ",
+          "ng": "じゃ、お疲れっす",
+          "right": "お先に失礼します",
+          "right_sub": "最後の一言が残る",
+          "icon": "an elevator door closing"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "雑談で言ったのはどれ？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "エレベーターで上司と2人きりになると固まる同期に送ってあげて。\n「学生かな？」と思われる口ぐせ、第5弾は雑談編です。仕事の話より、ちょっとした雑談のほうが素が出やすい。悪気がなくても、言い方ひとつで「まだ学生っぽいな」と思われがち。\n\n✅ 「あ、どうも〜」→「おはようございます、寒いですね」\n✅ 「死にそうです笑」→「少しバタバタしています」\n✅ 「じゃ、お疲れっす」→「お先に失礼します」\n\n10個のうち、雑談で言ったのはどれ？番号でコメントしてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【当たり狙い】口ぐせシリーズ第5弾（雑談編）。第1弾（12/6）・第4弾と同じ7時・10行・同じ見出し・背景・帯。題は第2・4弾と同じ型で「雑談の口ぐせ」に変えて、前の回とまったく同じ題にならないようにした。第1〜4弾（ワンチャン・やばい・マジですか・ガチで・ぶっちゃけ・めっちゃ 等）と言葉・場面名を重ねていない。【話題の出どころ】「エレベーターで上司と2人になったときの雑談」はXや知恵袋で定番の悩み。数字・制度の話はないので出典なし"
+}

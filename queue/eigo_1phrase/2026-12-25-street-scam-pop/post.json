@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：観光地で声をかけられたときにきっぱり断る英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜観光地で声をかけられたら",
+      "bubble": "「Sorry」だけだと\nついてくる",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>きっぱり断る英語9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "いりません",
+          "ng": "Sorry, sorry.",
+          "right": "No, thank you.",
+          "right_sub": "ノウ サンキュー",
+          "icon": "a cute character raising a hand to say no politely"
+        },
+        {
+          "left": "興味ないです",
+          "ng": "I'm not interest.",
+          "right": "Not interested.",
+          "right_sub": "ノット インタレスティッド",
+          "icon": "a cute character shaking head with crossed arms"
+        },
+        {
+          "left": "サインはしません",
+          "ng": "I can't English.",
+          "right": "I'm not signing anything.",
+          "right_sub": "アイム ノット サイニング エニスィング",
+          "icon": "a clipboard with a pen and a cross mark"
+        },
+        {
+          "left": "現金は持ってない",
+          "ng": "Money nothing.",
+          "right": "Sorry, no cash.",
+          "right_sub": "ソーリー ノウ キャッシュ",
+          "icon": "an empty wallet with a moth flying out"
+        },
+        {
+          "left": "自分でできます",
+          "ng": "No help.",
+          "right": "I've got it, thanks.",
+          "right_sub": "アイヴ ガット イット サンクス",
+          "icon": "a ticket machine at a train station"
+        },
+        {
+          "left": "ついてこないで",
+          "ng": "Don't come.",
+          "right": "Leave me alone.",
+          "right_sub": "リーヴ ミー アロウン",
+          "icon": "a cute character walking away quickly on a street"
+        },
+        {
+          "left": "さわらないで",
+          "ng": "No touch.",
+          "right": "Don't touch me.",
+          "right_sub": "ドウント タッチ ミー",
+          "icon": "a hand with a stop gesture"
+        },
+        {
+          "left": "それ、頼んでない",
+          "ng": "I don't order.",
+          "right": "I didn't ask for this.",
+          "right_sub": "アイ ディドゥント アスク フォー ディス",
+          "icon": "a colorful string bracelet in a hand"
+        },
+        {
+          "left": "警察を呼びますよ",
+          "ng": "I call police.",
+          "right": "I'll call the police.",
+          "right_sub": "アイル コール ザ ポリース",
+          "icon": "a smartphone showing a phone call icon"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "声かけられたことある？",
+      "bg": "A busy famous tourist square in Europe with crowds and old buildings"
+    }
+  ],
+  "caption": "観光地で声をかけられて Sorry, sorry… と笑顔で返すと、「まだいける」と思われてついてこられることも。\nあやしい声かけを、きっぱり断る英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Sorry, sorry. → ○ No, thank you.（いりません）\n✕ I can't English. → ○ I'm not signing anything.（サインはしません）\n✕ No help. → ○ I've got it, thanks.（自分でできます）\n\n観光地では、署名を頼んでお金を求める・勝手にミサンガを巻いて代金を求める、などの手口があるとSNSでよく話題になります。立ち止まらずに短く言い切って、その場を離れるのが安心です。\n\n💬 いくつ言えたかコメントで\n📤 海外旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#旅行英語",
+    "#海外旅行準備",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・12/25 7時台・pop・つかみ「それ、危ないかも」×観光地のあやしい声かけ】送りたくなる（旅行に行く人へ）・損をしないための言い方（ついてこられる）・最初の1秒で止まる（危ないかも）を乗せた。署名・ミサンガの手口はキャプションで「SNSでよく話題」とし、特定の国・場所の名前は出していない。Sorry は「申し訳ない」なので、断るなら No, thank you. のように言い切る方が伝わる、という一般的な説明。 【検証】plans/2026-12-20.md：7時・21時の pop は全部「海外旅行で困る場面」（毎回ちがう場面）。題はどれも「それ、〇〇<br>〇〇の言いかえ9選」の形で、つかみ（通じません・伝わってない・危ないかも・失礼かも）は回した。"
+}

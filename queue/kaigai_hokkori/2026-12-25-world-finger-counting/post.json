@@ -1,0 +1,68 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "世界の指の数え方",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜指の数え方編",
+      "sub": "毎日1本。同じ「3」でも国でちがう",
+      "bubble": "日本は\n指を折る",
+      "title": "指で<span class=\"hl\">3</span>で国がバレる!?<br>世界の数え方",
+      "bg": "a softly blurred bar counter with friendly people ordering",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a hand folding fingers one by one starting with the thumb",
+          "a": "親指から折る",
+          "b": "開いた手から1本ずつ折る"
+        },
+        {
+          "label": "アメリカ",
+          "icon": "a hand raising the index finger first to count",
+          "a": "人差し指から立てる",
+          "b": "3は人差し指・中指・薬指"
+        },
+        {
+          "label": "ドイツ",
+          "icon": "a hand showing three with thumb, index and middle finger",
+          "a": "親指から立てる",
+          "b": "3は親指・人差し指・中指"
+        },
+        {
+          "label": "中国",
+          "icon": "a hand making a number sign with thumb and pinky out",
+          "a": "片手で10まで",
+          "b": "6〜10は手の形で表す"
+        },
+        {
+          "label": "インド",
+          "icon": "a thumb touching the joints of the other fingers",
+          "a": "指の節で数える",
+          "b": "片手で12まで数えられる"
+        },
+        {
+          "label": "イギリス",
+          "icon": "a hand showing two fingers with palm facing outward",
+          "a": "2本指の向きに注意",
+          "b": "手の甲向きのVは失礼"
+        }
+      ],
+      "note": "※地域・人によって違います",
+      "ask": "あなたの数え方は？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "指で「3」を出すだけで、どこの国の人かバレる!? 世界の指の数え方です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n日本は開いた手から親指を1本ずつ折って数えるのが一般的。アメリカは人差し指から立てていき、ドイツは親指から立てるので「3」は親指・人差し指・中指になります。\n中国は片手で10まで表せる手の形があり、インドなどでは親指で指の節をなぞって片手で12まで数える方法も。\nイギリスでは、手の甲を相手に向けた「V」は失礼なしぐさになるので要注意です。\n\n💬 あなたは指を折る派？立てる派？\n\n※地域・人によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#ジェスチャー",
+    "#指の数え方",
+    "#海外旅行",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけの投稿・12/25 18時台・世界の〇〇】確認日 2026-12-19。どれも一般によく紹介される数え方：日本の指を折る数え方、米国の人差し指から立てる数え方、ドイツなど欧州の親指から立てる数え方（映画の場面でも有名）、中国の片手で10まで表す手の形、南アジアなどの指の節で12まで数える方法、英国の手の甲向きのVサインが侮辱になること。英語アカウントの「誤解されるしぐさ」とは別アカウントなので重なりは問題ない。マスは6個（確かな国だけに絞った）"
+}
