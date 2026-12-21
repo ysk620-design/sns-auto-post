@@ -64,9 +64,10 @@ def check_account(cfg: dict) -> bool:
 
 
 def main() -> int:
-    # 止めてあるアカウントも、トークンが登録されていれば確かめる（立ち上げ前の接続確認のため）
+    # 止めてあるアカウントは、立ち上げ前（ig_user_id が空）でトークンが登録されているときだけ確かめる
+    # （打ち切って止めたアカウントは確かめない）
     targets = [cfg for cfg in config.load_accounts().values()
-               if cfg.get("enabled", True) or config.get_token(cfg)]
+               if cfg.get("enabled", True) or (not cfg.get("ig_user_id") and config.get_token(cfg))]
     ok = all([check_account(cfg) for cfg in targets])
     return 0 if ok else 1
 
