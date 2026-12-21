@@ -23,6 +23,15 @@ def check_account(cfg: dict) -> bool:
     if not token:
         notice(handle, f"トークン（{cfg.get('token_secret')}）が登録されていません", "warning")
         return False
+    if not cfg.get("ig_user_id"):
+        # 立ち上げ前のアカウント：トークンから自分のIDを調べて表示する（accounts/<アカウント>.json の ig_user_id に入れる）
+        try:
+            me = Client(token, "me")._call("GET", "me", {"fields": "user_id,username"})
+        except InstagramError as e:
+            notice(handle, f"接続できません：{e}", "error")
+            return False
+        notice(handle, f"接続OK：@{me.get('username')}。ig_user_id に入れる値：{me.get('user_id')}")
+        cfg = {**cfg, "ig_user_id": str(me.get("user_id"))}
     client = Client(token, cfg["ig_user_id"])
     try:
         profile = client._call("GET", cfg["ig_user_id"], {"fields": "username,followers_count,media_count"})
@@ -55,7 +64,10 @@ def check_account(cfg: dict) -> bool:
 
 
 def main() -> int:
-    ok = all([check_account(cfg) for cfg in config.load_accounts().values() if cfg.get("enabled", True)])
+    # 止めてあるアカウントも、トークンが登録されていれば確かめる（立ち上げ前の接続確認のため）
+    targets = [cfg for cfg in config.load_accounts().values()
+               if cfg.get("enabled", True) or config.get_token(cfg)]
+    ok = all([check_account(cfg) for cfg in targets])
     return 0 if ok else 1
 
 
