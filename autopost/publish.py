@@ -197,10 +197,17 @@ def publish_reel_only(cfg: dict, post: posts.Post, now, dry_run: bool = False) -
             except Exception as e:  # noqa: BLE001
                 print(f"・表紙の画像に届かないので、表紙なしで出します（{e}）")
                 cover_url = ""
+        # 共同投稿（post.json の "collaborators"。別のアカウントのフォロワーにも出す。相手がアプリで承認する）
+        collab = [c.lstrip("@") for c in (post.data.get("collaborators") or [])]
         try:
-            reel_id = client.publish_reel(post.folder / "reel.mp4", caption, True, cover_url=cover_url)
+            reel_id = client.publish_reel(post.folder / "reel.mp4", caption, True, cover_url=cover_url,
+                                          collaborators=collab)
         except InstagramError as e:
-            print(f"・直接アップロードに失敗したので、URL方式で再試行します（{e}）")
+            if collab:
+                print(f"・共同投稿の招待つきで失敗したので、招待なしでもう一度出します（{e}）")
+                collab = []
+            else:
+                print(f"・直接アップロードに失敗したので、URL方式で再試行します（{e}）")
             url = raw(post.folder / "reel.mp4")
             wait_reachable(url)
             reel_id = client.publish_reel_url(url, caption, True, cover_url=cover_url)
