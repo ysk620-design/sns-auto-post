@@ -64,10 +64,18 @@ def check_account(cfg: dict) -> bool:
 
 
 def main() -> int:
-    # 止めてあるアカウントは、立ち上げ前（ig_user_id が空）でトークンが登録されているときだけ確かめる
-    # （打ち切って止めたアカウントは確かめない）
-    targets = [cfg for cfg in config.load_accounts().values()
-               if cfg.get("enabled", True) or (not cfg.get("ig_user_id") and config.get_token(cfg))]
+    # 引数でアカウントを指定したときは、止めてあってもそのアカウントだけ確かめる（立ち上げ前の接続確認）
+    only = sys.argv[1].strip() if len(sys.argv) > 1 and sys.argv[1].strip() else None
+    accounts = config.load_accounts()
+    if only:
+        targets = [cfg for name, cfg in accounts.items() if only in (name, cfg.get("handle"))]
+        if not targets:
+            notice(only, "そのアカウントの設定がありません", "error")
+            return 1
+    else:
+        # 止めてあるアカウントは、立ち上げ前（ig_user_id が空）でトークンが登録されているときだけ確かめる
+        targets = [cfg for cfg in accounts.values()
+                   if cfg.get("enabled", True) or (not cfg.get("ig_user_id") and config.get_token(cfg))]
     ok = all([check_account(cfg) for cfg in targets])
     return 0 if ok else 1
 

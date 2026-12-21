@@ -2,6 +2,11 @@ name: 接続テスト
 
 on:
   workflow_dispatch:
+    inputs:
+      account:
+        description: "このアカウントだけ確かめる（止めてあっても確かめる。空なら全部）"
+        required: false
+        default: ""
 
 jobs:
   check:
@@ -21,4 +26,6 @@ jobs:
           python-version: "3.12"
 
       - name: Instagramにつながるか確認（投稿はしません）
-        run: python -m autopost.check_api
+        run: python -m autopost.check_api "$ACCOUNT"
+        env:
+          ACCOUNT: ${{ inputs.account }}
