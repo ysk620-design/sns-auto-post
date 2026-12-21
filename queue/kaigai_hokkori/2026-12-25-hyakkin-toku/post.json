@@ -1,0 +1,71 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "知ると得する日本 第2弾 100円ショップ編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "知ると得する日本 第2弾｜100円ショップ",
+      "bubble": "スーツケースが\n足りない!?",
+      "title": "外国人が<span class=\"hl\">まとめ買い</span>する<br>100円ショップの名品",
+      "bg": "a softly blurred bright Japanese one hundred yen shop aisle",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "衣類の圧縮袋",
+          "icon": "a vacuum compression bag flattening a sweater",
+          "a": "日本：服がぺたんこに",
+          "b": "海外：「帰りの荷物が入った」"
+        },
+        {
+          "label": "和柄の手ぬぐい",
+          "icon": "a folded Japanese tenugui towel with a wave pattern",
+          "a": "日本：おみやげにも",
+          "b": "海外：「これが110円!?」"
+        },
+        {
+          "label": "お箸と箸置き",
+          "icon": "a pair of lacquered chopsticks on a small ceramic rest",
+          "a": "日本：柄がたくさん",
+          "b": "海外：「家族の分を全部買う」"
+        },
+        {
+          "label": "収納グッズ",
+          "icon": "neat plastic drawer organizers filled with small items",
+          "a": "日本：細かく仕切れる",
+          "b": "海外：「整理の天才の国」"
+        },
+        {
+          "label": "お弁当グッズ",
+          "icon": "cute bento box picks and little sauce bottles",
+          "a": "日本：ピックや小さな容器",
+          "b": "海外：「子どもが喜ぶ」"
+        },
+        {
+          "label": "お正月の飾り",
+          "icon": "a small Japanese New Year decoration with pine and a red cord",
+          "a": "日本：季節ごとに入れかわる",
+          "b": "海外：「行くたびに品物が違う」"
+        }
+      ],
+      "summary": {
+        "label": "ほとんどの品物が",
+        "big": "税込110円"
+      },
+      "note": "※値段や品ぞろえは店・時期によって違います。110円以外の品物もあります",
+      "ask": "100均で毎回買うものは？",
+      "follow": "フォローで、日本の得する使い方を毎日"
+    }
+  ],
+  "caption": "外国人がまとめ買いする、100円ショップの名品。帰りのスーツケースが100均の品物でいっぱい、という旅行者の投稿がSNSで話題です。\nこのシリーズ「知ると得する日本」、毎日の当たり前シリーズと一緒に出しています。過去の回はプロフィールから。\n\n人気なのは、帰りの荷物を小さくできる圧縮袋や、おみやげにちょうどいい和柄の手ぬぐい、お箸。\n季節ものは入れかわりが早いので、お正月の飾りは年末のうちに。\n日本に住んでいると当たり前すぎて気づかないけれど、「この値段でこの品質」は海外から見るとかなり特別です。\n\n💬 100均で毎回買うものは？\n\n※値段や品ぞろえは店・時期によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#100均",
+    "#100円ショップ",
+    "#外国人観光客",
+    "#知ると得する日本"
+  ],
+  "review_notes": "【試し・知ると得する日本 第2弾】12/21 本人と話して始めた「知ると得する日本」の2本目。12/25 7時の当たり前（冬休みの子ども）を12/28に移して差し込み。「税込110円」は100円（税抜）均一の店の消費税10%込みの値段（110円以外の商品もあるので note に明記）。店名・商品名は出していない。旅行者が100円ショップでまとめ買いする投稿は「SNSで話題」の一般的な傾向として書いた。過去の当たり前シリーズ（コンビニ・日本限定の品物など）と項目は重ねていない。ここに実体験を一言（自分が100均で毎回買うものなど）"
+}
