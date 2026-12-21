@@ -217,6 +217,24 @@ class InstagramTest(unittest.TestCase):
         self.assertEqual(carousel[2]["caption"], "cap")
         self.assertEqual(Client("IGAAdummy", "1").base.split("/")[2], "graph.instagram.com")
 
+    def test_reel_collaborators(self):
+        calls = []
+
+        def fake_call(method, path, params=None, retries=3):
+            calls.append((method, path, params))
+            if path.endswith("/media") and method == "POST":
+                return {"id": "c1"}
+            if path.endswith("/media_publish"):
+                return {"id": "media1"}
+            return {"status_code": "FINISHED"}
+
+        client = Client("EAAdummy", "123", sleep=lambda s: None)
+        client._call = fake_call
+        client.publish_reel_url("https://x/r.mp4", "cap", True, collaborators=["eigo_1phrase"])
+        self.assertEqual(json.loads(calls[0][2]["collaborators"]), ["eigo_1phrase"])
+        client.publish_reel_url("https://x/r.mp4", "cap", True)
+        self.assertNotIn("collaborators", calls[-3][2])
+
 
 if __name__ == "__main__":
     unittest.main()
@@ -330,6 +348,8 @@ class ReelOnlyTest(unittest.TestCase):
         self.assertEqual(validate.validate_post(data, accounts), [])
         bad = dict(data, post_hour_jst=None)
         self.assertTrue(validate.validate_post(bad, accounts))
+        self.assertEqual(validate.validate_post(dict(data, collaborators=["@eigo_1phrase"]), accounts), [])
+        self.assertTrue(validate.validate_post(dict(data, collaborators="eigo_1phrase"), accounts))
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             q = root / "queue" / "gensen_otoku"

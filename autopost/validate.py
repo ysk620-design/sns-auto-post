@@ -40,6 +40,7 @@ TALL_LAYOUTS = ("matome", "pop", "tiles", "tier", "podium", "bars", "tree", "vs"
 POST_FIELDS = {
     "account", "date", "type", "no", "title", "slides", "caption", "hashtags", "pr", "review_notes",
     "reel", "reel_title", "reel_style", "reel_questions", "post_hour_jst", "quiz_end_title",
+    "collaborators",
 }
 STORY_FIELDS = {
     "account", "date", "type", "no", "title", "caption", "hashtags", "pr", "review_notes", "reel", "sources",
@@ -450,6 +451,12 @@ def validate_post(data, accounts: dict, folder: Path | None = None) -> list[str]
     unknown = set() if story.is_story(data) else set(data) - POST_FIELDS
     if unknown:
         errors.append(f"使えない項目があります: {', '.join(sorted(unknown))}")
+    collab = data.get("collaborators")
+    if collab is not None and (not isinstance(collab, list) or not 1 <= len(collab) <= 3
+                               or not all(isinstance(c, str) and c.strip("@") for c in collab)):
+        errors.append("collaborators は共同投稿の相手のユーザー名の一覧（1〜3個）にしてください")
+    elif collab and data.get("type") != "reel_only":
+        errors.append("collaborators（共同投稿）は 1枚まとめリール（reel_only）だけで使えます")
     account = data.get("account")
     if account not in accounts:
         errors.append(f"account「{account}」が accounts/ にありません")
