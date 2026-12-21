@@ -1,0 +1,89 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-24",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "「やめて！」の言いかえ 独断Tier",
+  "slides": [
+    {
+      "layout": "tier",
+      "kicker": "独断｜子どもが止まりやすい度",
+      "bubble": "大声の「やめて」は\n効きにくい？",
+      "title": "<span class=\"hl\">「やめて！」</span>の言いかえ<br>止まりやすさTier表",
+      "tiers": [
+        {
+          "rank": "S",
+          "label": "止まりやすい",
+          "items": [
+            {
+              "name": "ボールは外でね",
+              "note": "してほしいことを言う",
+              "icon": "a ball rolling toward an open door"
+            },
+            {
+              "name": "あと1回でおしまい",
+              "note": "終わりを予告",
+              "icon": "a raised index finger"
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "label": "わりと効く",
+          "items": [
+            {
+              "name": "それは痛いよ",
+              "note": "理由を短く",
+              "icon": "a small bandage"
+            },
+            {
+              "name": "手はおひざ",
+              "note": "体の置き場所",
+              "icon": "two small hands on knees"
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "label": "場合による",
+          "items": [
+            {
+              "name": "ストップ！",
+              "note": "短いと止まりやすい",
+              "icon": "a small red stop sign"
+            }
+          ]
+        },
+        {
+          "rank": "C",
+          "label": "効きにくい",
+          "items": [
+            {
+              "name": "やめなさい！",
+              "note": "何をすればいいか不明",
+              "icon": "a parent shouting with a speech bubble"
+            },
+            {
+              "name": "何回言えばわかるの",
+              "note": "責めると止まらない",
+              "icon": "a tangled ball of yarn"
+            }
+          ]
+        }
+      ],
+      "note": "※独断です。危ないときは短く強く止めるのが先。合う言い方は子どもによって違います",
+      "ask": "いつもどれ言ってる？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "「やめて！」を1日何回言っていますか？\n同じ“止めたい”でも、言い方で子どもの止まりやすさが変わります。独断でTier表にしました。\n\n✅ 「やめて」より「ボールは外でね」としてほしいことを言う\n✅ 「あと1回でおしまい」と終わりを予告する\n✅ 責める言い方はかえって止まりにくい\n\n「しないで」より「してほしいこと」を伝えると、子どもは動きやすいと言われています。危ないときは短く強く止めるのが先です。\n\n💬 いつもどれ言ってる？コメントで教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#イヤイヤ期"
+  ],
+  "review_notes": "【型の試し】tier（独断のTier表）。英語で届いた型を子育てで。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。数字・制度の話はないので出典なし"
+}

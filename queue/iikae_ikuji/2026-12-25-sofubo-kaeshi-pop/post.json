@@ -1,0 +1,81 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "祖父母の一言への返し方",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "角が立たない｜帰省先で",
+      "title": "祖父母に言われがち<br>「<span class=\"hl\">甘やかしすぎ</span>」<br>返し方8選",
+      "bubble": "親の味方の\n返し方",
+      "head": [
+        "言われがち",
+        "こう返す"
+      ],
+      "items": [
+        {
+          "left": "甘やかしすぎよ",
+          "right": "今はこの方法をためしてるんです",
+          "right_sub": "説明より「ためし中」",
+          "icon": "a grandparent and parent talking over tea"
+        },
+        {
+          "left": "抱っこしすぎると癖になる",
+          "right": "今だけなので、たくさん抱っこします",
+          "right_sub": "今だけと伝える",
+          "icon": "a parent hugging a toddler warmly"
+        },
+        {
+          "left": "まだオムツなの？",
+          "right": "この子のペースで進めてます",
+          "right_sub": "子どもを主語に",
+          "icon": "a small potty and a teddy bear"
+        },
+        {
+          "left": "もっと叱らなきゃ",
+          "right": "叱り方、いろいろためしてます",
+          "right_sub": "否定せず受けとる",
+          "icon": "a parent and child talking calmly"
+        },
+        {
+          "left": "お菓子くらいいいでしょ",
+          "right": "1つだけお願いします！",
+          "right_sub": "全部は断らない",
+          "icon": "a single wrapped candy on a plate"
+        },
+        {
+          "left": "昔はこうだった",
+          "right": "そうなんですね、聞かせてください",
+          "right_sub": "一度聞いてから",
+          "icon": "an old family photo album"
+        },
+        {
+          "left": "薄着でかわいそう",
+          "right": "子どもは暑がりみたいで",
+          "right_sub": "事実だけ伝える",
+          "icon": "a small child in a light sweater"
+        },
+        {
+          "left": "テレビばっかりね",
+          "right": "時間を決めて見てるんです",
+          "right_sub": "ルールがあると伝える",
+          "icon": "a small TV with a timer icon"
+        }
+      ],
+      "note": "※子育ての本や専門家がよくすすめる言い方の一例。合う言い方は子どもによって違います",
+      "ask": "言われたことあるのはどれ？",
+      "bg": "A traditional Japanese grandparents house living room with a kotatsu and tatami in winter light"
+    }
+  ],
+  "caption": "帰省先で、祖父母の一言にモヤっとしたことはありませんか？\n言われがちな一言に、角を立てずに返す言い方をまとめました。\n\n「甘やかしすぎよ」→「今はこの方法をためしてるんです」\n「抱っこしすぎると癖になる」→「今だけなので、たくさん抱っこします」\n「まだオムツなの？」→「この子のペースで進めてます」\n\n世代によって子育ての常識はかなり違うと言われています。正面から反論するより「今はこうしてます」と伝える方が、おたがい気持ちよく過ごしやすいかもしれません。\n\n💬 言われたことあるのはどれ？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#育児",
+    "#帰省",
+    "#義実家",
+    "#ワーママ"
+  ],
+  "review_notes": "【当たり狙い】帰省中の昼。子ども向けではなく、親が祖父母に返す言いかえ（head は「言われがち」「こう返す」）。夫婦や友だちに送りたくなる話題。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。数字・制度の話はないので出典なし"
+}
