@@ -52,15 +52,15 @@
           "icon": "a child holding a toothbrush with a smile"
         },
         {
-          "left": "お兄ちゃんはできてるよ",
-          "right": "昨日よりはやくできたね",
-          "right_sub": "くらべず本人の成長",
-          "icon": "a small growth chart with stars"
+          "left": "サンタさんに<br>電話するよ",
+          "right": "サンタさんにお手紙書こうか",
+          "right_sub": "こわい人にしない",
+          "icon": "a child writing a letter to Santa with crayons"
         },
         {
-          "left": "ダメって言ったよね",
-          "right": "どうしたらいいと思う？",
-          "right_sub": "一緒に考える",
+          "left": "プレゼント<br>返しちゃうよ",
+          "right": "どうしたらいいか一緒に考えよう",
+          "right_sub": "取り上げずに作戦会議",
           "icon": "a parent and child thinking together with a light bulb"
         }
       ],
