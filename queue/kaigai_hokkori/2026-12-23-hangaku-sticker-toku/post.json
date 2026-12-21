@@ -22,7 +22,7 @@
         {
           "label": "お刺身も値引き",
           "icon": "a tray of fresh sashimi with a discount sticker",
-          "a": "日本：その日のうちに売り切り",
+          "a": "日本：当日中に売り切り",
           "b": "海外：「生の魚が半額!?」"
         },
         {
@@ -46,7 +46,7 @@
         {
           "label": "電子レンジ",
           "icon": "a microwave oven in a shop corner with a bento inside",
-          "a": "日本：店で温められることも",
+          "a": "日本：店で温められる",
           "b": "海外：「ホテルでそのまま夕食」"
         }
       ],
