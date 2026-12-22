@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "research（他アカウント調査）・insights（自分のアカウントの分析）・hashtags（ハッシュタグの人気投稿）"
+        description: "research（他アカウント調査）・insights（自分のアカウントの分析）・hashtags（ハッシュタグの人気投稿）・videos（他アカウントのリールのコマ一覧）"
         required: false
         default: "research"
       targets:
@@ -58,6 +58,10 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+
+      - name: ffmpeg を入れる（videos だけ）
+        if: inputs.mode == 'videos'
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
 
       - name: 公開データを集めて暗号化（アカウント名や数字はログに出しません）
         run: python -m autopost.research collect /tmp/research-out
