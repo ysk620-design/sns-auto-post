@@ -52,11 +52,22 @@ STORIES = {
 }
 
 
+LIMIT = {"b1": 2.6, "b5": 2.4}  # 長すぎる笑い声・泣き声は、途中で小さくして切る
+
+
 def wav(vid):
     rate, x = wavfile.read(HERE / "voice" / f"{vid}.wav")
     x = resample_poly(x.astype(np.float32) / 32768, SR, rate)
     on = np.nonzero(np.abs(x) > 0.012)[0]
     x = x[max(0, on[0] - 900): on[-1] + 4000]
+    # 文の途中の長い無音は 0.4 秒までに詰める
+    loud = np.nonzero(np.abs(x) > 0.012)[0]
+    keep, most = np.ones(len(x), bool), int(SR * 0.4)
+    for i in np.nonzero(np.diff(loud) > most)[0]:
+        keep[loud[i] + most // 2: loud[i + 1] - most // 2] = False
+    x = x[keep]
+    if vid in LIMIT and len(x) > (n := int(SR * LIMIT[vid])):
+        x = x[:n] * np.minimum(1, np.arange(n, 0, -1) / (SR * 0.35))
     return x / (np.sqrt(np.mean(x[np.abs(x) > 0.02] ** 2)) or 1) * 0.15
 
 
@@ -106,7 +117,7 @@ def plan(story):
             sounds.append((cur, x * ln["vol"]))
             caps.append({"who": ln["who"], "html": ln["show"], "t0": 0 if i == 0 and not caps else cur})
             cur += len(x) / SR
-        end = t + s["dur"] if "dur" in s else cur + s.get("tail", 1.0)
+        end = t + s["dur"] if "dur" in s else cur + s.get("tail", 0.75)
         shots.append({"t0": t, "t1": end, "caps": caps, "title": i < story["title_shots"],
                       **{k: s.get(k) for k in ("img", "bg", "card", "label", "shake", "sound", "zoom", "hold", "sfx")}})
         t = end
@@ -210,5 +221,18 @@ def main(name, dest):
     print(name, round(total, 2), [(s["img"], round(s["t0"], 1)) for s in shots])
 
 
+def mute(name, src, dest):
+    """同じ画面で、声をなくして音楽だけにしたもの（声ありと見比べる用）。"""
+    story = STORIES[name]
+    shots, _, total = plan(story)
+    with tempfile.TemporaryDirectory() as tmp:
+        wavfile.write(Path(tmp) / "a.wav", SR, (music_box(total) * 32767).astype(np.int16))
+        subprocess.run([ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(src), "-i", f"{tmp}/a.wav", "-map", "0:v", "-map", "1:a",
+                        "-af", "loudnorm=I=-18:TP=-1.5", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
+                        "-movflags", "+faststart", str(dest)], check=True)
+
+
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])
+    if len(sys.argv) > 3:
+        mute(sys.argv[1], sys.argv[2], sys.argv[3])
