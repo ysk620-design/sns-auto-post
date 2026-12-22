@@ -14,52 +14,52 @@
       "big": "約15<small>万円</small>減",
       "items": [
         {
-          "name": "1987年10月20日",
+          "name": "1987年10月",
           "value": "-14.90%",
           "num": 14.9,
-          "note": "ブラックマンデー",
+          "note": "20日・ブラックマンデー",
           "icon": "a character covering its ears next to a wall"
         },
         {
-          "name": "2024年8月5日",
+          "name": "2024年8月",
           "value": "-12.40%",
           "num": 12.4,
-          "note": "円高と米景気の不安",
+          "note": "5日・円高と米景気の不安",
           "icon": "a confused character with a sweat drop"
         },
         {
-          "name": "2008年10月16日",
+          "name": "2008年10月",
           "value": "-11.41%",
           "num": 11.41,
-          "note": "リーマン・ショック後",
+          "note": "16日・リーマンショック後",
           "icon": "a big city skyline with tall buildings"
         },
         {
-          "name": "2011年3月15日",
+          "name": "2011年3月",
           "value": "-10.55%",
           "num": 10.55,
-          "note": "東日本大震災の直後",
+          "note": "15日・東日本大震災の直後",
           "icon": "a character with a hand on its heart"
         },
         {
-          "name": "1953年3月5日",
+          "name": "1953年3月",
           "value": "-10.00%",
           "num": 10.0,
-          "note": "スターリン暴落",
+          "note": "5日・スターリン暴落",
           "icon": "a folded newspaper"
         },
         {
-          "name": "2008年10月10日",
+          "name": "2008年10月",
           "value": "-9.62%",
           "num": 9.62,
-          "note": "リーマン・ショック後",
+          "note": "10日・リーマンショック後",
           "icon": "a big city skyline with tall buildings"
         },
         {
-          "name": "2008年10月24日",
+          "name": "2008年10月",
           "value": "-9.60%",
           "num": 9.6,
-          "note": "リーマン・ショック後",
+          "note": "24日・リーマンショック後",
           "icon": "a big city skyline with tall buildings"
         }
       ],
