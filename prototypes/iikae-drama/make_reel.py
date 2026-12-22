@@ -79,11 +79,11 @@ STORIES = {
     ]},
     "tedori": {"title": "月給30万円の人が<br><b>実際にもらえる金額</b>", "title_shots": 99, "shots": [
         {"img": 1, "tail": 0.5, "money": "300,000円", "lines": [say("p", "m1", "よっしゃ、月給30万！", 0.05)]},
-        {"img": 2, "sfx": "coins", "shake": 6, "minus": "厚生年金 −27,450円", "money": "272,550円", "lines": [say("c", "m2", "年金でーす", 0.2), say("p", "m3", "えっ、そんなに？", 0.4)]},
-        {"img": 3, "sfx": "coins", "minus": "健康保険 −14,850円", "money": "257,700円", "tail": 1.0, "lines": [say("c", "m4", "健康保険です", 0.2)]},
-        {"img": 4, "sfx": "coins", "minus": "住民税 約−12,500円", "money": "約245,200円", "lines": [say("c", "m5", "住民税です。去年の分ね", 0.2)]},
-        {"img": 5, "sfx": "coins", "minus": "所得税・雇用保険など 約−6,200円", "money": "約239,000円", "lines": [say("c", "m6", "所得税も、いただきます", 0.2)]},
-        {"img": 6, "tail": 3.0, "note": "毎月 約6万1千円 引かれてる", "money": "約23.9万円", "label": "いちばんイヤなのは、どれ？<br>コメントで教えて", "lines": [say("p", "m7", "…23万9千円？", 0.8)]},
+        {"img": 2, "sfx": "coins", "shake": 6, "minus": "厚生年金　− 27,450円", "money": "272,550円", "lines": [say("c", "m2", "年金でーす", 0.2), say("p", "m3", "えっ、そんなに？", 0.4)]},
+        {"img": 3, "sfx": "coins", "minus": "健康保険　− 14,850円", "money": "257,700円", "tail": 1.0, "lines": [say("c", "m4", "健康保険です", 0.2)]},
+        {"img": 4, "sfx": "coins", "minus": "住民税　約 − 12,500円", "money": "約245,200円", "lines": [say("c", "m5", "住民税です。去年の分ね", 0.2)]},
+        {"img": 5, "sfx": "coins", "minus": "所得税・雇用保険など　約 − 6,200円", "money": "約239,000円", "lines": [say("c", "m6", "所得税も、いただきます", 0.2)]},
+        {"img": 6, "tail": 3.0, "note": "毎月 約6万1千円 引かれてる", "money": "約23.9万円<small>※40歳未満・独身・賞与なしの目安</small>", "label": "いちばんイヤなのは、どれ？<br>コメントで教えて", "lines": [say("p", "m7", "…23万9千円？", 0.8)]},
     ]},
 }
 
@@ -238,8 +238,8 @@ CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overfl
 .card{position:absolute;left:0;right:0;top:1230px;text-align:center;font-size:130px;color:#fff;-webkit-text-stroke:22px #1c2440;paint-order:stroke fill}.card.hi{top:480px;font-size:110px}.card.mid{top:850px;font-size:110px}
 .snd{position:absolute;top:1290px;left:0;right:0;text-align:center;font-size:96px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill;transform:rotate(-5deg)}.snd.note{top:400px;font-size:56px}
 .after{position:absolute;top:1370px;left:0;right:0;text-align:center;font-size:92px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill}
-.minus{position:absolute;top:395px;left:0;right:0;text-align:center;font-size:66px;color:#fff;-webkit-text-stroke:18px #d92626;paint-order:stroke fill}
-.money{position:absolute;top:1530px;left:190px;right:190px;text-align:center;font-size:104px;color:#1c2440;background:#ffe14a;border-radius:24px;padding:6px 0 14px}"""
+.minus{position:absolute;top:390px;left:0;right:0;text-align:center;font-size:58px;color:#fff;-webkit-text-stroke:18px #d92626;paint-order:stroke fill}
+.money small{display:block;font-size:34px;line-height:1.2}.money{position:absolute;top:1550px;left:190px;right:190px;text-align:center;font-size:104px;color:#1c2440;background:#ffe14a;border-radius:24px;padding:2px 0 16px;line-height:1.25}"""
 
 SEEK = """t=>{const S=window.S;S.forEach((s,i)=>{const e=document.getElementById('s'+i);const on=t>=s.t0&&(t<s.t1||i==S.length-1);e.style.visibility=on?'visible':'hidden';
 if(!on){e.querySelectorAll('*').forEach(x=>x.style.visibility='');return}
