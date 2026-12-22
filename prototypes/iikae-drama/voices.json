@@ -1,0 +1,27 @@
+{
+  "cast": {
+    "p": {"fallback": "Sulafat", "display_name": "iikae parent", "gender": "female",
+      "input": "A Japanese mother in her early thirties talking to her own toddler at home. Natural, everyday conversational Tokyo Japanese, warm and slightly husky, unhurried, like a real person and an actress in a quiet family drama, never like an announcer or an anime character."},
+    "c": {"fallback": "Leda", "display_name": "iikae child", "gender": "male",
+      "input": "A small Japanese preschool child character in a gentle family picture-book drama. High, light, slightly lisping and unsteady voice, innocent and playful, natural and unhurried, not an exaggerated anime voice."}
+  },
+  "lines": {
+    "b1": ["c", "まだ、ねむくなーい！", "playful, giggling while jumping on the bed"],
+    "b2": ["p", "もう、早く寝なさい！", "tired and annoyed, scolding, not shouting"],
+    "b3": ["c", "やーだー！", "stubborn, whining, drawn out"],
+    "b4": ["p", "もう絵本、読まないからね！", "irritated, losing patience"],
+    "b5": ["c", "うわーん！ <sob>", "bursting into tears"],
+    "b6": ["p", "ねえ、絵本、どっちにする？", "gentle, smiling, inviting, unhurried"],
+    "b7": ["c", "んーとね、こっち！", "thinking for a moment, then happy"],
+    "b8": ["p", "二冊読んだら、電気、おやすみね。", "soft and calm, unhurried"],
+    "b9": ["c", "うん、わかった！", "content and cheerful"],
+    "b10": ["p", "電気さんに、おやすみって言える？", "very soft, playful, almost whispering"],
+    "b11": ["c", "おやすみぃ… <yawn>", "very sleepy, slow, mumbling"],
+    "b12": ["p", "おやすみ。", "tender whisper, slow"],
+    "s1": ["c", "<laugh> きゃははは！", "laughing out loud while playing"],
+    "s2": ["c", "こっちだよー！", "calling out happily while running"],
+    "s3": ["c", "まてまてー！ <laugh>", "chasing a sibling, laughing"],
+    "s4": ["c", "<giggle> つかまえたー！", "delighted, breathless"],
+    "s5": ["c", "あ。", "caught red-handed, small quiet voice"]
+  }
+}
