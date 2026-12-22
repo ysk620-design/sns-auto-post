@@ -33,10 +33,11 @@ Instagram の「ビジネス発見」の仕組みで、フォロワー数と、�
   種類・日時・URLだけで、投稿者の名前は取れない。分かったことは名前を出さずに傾向だけを書く。
 
 競合のリールの見せ方（冒頭の画面・字幕・テンポ）：
-  mode を "videos" にすると、targets のアカウント（1回5個まで）の最近の投稿 limit 件のうち、再生数の多いリールを
-  3本ずつ選び、公式APIが返す動画（media_url）からコマを抜き出した一覧画像を作って、同じように暗号化する
+  mode を "videos" にすると、targets のアカウント（1回5個まで）の最近の投稿 limit 件のうち、動画が返るリールから
+  再生数の多い3本ずつを選び、公式APIが返す動画（media_url）からコマを抜き出した一覧画像を作って、同じように暗号化する
   （結果の JSON の sheet が base64 の JPEG）。動画そのものは残さない。画像も分析に使うだけで、
-  投稿・リポジトリ・プルリクエストに載せない。著作権のある音源などで動画が返らない投稿は、理由だけを残す。
+  投稿・リポジトリ・プルリクエストに載せない。著作権のある音源などを使ったリールは動画が返らない
+  （2026-12-22 に確認）。何本中何本が返ったかは reels_seen・reels_with_video に残す。
 """
 from __future__ import annotations
 
@@ -192,17 +193,17 @@ def collect_videos(client: Client, ig_user_id: str, usernames: list[str], limit:
             accounts.append({"ok": False, "username": name, "error": str(e)[:300]})
             continue
         reels = []
-        for m in pick_reels(profile.pop("media")):
-            url = m.pop("media_url", None)
-            if not url:
-                m["sheet_error"] = "media_url が返らない"
-            else:
-                try:
-                    m["sheet"] = base64.b64encode(contact_sheet(url)).decode()
-                except (OSError, subprocess.SubprocessError) as e:
-                    m["sheet_error"] = type(e).__name__  # URL が混じらないよう、種類だけを残す
+        media = profile.pop("media")
+        available = [m for m in media if m.get("media_url")]
+        for m in pick_reels(available):
+            try:
+                m["sheet"] = base64.b64encode(contact_sheet(m.pop("media_url"))).decode()
+            except (OSError, subprocess.SubprocessError) as e:
+                m["sheet_error"] = type(e).__name__  # URL が混じらないよう、種類だけを残す
             reels.append(m)
-        accounts.append({"ok": any("sheet" in m for m in reels), **profile, "media": reels})
+        accounts.append({"ok": any("sheet" in m for m in reels), **profile, "media": reels,
+                         "reels_seen": len(pick_reels(media, limit)),
+                         "reels_with_video": len(pick_reels(available, limit))})
     return {"fetched_at": config.now_jst().isoformat(timespec="seconds"), "accounts": accounts}
 
 
