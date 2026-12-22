@@ -102,7 +102,7 @@ def main():
     spec = json.loads((HERE / "voices.json").read_text(encoding="utf-8"))
     ids = cast(spec["cast"], key)
     todo = [x for x in spec["lines"].items() if not (OUT / f"{x[0]}.wav").exists()]
-    with ThreadPoolExecutor(2) as ex:
+    with ThreadPoolExecutor(1) as ex:
         for log in ex.map(lambda x: make(x, ids, key), todo):
             print("\n".join(log), flush=True)
     return 0
