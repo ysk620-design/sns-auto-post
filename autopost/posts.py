@@ -56,11 +56,18 @@ class Post:
             return True
         if quiz_reel_wanted(self.data, account_cfg) and not (self.folder / "reel.mp4").exists():
             return True
+        if is_movie(self.data):
+            return len(self.slide_files()) != 1
         from . import zukan
 
         if zukan.needs_reel(self.folder, self.data, self.render_info()):
             return True
         return len(self.slide_files()) != len(self.data.get("slides", []))
+
+
+def is_movie(data: dict) -> bool:
+    """完成した動画（投稿フォルダの reel.mp4）をそのまま出すリールか。"""
+    return data.get("type") == "reel_only" and data.get("reel_style") == "movie"
 
 
 def quiz_reel_wanted(data: dict, account_cfg: dict) -> bool:
@@ -107,6 +114,8 @@ def render_hash(data: dict, account_cfg: dict) -> str:
     if data.get("reel_style") == "quiz":
         payload["quiz_reel"] = {"style": "quiz", "questions": data.get("reel_questions"), "title": data.get("reel_title"),
                                 "on": quiz_reel_wanted(data, account_cfg), "code": quiz_fingerprint()}
+    if is_movie(data):
+        payload["movie"] = {"cover_at": data.get("cover_at", 0)}
     raw = json.dumps(payload, ensure_ascii=False, sort_keys=True).encode("utf-8")
     return hashlib.sha256(raw).hexdigest()[:16]
 
