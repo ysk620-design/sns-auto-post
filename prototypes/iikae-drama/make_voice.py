@@ -5,6 +5,7 @@ Gemini に聞かせて「言葉が合っているか・自然か」を採点し�
 """
 import base64
 import json
+import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -16,6 +17,7 @@ from autopost import imagegen as g  # noqa: E402
 
 OUT = HERE / "voice"
 TTS, EAR = "gemini-3.8-flash-tts", "gemini-flash-latest"
+SPARE = "gemini-3.8-flash-lite-tts"  # TTS の回数の上限に当たったときに使う
 
 
 def find_audio(o):
@@ -66,14 +68,14 @@ def listen(wav, text, style, key):
 
 def speak(voice, text, style, key):
     """1回読ませる。1分あたりの回数の上限（429）や混雑（503）のときは、間をあけてやり直す。"""
-    for wait in (0, 20, 40, 60):
+    for model, wait in ((TTS, 0), (TTS, 25), (SPARE, 0), (SPARE, 30)):
         time.sleep(wait)
-        code, res = g._post(f"{g.API}/models/{TTS}:generateContent", {
+        code, res = g._post(f"{g.API}/models/{model}:generateContent", {
             "contents": [{"role": "user", "parts": [{"text": text, "speech_metadata": {"style": style}}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voice}}}}, key)
         if code not in (429, 503):
             break
-    return (find_audio(res) if code == 200 else None), f"{code} {g._error_text(res)[:90]}"
+    return (find_audio(res) if code == 200 else None), f"{code} {re.findall(r"PerDay|PerMinute", json.dumps(res))[:2]} {g._error_text(res)[:90]}"
 
 
 def make(item, ids, key):
