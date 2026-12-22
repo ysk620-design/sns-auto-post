@@ -11,6 +11,12 @@
    "display_name": "iikae child",
    "gender": "male",
    "input": "A small Japanese preschool child character in a gentle family picture-book drama. High, light, slightly lisping and unsteady voice, innocent and playful, natural and unhurried, not an exaggerated anime voice."
+  },
+  "w": {
+   "fallback": "Puck"
+  },
+  "g": {
+   "fallback": "Charon"
   }
  },
  "lines": {
@@ -118,6 +124,136 @@
    "c",
    "えへへ。",
    "cheeky, proud little giggle"
+  ],
+  "k1": [
+   "p",
+   "おかたづけ、してー！",
+   "calling out to a child in the next room, cheerful"
+  ],
+  "k2": [
+   "p",
+   "今のうちに…",
+   "sneaky whisper to oneself"
+  ],
+  "k3": [
+   "c",
+   "なにたべてるの？",
+   "suddenly curious, bright and innocent"
+  ],
+  "k4": [
+   "p",
+   "…なんにも？",
+   "caught, mouth full, pretending innocence"
+  ],
+  "k5": [
+   "c",
+   "チョコのにおい、する！",
+   "triumphant, cheerful"
+  ],
+  "o1": [
+   "c",
+   "かって、かってー！",
+   "crying and begging loudly"
+  ],
+  "o2": [
+   "p",
+   "買わないって言ったでしょ！",
+   "annoyed, scolding"
+  ],
+  "o3": [
+   "p",
+   "今日は、見るだけの日だよ。",
+   "gentle, clear, unhurried"
+  ],
+  "o4": [
+   "c",
+   "はーい！",
+   "cheerful"
+  ],
+  "o5": [
+   "p",
+   "かっこいいね。欲しいよね。",
+   "warm, understanding"
+  ],
+  "o6": [
+   "c",
+   "うん、ほしい。",
+   "soft, a little shy"
+  ],
+  "o7": [
+   "p",
+   "写真とって、お誕生日リストに入れよっか！",
+   "bright, playful suggestion"
+  ],
+  "o8": [
+   "c",
+   "やったー！",
+   "delighted"
+  ],
+  "j1": [
+   "c",
+   "じぶんで、やるの！",
+   "determined, proud"
+  ],
+  "j2": [
+   "p",
+   "えっ…じゃあ、お願い。",
+   "surprised, then gently giving way"
+  ],
+  "j3": [
+   "c",
+   "んー、んーっ！",
+   "straining with effort"
+  ],
+  "j4": [
+   "p",
+   "あの…そろそろ時間が…",
+   "nervous, trying to stay kind"
+  ],
+  "j5": [
+   "c",
+   "できたー！",
+   "triumphant, overjoyed"
+  ],
+  "j6": [
+   "p",
+   "すごい！自分で、できたね！",
+   "moved, truly happy"
+  ],
+  "m1": [
+   "w",
+   "よっしゃ、月給30万！",
+   "overjoyed"
+  ],
+  "m2": [
+   "g",
+   "年金でーす。",
+   "cheerful and casual"
+  ],
+  "m3": [
+   "w",
+   "えっ、そんなに？",
+   "shocked"
+  ],
+  "m4": [
+   "g",
+   "健康保険です。",
+   "bright and polite"
+  ],
+  "m5": [
+   "g",
+   "住民税です。去年の分ね。",
+   "polite, matter-of-fact"
+  ],
+  "m6": [
+   "g",
+   "所得税も、いただきます。",
+   "serious, businesslike"
+  ],
+  "m7": [
+   "w",
+   "…23万9千円？",
+   "stunned, quiet, blank"
   ]
  }
 }
