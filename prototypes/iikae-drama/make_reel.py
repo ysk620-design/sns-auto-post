@@ -31,30 +31,30 @@ def say(who, vid, show, gap=0.45, vol=1.0):
 NIGHT = "A calm Japanese kids bedroom at night with a small warm night light and futon"
 STORIES = {
     "bedtime": {"title": "寝ない3歳児…<br><b>言い方を変えた結果</b>", "title_shots": 2, "bgm_from": 3, "shots": [
-        {"img": 1, "shake": 3, "lines": [say("c", "b1", "まだねむくない！", 0.1), say("p", "b2", "もう、早く寝なさい！")]},
-        {"img": 2, "shake": 5, "lines": [say("c", "b3", "やーだー！", 0.3), say("p", "b4", "もう絵本読まないからね！"),
-                                         say("c", "b5", "うわーん！", 0.25)]},
-        {"bg": NIGHT, "card": "〜 次の日 〜", "dur": 1.8},
+        {"img": 1, "shake": 3, "lines": [say("c", "b1", "まだねむくない！", 0.1), say("p", "b2", "もう、早く寝なさい！", 0.2)], "tail": 0.35},
+        {"img": 2, "shake": 5, "lines": [say("c", "b3", "やーだー！", 0.1), say("p", "b4", "もう絵本読まないからね！", 0.2),
+                                         say("c", "b5", "うわーん！", 0.1)], "tail": 0.2},
+        {"bg": NIGHT, "card": "〜 次の日 〜", "dur": 1.4},
         {"img": 3, "label": "① 命令より、選ばせる", "lines": [say("p", "b6", "絵本、どっちにする？"), say("c", "b7", "んーとね…こっち！", 0.6)]},
         {"img": 4, "label": "② 終わりを先に伝える", "lines": [say("p", "b8", "2冊読んだら<br>電気おやすみね"), say("c", "b9", "うん、わかった！", 0.6)]},
         {"img": 5, "label": "③ 寝る合図を一緒に", "lines": [say("p", "b10", "電気さんに<br>おやすみ言える？"), say("c", "b11", "おやすみ…", 0.7)]},
-        {"img": 6, "label": "保存して、今夜つかってね", "tail": 2.2, "lines": [say("p", "b12", "おやすみ", 0.8)]},
+        {"img": 6, "label": "保存して、今夜つかってね<br>フォローで、言いかえが毎日わかる", "tail": 2.2, "lines": [say("p", "b12", "おやすみ", 0.8)]},
     ]},
     "silence": {"title": "親がいちばん焦る<br><b>子どもの音</b>", "title_shots": 99, "shots": [
-        {"img": 1, "dur": 3.0, "sfx": "play", "sound": "キャッキャッ♪"},
-        {"img": 2, "dur": 3.0, "sfx": "play", "sound": "まてまてー！"},
+        {"img": 1, "dur": 2.0, "sfx": "play", "sound": "キャッキャッ♪"},
+        {"img": 2, "dur": 2.4, "sfx": "play", "sound": "まてまてー！"},
         {"img": 3, "dur": 2.6, "card": "シーン…", "sfx": "quiet", "lines": [say("p", "s6", "…あれ？", 1.2)]},
         {"img": 4, "dur": 3.0, "card": "シーン…", "sfx": "quiet", "zoom": 0.16, "lines": [say("p", "s7", "静かすぎる…", 0.7)]},
         {"img": 5, "dur": 1.5, "shake": 14, "sound": "ダダダダッ！", "sfx": "run"},
         {"img": 6, "dur": 1.5, "zoom": 0.14},
         {"art": "found-2", "dur": 1.7, "lines": [say("c", "s5", "あ。", 0.5)]},
         {"art": "found-3", "dur": 1.8, "shake": 8, "lines": [say("p", "s8", "あーーっ！", 0.1)]},
-        {"art": "found-5", "tail": 2.4, "label": "静かなときは、だいたいやってる", "lines": [say("c", "s9", "えへへ", 0.5)]},
+        {"art": "found-5", "tail": 2.4, "label": "おうちでは、何されてた？<br>コメントで教えて", "lines": [say("c", "s9", "えへへ", 0.4)], "note": "静かなときは、だいたいやってる"},
     ]},
 }
 
 
-LIMIT = {"b1": 2.6, "b5": 2.4}  # 長すぎる笑い声・泣き声は、途中で小さくして切る
+LIMIT = {"b1": 1.9, "b5": 1.7}  # 長すぎる笑い声・泣き声は、途中で小さくして切る
 
 
 def wav(vid):
@@ -119,9 +119,9 @@ def plan(story):
             sounds.append((cur, x * ln["vol"]))
             caps.append({"who": ln["who"], "html": ln["show"], "t0": 0 if i == 0 and not caps else cur})
             cur += len(x) / SR
-        end = t + s["dur"] if "dur" in s else cur + s.get("tail", 0.75)
+        end = t + s["dur"] if "dur" in s else cur + s.get("tail", 0.6)
         shots.append({"t0": t, "t1": end, "caps": caps, "title": i < story["title_shots"],
-                      **{k: s.get(k) for k in ("img", "art", "bg", "card", "label", "shake", "sound", "zoom", "hold", "sfx")}})
+                      **{k: s.get(k) for k in ("img", "art", "bg", "card", "note", "label", "shake", "sound", "zoom", "hold", "sfx")}})
         t = end
     return shots, sounds, t
 
@@ -133,7 +133,7 @@ def audio(name, story, shots, sounds, total):
         b0 = shots[story["bgm_from"]]["t0"]
         put(a, b0, music_box(total - b0))
     if name == "silence":
-        for at, vid in [(0.05, "s1"), (1.7, "s2"), (3.1, "s3"), (4.7, "s4")]:
+        for at, vid in [(0.05, "s1"), (1.2, "s2"), (2.1, "s3")]:
             put(a, at, far(wav(vid)), 1.4)
         play_end = shots[2]["t0"]
         for at in np.arange(0.2, play_end - 0.15, 0.23):
@@ -165,7 +165,7 @@ CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overfl
 .caps{position:absolute;left:60px;right:60px;top:1240px;text-align:center}.caps.up{top:290px}.caps.low{top:1420px}.cp{visibility:hidden;font-size:76px;line-height:1.3;color:#fff;-webkit-text-stroke:18px #1c2440;paint-order:stroke fill;margin-bottom:6px}.cp.c{color:#fff;-webkit-text-stroke-color:#e0457b;font-size:70px}
 .lb{display:inline-block;background:#ffd98a;color:#2b2b3a;font-size:54px;border-radius:12px;padding:8px 30px 12px;margin-top:20px}
 .card{position:absolute;left:0;right:0;top:1230px;text-align:center;font-size:130px;color:#fff;-webkit-text-stroke:22px #1c2440;paint-order:stroke fill}.card.mid{top:850px;font-size:110px}
-.snd{position:absolute;top:1290px;left:0;right:0;text-align:center;font-size:96px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill;transform:rotate(-5deg)}"""
+.snd{position:absolute;top:1290px;left:0;right:0;text-align:center;font-size:96px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill;transform:rotate(-5deg)}.snd.note{top:400px;font-size:62px}"""
 
 SEEK = """t=>{const S=window.S;S.forEach((s,i)=>{const e=document.getElementById('s'+i);const on=t>=s.t0&&(t<s.t1||i==S.length-1);e.style.visibility=on?'visible':'hidden';
 if(!on){e.querySelectorAll('*').forEach(x=>x.style.visibility='');return}
@@ -185,6 +185,8 @@ def page_html(name, story, shots):
         body += f'<div class="sh" id="s{i}"><img src="{uri(img)}">'
         if s["card"]:
             body += f'<div class="card{" mid" if s["bg"] else ""}">{s["card"]}</div>'
+        if s["note"]:
+            body += f'<div class="snd note">{s["note"]}</div>'
         if s["sound"]:
             body += f'<div class="snd">{s["sound"]}</div>'
         # 題が消えたあとの場面は、顔にかからないよう上に出す
