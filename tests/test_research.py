@@ -42,6 +42,24 @@ class ResearchTest(unittest.TestCase):
         self.assertFalse(ng["ok"])
         self.assertIn("Invalid user id", ng["error"])
 
+    def test_view_count_fallback(self):
+        class Fake(FakeClient):
+            def _call(self, method, path, params=None, retries=3):
+                if "view_count" in params["fields"]:
+                    self.calls.append(params["fields"])
+                    raise research.InstagramError("Tried accessing nonexisting field (view_count)")
+                return super()._call(method, path, params, retries)
+        client = Fake()
+        ok = research.collect(client, "123", ["someone"], limit=2)["accounts"][0]
+        self.assertTrue(ok["ok"])
+        self.assertIn("view_count", client.calls[0])
+        self.assertNotIn("view_count", client.calls[1])
+
+    def test_no_retry_for_unknown_user(self):
+        client = FakeClient()
+        research.collect(client, "123", ["nobody"], limit=2)
+        self.assertEqual(len(client.calls), 1)
+
     def test_parse_hashtags(self):
         self.assertEqual(research.parse_hashtags("#子育て, 声かけ、#子育て 育児"), ["子育て", "声かけ", "育児"])
         self.assertEqual(len(research.parse_hashtags(",".join(f"t{i}" for i in range(9)))), research.MAX_HASHTAGS)

@@ -1,7 +1,7 @@
 """ほかのアカウント（ビジネス／クリエイター）の公開データを集めて、暗号化して渡す。
 
 Instagram の「ビジネス発見」の仕組みで、フォロワー数と、投稿ごとのいいね数・コメント数・
-日時・種類・キャプションを取る。再生数や保存数など、本人しか見られない数字は取れない。
+日時・種類・キャプションと、リールの再生数（view_count）を取る。保存数やリーチなど、本人しか見られない数字は取れない。
 個人アカウントのデータも取れない。
 
 公開リポジトリなので、調べたアカウント名や数字は、ログにもリポジトリにも読める形で残さない。
@@ -52,6 +52,8 @@ from .instagram import Client, InstagramError
 
 PROFILE_FIELDS = "username,name,biography,followers_count,follows_count,media_count"
 MEDIA_FIELDS = "timestamp,media_type,media_product_type,like_count,comments_count,caption,permalink"
+# 他アカウントのリールの再生数。view_count が使えない場合は、これ抜きで取り直す
+MEDIA_FIELDS_VIEWS = MEDIA_FIELDS + ",view_count"
 MAX_TARGETS = 30
 MAX_HASHTAGS = 5
 HASHTAG_MEDIA_FIELDS = "id,caption,media_type,like_count,comments_count,permalink,timestamp"
@@ -110,13 +112,22 @@ def parse_targets(text: str) -> list[str]:
 
 
 def fetch_account(client: Client, ig_user_id: str, username: str, limit: int) -> dict:
+    try:
+        return _fetch_account(client, ig_user_id, username, limit, MEDIA_FIELDS_VIEWS)
+    except InstagramError as e:
+        if "view_count" not in str(e):  # 相手が見つからない・回数の上限などでは取り直さない
+            raise
+        return _fetch_account(client, ig_user_id, username, limit, MEDIA_FIELDS)
+
+
+def _fetch_account(client: Client, ig_user_id: str, username: str, limit: int, media_fields: str) -> dict:
     profile: dict | None = None
     media: list[dict] = []
     after = None
     while len(media) < limit:
         n = min(50, limit - len(media))
         edge = f"media.after({after}).limit({n})" if after else f"media.limit({n})"
-        fields = f"business_discovery.username({username}){{{PROFILE_FIELDS},{edge}{{{MEDIA_FIELDS}}}}}"
+        fields = f"business_discovery.username({username}){{{PROFILE_FIELDS},{edge}{{{media_fields}}}}}"
         bd = client._call("GET", ig_user_id, {"fields": fields}).get("business_discovery") or {}
         if profile is None:
             profile = {k: bd.get(k) for k in PROFILE_FIELDS.split(",")}
@@ -172,7 +183,8 @@ def collect_hashtags(client: Client, ig_user_id: str, tags: list[str], limit: in
 MEDIA_METRICS = ["reach", "saved", "shares", "views", "total_interactions", "likes", "comments"]
 # 投稿ごとのフォロー・プロフィール訪問。リールは API が対応していない（2026-12 に確認、#100 エラー）ので、リール以外だけで取る
 FOLLOW_METRICS = ["follows", "profile_visits"]
-REEL_METRICS = ["ig_reels_avg_watch_time"]
+# reels_skip_rate：最初の3秒で飛ばされた割合。冒頭の強さを見る
+REEL_METRICS = ["ig_reels_avg_watch_time", "reels_skip_rate"]
 ACCOUNT_METRICS = ["reach", "views", "profile_views", "accounts_engaged", "total_interactions",
                    "follows_and_unfollows", "profile_links_taps"]
 
