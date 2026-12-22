@@ -51,31 +51,31 @@ STORIES = {
         {"art": "found-3", "dur": 1.8, "shake": 8, "lines": [say("p", "s8", "あーーっ！", 0.1)]},
         {"art": "found-5", "tail": 2.4, "label": "おうちでは、何されてた？<br>コメントで教えて", "lines": [say("c", "s9", "えへへ", 0.4)], "note": "静かなときは、だいたいやってる"},
     ]},
-    "okashi": {"title": "子どもが1秒で気づく<br><b>親の音</b>", "title_shots": 99, "bgm_from": 5, "shots": [
-        {"img": 1, "tail": 1.5, "sfx": "blocks", "lines": [say("p", "k1", "おかたづけ、してー！", 0.1)], "after": "（聞こえてない）"},
+    "okashi": {"title": "呼んでも来ない子が<br><b>1秒で来る音</b>", "title_shots": 99, "bgm_from": 5, "shots": [
+        {"img": 1, "tail": 1.1, "sfx": "blocks", "lines": [say("p", "k1", "おかたづけ、してー！", 0.1)], "after": "（聞こえてない）"},
         {"img": 2, "tail": 1.5, "sfx": "rustle", "lines": [say("p", "k2", "今のうちに…", 0.3)], "after": "カサッ"},
         {"img": 3, "dur": 1.1, "shake": 10, "sound": "ピクッ！", "sfx": "ping"},
         {"img": 4, "lines": [say("c", "k3", "なにたべてるの？", 0.4)]},
         {"img": 5, "lines": [say("p", "k4", "…なんにも？", 0.5)]},
-        {"img": 6, "cap": "mid", "tail": 2.6, "note": "呼んでも来ないのに、これは聞こえる", "label": "おうちは、何の音で飛んでくる？<br>コメントで教えて",
+        {"img": 6, "cap": "mid", "tail": 2.6, "note": "正解：お菓子の「カサッ」", "label": "おうちは、何の音で来る？<br>来ないときの言いかえは本文へ",
          "lines": [say("c", "k5", "チョコのにおい、する！", 0.3)]},
     ]},
     "omocha": {"title": "「買って！」で大泣き…<br><b>言い方を変えた結果</b>", "title_shots": 2, "bgm_from": 3, "shots": [
         {"img": 1, "cap": "foot", "shake": 4, "tail": 0.3, "lines": [say("c", "o1", "買って、買ってー！", 0.05), say("p", "o2", "買わないって<br>言ったでしょ！", 0.2)]},
-        {"img": 2, "shake": 8, "tail": 0.2, "lines": [say("c", "b5", "うわーん！", 0.1)]},
-        {"img": 3, "dur": 1.4, "cap": "hi", "card": "〜 次の週 〜"},
+        {"img": 2, "shake": 8, "tail": 0.2, "lines": [say("c", "b5", "うわーん！", 0.05, 0.75)]},
+        {"img": 3, "dur": 1.1, "cap": "hi", "card": "〜 次の週 〜"},
         {"img": 3, "label": "① お店に入る前に、約束", "lines": [say("p", "o3", "今日は、見るだけの日だよ"), say("c", "o4", "はーい！", 0.5)]},
         {"img": 4, "label": "② 先に「欲しい」を受けとめる", "lines": [say("p", "o5", "かっこいいね。欲しいよね"), say("c", "o6", "うん、ほしい", 0.5)]},
         {"img": 5, "label": "③ 「ダメ」のかわりに、残す", "sfx": "shutter", "lines": [say("p", "o7", "写真とって、お誕生日<br>リストに入れよっか！"), say("c", "o8", "やったー！", 0.6)]},
-        {"img": 6, "dur": 3.4, "label": "保存して、次の買い物でつかってね<br>フォローで、言いかえが毎日わかる"},
+        {"img": 6, "dur": 4.0, "label": "保存して、次の買い物でつかってね<br>フォローで、言いかえが毎日わかる<br><small>※効かない日もあります（笑）</small>"},
     ]},
-    "jibun": {"title": "3歳の「自分でやる！」<br><b>待ってみた結果</b>", "title_shots": 99, "bgm_from": 3, "shots": [
+    "jibun": {"title": "「自分でやる！」で<br><b>朝が終わる人へ</b>", "title_shots": 99, "bgm_from": 3, "shots": [
         {"img": 1, "lines": [say("c", "j1", "じぶんで、やるの！", 0.05), say("p", "j2", "えっ…じゃあ、お願い", 0.35)]},
-        {"img": 2, "sfx": "tick", "card": "3分後…", "tail": 0.9, "lines": [say("c", "j3", "んー、んーっ！", 0.7)]},
-        {"img": 3, "sfx": "tick", "card": "10分後…", "tail": 0.8, "lines": [say("p", "j4", "あの…そろそろ時間が…", 0.8)]},
+        {"img": 2, "sfx": "tick", "card": "3分後…", "tail": 0.4, "lines": [say("c", "j3", "んー、んーっ！", 0.4)]},
+        {"img": 3, "sfx": "tick", "card": "10分後…", "tail": 0.4, "lines": [say("p", "j4", "あの…そろそろ時間が…", 0.4)]},
         {"img": 4, "sfx": "ping", "tail": 1.3, "note": "靴、左右ぎゃく", "lines": [say("c", "j5", "できたー！", 0.2)]},
         {"img": 5, "lines": [say("p", "j6", "すごい！<br>自分で、できたね！", 0.3)]},
-        {"img": 6, "dur": 3.4, "note": "「早くして！」を、のみこんだ朝", "label": "「自分でやる」、何分まで待てる？<br>コメントで教えて"},
+        {"img": 6, "dur": 5.0, "note": "急ぐ朝は、こう言いかえ", "label": "✕ 早くして！<br>◯ できた所まで、見せて<br>◯ 最後の1つだけ、手伝っていい？<br><small>何分まで待てる？コメントで教えて</small>"},
     ]},
     "tedori": {"title": "月給30万円の人が<br><b>実際にもらえる金額</b>", "title_shots": 99, "shots": [
         {"img": 1, "tail": 0.5, "money": "300,000円", "lines": [say("p", "m1", "よっしゃ、月給30万！", 0.05)]},
@@ -234,7 +234,7 @@ CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overfl
 .sh{position:absolute;inset:0;overflow:hidden;visibility:hidden}.sh img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;transform-origin:50% 48%}
 .title{position:absolute;z-index:9;top:170px;left:130px;right:130px;background:#fff;border-radius:14px;text-align:center;font-size:68px;line-height:1.3;padding:16px 10px 20px;color:#222;box-shadow:0 6px 24px rgba(0,0,0,.25)}.title b{color:#e0245e}
 .caps{position:absolute;left:60px;right:60px;top:1240px;text-align:center}.caps.up{top:290px}.caps.low{top:1420px}.caps.mid{top:510px}.caps.foot{top:1440px}.cp{visibility:hidden;font-size:76px;line-height:1.3;color:#fff;-webkit-text-stroke:18px #1c2440;paint-order:stroke fill;margin-bottom:6px}.cp.c{color:#fff;-webkit-text-stroke-color:#e0457b;font-size:70px}
-.lb{display:inline-block;background:#ffd98a;color:#2b2b3a;font-size:54px;border-radius:12px;padding:8px 30px 12px;margin-top:20px}
+.lb{display:inline-block;background:#ffd98a;color:#2b2b3a;font-size:54px;border-radius:12px;padding:8px 30px 12px;margin-top:20px;line-height:1.45}.lb small{font-size:42px}
 .card{position:absolute;left:0;right:0;top:1230px;text-align:center;font-size:130px;color:#fff;-webkit-text-stroke:22px #1c2440;paint-order:stroke fill}.card.hi{top:480px;font-size:110px}.card.mid{top:850px;font-size:110px}
 .snd{position:absolute;top:1290px;left:0;right:0;text-align:center;font-size:96px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill;transform:rotate(-5deg)}.snd.note{top:400px;font-size:56px}
 .after{position:absolute;top:1370px;left:0;right:0;text-align:center;font-size:92px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill}
