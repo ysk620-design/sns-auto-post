@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-24",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "1枚まとめ：乗り継ぎで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜乗り継ぎ",
+      "bubble": "乗り継ぎ空港で\n迷わないために",
+      "title": "それ、<span class=\"hl\">通じません</span><br>乗り継ぎの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "乗り継ぎです",
+          "ng": "Norikae.",
+          "right": "I have a connecting flight.",
+          "right_sub": "アイ ハヴ ア コネクティング フライト",
+          "icon": "a cute character holding two boarding passes"
+        },
+        {
+          "left": "乗り継ぎはどっち？",
+          "ng": "Norikae where?",
+          "right": "Where are connecting flights?",
+          "right_sub": "ウェア アー コネクティング フライツ",
+          "icon": "a signboard with arrows at an airport"
+        },
+        {
+          "left": "荷物は受け取る？",
+          "ng": "My bag, take?",
+          "right": "Should I pick up my bag?",
+          "right_sub": "シュッダイ ピック アップ マイ バッグ",
+          "icon": "a suitcase on a baggage carousel"
+        },
+        {
+          "left": "保安検査はまた受ける？",
+          "ng": "Check again?",
+          "right": "Do I go through security?",
+          "right_sub": "ドゥ アイ ゴウ スルー セキュリティ",
+          "icon": "an airport security gate"
+        },
+        {
+          "left": "ゲート変わった？",
+          "ng": "Gate change?",
+          "right": "Has the gate changed?",
+          "right_sub": "ハズ ザ ゲイト チェインジド",
+          "icon": "a departure board with a changed gate number"
+        },
+        {
+          "left": "搭乗は何時から？",
+          "ng": "Boarding what time?",
+          "right": "What time does boarding start?",
+          "right_sub": "ワット タイム ダズ ボーディング スタート",
+          "icon": "a clock and an airplane at the gate"
+        },
+        {
+          "left": "2枚目の搭乗券は？",
+          "ng": "One more ticket.",
+          "right": "Where's my 2nd boarding pass?",
+          "right_sub": "ウェアズ マイ セカンド ボーディングパス",
+          "icon": "a cute character looking for a ticket in a bag"
+        },
+        {
+          "left": "乗り継ぎに間に合わない",
+          "ng": "Connect no time.",
+          "right": "I'll miss my connection.",
+          "right_sub": "アイル ミス マイ コネクション",
+          "icon": "a cute character running with a suitcase"
+        },
+        {
+          "left": "次の便に乗れる？",
+          "ng": "Next airplane OK?",
+          "right": "Can I take the next flight?",
+          "right_sub": "キャナイ テイク ザ ネクスト フライト",
+          "icon": "an airline counter with a friendly staff"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "乗り継ぎ、したことある？",
+      "bg": "A bright international airport transfer area with big windows and airplanes outside"
+    }
+  ],
+  "caption": "乗り継ぎ空港で「乗り継ぎです」を Transit. だけで済ませていませんか？通じることもありますが、I have a connecting flight. と言えば、どこへ行けばいいかすぐ教えてもらえます。\n年末年始、乗り継ぎで海外に行く人向けにまとめました。9つのうち、いくつ言えた？\n\n✕ My bag, take? → ○ Do I need to pick up my bag?（荷物は受け取る？）\n✕ Gate change? → ○ Has the gate changed?（ゲート変わった？）\n✕ Connect no time. → ○ I'll miss my connection.（乗り継ぎに間に合わない）\n\n荷物を途中で受け取るかどうかは、空港や航空会社、国によって違います。チェックインのときに聞いておくと安心です。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く友だちに送ってあげて\n📌 保存して空港で見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#空港英語",
+    "#乗り継ぎ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【4本目の試し】12/22夜、英語の月末見込みが目標を下回ったための打ち手。年末年始の出発に合わせて、まだ出していない空港の場面を12時台の4本目として足す（12/24・12/25の2日だけの試し。届けば12/27以降も続ける）。場面は乗り継ぎ（12/4 空港・機内、12/17 機内②、12/20 保安検査、12/26 帰りのチェックインと重ねず、乗り継ぎに絞った）。荷物の受け取りは航空会社・国で違うのでキャプションで一言。"
+}

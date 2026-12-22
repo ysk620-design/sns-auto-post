@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "1枚まとめ：免税の手続きで伝わらない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜免税",
+      "bubble": "知らないと\n戻ってこない",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>免税の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "免税できますか？",
+          "ng": "Tax free OK?",
+          "right": "Can I get a tax refund?",
+          "right_sub": "キャナイ ゲット ア タックス リファンド",
+          "icon": "a shopping bag with a small coin icon"
+        },
+        {
+          "left": "免税の書類をください",
+          "ng": "Tax paper, please.",
+          "right": "Can I have the refund form?",
+          "right_sub": "キャナイ ハヴ ザ リファンド フォーム",
+          "icon": "a paper form and a pen on a shop counter"
+        },
+        {
+          "left": "パスポートはこれです",
+          "ng": "This is passport.",
+          "right": "Here's my passport.",
+          "right_sub": "ヒアズ マイ パスポート",
+          "icon": "a passport held out with a smile"
+        },
+        {
+          "left": "いくらから免税？",
+          "ng": "How much from?",
+          "right": "Is there a minimum amount?",
+          "right_sub": "イズ ゼア ア ミニマム アマウント",
+          "icon": "a receipt with a calculator"
+        },
+        {
+          "left": "レシートを1枚にして",
+          "ng": "One receipt together.",
+          "right": "All on one receipt, please.",
+          "right_sub": "オール オン ワン レシート プリーズ",
+          "icon": "a long receipt from a cash register"
+        },
+        {
+          "left": "カードに返金して",
+          "ng": "Card back, please.",
+          "right": "Refund to my card, please.",
+          "right_sub": "リファンド トゥ マイ カード プリーズ",
+          "icon": "a credit card with a returning arrow"
+        },
+        {
+          "left": "現金でもらえる？",
+          "ng": "Cash back?",
+          "right": "Can I get it in cash?",
+          "right_sub": "キャナイ ゲット イット イン キャッシュ",
+          "icon": "a small stack of banknotes"
+        },
+        {
+          "left": "手続きはどこ？",
+          "ng": "Tax where?",
+          "right": "Where's the tax refund desk?",
+          "right_sub": "ウェアズ ザ タックス リファンド デスク",
+          "icon": "an airport counter with a sign"
+        },
+        {
+          "left": "空港で見せる？",
+          "ng": "Airport show?",
+          "right": "Do I show this at the airport?",
+          "right_sub": "ドゥ アイ ショウ ディス アット ジ エアポート",
+          "icon": "a cute character showing a bag at the airport"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "免税、使ったことある？",
+      "bg": "A bright shopping street in Europe with festive decorations"
+    }
+  ],
+  "caption": "海外の買い物で「免税できますか？」を Tax free OK? と聞いていませんか？ 免税店の意味にとられて、話がかみ合わないことも。Can I get a tax refund? と聞くのが確実です。\n年末年始の海外旅行で、せっかくの免税を取りこぼさないための英語をまとめました。9つのうち、いくつ言えた？\n\n✕ Tax paper, please. → ○ Can I have the refund form?（免税の書類をください）\n✕ How much from? → ○ Is there a minimum amount?（いくらから免税？）\n✕ Card back, please. → ○ Refund to my card, please.（カードに返金して）\n\n免税の仕組みや最低金額、手続きの場所は国やお店によって違います（アメリカのように旅行者向けの免税がほとんどない国もあります）。出発前に行き先の公式情報で確認を。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外で買い物する友だちに送ってあげて\n📌 保存してお店で見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#海外旅行英語",
+    "#免税",
+    "#海外ショッピング",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【4本目の試し】12/22夜、英語の月末見込みが目標を下回ったための打ち手。年末年始の出発に合わせて、まだ出していない空港の場面を12時台の4本目として足す（12/24・12/25の2日だけの試し。届けば12/27以降も続ける）。場面は免税（タックスリファンド）。12/16 カード・両替、12/22 買い物のサイズ・返品と重ねず、免税の手続きに絞った。仕組みは国ごとに違う（米国は旅行者向けの付加価値税還付がほぼない）ので画像では断定せず、キャプションで確認を促した。"
+}
