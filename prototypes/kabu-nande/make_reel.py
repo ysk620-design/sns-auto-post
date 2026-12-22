@@ -46,7 +46,7 @@ SCENES = [
     {"html": '<div class="tag">手がかり②</div><div class="mid">株価が高い会社ほど<br><b>強く効く</b></div><div class="bars" data-c="1"><div><u style="height:400px;background:#e8352e"></u><b>500円</b><span>株価5万円が<br>1%動くと</span></div><div><u style="height:4px;background:#8d8a99"></u><b>5円</b><span>株価500円が<br>1%動くと</span></div></div>',
      "lines": [("k6", "株価が高い会社ほど、強く効く", 0.2), ("k7", "同じ1%でも、大きさが100倍違う", 0.3)], "sfx": "pop"},
     {"html": f'<div class="tag">手がかり③</div><div class="mid">数社が大きく上がると<br><b>全体も上がって見える</b></div>{dots(100, 30, "#5b8fd6")}<div class="cap"><em style="color:#e8352e">●</em> 上がった　<em style="color:#5b8fd6">●</em> 下がった<br><small>（イメージ）</small></div>',
-     "lines": [("k8", "数社が上がると、全体も上がって見える", 0.2)], "sfx": "pop", "tail": 1.0},
+     "lines": [("k8", "数社だけでも、平均は上がる", 0.2)], "sfx": "pop", "tail": 1.0},
     {"html": f'<div class="tag y">答え</div><div class="mid">日経平均は<br><b>「日本の株ぜんぶ」<br>ではない</b></div>{icon("a-character-snapping-fingers-with-a-light-bulb")}<div class="cap box" data-c="1">次は「TOPIX」も<br>見てみよう</div>',
      "lines": [("k9", "日本の株ぜんぶ、ではない", 0.2), ("k10", "保存して、次のニュースで", 0.35)], "sfx": "ding", "tail": 1.6},
 ]
@@ -58,10 +58,10 @@ CSS = """*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overfl
 .mid{font-size:80px;font-weight:900;line-height:1.35;white-space:nowrap}.mid b{color:#e8352e}.big{font-size:236px;font-weight:900;line-height:1.2;white-space:nowrap;letter-spacing:-6px}.big small{font-size:110px}.red{color:#e8352e}.blue{color:#2f6fc4;font-size:200px}
 .demo{font-size:190px;font-weight:900;line-height:1.2;background:#1f1d2b;color:#ffc800;display:inline-block;padding:0 70px 20px;border-radius:30px;margin-bottom:30px}
 .sc img{width:500px;border-radius:50%;margin-top:24px}.tag{display:inline-block;font-size:60px;font-weight:900;background:#1f1d2b;color:#ffc800;padding:12px 50px;border-radius:99px;margin-bottom:28px}.tag.y{background:#e8352e;color:#fff}
-.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:15px;width:640px;margin:30px auto 20px}.dots i{aspect-ratio:1;border-radius:50%}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:15px;width:560px;margin:26px auto 16px}.dots i{aspect-ratio:1;border-radius:50%}
 .cap{font-size:58px;font-weight:700;line-height:1.4}.cap em{font-style:normal}.cap small{font-size:40px;color:#6b6878}.cap.box{background:#ffc800;border-radius:24px;padding:22px;margin-top:26px}
 .bars{display:flex;justify-content:center;gap:120px;height:730px;align-items:flex-end}.bars div{width:360px}.bars u{display:block;border-radius:16px 16px 0 0;transform-origin:bottom}.bars b{font-size:104px;font-weight:900;display:block}.bars span{font-size:48px;font-weight:700;line-height:1.4;display:block}
-.sub{position:absolute;left:36px;right:36px;top:1440px;font-size:58px;font-weight:900;color:#fff;background:#1f1d2bee;border-radius:18px;padding:20px 8px 24px;text-align:center;white-space:nowrap;visibility:hidden}"""
+.sub{position:absolute;left:36px;right:36px;top:1490px;font-size:58px;font-weight:900;color:#fff;background:#1f1d2bee;border-radius:18px;padding:20px 8px 24px;text-align:center;white-space:nowrap;visibility:hidden}"""
 
 SEEK = """t=>{const S=window.S,pop=v=>v<0?0:Math.min(1,v/.18),back=q=>q<=0?0:1+2.2*Math.pow(q-1,3)+1.2*Math.pow(q-1,2);
 S.forEach((s,i)=>{const e=document.getElementById('s'+i),on=t>=s.t0&&(t<s.t1||i==S.length-1),u=t-s.t0;e.style.visibility=on?'visible':'hidden';
