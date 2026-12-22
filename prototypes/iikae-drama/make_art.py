@@ -21,9 +21,10 @@ def prompt(story: dict) -> str:
         "left to right, top row first. No panel spans more than one cell. "
         f"Art style for every panel: {imagegen.ICON_STYLES['clay']}, full detailed scene filling the whole panel. "
         f"Every panel shows {story['place']}. Recurring characters, drawn exactly the same in every panel they appear in: "
-        f"{story['cast']}. Facial expressions are big and easy to read on a small phone. Keep faces and the main action "
-        "in the middle third of each panel; keep the top quarter and the bottom quarter simple background because "
-        "captions will be added there later. No speech bubbles. Do not depict any real, identifiable person or brand.\n" + lines)
+        f"{story['cast']}. Facial expressions are big and easy to read on a small phone. Composition rule for "
+        "every panel: the camera is pulled back and slightly low, so the top 35 percent of the panel is only empty wall, "
+        "curtain or ceiling, and NO head or face enters that top area; all faces are between 38 and 62 percent of the "
+        "panel height, fully visible; the bottom 30 percent is simple floor or bedding because captions go there. No speech bubbles. Do not depict any real, identifiable person or brand.\n" + lines)
 
 
 def main() -> int:
