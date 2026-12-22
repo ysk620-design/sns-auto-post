@@ -1,0 +1,81 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-24",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "帰省の移動中の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "それ、逆効果かも｜帰省の移動",
+      "title": "帰省の車・新幹線で<br>「<span class=\"hl\">静かにして！</span>」<br>言いかえ8選",
+      "bubble": "移動の数時間を\nのりきる",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "静かにして！",
+          "right": "ひそひそ声ゲームしよう",
+          "right_sub": "声の大きさを遊びに",
+          "icon": "a child whispering with a finger on lips"
+        },
+        {
+          "left": "あと何回聞くの？",
+          "right": "あのトンネル3つ抜けたらだよ",
+          "right_sub": "時間を景色で見せる",
+          "icon": "a car driving into a tunnel"
+        },
+        {
+          "left": "じっとしてて！",
+          "right": "足でグー・パーを10回やろう",
+          "right_sub": "動いていい形を作る",
+          "icon": "a small child's feet in socks"
+        },
+        {
+          "left": "ガマンして！",
+          "right": "次のサービスエリアでトイレね",
+          "right_sub": "いつまでかを言う",
+          "icon": "a highway service area sign"
+        },
+        {
+          "left": "けんかしない！",
+          "right": "しりとり、どっちが長く続く？",
+          "right_sub": "共通の遊びをわたす",
+          "icon": "two kids laughing in a car back seat"
+        },
+        {
+          "left": "うるさい！",
+          "right": "いま運転に集中するね、あとで聞かせて",
+          "right_sub": "理由と後で",
+          "icon": "a parent's hands on a steering wheel"
+        },
+        {
+          "left": "まだ着かないよ！",
+          "right": "着いたら最初になにしたい？",
+          "right_sub": "着いた後の楽しみ",
+          "icon": "a grandparents house with a waving hand"
+        },
+        {
+          "left": "スマホ見てて",
+          "right": "窓の外で赤い車さがし",
+          "right_sub": "画面以外の遊び",
+          "icon": "a red toy car on a window sill"
+        }
+      ],
+      "note": "※子育ての本や専門家がよくすすめる言い方の一例。合う言い方は子どもによって違います",
+      "ask": "移動中に言いがちなのはどれ？",
+      "bg": "Inside a family car on a winter highway with a child seat and soft daylight"
+    }
+  ],
+  "caption": "帰省の移動、子どもとの数時間に疲れていませんか？\n車や新幹線でつい出てしまう一言を、子どもが待ちやすい言い方にしました。\n\n✕ 静かにして！ → ○ ひそひそ声ゲームしよう\n✕ あと何回聞くの？ → ○ あのトンネル3つ抜けたらだよ\n✕ じっとしてて！ → ○ 足でグー・パーを10回やろう\n\n子どもは「いつまで」が見えないと待つのが難しいと言われています。景色や回数で見せるとガマンしやすくなるかもしれません。合う言い方は子どもによって違います。\n\n💬 移動中に言いがちなのはどれ？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#帰省"
+  ],
+  "review_notes": "帰省ラッシュの直前（12/24昼）。見る人がもうすぐその場面に行く時期。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。数字・制度の話はないので出典なし"
+}

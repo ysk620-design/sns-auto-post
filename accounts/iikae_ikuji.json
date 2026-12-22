@@ -3,7 +3,7 @@
   "name": "言いかえ育児｜子どもに伝わる声かけ",
   "ig_user_id": "17841414722824787",
   "token_secret": "IG_TOKEN_IIKAE_IKUJI",
-  "enabled": false,
+  "enabled": true,
   "post_hour_jst": 21,
   "post_window_hours": 3,
   "series": "言いかえ育児",

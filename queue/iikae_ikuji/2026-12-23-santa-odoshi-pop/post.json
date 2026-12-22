@@ -1,0 +1,81 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-23",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "サンタのおどしの言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "それ、逆効果かも｜クリスマス前",
+      "title": "つい言っちゃう<br>「<span class=\"hl\">サンタさん来ないよ</span>」<br>言いかえ8選",
+      "bubble": "今週だけで\n何回言った？",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "サンタさん来ないよ",
+          "right": "サンタさん、見てるかもね",
+          "right_sub": "おどしより楽しみ",
+          "icon": "Santa's sleigh peeking from behind a cloud"
+        },
+        {
+          "left": "いい子にしないと…",
+          "right": "お片付けできたらツリーに星をつけよう",
+          "right_sub": "できたら目に見える",
+          "icon": "a small Christmas tree with a gold star"
+        },
+        {
+          "left": "プレゼントなしね！",
+          "right": "プレゼント来たら何して遊ぶ？",
+          "right_sub": "楽しみを先に話す",
+          "icon": "a wrapped present with a big ribbon"
+        },
+        {
+          "left": "鬼から電話くるよ",
+          "right": "あと5分で寝る準備しようね",
+          "right_sub": "こわがらせず見通し",
+          "icon": "a small clock and a cozy pillow"
+        },
+        {
+          "left": "泣く子のとこには来ない",
+          "right": "悲しかったね、ぎゅーする？",
+          "right_sub": "気持ちを先に受けとめる",
+          "icon": "a parent hugging a small child gently"
+        },
+        {
+          "left": "もうクリスマスなし！",
+          "right": "いまは〇〇する時間だよ",
+          "right_sub": "やってほしいことを言う",
+          "icon": "a child holding a toothbrush with a smile"
+        },
+        {
+          "left": "サンタさんに<br>電話するよ",
+          "right": "サンタさんにお手紙書こうか",
+          "right_sub": "こわい人にしない",
+          "icon": "a child writing a letter to Santa with crayons"
+        },
+        {
+          "left": "プレゼント<br>返しちゃうよ",
+          "right": "どうしたらいいか一緒に考えよう",
+          "right_sub": "取り上げずに作戦会議",
+          "icon": "a parent and child thinking together with a light bulb"
+        }
+      ],
+      "note": "※子育ての本や専門家がよくすすめる言い方の一例。合う言い方は子どもによって違います",
+      "ask": "どれ言っちゃってる？",
+      "bg": "A cozy Japanese living room with a small Christmas tree and wrapped presents in warm light"
+    }
+  ],
+  "caption": "「サンタさん来ないよ」、今週何回言いましたか？\nクリスマス前によく使ってしまう“おどし”の一言を、子どもが前向きに動ける言い方にしました。\n\n✕ サンタさん来ないよ → ○ サンタさん、見てるかもね\n✕ いい子にしないと… → ○ お片付けできたらツリーに星をつけよう\n✕ プレゼントなしね！ → ○ プレゼント来たら何して遊ぶ？\n\nおどしはすぐ効くけれど、くり返すと効かなくなりやすいと言われています。楽しみや見通しで伝えると、怒る回数が減るかもしれません。合う言い方は子どもによって違います。\n\n💬 どれ言っちゃってる？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#クリスマス"
+  ],
+  "review_notes": "【当たり狙い】12/23の昼＝クリスマス直前で、誰もが言ったことのある一言。送りたくなる話題。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。数字・制度の話はないので出典なし"
+}

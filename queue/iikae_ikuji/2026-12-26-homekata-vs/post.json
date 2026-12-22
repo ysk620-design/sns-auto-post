@@ -1,0 +1,57 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-26",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "ほめ方で伸びる子と伸びにくい子",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "同じ「ほめる」でも差がつく",
+      "title": "ほめ方で<br><span class=\"hl\">やる気が続く家</span>",
+      "left": {
+        "label": "続かない家",
+        "icon": "a Japanese parent with short hair clapping with an exaggerated face at a child's drawing"
+      },
+      "right": {
+        "label": "やる気が続く家",
+        "icon": "a Japanese parent with short hair kneeling and pointing at details of a child's drawing with a warm smile"
+      },
+      "rows": [
+        {
+          "ng": "すごいね！だけ",
+          "ok": "色をたくさん使ったね"
+        },
+        {
+          "ng": "天才！",
+          "ok": "最後までやったね"
+        },
+        {
+          "ng": "結果だけほめる",
+          "ok": "やり方をほめる"
+        },
+        {
+          "ng": "お姉ちゃんより上手",
+          "ok": "前より上手になったね"
+        },
+        {
+          "ng": "ごほうびでつる",
+          "ok": "どうやったの？と聞く"
+        }
+      ],
+      "verdict": "ほめるのは「結果」より「やり方」",
+      "ask": "うちはどっち寄り？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "「すごいね！」ばかり言っていませんか？\n同じほめるでも、ほめ方でやる気の続き方が違うと言われています。くらべてみました。\n\n✅ 「すごい」より「色をたくさん使ったね」と見たままを言う\n✅ 結果より、がんばったやり方をほめる\n✅ きょうだいではなく、前の本人とくらべる\n\n合うほめ方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 うちはどっち寄り？コメントで教えてください\n📌 保存して見返してね\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#ほめ方"
+  ],
+  "review_notes": "【型の試し】vs の2本目（12/23の寝かしつけ vs と比べる）。ほめ方は研究でも話題になるテーマだが、研究名や数字は出していない。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。数字・制度の話はないので出典なし"
+}

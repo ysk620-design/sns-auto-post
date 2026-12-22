@@ -1,0 +1,67 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "お年玉をもらう前に伝えておく言いかえ",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜お年玉の前に",
+      "bubble": "もらう前に\n話しておこう",
+      "title": "お年玉をもらう前の<br><span class=\"hl\">ひとこと</span>言いかえ6選",
+      "cols": 2,
+      "tiles": [
+        {
+          "label": "中身を見たとき",
+          "a": "✕「いくら入ってた？」",
+          "b": "○「誰にもらったか覚えてる？」",
+          "icon": "a red pochibukuro envelope"
+        },
+        {
+          "label": "お礼",
+          "a": "✕「ありがとうは？」",
+          "b": "○「一緒にお礼言おうね」",
+          "icon": "a child bowing politely"
+        },
+        {
+          "label": "使い道",
+          "a": "✕「ママが預かるね」",
+          "b": "○「何に使うか一緒に決めよう」",
+          "icon": "a small piggy bank and a notebook"
+        },
+        {
+          "label": "欲しい物",
+          "a": "✕「そんなの無駄」",
+          "b": "○「それ、いくらか調べてみよう」",
+          "icon": "a toy with a small price tag"
+        },
+        {
+          "label": "きょうだい",
+          "a": "✕「文句言わないの」",
+          "b": "○「大きくなると増えるんだよ」",
+          "icon": "two envelopes of different sizes"
+        },
+        {
+          "label": "ためる",
+          "a": "✕「全部貯金ね」",
+          "b": "○「半分ためて、半分使おう」",
+          "icon": "a coin jar half filled"
+        }
+      ],
+      "note": "※言い方の一例です。お年玉の扱いは家庭によって違います",
+      "ask": "お年玉、どうしてる？",
+      "bg": "A Japanese New Year living room with kagami mochi and small pochibukuro envelopes on a low table",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "お年玉、子どもに何て声をかけていますか？\nもらう前にひとこと話しておくと、親子でモメにくくなります。よくある場面ごとに言いかえました。\n\n✅ 「いくら？」より「誰にもらった？」\n✅ 「ママが預かるね」より「何に使うか一緒に決めよう」\n✅ 「全部貯金」より「半分ためて、半分使おう」\n\nお金の使い方を一緒に決めると、子どもがお金のことを考えるきっかけになると言われています。扱いは家庭によって違います。\n\n💬 お年玉、どうしてる？コメントで教えてください\n📌 保存して、お正月の前に見返してね\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#お年玉"
+  ],
+  "review_notes": "【型の試し】tiles（場面ごとのマス目）。年末年始の前（もうすぐその場面に行く時期）。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。数字・制度の話はないので出典なし"
+}

@@ -1,0 +1,81 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-26",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "動画をやめない時の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "それ、逆効果かも｜冬休み",
+      "title": "冬休みの<br>「<span class=\"hl\">いつまで見てるの！</span>」<br>言いかえ8選",
+      "bubble": "休み中の\n動画バトルに",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "いつまで見てるの！",
+          "right": "あと2本見たらおしまいね",
+          "right_sub": "始める前に本数",
+          "icon": "a tablet with two video thumbnails"
+        },
+        {
+          "left": "もう終わり！",
+          "right": "終わったら一緒に〇〇しよう",
+          "right_sub": "次の楽しみを用意",
+          "icon": "a board game box on a table"
+        },
+        {
+          "left": "目が悪くなるよ",
+          "right": "タイマー鳴ったら休けいね",
+          "right_sub": "おどしより決まり",
+          "icon": "a small kitchen timer"
+        },
+        {
+          "left": "取り上げるよ！",
+          "right": "自分で消せたらかっこいいね",
+          "right_sub": "自分で終わらせる",
+          "icon": "a child pressing a stop button"
+        },
+        {
+          "left": "また見てる！",
+          "right": "今日は何を見たか教えて",
+          "right_sub": "中身に興味を持つ",
+          "icon": "a child explaining with excited hands"
+        },
+        {
+          "left": "ずーっと見てるね",
+          "right": "この1本は一緒に見よう",
+          "right_sub": "一緒に見る",
+          "icon": "a parent and child watching a tablet together"
+        },
+        {
+          "left": "ほかのことしなさい",
+          "right": "外に何があるか見に行こう",
+          "right_sub": "具体的な代わり",
+          "icon": "a small child in a coat opening a door"
+        },
+        {
+          "left": "約束守れない子ね",
+          "right": "明日はどうしたら守れそう？",
+          "right_sub": "次の作戦を一緒に",
+          "icon": "a parent and child making a plan on paper"
+        }
+      ],
+      "note": "※子育ての本や専門家がよくすすめる言い方の一例。合う言い方は子どもによって違います",
+      "ask": "冬休み、どれ言いそう？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor"
+    }
+  ],
+  "caption": "冬休み、動画をやめるときのバトルが始まっていませんか？\nつい言ってしまう一言を、子どもが自分でやめやすい言い方にしました。\n\n✕ いつまで見てるの！ → ○ あと2本見たらおしまいね\n✕ もう終わり！ → ○ 終わったら一緒に〇〇しよう\n✕ 目が悪くなるよ → ○ タイマー鳴ったら休けいね\n\n見始める前に「何本まで」を決めておくと、終わりを受け入れやすいと言われています。合う言い方は子どもによって違います。\n\n💬 冬休み、どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#冬休み"
+  ],
+  "review_notes": "冬休みの土曜の昼。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。数字・制度の話はないので出典なし"
+}

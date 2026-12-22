@@ -1,0 +1,81 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-23",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "冬休みの朝の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "それ、逆効果かも｜冬休み",
+      "title": "冬休みの朝<br>「<span class=\"hl\">いつまで寝てるの！</span>」<br>言いかえ8選",
+      "bubble": "休みの朝が\nラクになる",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "いつまで寝てるの！",
+          "right": "おはよう、今日なにする？",
+          "right_sub": "楽しみから起こす",
+          "icon": "a sleepy child stretching in a futon with morning sun"
+        },
+        {
+          "left": "早く着替えて！",
+          "right": "パジャマ選手権、どっちが早い？",
+          "right_sub": "競争にすると動く",
+          "icon": "two small kids racing to change clothes"
+        },
+        {
+          "left": "ダラダラしない！",
+          "right": "9時までに3つ終わらせよう",
+          "right_sub": "終わりを見せる",
+          "icon": "a simple checklist with three boxes"
+        },
+        {
+          "left": "テレビ消して！",
+          "right": "この番組が終わったら消そうね",
+          "right_sub": "区切りを先に決める",
+          "icon": "a small TV with a timer icon"
+        },
+        {
+          "left": "休みだからって…",
+          "right": "休みの日の朝はこれだけやろう",
+          "right_sub": "休みのルールを作る",
+          "icon": "a calendar page with a smiling sun"
+        },
+        {
+          "left": "ちゃんと食べて！",
+          "right": "一口食べたら何が出てくる？",
+          "right_sub": "遊びに変える",
+          "icon": "a breakfast plate with a small surprise face"
+        },
+        {
+          "left": "自分でやって！",
+          "right": "ここまでできたらママ呼んでね",
+          "right_sub": "ゴールを小さく",
+          "icon": "a child giving a thumbs up after a small task"
+        },
+        {
+          "left": "宿題やったの？",
+          "right": "朝のうちにやると午後ずっと遊べるよ",
+          "right_sub": "やった先の得を見せる",
+          "icon": "a child doing homework with a park outside the window"
+        }
+      ],
+      "note": "※子育ての本や専門家がよくすすめる言い方の一例。合う言い方は子どもによって違います",
+      "ask": "冬休みの朝、どれ言っちゃう？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor"
+    }
+  ],
+  "caption": "冬休み、朝からイライラしていませんか？\n休みの日の朝によく言ってしまう一言を、子どもが動きやすい言い方にしました。\n\n✕ いつまで寝てるの！ → ○ おはよう、今日なにする？\n✕ 早く着替えて！ → ○ パジャマ選手権、どっちが早い？\n✕ ダラダラしない！ → ○ 9時までに3つ終わらせよう\n\n休みの日は「何時までに何をするか」が見えないと、子どもはダラダラしやすいと言われています。合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 冬休みの朝、どれ言っちゃう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#冬休み"
+  ],
+  "review_notes": "冬休みが始まる週の朝7時（見る人がもうすぐその場面に行く時期）。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。数字・制度の話はないので出典なし"
+}
