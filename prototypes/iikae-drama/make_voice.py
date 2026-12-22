@@ -35,6 +35,9 @@ def cast(spec, key):
     for who, c in spec.items():
         if who in ids:
             continue
+        if "input" not in c:  # 用意された声をそのまま使う
+            ids[who] = c["fallback"]
+            continue
         code, res = g._post(f"{g.API}/voices", {"store": True, "voice": {
             "model": TTS, "type": "prompted", "display_name": c["display_name"], "gender": c["gender"],
             "language_code": "ja-JP", "prompted": {"input": c["input"]}}}, key)
