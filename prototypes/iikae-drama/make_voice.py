@@ -1,7 +1,7 @@
 """試作のセリフを Gemini の読み上げで作り、voice/<番号>.wav に保存する（GEMINI_API_KEY が必要）。
 
 声は文章で指定して1回だけ作り、番号を voice/cast.json に残して使い回す（作れないときは用意された声を使う）。
-1行につき2回読ませ、Gemini に聞かせて「言葉が合っているか・自然か」で良い方を選ぶ。
+Gemini に聞かせて「言葉が合っているか・自然か」を採点し、低いときだけもう1回読ませて良い方を選ぶ。
 """
 import base64
 import json
@@ -87,6 +87,8 @@ def make(item, ids, key):
         score, note = listen(a, text, style, key)
         log.append(f"{name} {score} {json.dumps(note, ensure_ascii=False)}")
         takes.append((score if score is not None else 5, a))
+        if takes[-1][0] >= 8:
+            break  # 十分に自然なら、2回目は読ませない（1日・1分あたりの回数に上限があるため）
     if takes:
         (OUT / f"{name}.wav").write_bytes(max(takes, key=lambda x: x[0])[1])
     return log
