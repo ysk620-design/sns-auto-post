@@ -17,7 +17,7 @@
       "items": [
         {
           "left": "乗り継ぎです",
-          "ng": "Norikae.",
+          "ng": "Change airplane.",
           "right": "I have a connecting flight.",
           "right_sub": "アイ ハヴ ア コネクティング フライト",
           "icon": "a cute character holding two boarding passes"
@@ -65,18 +65,18 @@
           "icon": "a cute character looking for a ticket in a bag"
         },
         {
-          "left": "乗り継ぎに間に合わない",
-          "ng": "Connect no time.",
-          "right": "I'll miss my connection.",
-          "right_sub": "アイル ミス マイ コネクション",
-          "icon": "a cute character running with a suitcase"
+          "left": "荷物は最終地まで行く？",
+          "ng": "Bag go last?",
+          "right": "Is my bag checked through?",
+          "right_sub": "イズ マイ バッグ チェックト スルー",
+          "icon": "a suitcase with a tag and a long arrow"
         },
         {
-          "left": "次の便に乗れる？",
-          "ng": "Next airplane OK?",
-          "right": "Can I take the next flight?",
-          "right_sub": "キャナイ テイク ザ ネクスト フライト",
-          "icon": "an airline counter with a friendly staff"
+          "left": "ターミナル移動は？",
+          "ng": "Terminal move?",
+          "right": "How do I get to Terminal 2?",
+          "right_sub": "ハウ ドゥ アイ ゲット トゥ ターミナル ツー",
+          "icon": "a small shuttle train between airport terminals"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",
@@ -85,7 +85,7 @@
       "bg": "A bright international airport transfer area with big windows and airplanes outside"
     }
   ],
-  "caption": "乗り継ぎ空港で「乗り継ぎです」を Transit. だけで済ませていませんか？通じることもありますが、I have a connecting flight. と言えば、どこへ行けばいいかすぐ教えてもらえます。\n年末年始、乗り継ぎで海外に行く人向けにまとめました。9つのうち、いくつ言えた？\n\n✕ My bag, take? → ○ Do I need to pick up my bag?（荷物は受け取る？）\n✕ Gate change? → ○ Has the gate changed?（ゲート変わった？）\n✕ Connect no time. → ○ I'll miss my connection.（乗り継ぎに間に合わない）\n\n荷物を途中で受け取るかどうかは、空港や航空会社、国によって違います。チェックインのときに聞いておくと安心です。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く友だちに送ってあげて\n📌 保存して空港で見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "caption": "乗り継ぎ空港で「乗り継ぎです」を Change airplane. と言っていませんか？通じることもありますが、I have a connecting flight. と言えば、どこへ行けばいいかすぐ教えてもらえます。\n年末年始、乗り継ぎで海外に行く人向けにまとめました。9つのうち、いくつ言えた？\n\n✕ My bag, take? → ○ Do I need to pick up my bag?（荷物は受け取る？）\n✕ Gate change? → ○ Has the gate changed?（ゲート変わった？）\n✕ Bag go last? → ○ Is my bag checked through?（荷物は最終地まで行く？）\n\n荷物を途中で受け取るかどうかは、空港や航空会社、国によって違います。チェックインのときに聞いておくと安心です。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く友だちに送ってあげて\n📌 保存して空港で見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
   "hashtags": [
     "#英会話",
     "#海外旅行英語",
@@ -93,5 +93,5 @@
     "#乗り継ぎ",
     "#それ通じません英語"
   ],
-  "review_notes": "【当たり狙い】【4本目の試し】12/22夜、英語の月末見込みが目標を下回ったための打ち手。年末年始の出発に合わせて、まだ出していない空港の場面を12時台の4本目として足す（12/24・12/25の2日だけの試し。届けば12/27以降も続ける）。場面は乗り継ぎ（12/4 空港・機内、12/17 機内②、12/20 保安検査、12/26 帰りのチェックインと重ねず、乗り継ぎに絞った）。荷物の受け取りは航空会社・国で違うのでキャプションで一言。"
+  "review_notes": "【当たり狙い】【4本目の試し】12/22夜、英語の月末見込みが目標を下回ったための打ち手。年末年始の出発に合わせて、まだ出していない空港の場面を12時台の4本目として足す（12/24・12/25の2日だけの試し。届けば12/27以降も続ける）。場面は乗り継ぎ（12/4 空港・機内、12/17 機内②、12/20 保安検査、12/26 帰りのチェックインと重ねず、乗り継ぎに絞った）。荷物の受け取りは航空会社・国で違うのでキャプションで一言。 Geminiの指摘で、12/19（欠航・遅延）と重なる「間に合わない」「次の便」を「荷物は最終地まで」「ターミナル移動」に差し替え、①の×例を日本人が言いがちな Change airplane. に。"
 }
