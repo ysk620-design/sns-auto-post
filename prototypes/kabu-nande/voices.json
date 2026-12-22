@@ -1,0 +1,59 @@
+{
+ "cast": {
+  "n": {
+   "fallback": "Sulafat"
+  }
+ },
+ "lines": {
+  "k1": [
+   "n",
+   "日経平均、せんえん高！",
+   "bright and excited, like hearing good news"
+  ],
+  "k2": [
+   "n",
+   "でも、わたしの株は、マイナス。",
+   "deflated and puzzled"
+  ],
+  "k3": [
+   "n",
+   "なんで？",
+   "short, genuinely puzzled question"
+  ],
+  "k4": [
+   "n",
+   "ひとつめ。見ているのは、にひゃくにじゅうごしゃだけ。",
+   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+  ],
+  "k5": [
+   "n",
+   "上場している会社の、たった6パーセントです。",
+   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+  ],
+  "k6": [
+   "n",
+   "ふたつめ。株価が高い会社ほど、強く効きます。",
+   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+  ],
+  "k7": [
+   "n",
+   "同じ1パーセントでも、動く大きさが、ひゃくばい違う。",
+   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+  ],
+  "k8": [
+   "n",
+   "みっつめ。数社が大きく上がると、全体も上がって見える。",
+   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+  ],
+  "k9": [
+   "n",
+   "日経平均は、日本の株ぜんぶ、ではないんです。",
+   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, satisfying conclusion"
+  ],
+  "k10": [
+   "n",
+   "次のニュースで、トピックスも見てみて。",
+   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, warm invitation"
+  ]
+ }
+}
