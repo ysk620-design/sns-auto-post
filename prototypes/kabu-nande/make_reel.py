@@ -20,7 +20,19 @@ spec = importlib.util.spec_from_file_location("drama_reel", HERE.parent / "iikae
 base = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(base)
 base.HERE = HERE
-SR, FPS, put, wav = base.SR, base.FPS, base.put, base.wav
+SR, FPS, put = base.SR, base.FPS, base.put
+SPEED = 1.18  # 声の高さは変えずに、少し速く読ませる
+
+
+def wav(vid):
+    """声を読み込み、前後の無音を落として、少し速くする。"""
+    x = base.wav(vid)
+    with tempfile.TemporaryDirectory() as tmp:
+        wavfile.write(f"{tmp}/a.wav", SR, x.astype(np.float32))
+        subprocess.run([base.ffmpeg_exe(), "-y", "-loglevel", "error", "-i", f"{tmp}/a.wav", "-af", f"atempo={SPEED}",
+                        "-c:a", "pcm_f32le", f"{tmp}/b.wav"], check=True)
+        return wavfile.read(f"{tmp}/b.wav")[1]
+
 
 CLAY = HERE.parents[1] / "assets" / "icons" / "clay"
 
@@ -43,7 +55,7 @@ SCENES = [
      "lines": [("k2", "でも、わたしの株はマイナス…", 0.15), ("k3", "なんで？", 0.35)], "sfx": "down"},
     {"html": f'<div class="tag">手がかり①</div><div class="mid">見ているのは<br><b>225社</b>だけ</div>{dots(100, 6, "#d9d5c3")}<div class="cap" data-c="1">上場は約3,700社。<br>赤い分だけ＝約6%</div>',
      "lines": [("k4", "見ているのは、225社だけ", 0.2), ("k5", "上場している会社の、たった6%", 0.3)], "sfx": "pop"},
-    {"html": '<div class="tag">手がかり②</div><div class="mid">株価が高い会社ほど<br><b>強く効く</b></div><div class="bars" data-c="1"><div><u style="height:400px;background:#e8352e"></u><b>500円</b><span>株価5万円が<br>1%動くと</span></div><div><u style="height:4px;background:#8d8a99"></u><b>5円</b><span>株価500円が<br>1%動くと</span></div></div>',
+    {"html": '<div class="tag">手がかり②</div><div class="mid">株価が高い会社ほど<br><b>強く効く</b></div><div class="bars" data-c="0"><div><u style="height:400px;background:#e8352e"></u><b>500円</b><span>株価5万円が<br>1%動くと</span></div><div><u style="height:4px;background:#8d8a99"></u><b>5円</b><span>株価500円が<br>1%動くと</span></div></div>',
      "lines": [("k6", "株価が高い会社ほど、強く効く", 0.2), ("k7", "同じ1%でも、大きさが100倍違う", 0.3)], "sfx": "pop"},
     {"html": f'<div class="tag">手がかり③</div><div class="mid">数社が大きく上がると<br><b>全体も上がって見える</b></div>{dots(100, 30, "#5b8fd6")}<div class="cap"><em style="color:#e8352e">●</em> 上がった　<em style="color:#5b8fd6">●</em> 下がった<br><small>（イメージ）</small></div>',
      "lines": [("k8", "数社だけでも、平均は上がる", 0.2)], "sfx": "pop", "tail": 1.0},
@@ -71,7 +83,7 @@ e.querySelectorAll('[data-c]').forEach(x=>{const q=pop(t-s.caps[+x.dataset.c].t0
 const first=e.querySelector('.demo,.tag');if(first){const q=pop(u);first.style.transform=`rotate(${first.className=='demo'?-4:0}deg) scale(${.5+.5*back(q)})`}
 const im=e.querySelector('img');if(im)im.style.transform=`translateY(${Math.sin(u*(i==0?9:4))*(i==0?16:8)}px)`;
 e.querySelectorAll('.dots i').forEach((d,k)=>{d.style.transform=`scale(${pop(u-.35-k*.009)*(k<(i==2?6:30)?1+.1*Math.sin(u*6):1)})`});
-const b0=e.querySelector('.bars');if(b0){const v=Math.min(1,Math.max(0,(t-s.caps[1].t0-.1)/.7));e.querySelectorAll('.bars u').forEach(x=>x.style.transform=`scaleY(${1-Math.pow(1-v,3)})`)}
+const b0=e.querySelector('.bars');if(b0){const v=Math.min(1,Math.max(0,(t-s.caps[0].t0-.5)/.8));e.querySelectorAll('.bars u').forEach(x=>x.style.transform=`scaleY(${1-Math.pow(1-v,3)})`)}
 if(i==0)document.getElementById('count').textContent=Math.round(1000*(.9+.1*Math.min(1,u/.5))).toLocaleString()})}"""
 
 
