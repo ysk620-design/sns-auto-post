@@ -3,15 +3,15 @@
   "date": "2027-01-09",
   "type": "reel_only",
   "post_hour_jst": 21,
-  "title": "日経平均 1日で大きく下げた日ランキング",
+  "title": "100万円が1日で85万円に 日経平均 下げた日ワースト7",
   "slides": [
     {
       "layout": "bars",
       "kicker": "株のなんで？｜歴史編",
-      "title": "日経平均<br><span class=\"hl\">1日で下げた日</span><br>ワースト7",
+      "title": "100万円が<br><span class=\"hl\">1日で85万円</span>に<br>日経平均ワースト7",
       "bubble": "3つが\n同じ月",
-      "big_label": "100万円分なら、1日で",
-      "big": "約15<small>万円</small>減",
+      "big_label": "過去いちばん下げた日",
+      "big": "-14.90<small>%</small>",
       "items": [
         {
           "name": "1987年10月",
