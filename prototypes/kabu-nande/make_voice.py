@@ -4,7 +4,9 @@
 """
 import importlib.util
 import json
+import re
 import sys
+import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -15,12 +17,29 @@ voice.HERE, voice.OUT = HERE, HERE / "voice"
 GOOD = 8  # この点以上なら、読み直さない（読み上げの回数の上限にかかりやすいため）
 
 
+def speak(who, text, style, key):
+    """1回読ませる。上限（429）のときは Google が返した待ち時間に従う。1日の上限なら、待っても無駄なので全部やめる。"""
+    for _ in range(6):
+        code, res = voice.g._post(f"{voice.g.API}/models/{voice.TTS}:generateContent", {
+            "contents": [{"role": "user", "parts": [{"text": text, "speech_metadata": {"style": style}}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": who}}}}, key)
+        if code not in (429, 503):
+            break
+        detail = json.dumps(res.get("error", {}).get("details", []))
+        print("上限", re.findall(r'"(quotaId|quotaValue|retryDelay)": "([^"]+)"', detail), flush=True)
+        if "PerDay" in detail:
+            raise SystemExit("今日の読み上げの上限に達した。日が変わったら、もう一度走らせる")
+        delay = re.search(r'"retryDelay": "(\d+)', detail)
+        time.sleep(int(delay.group(1)) + 3 if delay else 40)
+    return (voice.find_audio(res) if code == 200 else None), f"{code} {voice.g._error_text(res)[:90]}"
+
+
 def make(item, ids, key):
     """1行を読ませて採点し、点が低いときだけ、もう一度読ませて良い方を残す。"""
     name, (who, text, style) = item
     best, log = None, []
     for _ in range(3):
-        audio, err = voice.speak(ids[who], text, style, key)
+        audio, err = speak(ids[who], text, style, key)
         if not audio:
             log.append(f"{name} 失敗 {err}")
             continue
@@ -35,7 +54,18 @@ def make(item, ids, key):
     return log
 
 
-voice.make = make
+
+def main():
+    key = voice.g.api_key()
+    if not key:
+        return 0
+    lines = json.loads((HERE / "voices.json").read_text(encoding="utf-8"))["lines"]
+    ids = json.loads((voice.OUT / "cast.json").read_text())
+    for item in lines.items():  # 上限にかかりやすいので、1つずつ順番に
+        if not (voice.OUT / f"{item[0]}.wav").exists():
+            print("\n".join(make(item, ids, key)), flush=True)
+    return 0
+
 
 if __name__ == "__main__":
-    sys.exit(voice.main())
+    sys.exit(main())
