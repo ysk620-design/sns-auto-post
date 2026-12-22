@@ -43,11 +43,13 @@ STORIES = {
     "silence": {"title": "親がいちばん焦る<br><b>子どもの音</b>", "title_shots": 99, "shots": [
         {"img": 1, "dur": 3.0, "sfx": "play", "sound": "キャッキャッ♪"},
         {"img": 2, "dur": 3.0, "sfx": "play", "sound": "まてまてー！"},
-        {"img": 2, "dur": 1.2, "hold": True},
-        {"img": 3, "dur": 2.0, "card": "シーン…", "sfx": "tick"},
-        {"img": 4, "dur": 2.4, "card": "シーン…", "sfx": "tick", "zoom": 0.16},
+        {"img": 3, "dur": 2.6, "card": "シーン…", "sfx": "quiet", "lines": [say("p", "s6", "…あれ？", 1.2)]},
+        {"img": 4, "dur": 3.0, "card": "シーン…", "sfx": "quiet", "zoom": 0.16, "lines": [say("p", "s7", "静かすぎる…", 0.7)]},
         {"img": 5, "dur": 1.5, "shake": 14, "sound": "ダダダダッ！", "sfx": "run"},
-        {"img": 6, "dur": 2.9, "sfx": "found", "zoom": 0.12},
+        {"img": 6, "dur": 1.5, "zoom": 0.14},
+        {"art": "found-2", "dur": 1.7, "lines": [say("c", "s5", "あ。", 0.5)]},
+        {"art": "found-3", "dur": 1.8, "shake": 8, "lines": [say("p", "s8", "あーーっ！", 0.1)]},
+        {"art": "found-5", "tail": 2.4, "label": "静かなときは、だいたいやってる", "lines": [say("c", "s9", "えへへ", 0.5)]},
     ]},
 }
 
@@ -119,7 +121,7 @@ def plan(story):
             cur += len(x) / SR
         end = t + s["dur"] if "dur" in s else cur + s.get("tail", 0.75)
         shots.append({"t0": t, "t1": end, "caps": caps, "title": i < story["title_shots"],
-                      **{k: s.get(k) for k in ("img", "bg", "card", "label", "shake", "sound", "zoom", "hold", "sfx")}})
+                      **{k: s.get(k) for k in ("img", "art", "bg", "card", "label", "shake", "sound", "zoom", "hold", "sfx")}})
         t = end
     return shots, sounds, t
 
@@ -127,8 +129,6 @@ def plan(story):
 def audio(name, story, shots, sounds, total):
     rng = np.random.default_rng(3)
     a = np.zeros(int(SR * total))
-    for at, x in sounds:
-        put(a, at, x)
     if "bgm_from" in story:
         b0 = shots[story["bgm_from"]]["t0"]
         put(a, b0, music_box(total - b0))
@@ -139,24 +139,30 @@ def audio(name, story, shots, sounds, total):
         for at in np.arange(0.2, play_end - 0.15, 0.23):
             put(a, at + rng.uniform(0, 0.08), far(clack(rng, rng.choice([900, 1250, 1600]))), 1.6)
         n = int(play_end * SR)
-        a[n:] = 0  # 音が、ふっと消える
-        a[n - 400:n] *= np.linspace(1, 0, 400)
+        a[n:] = 0
+        a[n - SR // 2:n] *= np.linspace(1, 0, SR // 2) ** 1.5  # 声が遠のくように消える
+        # 音が切れたと思われないように、部屋の空気の音・時計の針・心臓の音は、はっきり残す
+        room = lfilter([0.04], [1, -0.96], rng.normal(0, 1, len(a))) * 0.05
+        a += room
+        quiet = [s for s in shots if s["sfx"] == "quiet"]
+        for i, at in enumerate(np.arange(quiet[0]["t0"] + 0.1, quiet[-1]["t1"] - 0.1, 0.6)):
+            put(a, at, clack(rng, 1500 if i % 2 else 1900), 1.3)
+        for at in np.arange(quiet[-1]["t0"], quiet[-1]["t1"] - 0.2, 0.75):
+            put(a, at, thump(130, 0.16), 0.5)
+            put(a, at + 0.2, thump(115, 0.16), 0.35)
         for s in shots:
-            if s["sfx"] == "tick":
-                for at in np.arange(s["t0"], s["t1"] - 0.05, 0.65):
-                    put(a, at, clack(rng, 2100), 0.35)
             if s["sfx"] == "run":
                 for at in np.arange(s["t0"], s["t1"], 0.13):
-                    put(a, at, thump(rng.uniform(70, 95)))
-            if s["sfx"] == "found":
-                put(a, s["t0"] + 1.1, far(wav("s5")), 1.4)
+                    put(a, at, thump(rng.uniform(140, 180)))
+    for at, x in sounds:
+        put(a, at, x)
     return 0.89 * np.tanh(a / 0.89)  # 大きすぎる音を、割れないようになだらかに抑える
 
 
 CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#111;font-family:"Noto Sans CJK JP";font-weight:900}
 .sh{position:absolute;inset:0;overflow:hidden;visibility:hidden}.sh img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;transform-origin:50% 48%}
 .title{position:absolute;z-index:9;top:170px;left:130px;right:130px;background:#fff;border-radius:14px;text-align:center;font-size:68px;line-height:1.3;padding:16px 10px 20px;color:#222;box-shadow:0 6px 24px rgba(0,0,0,.25)}.title b{color:#e0245e}
-.caps{position:absolute;left:60px;right:60px;top:1240px;text-align:center}.caps.up{top:290px}.cp{visibility:hidden;font-size:76px;line-height:1.3;color:#fff;-webkit-text-stroke:18px #1c2440;paint-order:stroke fill;margin-bottom:6px}.cp.c{color:#fff;-webkit-text-stroke-color:#e0457b;font-size:70px}
+.caps{position:absolute;left:60px;right:60px;top:1240px;text-align:center}.caps.up{top:290px}.caps.low{top:1420px}.cp{visibility:hidden;font-size:76px;line-height:1.3;color:#fff;-webkit-text-stroke:18px #1c2440;paint-order:stroke fill;margin-bottom:6px}.cp.c{color:#fff;-webkit-text-stroke-color:#e0457b;font-size:70px}
 .lb{display:inline-block;background:#ffd98a;color:#2b2b3a;font-size:54px;border-radius:12px;padding:8px 30px 12px;margin-top:20px}
 .card{position:absolute;left:0;right:0;top:1230px;text-align:center;font-size:130px;color:#fff;-webkit-text-stroke:22px #1c2440;paint-order:stroke fill}.card.mid{top:850px;font-size:110px}
 .snd{position:absolute;top:1290px;left:0;right:0;text-align:center;font-size:96px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill;transform:rotate(-5deg)}"""
@@ -175,14 +181,14 @@ def page_html(name, story, shots):
         return "data:image/jpeg;base64," + base64.b64encode(Path(p).read_bytes()).decode()
     body = ""
     for i, s in enumerate(shots):
-        img = art.bg_path(s["bg"]) if s["bg"] else HERE / "art" / f"{name}-{s['img']}.jpg"
+        img = art.bg_path(s["bg"]) if s["bg"] else HERE / "art" / f"{s['art'] or name + '-' + str(s['img'])}.jpg"
         body += f'<div class="sh" id="s{i}"><img src="{uri(img)}">'
         if s["card"]:
             body += f'<div class="card{" mid" if s["bg"] else ""}">{s["card"]}</div>'
         if s["sound"]:
             body += f'<div class="snd">{s["sound"]}</div>'
         # 題が消えたあとの場面は、顔にかからないよう上に出す
-        body += f'<div class="caps{" up" if s["label"] else ""}">' + "".join(f'<div class="cp {c["who"]}" id="c{i}_{j}">{c["html"]}</div>' for j, c in enumerate(s["caps"]))
+        body += f'<div class="caps{" up" if s["label"] and not s["title"] else " low" if s["card"] else ""}">' + "".join(f'<div class="cp {c["who"]}" id="c{i}_{j}">{c["html"]}</div>' for j, c in enumerate(s["caps"]))
         body += (f'<div class="lb">{s["label"]}</div>' if s["label"] else "") + "</div></div>"
     return (f'<meta charset="utf-8"><style>{CSS}</style><div class="title">{story["title"]}</div>{body}'
             f'<script>window.S={json.dumps(shots, ensure_ascii=False)};window.seek={SEEK}</script>')
