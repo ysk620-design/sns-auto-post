@@ -1,0 +1,38 @@
+{
+ "bedtime": {
+  "cast": "PARENT: a Japanese parent in their thirties with short brown bobbed hair, plain mint-green pajamas. CHILD: a chubby-cheeked 3-year-old with short brown hair and light-blue pajamas with small white stars",
+  "place": "the same cozy Japanese kids bedroom at night with a futon on tatami, a small round warm bedside lamp and a dark-blue curtain",
+  "panels": [
+   "the CHILD jumps happily on the futon with arms up, full of energy, while the PARENT kneels upright right beside the futon with hands on hips, frowning with a wide open scolding mouth, both faces at the same height and fully visible",
+   "the PARENT, kneeling on the tatami at the CHILD's height, points a finger, very angry, eyebrows down; the CHILD turns away with crossed arms, puffed red cheeks and tears in the eyes",
+   "the PARENT kneels at the CHILD's eye level smiling gently and holds up two different picture books, one in each hand; the CHILD points at one of them with sparkling eyes",
+   "the PARENT and the CHILD lie side by side on their tummies on the futon reading an open picture book together, both smiling, warm lamp light",
+   "the PARENT gently reaches one hand to the small lamp while the CHILD, tucked under the blanket, yawns widely with sleepy eyes",
+   "the lamp is dimmed, the CHILD sleeps peacefully under the blanket hugging a picture book, and the PARENT beside the futon smiles with relief"
+  ]
+ },
+ "silence": {
+  "cast": "PARENT: a Japanese parent in their thirties with short brown bobbed hair, cream sweater and dark-blue jeans",
+  "place": "the same bright cozy Japanese living room in the afternoon with a beige sofa, a wooden floor and an open door to a hallway on the right",
+  "panels": [
+   "the PARENT relaxes on the sofa holding a mug of coffee, eyes closed, blissful smile, no child visible",
+   "the PARENT on the sofa takes a sip from the mug, relaxed, looking at a phone, no child visible",
+   "close-up: the PARENT freezes with the mug stopped in mid-air near the mouth, eyes wide open, sensing something is wrong",
+   "close-up: the PARENT slowly turns the head toward the hallway door with a pale, completely serious face and a drop of sweat",
+   "the PARENT dashes toward the hallway door at full speed, body leaning far forward so the head is at mid-height of the panel, panicked face, the mug left on the table",
+   "the empty hallway seen from the living room: a long trail of unrolled white toilet paper runs along the wooden floor and disappears around the corner, nobody visible"
+  ]
+ },
+ "found": {
+  "cast": "PARENT: a Japanese parent in their thirties with short brown bobbed hair, cream sweater and dark-blue jeans. CHILD: a chubby-cheeked 3-year-old with short brown hair, yellow T-shirt and light-blue shorts",
+  "place": "the same bright wooden-floor hallway of a cozy Japanese home in the afternoon, with cream walls and brown doors, the floor covered with a huge messy mountain of unrolled white toilet paper",
+  "panels": [
+   "the CHILD sits on the floor in the middle of the toilet paper mountain, wrapped in paper like a scarf, happily pulling even more paper from a roll with both hands, completely absorbed, seen from the front",
+   "the CHILD sits in the toilet paper mountain, frozen and caught red-handed, looking straight at the viewer with round wide eyes and a tiny open mouth, a roll in the hands",
+   "the PARENT stands in the hallway facing the viewer, both hands on the cheeks, jaw dropped in comical shock, toilet paper everywhere on the floor, no child visible",
+   "the CHILD sits in the toilet paper mountain with a big proud cheeky grin, both arms raised high holding paper streamers like a winner",
+   "the PARENT kneels at the left with a defeated, half-laughing tired smile, and the CHILD at the right wrapped in toilet paper grins proudly, both facing the viewer, both faces large and fully visible",
+   "the PARENT sits on the floor laughing helplessly and hugging the CHILD, both covered in toilet paper"
+  ]
+ }
+}

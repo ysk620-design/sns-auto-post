@@ -52,6 +52,8 @@ def build(sha: str, slug: str) -> str:
         if post.data.get("type") == "reel_only":
             if post.data.get("reel_style") == "quiz":
                 lines += [f"🎬 リールだけの投稿（クイズ）：{post.data.get('post_hour_jst')}時台に投稿", ""]
+            elif posts.is_movie(post.data):
+                lines += [f"🎬 リールだけの投稿（完成した動画）：{post.data.get('post_hour_jst')}時台に投稿", ""]
             else:
                 from .reel import still_seconds
                 sec = still_seconds(cfg, d) if isinstance(d, date) else 7

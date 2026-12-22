@@ -166,6 +166,10 @@ def publish_reel_only(cfg: dict, post: posts.Post, now, dry_run: bool = False) -
                                     follow=cfg.get("matome_follow") or "")
         image = story_share.make_story_image(image, post.folder / "story.jpg", cfg.get("display_handle", "@" + handle),
                                              cfg.get("theme"))
+    elif posts.is_movie(post.data):
+        # 完成した動画をそのまま出す（表紙とストーリーズは slide01.jpg）
+        if not (post.folder / "reel.mp4").exists():
+            raise RuntimeError(f"{post.id}: リール動画（reel.mp4）がありません")
     elif post.data.get("slides", [{}])[0].get("layout") == "zukan" and (post.folder / "reel.mp4").exists():
         pass  # 虚構図鑑：画像と一緒に作ってある読み上げ付きのリールをそのまま使う
     else:
@@ -188,8 +192,8 @@ def publish_reel_only(cfg: dict, post: posts.Post, now, dry_run: bool = False) -
         reel_id = existing["id"]
     else:
         cover_url = ""
-        cover = post.folder / "cover.jpg"
-        if cfg.get("grid_cover") and cover.exists():
+        cover = image if posts.is_movie(post.data) else post.folder / "cover.jpg"
+        if (cfg.get("grid_cover") or posts.is_movie(post.data)) and cover.exists():
             # プロフィールの一覧に出す表紙（autopost/gridcover.py）。置き場所に届かなければ表紙なしで出す
             cover_url = raw(cover)
             try:
@@ -219,9 +223,9 @@ def publish_reel_only(cfg: dict, post: posts.Post, now, dry_run: bool = False) -
         "reel_only_date": now.date().isoformat(),
         "image_commit": sha,
     }
-    if post.data.get("reel_style") != "quiz":
+    if post.data.get("reel_style") not in ("quiz", "movie"):
         record["reel_seconds"] = reel.still_seconds(cfg, post.date or now.date())
-    layout = ((post.data.get("slides") or [{}])[0] or {}).get("layout")
+    layout = "movie" if posts.is_movie(post.data) else ((post.data.get("slides") or [{}])[0] or {}).get("layout")
     if layout:
         record["layout"] = layout  # デザイン（matome / pop / tiles / tier）ごとに伸び方を比べるため
     print(f"🎬 {handle}: リールを投稿しました {record['reel_permalink'] or reel_id}")

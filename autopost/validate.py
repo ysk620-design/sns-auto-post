@@ -40,7 +40,7 @@ TALL_LAYOUTS = ("matome", "pop", "tiles", "tier", "podium", "bars", "tree", "vs"
 POST_FIELDS = {
     "account", "date", "type", "no", "title", "slides", "caption", "hashtags", "pr", "review_notes",
     "reel", "reel_title", "reel_style", "reel_questions", "post_hour_jst", "quiz_end_title",
-    "collaborators",
+    "collaborators", "cover_at",
 }
 STORY_FIELDS = {
     "account", "date", "type", "no", "title", "caption", "hashtags", "pr", "review_notes", "reel", "sources",
@@ -478,12 +478,20 @@ def validate_post(data, accounts: dict, folder: Path | None = None) -> list[str]
             errors.append("type が reel_only のときは、post_hour_jst（投稿する時。0〜23）を書いてください")
         if data.get("reel_style") == "quiz":
             pass  # クイズリールだけを出す（問題のスライドの形は quizreel.validate が確かめる）
+        elif posts.is_movie(data):
+            if "slides" in data:
+                errors.append("reel_style が movie のときは、slides は書かないでください（動画をそのまま出します）")
+            if folder is not None and not (folder / "reel.mp4").exists():
+                errors.append("reel_style が movie のときは、完成した動画 reel.mp4 を同じフォルダに置いてください")
+            at = data.get("cover_at", 0)
+            if isinstance(at, bool) or not isinstance(at, (int, float)) or at < 0:
+                errors.append("cover_at（表紙にする場面。動画の何秒目か）は0以上の数にしてください")
         elif not (isinstance(slides, list) and len(slides) == 1 and isinstance(slides[0], dict)
                   and slides[0].get("layout") in TALL_LAYOUTS):
             errors.append("type が reel_only のときは、slides を matome・pop・tiles・tier・podium・bars・tree・vs・zukan のどれか1枚にしてください")
     elif "post_hour_jst" in data:
         errors.append("post_hour_jst は type が reel_only のときだけ書けます")
-    if kind == "story":
+    if kind == "story" or posts.is_movie(data):
         pass
     elif not isinstance(slides, list) or not slides:
         errors.append("slides がありません")
@@ -516,8 +524,12 @@ def validate_post(data, accounts: dict, folder: Path | None = None) -> list[str]
         errors.append("pr は true か false にしてください")
     if "reel" in data and not isinstance(data["reel"], bool):
         errors.append("reel は true か false にしてください")
-    if "reel_style" in data and data["reel_style"] != "quiz":
-        errors.append("reel_style は quiz だけ使えます（テスト回のクイズリール）")
+    if data.get("reel_style") == "movie" and kind != "reel_only":
+        errors.append("reel_style の movie（完成した動画）は type が reel_only のときだけ使えます")
+    elif "reel_style" in data and data["reel_style"] not in ("quiz", "movie"):
+        errors.append("reel_style は quiz（テスト回のクイズリール）か movie（完成した動画）にしてください")
+    if "cover_at" in data and not posts.is_movie(data):
+        errors.append("cover_at は reel_style が movie のときだけ書けます")
     if data.get("reel_style") == "quiz":
         from . import quizreel
         errors += [f"クイズリール: {e}" for e in quizreel.validate(data)]

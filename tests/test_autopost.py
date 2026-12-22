@@ -634,3 +634,41 @@ class OpenerTest(unittest.TestCase):
             self.assertEqual(build.opener_digest(folder), "")
             (folder / "opener.mp4").write_bytes(b"video")
             self.assertEqual(len(build.opener_digest(folder)), 16)
+
+
+class MovieTest(unittest.TestCase):
+    """完成した動画（reel.mp4）をそのまま出す投稿。"""
+
+    def setUp(self):
+        self.accounts = config.load_accounts()
+        self.data = {"account": "iikae_ikuji", "date": "2026-12-23", "type": "reel_only", "reel_style": "movie",
+                     "post_hour_jst": 9, "cover_at": 0.5, "title": "動画", "caption": "本文", "hashtags": ["#子育て"]}
+
+    def test_validate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "iikae_ikuji" / "x"
+            folder.mkdir(parents=True)
+            self.assertIn("reel.mp4", " ".join(validate.validate_post(self.data, self.accounts, folder)))
+            (folder / "reel.mp4").write_bytes(b"video")
+            self.assertEqual(validate.validate_post(self.data, self.accounts, folder), [])
+        self.assertIn("slides は書かない", " ".join(validate.validate_post({**self.data, "slides": []}, self.accounts)))
+        self.assertIn("cover_at", " ".join(validate.validate_post({**self.data, "cover_at": -1}, self.accounts)))
+
+    def test_render_keeps_the_movie_and_makes_a_cover(self):
+        import subprocess
+
+        from autopost import render
+        from autopost.reel import ffmpeg_exe
+
+        cfg = self.accounts["iikae_ikuji"]
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            subprocess.run([ffmpeg_exe(), "-loglevel", "error", "-f", "lavfi", "-i", "color=red:s=108x192:d=1",
+                            str(folder / "reel.mp4")], check=True)
+            before = (folder / "reel.mp4").read_bytes()
+            post = posts.Post(folder, self.data)
+            self.assertTrue(post.needs_render(cfg))
+            render.render_movie_cover(folder, self.data, cfg)
+            self.assertFalse(post.needs_render(cfg))
+            self.assertTrue((folder / "slide01.jpg").exists())
+            self.assertEqual((folder / "reel.mp4").read_bytes(), before)

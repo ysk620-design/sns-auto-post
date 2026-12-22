@@ -97,6 +97,19 @@ def make_preview(folder: Path) -> None:
     sheet.save(folder / "preview.jpg", quality=85)
 
 
+def render_movie_cover(folder: Path, data: dict, cfg: dict) -> None:
+    """完成した動画の投稿：cover_at 秒目のコマを、一覧の表紙とストーリーズ用の画像（slide01.jpg）にする。動画は触らない。"""
+    from .reel import ffmpeg_exe
+
+    for old in folder.glob("slide*.jpg"):
+        old.unlink()
+    subprocess.run([ffmpeg_exe(), "-y", "-loglevel", "error", "-ss", str(data.get("cover_at", 0)), "-i", str(folder / "reel.mp4"),
+                    "-frames:v", "1", "-q:v", "2", str(folder / "slide01.jpg")], check=True)
+    info = {"hash": posts.render_hash(data, cfg), "slides": 1, "rendered_at": config.now_jst().isoformat(timespec="seconds")}
+    (folder / "render.json").write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    make_preview(folder)
+
+
 async def render_posts(items: list[tuple[Path, dict, dict]]) -> list[str]:
     """items: (投稿フォルダ, 投稿データ, アカウント設定) のリスト。収まらなかった箇所を返す。"""
     from playwright.async_api import async_playwright
@@ -115,6 +128,9 @@ async def render_posts(items: list[tuple[Path, dict, dict]]) -> list[str]:
 
                 problems += await build.render_story(browser, folder, data, cfg)
                 make_preview(folder)
+                continue
+            if posts.is_movie(data):
+                render_movie_cover(folder, data, cfg)
                 continue
             from . import zukan as _zk
 
