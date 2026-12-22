@@ -150,13 +150,13 @@ def audio(name, story, shots, sounds, total):
                     put(a, at, thump(rng.uniform(70, 95)))
             if s["sfx"] == "found":
                 put(a, s["t0"] + 0.75, far(wav(12, "あ。", 0.9, 0.04)), 1.6)
-    return np.clip(a, -1, 1)
+    return 0.89 * np.tanh(a / 0.89)  # 大きすぎる音を、割れないようになだらかに抑える
 
 
 CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#111;font-family:"Noto Sans CJK JP";font-weight:900}
 .sh{position:absolute;inset:0;overflow:hidden;visibility:hidden}.sh img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;transform-origin:50% 48%}
 .title{position:absolute;z-index:9;top:170px;left:130px;right:130px;background:#fff;border-radius:14px;text-align:center;font-size:68px;line-height:1.3;padding:16px 10px 20px;color:#222;box-shadow:0 6px 24px rgba(0,0,0,.25)}.title b{color:#e0245e}
-.caps{position:absolute;left:60px;right:60px;top:1240px;text-align:center}.cp{visibility:hidden;font-size:76px;line-height:1.3;color:#fff;-webkit-text-stroke:18px #1c2440;paint-order:stroke fill;margin-bottom:6px}.cp.c{color:#fff;-webkit-text-stroke-color:#e0457b;font-size:70px}
+.caps{position:absolute;left:60px;right:60px;top:1240px;text-align:center}.caps.up{top:290px}.cp{visibility:hidden;font-size:76px;line-height:1.3;color:#fff;-webkit-text-stroke:18px #1c2440;paint-order:stroke fill;margin-bottom:6px}.cp.c{color:#fff;-webkit-text-stroke-color:#e0457b;font-size:70px}
 .lb{display:inline-block;background:#ffd98a;color:#2b2b3a;font-size:54px;border-radius:12px;padding:8px 30px 12px;margin-top:20px}
 .card{position:absolute;left:0;right:0;top:1230px;text-align:center;font-size:130px;color:#fff;-webkit-text-stroke:22px #1c2440;paint-order:stroke fill}.card.mid{top:850px;font-size:110px}
 .snd{position:absolute;top:1290px;left:0;right:0;text-align:center;font-size:96px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill;transform:rotate(-5deg)}"""
@@ -181,7 +181,8 @@ def page_html(name, story, shots):
             body += f'<div class="card{" mid" if s["bg"] else ""}">{s["card"]}</div>'
         if s["sound"]:
             body += f'<div class="snd">{s["sound"]}</div>'
-        body += '<div class="caps">' + "".join(f'<div class="cp {c["who"]}" id="c{i}_{j}">{c["html"]}</div>' for j, c in enumerate(s["caps"]))
+        # 題が消えたあとの場面は、顔にかからないよう上に出す
+        body += f'<div class="caps{" up" if s["label"] else ""}">' + "".join(f'<div class="cp {c["who"]}" id="c{i}_{j}">{c["html"]}</div>' for j, c in enumerate(s["caps"]))
         body += (f'<div class="lb">{s["label"]}</div>' if s["label"] else "") + "</div></div>"
     return (f'<meta charset="utf-8"><style>{CSS}</style><div class="title">{story["title"]}</div>{body}'
             f'<script>window.S={json.dumps(shots, ensure_ascii=False)};window.seek={SEEK}</script>')
@@ -213,7 +214,7 @@ def main(name, dest):
         wavfile.write(tmp / "a.wav", SR, (audio(name, story, shots, sounds, total) * 32767).astype(np.int16))
         asyncio.run(frames(page_html(name, story, shots), total, tmp))
         # 静けさが見せ場の回は、小さい音が持ち上がらないように全体の音量だけを上げる
-        af = "volume=2.2,alimiter=limit=0.89" if name == "silence" else "loudnorm=I=-15:TP=-1.5:LRA=11"
+        af = "volume=2.2,alimiter=limit=0.85:level=false" if name == "silence" else "loudnorm=I=-15:TP=-1.5:LRA=11"
         subprocess.run([ffmpeg_exe(), "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "%05d.jpg"), "-i", str(tmp / "a.wav"),
                         "-af", af, "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
                         "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", str(dest)], check=True)
