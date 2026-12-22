@@ -1,11 +1,10 @@
 """試作：言いかえ育児の会話リール。場面の絵（art/）に、字幕・読み上げ・効果音を重ねて動画にする。
 
 使い方: python prototypes/iikae-drama/make_reel.py <bedtime|silence> <出力.mp4>
-声（VOICEVOX）：親＝九州そら、子＝白上虎太郎（models に 2・5・9.vvm が必要。投稿するときはクレジットを書く）
+声は make_voice.py が作った voice/*.wav を使う
 """
 import asyncio
 import base64
-import io
 import json
 import subprocess
 import sys
@@ -14,59 +13,51 @@ from pathlib import Path
 
 import numpy as np
 from scipy.io import wavfile
-from scipy.signal import lfilter
+from scipy.signal import lfilter, resample_poly
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
 from autopost import art, render  # noqa: E402
 from autopost.reel import ffmpeg_exe  # noqa: E402
-from autopost.story import tts  # noqa: E402
 
 SR, FPS = 44100, 30
-P = {"angry": 18, "kind": 15, "whisper": 19}  # 親
-C = {"normal": 12, "happy": 32, "angry": 34, "cry": 35}  # 子
 
 
-def say(who, mood, text, show=None, gap=0.22, speed=1.0, vol=1.0):
-    return {"who": who, "sid": (P if who == "p" else C)[mood], "text": text, "show": show or text, "gap": gap,
-            "speed": speed, "vol": vol}
+def say(who, vid, show, gap=0.45, vol=1.0):
+    """who: p=親 c=子 ／ vid: voice/ の音声ファイル名 ／ show: 字幕 ／ gap: 話し始めるまでの間（秒）"""
+    return {"who": who, "vid": vid, "show": show, "gap": gap, "vol": vol}
 
 
 NIGHT = "A calm Japanese kids bedroom at night with a small warm night light and futon"
 STORIES = {
     "bedtime": {"title": "寝ない3歳児…<br><b>言い方を変えた結果</b>", "title_shots": 2, "bgm_from": 3, "shots": [
-        {"img": 1, "shake": 3, "lines": [say("c", "happy", "まだ、ねむくなーい！", "まだねむくない！", 0),
-                                         say("p", "angry", "早く寝なさい！")]},
-        {"img": 2, "shake": 7, "lines": [say("c", "angry", "やーだー！"),
-                                         say("p", "angry", "もう絵本、読まないよ！", "もう絵本読まないよ！"),
-                                         say("c", "cry", "うわーん！", None, 0.05)]},
-        {"bg": NIGHT, "card": "〜 次の日 〜", "dur": 1.0},
-        {"img": 3, "label": "① 命令より、選ばせる", "lines": [say("p", "kind", "絵本、どっちにする？"),
-                                                       say("c", "happy", "こっち！")]},
-        {"img": 4, "label": "② 終わりを先に伝える", "lines": [say("p", "kind", "2冊読んだら、電気おやすみね", "2冊読んだら<br>電気おやすみね"),
-                                                       say("c", "happy", "うん！")]},
-        {"img": 5, "label": "③ 寝る合図を一緒に", "lines": [say("p", "kind", "電気さんに、おやすみって言える？", "電気さんに<br>おやすみ言える？"),
-                                                      say("c", "normal", "おやすみぃ", "おやすみ…", 0.35, 0.8)]},
-        {"img": 6, "label": "保存して、今夜つかってね", "tail": 1.2, "lines": [say("p", "whisper", "おやすみ", None, 0.5, 0.95)]},
+        {"img": 1, "shake": 3, "lines": [say("c", "b1", "まだねむくない！", 0.1), say("p", "b2", "もう、早く寝なさい！")]},
+        {"img": 2, "shake": 5, "lines": [say("c", "b3", "やーだー！", 0.3), say("p", "b4", "もう絵本読まないからね！"),
+                                         say("c", "b5", "うわーん！", 0.25)]},
+        {"bg": NIGHT, "card": "〜 次の日 〜", "dur": 1.8},
+        {"img": 3, "label": "① 命令より、選ばせる", "lines": [say("p", "b6", "絵本、どっちにする？"), say("c", "b7", "んーとね…こっち！", 0.6)]},
+        {"img": 4, "label": "② 終わりを先に伝える", "lines": [say("p", "b8", "2冊読んだら<br>電気おやすみね"), say("c", "b9", "うん、わかった！", 0.6)]},
+        {"img": 5, "label": "③ 寝る合図を一緒に", "lines": [say("p", "b10", "電気さんに<br>おやすみ言える？"), say("c", "b11", "おやすみ…", 0.7)]},
+        {"img": 6, "label": "保存して、今夜つかってね", "tail": 2.2, "lines": [say("p", "b12", "おやすみ", 0.8)]},
     ]},
     "silence": {"title": "親がいちばん焦る<br><b>子どもの音</b>", "title_shots": 99, "shots": [
-        {"img": 1, "dur": 2.2, "sfx": "play", "sound": "キャッキャッ♪"},
-        {"img": 2, "dur": 2.2, "sfx": "play", "sound": "まてまてー！"},
-        {"img": 2, "dur": 1.0, "hold": True},
-        {"img": 3, "dur": 1.3, "card": "シーン…", "sfx": "tick"},
-        {"img": 4, "dur": 1.5, "card": "シーン…", "sfx": "tick", "zoom": 0.16},
-        {"img": 5, "dur": 1.1, "shake": 14, "sound": "ダダダダッ！", "sfx": "run"},
-        {"img": 6, "dur": 1.9, "sfx": "found", "zoom": 0.12},
+        {"img": 1, "dur": 3.0, "sfx": "play", "sound": "キャッキャッ♪"},
+        {"img": 2, "dur": 3.0, "sfx": "play", "sound": "まてまてー！"},
+        {"img": 2, "dur": 1.2, "hold": True},
+        {"img": 3, "dur": 2.0, "card": "シーン…", "sfx": "tick"},
+        {"img": 4, "dur": 2.4, "card": "シーン…", "sfx": "tick", "zoom": 0.16},
+        {"img": 5, "dur": 1.5, "shake": 14, "sound": "ダダダダッ！", "sfx": "run"},
+        {"img": 6, "dur": 2.9, "sfx": "found", "zoom": 0.12},
     ]},
 }
 
 
-def wav(sid, text, speed, pitch=0.0):
-    b = tts.speak(text, {"style_id": sid, "speed": speed, "pitch": pitch, "intonation": 1.25, "pause": 0.7})
-    x = wavfile.read(io.BytesIO(b))[1].astype(np.float32) / 32768
-    on = np.nonzero(np.abs(x) > 0.01)[0]
-    x = x[max(0, on[0] - 600): on[-1] + 2500]
-    return x / (np.sqrt(np.mean(x ** 2)) or 1) * 0.13
+def wav(vid):
+    rate, x = wavfile.read(HERE / "voice" / f"{vid}.wav")
+    x = resample_poly(x.astype(np.float32) / 32768, SR, rate)
+    on = np.nonzero(np.abs(x) > 0.012)[0]
+    x = x[max(0, on[0] - 900): on[-1] + 4000]
+    return x / (np.sqrt(np.mean(x[np.abs(x) > 0.02] ** 2)) or 1) * 0.15
 
 
 def put(track, at, x, g=1.0):
@@ -93,10 +84,10 @@ def music_box(dur):
     """やさしいオルゴール風（自作）。"""
     out = np.zeros(int(SR * dur) + SR * 2)
     notes = [76, 79, 84, 79, 74, 79, 83, 79, 72, 76, 81, 76, 77, 81, 84, 81]
-    for i in range(int(dur / 0.36)):
+    for i in range(int(dur / 0.48)):
         f = 440 * 2 ** ((notes[i % 16] - 69) / 12)
         t = np.arange(int(SR * 1.4)) / SR
-        put(out, i * 0.36, (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(6 * np.pi * f * t) * np.exp(-t * 6)) * np.exp(-t * 3.2) * 0.05)
+        put(out, i * 0.48, (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(6 * np.pi * f * t) * np.exp(-t * 6)) * np.exp(-t * 3.2) * 0.05)
     n = int(SR * dur)
     out = out[:n]
     k = int(SR * 0.8)
@@ -110,12 +101,12 @@ def plan(story):
     for i, s in enumerate(story["shots"]):
         cur, caps = t + (0 if i == 0 else 0.08), []
         for ln in s.get("lines", []):
-            x = wav(ln["sid"], ln["text"], ln["speed"], 0.03 if ln["who"] == "c" else 0.0)
+            x = wav(ln["vid"])
             cur += ln["gap"]
             sounds.append((cur, x * ln["vol"]))
             caps.append({"who": ln["who"], "html": ln["show"], "t0": 0 if i == 0 and not caps else cur})
             cur += len(x) / SR
-        end = t + s["dur"] if "dur" in s else cur + s.get("tail", 0.45)
+        end = t + s["dur"] if "dur" in s else cur + s.get("tail", 1.0)
         shots.append({"t0": t, "t1": end, "caps": caps, "title": i < story["title_shots"],
                       **{k: s.get(k) for k in ("img", "bg", "card", "label", "shake", "sound", "zoom", "hold", "sfx")}})
         t = end
@@ -131,10 +122,8 @@ def audio(name, story, shots, sounds, total):
         b0 = shots[story["bgm_from"]]["t0"]
         put(a, b0, music_box(total - b0))
     if name == "silence":
-        kids = [(0.05, 32, "わーい！"), (0.75, 32, "キャハハハ！"), (1.55, 32, "こっちだよー！"), (2.4, 32, "まてまてー！"), (3.3, 32, "あははは！")]
-        for at, sid, text in kids:
-            x = wav(sid, text, 1.15, 0.04)
-            put(a, at, far(x), 1.5)
+        for at, vid in [(0.05, "s1"), (1.7, "s2"), (3.1, "s3"), (4.7, "s4")]:
+            put(a, at, far(wav(vid)), 1.4)
         play_end = shots[2]["t0"]
         for at in np.arange(0.2, play_end - 0.15, 0.23):
             put(a, at + rng.uniform(0, 0.08), far(clack(rng, rng.choice([900, 1250, 1600]))), 1.6)
@@ -149,7 +138,7 @@ def audio(name, story, shots, sounds, total):
                 for at in np.arange(s["t0"], s["t1"], 0.13):
                     put(a, at, thump(rng.uniform(70, 95)))
             if s["sfx"] == "found":
-                put(a, s["t0"] + 0.75, far(wav(12, "あ。", 0.9, 0.04)), 1.6)
+                put(a, s["t0"] + 1.1, far(wav("s5")), 1.4)
     return 0.89 * np.tanh(a / 0.89)  # 大きすぎる音を、割れないようになだらかに抑える
 
 

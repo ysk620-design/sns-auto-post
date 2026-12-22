@@ -6,6 +6,7 @@
 import base64
 import json
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -60,23 +61,29 @@ def listen(wav, text, style, key):
         return None, g._error_text(res) if code != 200 else "読めない返事"
 
 
-def make(item, ids, spec, key):
+def speak(voice, text, style, key):
+    """1回読ませる。1分あたりの回数の上限（429）や混雑（503）のときは、間をあけてやり直す。"""
+    for wait in (0, 20, 40, 60):
+        time.sleep(wait)
+        code, res = g._post(f"{g.API}/models/{TTS}:generateContent", {
+            "contents": [{"role": "user", "parts": [{"text": text, "speech_metadata": {"style": style}}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voice}}}}, key)
+        if code not in (429, 503):
+            break
+    return (find_audio(res) if code == 200 else None), f"{code} {g._error_text(res)[:90]}"
+
+
+def make(item, ids, key):
     name, (who, text, style) = item
     takes, log = [], []
-    for voice in (ids[who], spec[who]["fallback"]):
-        for _ in range(2):
-            code, res = g._post(f"{g.API}/models/{TTS}:generateContent", {
-                "contents": [{"role": "user", "parts": [{"text": text, "speech_metadata": {"style": style}}]}],
-                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voice}}}}, key)
-            a = find_audio(res) if code == 200 else None
-            if not a:
-                log.append(f"{name} 失敗 {code} {g._error_text(res)}")
-                continue
-            score, note = listen(a, text, style, key)
-            log.append(f"{name} {score} {json.dumps(note, ensure_ascii=False)}")
-            takes.append((score if score is not None else 5, a))
-        if takes:
-            break  # 声を途中で変えないため、代わりの声は1つも作れなかったときだけ使う
+    for _ in range(2):
+        a, err = speak(ids[who], text, style, key)
+        if not a:
+            log.append(f"{name} 失敗 {err}")
+            continue
+        score, note = listen(a, text, style, key)
+        log.append(f"{name} {score} {json.dumps(note, ensure_ascii=False)}")
+        takes.append((score if score is not None else 5, a))
     if takes:
         (OUT / f"{name}.wav").write_bytes(max(takes, key=lambda x: x[0])[1])
     return log
@@ -90,8 +97,8 @@ def main():
     spec = json.loads((HERE / "voices.json").read_text(encoding="utf-8"))
     ids = cast(spec["cast"], key)
     todo = [x for x in spec["lines"].items() if not (OUT / f"{x[0]}.wav").exists()]
-    with ThreadPoolExecutor(3) as ex:
-        for log in ex.map(lambda x: make(x, ids, spec["cast"], key), todo):
+    with ThreadPoolExecutor(2) as ex:
+        for log in ex.map(lambda x: make(x, ids, key), todo):
             print("\n".join(log), flush=True)
     return 0
 
