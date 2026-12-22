@@ -11,3 +11,5 @@ voice.HERE, voice.OUT = HERE, HERE / "voice"
 
 if __name__ == "__main__":
     sys.exit(voice.main())
+
+# 声は voice/cast.json で指定した、用意された声を使う
