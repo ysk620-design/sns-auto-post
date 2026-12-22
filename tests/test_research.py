@@ -90,3 +90,11 @@ class ResearchTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_pick_reels_orders_by_views_and_skips_images():
+    media = [{"media_type": "IMAGE", "media_product_type": "FEED", "view_count": 99},
+             {"media_type": "VIDEO", "media_product_type": "REELS", "view_count": 5, "id": "a"},
+             {"media_type": "VIDEO", "media_product_type": "REELS", "view_count": 9, "id": "b"},
+             {"media_type": "VIDEO", "media_product_type": "REELS", "id": "c"}]
+    assert [m["id"] for m in research.pick_reels(media, 2)] == ["b", "a"]

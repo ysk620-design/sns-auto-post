@@ -31,6 +31,12 @@ Instagram の「ビジネス発見」の仕組みで、フォロワー数と、�
   インスタの決まりで、1つのアカウントが調べられるハッシュタグは7日間で30個まで。量は控えめにする
   （以前、他アカウントのデータを多く集めてブロックされた）。取れるのはキャプション・いいね数・コメント数・
   種類・日時・URLだけで、投稿者の名前は取れない。分かったことは名前を出さずに傾向だけを書く。
+
+競合のリールの見せ方（冒頭の画面・字幕・テンポ）：
+  mode を "videos" にすると、targets のアカウント（1回5個まで）の最近の投稿 limit 件のうち、再生数の多いリールを
+  3本ずつ選び、公式APIが返す動画（media_url）からコマを抜き出した一覧画像を作って、同じように暗号化する
+  （結果の JSON の sheet が base64 の JPEG）。動画そのものは残さない。画像も分析に使うだけで、
+  投稿・リポジトリ・プルリクエストに載せない。著作権のある音源などで動画が返らない投稿は、理由だけを残す。
 """
 from __future__ import annotations
 
@@ -44,6 +50,7 @@ import secrets
 import subprocess
 import sys
 import tempfile
+import urllib.request
 from datetime import datetime
 from pathlib import Path
 
@@ -56,6 +63,9 @@ MEDIA_FIELDS = "timestamp,media_type,media_product_type,like_count,comments_coun
 MEDIA_FIELDS_VIEWS = MEDIA_FIELDS + ",view_count"
 MAX_TARGETS = 30
 MAX_HASHTAGS = 5
+MAX_VIDEO_TARGETS = 5
+VIDEOS_PER_ACCOUNT = 3
+MAX_VIDEO_BYTES = 200 * 1024 * 1024
 HASHTAG_MEDIA_FIELDS = "id,caption,media_type,like_count,comments_count,permalink,timestamp"
 OAEP = ["-pkeyopt", "rsa_padding_mode:oaep", "-pkeyopt", "rsa_oaep_md:sha256"]
 CIPHER = ["-aes-256-cbc", "-pbkdf2", "-iter", "100000"]
@@ -149,6 +159,50 @@ def collect(client: Client, ig_user_id: str, usernames: list[str], limit: int) -
             accounts.append({"ok": True, **fetch_account(client, ig_user_id, name, limit)})
         except InstagramError as e:
             accounts.append({"ok": False, "username": name, "error": str(e)[:300]})
+    return {"fetched_at": config.now_jst().isoformat(timespec="seconds"), "accounts": accounts}
+
+
+def pick_reels(media: list[dict], n: int = VIDEOS_PER_ACCOUNT) -> list[dict]:
+    """再生数の多い順にリールを n 本選ぶ（再生数が取れないときは、いいね数で比べる）。"""
+    reels = [m for m in media if m.get("media_product_type") == "REELS" or m.get("media_type") == "VIDEO"]
+    return sorted(reels, key=lambda m: (m.get("view_count") or 0, m.get("like_count") or 0), reverse=True)[:n]
+
+
+def contact_sheet(video_url: str) -> bytes:
+    """動画を一時的に落とし、冒頭3秒（0.5秒おき6コマ）と、そのあと（3秒おき12コマ）を並べた1枚の JPEG にする。"""
+    with tempfile.TemporaryDirectory() as tmp:
+        src, out = Path(tmp) / "v.mp4", Path(tmp) / "s.jpg"
+        with urllib.request.urlopen(video_url, timeout=60) as r:
+            src.write_bytes(r.read(MAX_VIDEO_BYTES))
+        pick = "select='if(lt(t,3),isnan(prev_selected_t)+gte(t-prev_selected_t,0.5),gte(t-prev_selected_t,3))'"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf",
+                        f"{pick},scale=270:480:force_original_aspect_ratio=decrease,"
+                        "pad=270:480:(ow-iw)/2:(oh-ih)/2,tile=6x3:padding=6",
+                        "-fps_mode", "vfr", "-frames:v", "1", "-q:v", "4", str(out)],
+                       check=True, capture_output=True, timeout=120)
+        return out.read_bytes()
+
+
+def collect_videos(client: Client, ig_user_id: str, usernames: list[str], limit: int) -> dict:
+    accounts = []
+    for name in usernames[:MAX_VIDEO_TARGETS]:
+        try:
+            profile = _fetch_account(client, ig_user_id, name, limit, MEDIA_FIELDS_VIEWS + ",media_url")
+        except InstagramError as e:
+            accounts.append({"ok": False, "username": name, "error": str(e)[:300]})
+            continue
+        reels = []
+        for m in pick_reels(profile.pop("media")):
+            url = m.pop("media_url", None)
+            if not url:
+                m["sheet_error"] = "media_url が返らない"
+            else:
+                try:
+                    m["sheet"] = base64.b64encode(contact_sheet(url)).decode()
+                except (OSError, subprocess.SubprocessError) as e:
+                    m["sheet_error"] = type(e).__name__  # URL が混じらないよう、種類だけを残す
+            reels.append(m)
+        accounts.append({"ok": any("sheet" in m for m in reels), **profile, "media": reels})
     return {"fetched_at": config.now_jst().isoformat(timespec="seconds"), "accounts": accounts}
 
 
@@ -327,7 +381,11 @@ def run_collect(out_dir: Path) -> int:
         print("::error::トークンが登録されているアカウントがありません")
         return 1
     client = Client(config.get_token(cfg), cfg["ig_user_id"])
-    result = collect(client, cfg["ig_user_id"], usernames, limit)
+    if inputs.get("mode") == "videos":
+        usernames = usernames[:MAX_VIDEO_TARGETS]
+        result = collect_videos(client, cfg["ig_user_id"], usernames, limit)
+    else:
+        result = collect(client, cfg["ig_user_id"], usernames, limit)
     encrypt(gzip.compress(json.dumps(result, ensure_ascii=False).encode()), pub_pem, out_dir)
     ok = sum(1 for a in result["accounts"] if a["ok"])
     _write_meta(out_dir, inputs, pub_pem, len(usernames), ok)
