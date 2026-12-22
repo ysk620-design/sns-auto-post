@@ -1,0 +1,74 @@
+{
+  "account": "kabu_nande",
+  "date": "2027-01-06",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "株の1日の時間割",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "株のなんで？｜時間編",
+      "title": "株にも<br><span class=\"hl\">昼休み</span>がある<br>1日の時間割",
+      "bubble": "15時半で\n閉店します",
+      "head": [
+        "時間",
+        "何が起きる？"
+      ],
+      "items": [
+        {
+          "left": "9:00",
+          "right": "取引スタート",
+          "right_sub": "最初の値段は「寄り付き」",
+          "icon": "a clock with a busy calendar"
+        },
+        {
+          "left": "9:00〜11:30",
+          "right": "午前の部",
+          "right_sub": "「前場（ぜんば）」と呼ぶ",
+          "icon": "a cup of coffee with a small clock"
+        },
+        {
+          "left": "11:30〜12:30",
+          "right": "昼休み",
+          "right_sub": "東証の取引も止まる",
+          "icon": "a bento box with a pair of disposable chopsticks"
+        },
+        {
+          "left": "12:30〜15:30",
+          "right": "午後の部",
+          "right_sub": "「後場（ごば）」と呼ぶ",
+          "icon": "a clock showing three o clock with snacks and tea"
+        },
+        {
+          "left": "15:25〜",
+          "right": "最後の値段を決める準備",
+          "right_sub": "注文だけ受け付ける5分",
+          "icon": "a calendar with a clock"
+        },
+        {
+          "left": "15:30",
+          "right": "取引おわり",
+          "right_sub": "最後の値段は「大引け」",
+          "icon": "a clock showing three thirty"
+        },
+        {
+          "left": "土日・祝日",
+          "right": "お休み",
+          "right_sub": "年末年始も休み",
+          "icon": "a cute character sleeping under a warm blanket"
+        }
+      ],
+      "bg": "A bright modern Japanese office with large windows in the morning",
+      "ask": "昼休み、知ってた？"
+    }
+  ],
+  "caption": "東京の株の市場には、昼休みがあります。11:30から12:30まで、取引が止まります。\n\n✅ 9:00 スタート\n✅ 11:30〜12:30 昼休み\n✅ 15:30 おわり\n\nニュースの「前場」「後場」は、午前の部と午後の部のこと。\n最後の5分は注文だけを集めて、15:30にまとめて最後の値段を決めます。\n\n※東京証券取引所の時間です。夜に取引できるサービスを出している証券会社もあります。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 昼休み、知ってた？\n📌 保存して、次のニュースで使ってね\n👤 ニュースの株の「なんで？」を毎日 → @kabu_nande",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "時間は https://www.jpx.co.jp/faq/others_general.html、15:25〜の仕組みは https://www.jpx.co.jp/equities/trading/domestic/04.html。 確認日 2026-12-23"
+}

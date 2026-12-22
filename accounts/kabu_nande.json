@@ -1,0 +1,40 @@
+{
+  "handle": "kabu_nande",
+  "name": "株のなんで？｜ニュースの株がわかる",
+  "ig_user_id": "",
+  "token_secret": "IG_TOKEN_KABU_NANDE",
+  "enabled": false,
+  "post_hour_jst": 21,
+  "post_window_hours": 3,
+  "series": "株のなんで？",
+  "reel": {
+    "enabled": false,
+    "delay_days": 1,
+    "post_hour_jst": 12,
+    "post_window_hours": 3,
+    "share_to_feed": false
+  },
+  "theme": {
+    "main": "#1f1d2b",
+    "base": "#fffbea",
+    "accent": "#ffc800",
+    "accent_soft": "#ffe680",
+    "muted": "#8d8a99",
+    "ink": "#1f1d2b",
+    "hot": "#e8352e"
+  },
+  "matome_follow": "フォローで、株の「なんで？」を毎日",
+  "reel_follow": "株の「なんで？」が毎日わかる",
+  "reel_save": "保存して次のニュースで使ってね",
+  "art": {
+    "style": "clay",
+    "backgrounds": [
+      "A clean Tokyo business district street with glass buildings at golden hour",
+      "A bright modern Japanese office with large windows in the morning",
+      "A cozy modern cafe with a laptop and coffee on a wooden table near the window"
+    ]
+  },
+  "reel_only_seconds": [
+    7
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "account": "kabu_nande",
+  "date": "2027-01-05",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "株アプリで最初につまずく言葉8選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "株のなんで？｜アプリ編",
+      "title": "株アプリで<br>最初につまずく<br><span class=\"hl\">言葉</span>8選",
+      "bubble": "押す前に\n知りたかった",
+      "head": [
+        "画面の言葉",
+        "つまり"
+      ],
+      "items": [
+        {
+          "left": "成行",
+          "right": "いくらでもいいから今買う",
+          "right_sub": "思ったより高く買うことも",
+          "icon": "a character pointing at a laptop screen"
+        },
+        {
+          "left": "指値",
+          "right": "この値段までなら買う",
+          "right_sub": "高いままなら買えない",
+          "icon": "a blank price tag label on a string"
+        },
+        {
+          "left": "約定",
+          "right": "売り買いが成立した",
+          "right_sub": "「やくじょう」と読む",
+          "icon": "a handshake between two people"
+        },
+        {
+          "left": "単元",
+          "right": "100株のひとまとまり",
+          "right_sub": "ふつうはこの単位で買う",
+          "icon": "a stack of small boxes"
+        },
+        {
+          "left": "買付余力",
+          "right": "いま使える残りのお金",
+          "right_sub": "入金した額とは違うことも",
+          "icon": "an open wallet with some coins"
+        },
+        {
+          "left": "評価額",
+          "right": "いま売ったらいくらか",
+          "right_sub": "毎日変わる",
+          "icon": "a bar chart with a magnifying glass"
+        },
+        {
+          "left": "含み損",
+          "right": "まだ売っていない損",
+          "right_sub": "売ると本当の損になる",
+          "icon": "a character shrugging under a rain cloud"
+        },
+        {
+          "left": "損切り",
+          "right": "損が小さいうちに売る",
+          "right_sub": "「そんぎり」と読む",
+          "icon": "a pair of scissors"
+        }
+      ],
+      "bg": "A cozy modern cafe with a laptop and coffee on a wooden table near the window",
+      "ask": "どれで止まった？"
+    }
+  ],
+  "caption": "証券アプリを開いて、最初の画面で閉じた人へ。\nむずかしいのは株ではなく、言葉の方かもしれません。\n\n✅ 成行＝値段を決めずに今すぐ買う\n✅ 指値＝「この値段」と決めて待つ\n✅ 含み損＝まだ売っていない損\n\n成行は、値動きが大きいときに思ったより高く買ってしまうことがあります。\n100株でなく1株から買えるサービスを出している証券会社もあります。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 どれで止まった？\n📌 保存して、次のニュースで使ってね\n👤 ニュースの株の「なんで？」を毎日 → @kabu_nande",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "売買単位は100株（https://www.jpx.co.jp/equities/improvements/unit/02.html）。用語は一般的な説明。ここに実体験を一言（アプリで迷った言葉） 確認日 2026-12-23"
+}

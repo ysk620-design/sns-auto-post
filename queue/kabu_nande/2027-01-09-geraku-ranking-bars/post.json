@@ -1,0 +1,80 @@
+{
+  "account": "kabu_nande",
+  "date": "2027-01-09",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "日経平均 1日で大きく下げた日ランキング",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "株のなんで？｜歴史編",
+      "title": "日経平均<br><span class=\"hl\">1日で下げた日</span><br>ワースト7",
+      "bubble": "3つが\n同じ月",
+      "big_label": "100万円分なら、1日で",
+      "big": "約15<small>万円</small>減",
+      "items": [
+        {
+          "name": "1987年10月20日",
+          "value": "-14.90%",
+          "num": 14.9,
+          "note": "ブラックマンデー",
+          "icon": "a character covering its ears next to a wall"
+        },
+        {
+          "name": "2024年8月5日",
+          "value": "-12.40%",
+          "num": 12.4,
+          "note": "円高と米景気の不安",
+          "icon": "a confused character with a sweat drop"
+        },
+        {
+          "name": "2008年10月16日",
+          "value": "-11.41%",
+          "num": 11.41,
+          "note": "リーマン・ショック後",
+          "icon": "a big city skyline with tall buildings"
+        },
+        {
+          "name": "2011年3月15日",
+          "value": "-10.55%",
+          "num": 10.55,
+          "note": "東日本大震災の直後",
+          "icon": "a character with a hand on its heart"
+        },
+        {
+          "name": "1953年3月5日",
+          "value": "-10.00%",
+          "num": 10.0,
+          "note": "スターリン暴落",
+          "icon": "a folded newspaper"
+        },
+        {
+          "name": "2008年10月10日",
+          "value": "-9.62%",
+          "num": 9.62,
+          "note": "リーマン・ショック後",
+          "icon": "a big city skyline with tall buildings"
+        },
+        {
+          "name": "2008年10月24日",
+          "value": "-9.60%",
+          "num": 9.6,
+          "note": "リーマン・ショック後",
+          "icon": "a big city skyline with tall buildings"
+        }
+      ],
+      "note": "※終値の下落率。日本経済新聞社「日経平均プロフィル」（2026年12月確認）",
+      "bg": "A clean Tokyo business district street with glass buildings at golden hour",
+      "ask": "覚えている日はある？"
+    }
+  ],
+  "caption": "日経平均が1日でいちばん下げたのは、1987年10月20日の-14.90%。100万円分持っていたら、1日で約15万円減った計算です。\n\n✅ 1位 1987年 ブラックマンデーの翌日\n✅ 2位 2024年8月5日 -12.40%\n✅ 上位7つのうち3つは、2008年10月に集中\n\n大きく下げる日は、続けて来ることがあります。\nニュースで「歴史的な下げ」と聞いたら、この表と比べてみてください。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 覚えている日はある？\n📌 保存して、次のニュースで使ってね\n👤 ニュースの株の「なんで？」を毎日 → @kabu_nande",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "数字は https://indexes.nikkei.co.jp/nkave/archives/record?select=4 の下落率上位。100万円×14.90%＝14.9万円。理由の一言は一般に言われているもの。 確認日 2026-12-23"
+}
