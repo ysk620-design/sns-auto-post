@@ -1,0 +1,61 @@
+"""恋愛の選ぶ・診断型アカウント（準備中）の試作の絵を作る。GitHub Actions で動かす。
+
+絵は大人（30歳前後）・ふつうの服・肌を見せない。ドキッとさせるのは言葉と場面で、絵は恋愛漫画の範囲にとどめる。
+"""
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[1]))
+from autopost import imagegen  # noqa: E402
+
+STYLE = ("elegant modern romance webtoon illustration for adults, clean fine lines, soft cinematic night lighting in deep "
+         "wine red, navy and warm gold, tasteful and wholesome")
+CAST = ("a Japanese man aged about 32 with short black hair, dark navy coat and white shirt; "
+        "a Japanese woman aged about 30 with shoulder-length dark brown hair, beige coat and wine-red knit sweater. "
+        "Both are clearly mature adults and fully clothed in winter outfits")
+GRID = ("A page laid out as a strict grid of 2 columns and 3 rows: exactly 6 equal rectangular panels, each wider than tall "
+        "(3:2), separated by plain white gutters of equal width. Style for every panel: " + STYLE + ". No speech bubbles. "
+        "Do not depict any real person or brand. Same two characters in every panel: " + CAST + ".\n")
+
+
+def panels(items):
+    return GRID + "\n".join(f"Panel {i}: {d}." for i, d in enumerate(items, 1))
+
+
+JOBS = {
+    "shuden": ("1:1", "2K", panels([
+        "at a quiet station gate at night, the man looks at her earnestly, hands in his coat pockets",
+        "the two walk side by side along a street lit by lamps, taking the long way home",
+        "the two sit across a table in an all-night cafe with coffee, laughing",
+        "the man holds out his scarf to her in the cold night air, breath visible",
+        "close-up of the man glancing back over his shoulder with a slightly lonely expression, city lights behind",
+        "close-up of a hand lightly holding the sleeve of the other person's coat",
+    ])),
+    "shigusa": ("1:1", "2K", panels([
+        "the man in a shirt loosening his necktie after work, looking away",
+        "the man rolling up his shirt sleeve to the elbow at a desk",
+        "the man driving at night with both eyes on the road, one hand on the wheel, city lights outside",
+        "the man taking off his glasses at a desk, tired soft smile",
+        "the man resting his chin on his hand at a cafe table, listening and smiling at the viewer",
+        "the man offering his coat to the woman on a chilly street",
+    ])),
+    "kaori": ("3:2", "2K",
+              "A sprite sheet of 6 separate generic perfume bottles with original unbranded designs in an invisible grid of "
+              "3 columns and 2 rows on a plain pure white background, each alone and centered with wide white space, "
+              "photorealistic luxury product render. In reading order: 1. round clear bottle with white soap-like bubbles "
+              "beside it. 2. frosted white bottle with cotton flowers. 3. square dark amber bottle with sandalwood pieces. "
+              "4. pale gold bottle with vanilla pods. 5. light green bottle with fig and citrus slices. "
+              "6. deep wine-red bottle with a dark rose."),
+    "kyori": ("3:2", "2K",
+              "Two people standing far apart in strict side profile facing each other on a plain pure white background: on "
+              "the far left " + CAST.split(";")[0] + ", facing right; on the far right a Japanese woman aged about 30 with "
+              "shoulder-length dark brown hair and a wine-red knit sweater, facing left. Both shown from the waist up, same "
+              "scale, arms at their sides, calm shy expressions, wide empty white space between them, nothing else. "
+              "Elegant modern romance webtoon illustration, clean fine lines, clearly mature adults, fully clothed."),
+}
+
+for name, (aspect, size, prompt) in JOBS.items():
+    out = HERE / "art" / f"{name}.jpg"
+    if not out.exists():
+        imagegen.generate(prompt, out, aspect=aspect, size=size, kind="comic", models=["gemini-nano-banana-2.1"])
