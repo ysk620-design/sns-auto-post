@@ -1,0 +1,57 @@
+{
+  "account": "risei_test",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "彼の部屋、どの香りで帰れなくなる？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "彼の部屋<br><span class=\"hl\">どの香りで沼る？</span>",
+      "tag": "香り編",
+      "look": "photo",
+      "ask": "ドアを開けて負けるのは？",
+      "items": [
+        {
+          "label": "「もう一杯<br>だけ飲む？」",
+          "sub": "いれたてコーヒー",
+          "art": "freshly brewed coffee in a dark ceramic cup with steam, coffee beans"
+        },
+        {
+          "label": "ちゃんと<br>生活してる",
+          "sub": "柔軟剤",
+          "art": "neatly folded clean white towels with a sprig of lavender"
+        },
+        {
+          "label": "話が<br>終わらない",
+          "sub": "木と古い本",
+          "art": "old hardcover books stacked on a dark wooden shelf with warm light"
+        },
+        {
+          "label": "照明が<br>ちょっと暗い",
+          "sub": "バニラの<br>キャンドル",
+          "art": "a lit candle in a plain amber glass jar with vanilla pods beside it"
+        },
+        {
+          "label": "冬なのに<br>空気が軽い",
+          "sub": "ゆずと柑橘",
+          "art": "fresh yuzu citrus fruits with green leaves, one cut open"
+        },
+        {
+          "label": "もう家族",
+          "sub": "2日目のカレー",
+          "art": "a pot of thick Japanese curry with steam, a wooden ladle"
+        }
+      ]
+    }
+  ],
+  "caption": "ドアが開いた瞬間、もう勝負はついてる。\n彼の部屋、何番の香りだったら帰りたくなくなる？\n\n①を選んだ人：理由をつけて長居したい「あと30分」タイプ\n②を選んだ人：生活力にときめく「将来を見てる」タイプ\n③を選んだ人：知らない話を聞きたい「知性に弱い」タイプ\n④を選んだ人：雰囲気に流される自覚がある「確信犯」タイプ\n⑤を選んだ人：居心地のよさで選ぶ「長く続く恋」タイプ\n⑥を選んだ人：恋をとばして家族になる「おかわり」タイプ\n\n自分の部屋は何番に近い？コメントで教えて。\n\n※遊びの診断です。当たってたら教えてください",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#ルームフレグランス",
+    "#香り",
+    "#おうちデート"
+  ],
+  "review_notes": "診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}

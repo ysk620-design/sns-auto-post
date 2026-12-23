@@ -1,0 +1,50 @@
+{
+  "account": "risei_test",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "23時のLINE、どれが来たら会いに行く？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "23時のLINE<br><span class=\"hl\">どれで会いに行く？</span>",
+      "tag": "夜ふかし編",
+      "ask": "既読をつけたら負けなのは？",
+      "items": [
+        {
+          "label": "「起きてる？」",
+          "art": "the man leaning on a balcony rail at night in a coat, looking at his phone, city lights behind"
+        },
+        {
+          "label": "「いま近くにいる」",
+          "art": "the man standing under a street lamp outside an apartment building, phone in hand"
+        },
+        {
+          "label": "「声だけ聞きたい」",
+          "art": "the man sitting by a window at night in a knit sweater, phone held to his ear, gentle expression"
+        },
+        {
+          "label": "「初詣、まだ？」",
+          "art": "a quiet Japanese shrine approach at night with warm paper lanterns, the man waiting in a scarf"
+        },
+        {
+          "label": "「ラーメン行こ」",
+          "art": "a steaming bowl of ramen on the counter of a tiny late-night ramen shop, the man smiling beside it"
+        },
+        {
+          "label": "送信取り消し",
+          "art": "close-up of the woman in a sweater staring at her glowing phone in a dark room, wide-eyed"
+        }
+      ]
+    }
+  ],
+  "caption": "あけましておめでとうございます。\n新年1問目。23時、好きな人からこれが来たら？\n\n①を選んだ人：3文字で全部察する「深読み」タイプ\n②を選んだ人：もう靴を履いてる「行動が先」タイプ\n③を選んだ人：電話を切れなくなる「声フェチ」タイプ\n④を選んだ人：理由があると動ける「口実がほしい」タイプ\n⑤を選んだ人：恋より先に食欲が勝つ「いちばん長続きする」タイプ\n⑥を選んだ人：消された中身を朝まで考える「沼の住人」タイプ\n\n何番が来たら起き上がる？コメントで教えて。本当に送ってほしい人には、この投稿を送ってみて。\n\n※遊びの診断です。当たってたら教えてください",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#LINE",
+    "#片思い",
+    "#心理テスト"
+  ],
+  "review_notes": "診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}
