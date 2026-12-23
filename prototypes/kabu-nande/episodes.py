@@ -42,7 +42,7 @@ def clue(no, mid, figure, vid, show, tail=0.9):
 
 
 def answer(mid, figure, vid, show, last="x1", last_show="保存して、次のニュースで", box="📌 保存して、次のニュースで"):
-    return {"html": f'<div class="tag y">答え</div><div class="mid">{mid}</div>{figure}<div class="cap box" data-c="1">{box}<br><small>フォローで「なんで？」が毎日わかる</small></div>',
+    return {"html": f'<div class="tag y">答え</div><div class="mid">{mid}</div>{figure}<div class="cap box" data-c="1">{box}<br><small>フォローで、株ニュースが毎日わかる</small></div>',
             "lines": [(vid, show, 0.2), (last, last_show, 0.35)], "sfx": "ding", "tail": 1.6}
 
 
@@ -56,7 +56,7 @@ EPISODES = {
         {"html": '<div class="tag">手がかり②</div><div class="mid">株価が高い会社ほど<br><b>強く効く</b></div>' + bars((400, RED, "500円", "株価5万円が<br>1%動くと"), (4, GRAY, "5円", "株価500円が<br>1%動くと")),
          "lines": [("k6", "株価が高い会社ほど、強く効く", 0.2), ("k7", "同じ1%でも、大きさが100倍違う", 0.3)], "sfx": "pop"},
         clue("③", "数社が大きく上がると<br><b>全体も上がって見える</b>", dots(100, 30, "#5b8fd6") + '<div class="cap"><em style="color:#e8352e">●</em> 上がった　<em style="color:#5b8fd6">●</em> 下がった<br><small>（イメージ）</small></div>',
-             "k8", "数社だけでも、平均は上がる", 1.0),
+             "k8", "全体も、上がって見える", 1.0),
         answer("日経平均は<br><b>「日本の株ぜんぶ」<br>ではない</b>", icon(IDEA), "k9", "日本の株ぜんぶ、ではない", "k10", "保存して、次のニュースで", "次は「TOPIX」も見てみよう"),
     ],
     # 過去最高の利益。でも、株価は下がった
@@ -94,8 +94,8 @@ EPISODES = {
     "stopyasu": [
         hook("悪いニュースが出た！", "この株、いますぐ", '<div class="big blue jp">売りたい！</div>', "a-character-sweating-with-a-speech-bubble", "s1", "この株、いますぐ売りたい！"),
         demo("ボタンを押しても", "売れない", "a-confused-character-with-a-sweat-drop", "s2", "でも、売れない"),
-        clue("①", "1日に下がれる幅は<br><b>決まっている</b>", bars((420, GRAY, "1,000円", "きのうの終わり"), (294, BLUE, "700円", "きょうの下限")) + '<div class="cap"><small>（1,000円なら300円まで）</small></div>', "s3", "1日に下がれる幅は決まっている"),
-        clue("②", "みんなが売りたくて<br><b>買う人がいない</b>", dots(100, 3, "#5b8fd6") + '<div class="cap"><em style="color:#5b8fd6">●</em> 売りたい人　<em style="color:#e8352e">●</em> 買いたい人<br><small>（イメージ）</small></div>', "s4", "売りたい人だらけ"),
+        clue("①", "1日に下がっていい幅は<br><b>決まっている</b>", bars((420, GRAY, "1,000円", "きのうの終わり"), (294, BLUE, "700円", "きょうの下限")) + '<div class="cap"><small>（1,000円なら300円まで）</small></div>', "s3", "下がっていい幅は、決まっている"),
+        clue("②", "みんなが売りたくて<br><b>買う人がいない</b>", dots(100, 3, "#5b8fd6") + '<div class="cap"><em style="color:#5b8fd6">●</em> 売りたい人　<em style="color:#e8352e">●</em> 買いたい人<br><small>（イメージ）</small></div>', "s4", "売りたい人だらけ、買う人がいない"),
         clue("③", "売れ残ったまま<br><b>その日が終わる</b>ことも", '<div class="row"><div>15:30<small>取引おわり</small></div>→<div class="off">まだ<small>売れてない</small></div></div>' + icon("a-line-of-cute-characters-waiting"), "s5", "売れ残ったまま、終わることも"),
         answer("これが<b>「ストップ安」</b><br>買う人がいて<br>はじめて売れる", icon(IDEA), "s6", "買う人がいて、はじめて売れる"),
     ],
@@ -105,7 +105,7 @@ EPISODES = {
         demo("受け取りは", "約16万円", WOW, "z2", "でも、受け取りは約16万円"),
         clue("①", "もうけから約20%の<br><b>税金</b>が引かれる", '<div class="stack"><div style="height:480px;font-size:76px">手元に残る<br>約15万9千円</div><div style="height:140px;background:#2f6fc4;color:#fff">税金 約4万1千円</div></div><div class="cap"><small>（税率 20.315%）</small></div>', "z3", "もうけから、約20%の税金"),
         clue("②", "税金がかかるのは<br><b>もうけの分だけ</b>", '<div class="stack"><div style="height:140px;background:#e8352e;color:#fff">もうけ 20万円 ← 税金</div><div style="height:480px;font-size:76px">元のお金 100万円<br>税金なし</div></div>', "z4", "かかるのは、もうけの分だけ"),
-        clue("③", "自動で引かれるから<br><b>気づきにくい</b>", icon("a-payslip-with-scissors-cutting-it") + '<div class="cap">「特定口座・源泉徴収あり」なら<br>売ったときに自動で引かれる</div>', "z5", "自動で引かれると、気づきにくい"),
+        clue("③", "自動で引かれる口座だと<br><b>気づきにくい</b>", icon("a-payslip-with-scissors-cutting-it") + '<div class="cap">「特定口座・源泉徴収あり」なら<br>売ったときに自動で引かれる</div>', "z5", "自動で引かれると気づきにくい"),
         answer("もうけは<b>8割</b>で考える", '<div class="row"><div>ふつうの口座<small>20万円 → 約16万円</small></div></div><div class="row" style="margin-top:24px"><div class="y">NISA<small>20万円 → 20万円</small></div></div><div style="height:30px"></div>', "z6", "NISAなら、この税金はゼロ"),
     ],
     # 配当をもらえる権利。でも次の日、株価が下がった

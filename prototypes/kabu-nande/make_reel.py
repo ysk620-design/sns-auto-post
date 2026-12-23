@@ -19,7 +19,7 @@ HERE = Path(__file__).resolve().parent
 spec = importlib.util.spec_from_file_location("drama_reel", HERE.parent / "iikae-drama" / "make_reel.py")
 base = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(base)
-base.HERE = HERE
+base.HERE, base.LIMIT = HERE, {}  # LIMIT は育児の話だけの決まり（番号が重なると声が途中で切れる）
 sys.path.insert(0, str(HERE))
 from episodes import EPISODES  # noqa: E402
 
@@ -45,7 +45,7 @@ CSS = """*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overfl
 .demo{font-size:190px;font-weight:900;line-height:1.2;background:#1f1d2b;color:#ffc800;display:inline-block;padding:0 70px 20px;border-radius:30px;margin-bottom:30px}
 .sc img{width:500px;border-radius:50%;margin-top:24px}.tag{display:inline-block;font-size:60px;font-weight:900;background:#1f1d2b;color:#ffc800;padding:12px 50px;border-radius:99px;margin-bottom:28px}.tag.y{background:#e8352e;color:#fff}.tag.y~img{width:360px}
 .dots{display:grid;grid-template-columns:repeat(10,1fr);gap:15px;width:560px;margin:26px auto 16px}.dots i{aspect-ratio:1;border-radius:50%}
-.cap{font-size:58px;font-weight:700;line-height:1.4}.cap em{font-style:normal}.cap small{font-size:40px;color:#6b6878}.cap.box small{color:#1f1d2b}.cap.box{background:#ffc800;border-radius:24px;padding:18px;margin-top:20px}
+.cap{font-size:58px;font-weight:700;line-height:1.4}.cap em{font-style:normal}.cap small{font-size:40px;color:#6b6878}.cap.box small{color:#1f1d2b;font-size:46px}.cap.box{background:#ffc800;border-radius:24px;padding:18px;margin-top:20px}
 .bars{display:flex;justify-content:center;gap:120px;height:730px;align-items:flex-end}.bars div{width:360px}.bars u{display:block;border-radius:16px 16px 0 0;transform-origin:bottom}.bars b{font-size:92px;font-weight:900;display:block;white-space:nowrap}.bars span{font-size:46px;white-space:nowrap;font-weight:700;line-height:1.4;display:block}
 .big.jp{font-size:168px}.blue.jp{font-size:150px}.bars.n3{gap:36px}.bars.n3 div{width:290px}.bars.n3 b{font-size:70px}
 .row{display:flex;justify-content:center;align-items:center;gap:26px;margin-top:44px;font-size:76px;font-weight:900}.row div{background:#fff;border:6px solid #1f1d2b;border-radius:28px;padding:26px 30px;line-height:1.3}.row div small{display:block;font-size:46px;font-weight:700}.row div.y{background:#ffc800}.row div.off{border-color:#c9c5d3;color:#8d8a99;background:#f1eff5}
