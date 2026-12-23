@@ -1,0 +1,50 @@
+{
+  "account": "risei_test",
+  "date": "2026-12-27",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "終電を逃した夜、どれに負ける？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "終電を逃した夜<br><span class=\"hl\">どれに負ける？</span>",
+      "tag": "直感で1つだけ",
+      "ask": "あなたは何番で負ける？",
+      "items": [
+        {
+          "label": "「まだ帰したくない」",
+          "art": "the man looks at the woman earnestly at a quiet station gate at night, hands in his coat pockets"
+        },
+        {
+          "label": "「遠回りして送るよ」",
+          "art": "the two walk side by side along a street lit by lamps"
+        },
+        {
+          "label": "「始発まで話そ」",
+          "art": "the two sit across a table in an all-night cafe with coffee, laughing"
+        },
+        {
+          "label": "「寒いでしょ、これ」",
+          "art": "the man holds out his scarf to her in the cold night air"
+        },
+        {
+          "label": "「…ほんとに帰る？」",
+          "art": "the man glancing back over his shoulder with a slightly lonely expression, city lights behind"
+        },
+        {
+          "label": "無言で袖をつかむ",
+          "art": "close-up of a hand lightly holding the sleeve of the other person's coat"
+        }
+      ]
+    }
+  ],
+  "caption": "終電、行っちゃった。\nこの中で、いちばん理性が危ないのは何番？\n\n①を選んだ人：まっすぐ言われると弱い「直球に即落ち」タイプ\n②を選んだ人：帰り道の時間が本番だと思ってる「余韻」タイプ\n③を選んだ人：話が合う人を好きになる「会話で恋する」タイプ\n④を選んだ人：さりげない優しさを見逃さない「気づき上手」タイプ\n⑤を選んだ人：相手の寂しそうな顔に勝てない「ほっとけない」タイプ\n⑥を選んだ人：言葉より行動を信じる「不意打ちに弱い」タイプ\n\n番号だけでいいのでコメントで教えて。好きな人に送って、同じ番号か確かめてみて。\n\n※遊びの診断です。当たってたら教えてください",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#心理テスト",
+    "#胸キュン",
+    "#終電"
+  ],
+  "review_notes": "【当たり狙い】診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}
