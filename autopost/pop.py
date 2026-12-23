@@ -8,7 +8,9 @@ layout:
          items（6〜12行。各行 {left, right, left_sub, right_sub, ng, icon}） / rank（true で上位3つにメダル） /
          arrow（false で → を出さない） / note / follow / bg
   tiles  絵のマス目（日本と海外の比べっこなど）。title / kicker / bubble / sub / cols（2か3） /
-         tiles（4〜12個。各 {label, icon, a, b}） / summary（{label, big}） / note / follow / bg
+         tiles（4〜12個。各 {label, icon, a, b}） / summary（{label, big}） / note / follow / bg /
+         pic_side（true で絵を左に大きく、右に a を小さく・b を赤い大きな字にする。cols は 2 にして、
+         b は <br> で1行8文字までに区切る。「どれを選ぶ？」と選ばせる回に使う）
   podium 表彰台＋横棒のランキング（数字の大きさを棒で見せる）。title / kicker / bubble / sub / big / big_label /
          items（6〜9個。各 {name, value, num, icon, note}。num は棒の長さに使う数（例 50.8）。上位3つは表彰台、
          4位からは横棒） / note / follow / bg / ask
@@ -153,7 +155,8 @@ def tiles(b, i: int, s: dict) -> str:
         summary = (f'<div class="ppsum"><span>{esc(sm.get("label", ""))}</span>'
                    f'<b>{esc(sm["big"])}</b></div>')
     note = f'<p class="ppnote box">{esc(s["note"])}</p>' if s.get("note") else ""
-    body = f'<div class="pptiles fitbox" style="--cols:{cols}">{cells}</div>{summary}{note}'
+    side = " side" if s.get("pic_side") else ""
+    body = f'<div class="pptiles{side} fitbox" style="--cols:{cols}">{cells}</div>{summary}{note}'
     return _frame(b, s, "tiles", _head(b, s) + body + _foot(b, s, s.get("ask") or "知ってたのはいくつ？"))
 
 
