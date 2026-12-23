@@ -154,7 +154,7 @@ def build_html(data: dict, cfg: dict) -> str:
             f'<section class="pick" style="{css_vars}"><div class="w">'
             f'<div class="k"><b>{esc(cfg.get("series", ""))}</b>{pr}{tag}</div><h1>{esc(s["title"])}</h1>{body}'
             f'<div class="f">{esc(s.get("ask") or "あなたは何番？")}'
-            f'<small>コメントで番号を教えて ｜ 選んだ番号の診断は本文に</small></div></div></section></body></html>')
+            f'<small>番号をコメントで教えて ｜ 診断は本文に ｜ 毎晩{cfg["post_hour_jst"]}時に1問</small></div></div></section></body></html>')
 
 
 OVER_JS = """() => [...document.querySelectorAll('h1,.t,.x,.f')]
