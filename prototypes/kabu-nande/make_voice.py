@@ -38,7 +38,7 @@ def make(item, ids, key):
     """1行を読ませて採点し、点が低いときだけ、もう一度読ませて良い方を残す。"""
     name, (who, text, style) = item
     best, log = None, []
-    for _ in range(3):
+    for _ in range(2):
         audio, err = speak(ids[who], text, style, key)
         if not audio:
             log.append(f"{name} 失敗 {err}")
