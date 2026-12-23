@@ -23,7 +23,29 @@ def panels(items):
     return GRID + "\n".join(f"Panel {i}: {d}." for i, d in enumerate(items, 1))
 
 
+OUTFIT = ("A page laid out as a strict grid of 3 columns and 2 rows: exactly 6 equal rectangular panels, each taller than wide "
+          "(2:3), separated by plain white gutters of equal width. Style for every panel: " + STYLE + ", fashion lookbook, "
+          "one full-body standing figure from head to shoes, small in the frame with space above the head. No speech bubbles. "
+          "Do not depict any real person or brand. The person is a clearly mature adult in modest, non-revealing clothes, "
+          "natural relaxed pose. ")
+
 JOBS = {
+    "fuku-josei": ("1:1", "2K", OUTFIT + "The same Japanese woman aged about 30 with shoulder-length dark brown hair:\n" + "\n".join([
+        "Panel 1: a loose cream knit sweater and a long skirt, hands hidden in the sleeves.",
+        "Panel 2: an elegant long-sleeved, high-necked, ankle-length black dress at a restaurant entrance.",
+        "Panel 3: a smart grey pantsuit and glasses, holding a folder.",
+        "Panel 4: an oversized hoodie and wide sweatpants, holding a mug.",
+        "Panel 5: a full-body fluffy green dinosaur costume, proud pose, comical.",
+        "Panel 6: no person at all: a clothing-shop fitting room with its heavy red curtain completely closed, a spotlight on it.",
+    ])),
+    "fuku-dansei": ("1:1", "2K", OUTFIT + "The same Japanese man aged about 32 with short black hair:\n" + "\n".join([
+        "Panel 1: a white shirt with sleeves rolled to the elbow and dark trousers.",
+        "Panel 2: a black turtleneck and a long coat.",
+        "Panel 3: a sharp navy three-piece suit, adjusting his cuff.",
+        "Panel 4: a knit sweater and an apron in a kitchen, holding a frying pan.",
+        "Panel 5: a full suit of samurai armour on a city street, proud pose, comical.",
+        "Panel 6: a T-shirt and knee-length shorts in heavy falling snow, shivering with a brave smile, comical.",
+    ])),
     "shuden": ("1:1", "2K", panels([
         "at a quiet station gate at night, the man looks at her earnestly, hands in his coat pockets",
         "the two walk side by side along a street lit by lamps, taking the long way home",
