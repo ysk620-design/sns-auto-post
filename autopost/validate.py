@@ -27,7 +27,7 @@ LAYOUT_FIELDS = {
     "matome": ({"title", "items"}, {"kicker", "sub", "head", "note", "big", "big_label", "rank", "follow"}),
     "pop": ({"title", "items"}, {"kicker", "bubble", "sub", "big", "big_label", "head", "rank", "arrow", "note",
                                  "follow", "bg", "ask", "tag"}),
-    "tiles": ({"title", "tiles"}, {"kicker", "bubble", "sub", "cols", "summary", "note", "follow", "bg", "ask", "tag"}),
+    "tiles": ({"title", "tiles"}, {"kicker", "bubble", "sub", "cols", "pic_side", "summary", "note", "follow", "bg", "ask", "tag"}),
     "tier": ({"title", "tiers"}, {"kicker", "bubble", "sub", "note", "follow", "bg", "ask", "tag"}),
     "podium": ({"title", "items"}, {"kicker", "bubble", "sub", "big", "big_label", "note", "follow", "bg", "ask", "tag"}),
     "tree": ({"title", "stages", "routes"}, {"kicker", "bubble", "sub", "big", "big_label", "unit", "note", "follow", "bg", "ask", "tag"}),
@@ -278,6 +278,10 @@ def _check_pop(i: int, layout: str, s: dict, errors: list[str]) -> None:
             _short(t.get("a"), 14, f"{w}の a", errors)
             _short(t.get("b"), 26, f"{w}の b", errors)
             _check_art_text(t.get("icon"), f"{w}の icon", errors)
+        if "pic_side" in s and not isinstance(s["pic_side"], bool):
+            errors.append(f"{where}: pic_side は true か false にしてください")
+        if s.get("pic_side") is True and s.get("cols") != 2:
+            errors.append(f"{where}: pic_side を使うときは cols を 2 にしてください")
         if "cols" in s and s["cols"] not in (2, 3):
             errors.append(f"{where}: cols は 2 か 3 にしてください")
         sm = s.get("summary")

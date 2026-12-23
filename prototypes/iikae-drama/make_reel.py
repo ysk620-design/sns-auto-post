@@ -51,6 +51,40 @@ STORIES = {
         {"art": "found-3", "dur": 1.8, "shake": 8, "lines": [say("p", "s8", "あーーっ！", 0.1)]},
         {"art": "found-5", "tail": 2.4, "label": "おうちでは、何されてた？<br>コメントで教えて", "lines": [say("c", "s9", "えへへ", 0.4)], "note": "静かなときは、だいたいやってる"},
     ]},
+    "okashi": {"title": "呼んでも来ない子が<br><b>1秒で来る音</b>", "title_shots": 99, "bgm_from": 5, "shots": [
+        {"img": 1, "tail": 1.1, "sfx": "blocks", "lines": [say("p", "k1", "おかたづけ、してー！", 0.1)], "after": "（聞こえてない）"},
+        {"img": 2, "tail": 1.5, "sfx": "rustle", "lines": [say("p", "k2", "今のうちに…", 0.3)], "after": "カサッ"},
+        {"img": 3, "dur": 1.1, "shake": 10, "sound": "ピクッ！", "sfx": "ping"},
+        {"img": 4, "lines": [say("c", "k3", "なにたべてるの？", 0.4)]},
+        {"img": 5, "lines": [say("p", "k4", "…なんにも？", 0.5)]},
+        {"img": 6, "cap": "mid", "tail": 2.6, "note": "正解：お菓子の「カサッ」", "label": "おうちは、何の音で来る？<br>来ないときの言いかえは本文へ",
+         "lines": [say("c", "k5", "チョコのにおい、する！", 0.3)]},
+    ]},
+    "omocha": {"title": "「買って！」で大泣き…<br><b>言い方を変えた結果</b>", "title_shots": 2, "bgm_from": 3, "shots": [
+        {"img": 1, "cap": "foot", "shake": 4, "tail": 0.3, "lines": [say("c", "o1", "買って、買ってー！", 0.05), say("p", "o2", "買わないって<br>言ったでしょ！", 0.2)]},
+        {"img": 2, "shake": 8, "tail": 0.2, "lines": [say("c", "b5", "うわーん！", 0.05, 0.75)]},
+        {"img": 3, "dur": 1.1, "cap": "hi", "card": "〜 次の週 〜"},
+        {"img": 3, "label": "① お店に入る前に、約束", "lines": [say("p", "o3", "今日は、見るだけの日だよ"), say("c", "o4", "はーい！", 0.5)]},
+        {"img": 4, "label": "② 先に「欲しい」を受けとめる", "lines": [say("p", "o5", "かっこいいね。欲しいよね"), say("c", "o6", "うん、ほしい", 0.5)]},
+        {"img": 5, "label": "③ 「ダメ」のかわりに、残す", "sfx": "shutter", "lines": [say("p", "o7", "写真とって、お誕生日<br>リストに入れよっか！"), say("c", "o8", "やったー！", 0.6)]},
+        {"img": 6, "dur": 4.0, "label": "保存して、次の買い物でつかってね<br>フォローで、言いかえが毎日わかる<br><small>※効かない日もあります（笑）</small>"},
+    ]},
+    "jibun": {"title": "「自分でやる！」で<br><b>朝が終わる人へ</b>", "title_shots": 99, "bgm_from": 3, "shots": [
+        {"img": 1, "lines": [say("c", "j1", "じぶんで、やるの！", 0.05), say("p", "j2", "えっ…じゃあ、お願い", 0.35)]},
+        {"img": 2, "sfx": "tick", "card": "3分後…", "tail": 0.4, "lines": [say("c", "j3", "んー、んーっ！", 0.4)]},
+        {"img": 3, "sfx": "tick", "card": "10分後…", "tail": 0.4, "lines": [say("p", "j4", "あの…そろそろ時間が…", 0.4)]},
+        {"img": 4, "sfx": "ping", "tail": 1.3, "note": "靴、左右ぎゃく", "lines": [say("c", "j5", "できたー！", 0.2)]},
+        {"img": 5, "lines": [say("p", "j6", "すごい！<br>自分で、できたね！", 0.3)]},
+        {"img": 6, "dur": 5.0, "note": "急ぐ朝は、こう言いかえ", "label": "✕ 早くして！<br>◯ できた所まで、見せて<br>◯ 最後の1つだけ、手伝っていい？<br><small>何分まで待てる？コメントで教えて</small>"},
+    ]},
+    "tedori": {"title": "月給30万円の人から<br><b>1年で消える73万円</b>", "title_shots": 99, "shots": [
+        {"img": 1, "tail": 0.5, "money": "300,000円", "lines": [say("p", "m1", "よっしゃ、月給30万！", 0.05)]},
+        {"img": 2, "sfx": "coins", "shake": 6, "minus": "厚生年金　− 27,450円", "money": "272,550円", "lines": [say("c", "m2", "年金でーす", 0.2), say("p", "m3", "えっ、そんなに？", 0.4)]},
+        {"img": 3, "sfx": "coins", "minus": "健康保険　− 14,850円", "money": "257,700円", "tail": 1.0, "lines": [say("c", "m4", "健康保険です", 0.2)]},
+        {"img": 4, "sfx": "coins", "minus": "住民税　約 − 12,500円", "money": "約245,200円", "lines": [say("c", "m5", "住民税です。去年の分ね", 0.2)]},
+        {"img": 5, "sfx": "coins", "minus": "所得税・雇用保険など　約 − 6,200円", "money": "約239,000円", "lines": [say("c", "m6", "所得税も、いただきます", 0.2)]},
+        {"img": 6, "tail": 4.0, "note": "毎月 約6万1千円 引かれてる", "money": "約23.9万円<small>※40歳未満・独身・賞与なしの目安</small>", "label": "いちばんイヤなのは、どれ？<br><small>申請で戻るお金は、フォローで毎日わかる</small>", "lines": [say("p", "m7", "…23万9千円？", 0.8)]},
+    ]},
 }
 
 
@@ -120,10 +154,45 @@ def plan(story):
             caps.append({"who": ln["who"], "html": ln["show"], "t0": 0 if i == 0 and not caps else cur})
             cur += len(x) / SR
         end = t + s["dur"] if "dur" in s else cur + s.get("tail", 0.6)
-        shots.append({"t0": t, "t1": end, "caps": caps, "title": i < story["title_shots"],
-                      **{k: s.get(k) for k in ("img", "art", "bg", "card", "note", "label", "shake", "sound", "zoom", "hold", "sfx")}})
+        shots.append({"t0": t, "t1": end, "t_after": cur - t + 0.25, "caps": caps, "title": i < story["title_shots"],
+                      **{k: s.get(k) for k in ("img", "art", "bg", "card", "cap", "note", "after", "money", "minus", "label", "shake", "sound", "zoom", "hold", "sfx")}})
         t = end
     return shots, sounds, t
+
+
+def ping(f=1320, d=0.5):
+    t = np.arange(int(SR * d)) / SR
+    return (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 9) * 0.16
+
+
+def rustle(rng, d=0.35):
+    """お菓子の袋の「カサッ」。"""
+    n = int(SR * d)
+    x = np.diff(rng.normal(0, 1, n + 1)) * (rng.random(n) ** 6) * np.sin(np.pi * np.arange(n) / n)
+    return x * 0.55
+
+
+def effects(a, rng, shots):
+    for s in shots:
+        t0, t1 = s["t0"], s["t1"]
+        if s["sfx"] == "blocks":
+            for at in np.arange(t0 + 0.1, t1 - 0.1, 0.42):
+                put(a, at, clack(rng, rng.choice([700, 900, 1150])), 0.6)
+        if s["sfx"] == "rustle":
+            put(a, t0 + s["t_after"], rustle(rng), 1.2)
+            put(a, t0 + s["t_after"] + 0.5, rustle(rng, 0.25), 1.0)
+        if s["sfx"] == "ping":
+            put(a, t0 + 0.05, ping())
+            put(a, t0 + 0.17, ping(1760))
+        if s["sfx"] == "tick":
+            for i, at in enumerate(np.arange(t0 + 0.1, t1 - 0.1, 0.5)):
+                put(a, at, clack(rng, 1500 if i % 2 else 1900), 0.9)
+        if s["sfx"] == "shutter":
+            put(a, t1 - 0.5, clack(rng, 2600), 1.2)
+            put(a, t1 - 0.42, clack(rng, 1700), 1.2)
+        if s["sfx"] == "coins":
+            for k in range(7):
+                put(a, t0 + 0.05 + k * 0.06 + rng.uniform(0, 0.03), ping(rng.uniform(2300, 3400), 0.22), 0.7)
 
 
 def audio(name, story, shots, sounds, total):
@@ -154,6 +223,8 @@ def audio(name, story, shots, sounds, total):
             if s["sfx"] == "run":
                 for at in np.arange(s["t0"], s["t1"], 0.13):
                     put(a, at, thump(rng.uniform(140, 180)))
+    else:
+        effects(a, rng, shots)
     for at, x in sounds:
         put(a, at, x)
     return 0.89 * np.tanh(a / 0.89)  # 大きすぎる音を、割れないようになだらかに抑える
@@ -162,16 +233,20 @@ def audio(name, story, shots, sounds, total):
 CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#111;font-family:"Noto Sans CJK JP";font-weight:900}
 .sh{position:absolute;inset:0;overflow:hidden;visibility:hidden}.sh img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;transform-origin:50% 48%}
 .title{position:absolute;z-index:9;top:170px;left:130px;right:130px;background:#fff;border-radius:14px;text-align:center;font-size:68px;line-height:1.3;padding:16px 10px 20px;color:#222;box-shadow:0 6px 24px rgba(0,0,0,.25)}.title b{color:#e0245e}
-.caps{position:absolute;left:60px;right:60px;top:1240px;text-align:center}.caps.up{top:290px}.caps.low{top:1420px}.cp{visibility:hidden;font-size:76px;line-height:1.3;color:#fff;-webkit-text-stroke:18px #1c2440;paint-order:stroke fill;margin-bottom:6px}.cp.c{color:#fff;-webkit-text-stroke-color:#e0457b;font-size:70px}
-.lb{display:inline-block;background:#ffd98a;color:#2b2b3a;font-size:54px;border-radius:12px;padding:8px 30px 12px;margin-top:20px}
-.card{position:absolute;left:0;right:0;top:1230px;text-align:center;font-size:130px;color:#fff;-webkit-text-stroke:22px #1c2440;paint-order:stroke fill}.card.mid{top:850px;font-size:110px}
-.snd{position:absolute;top:1290px;left:0;right:0;text-align:center;font-size:96px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill;transform:rotate(-5deg)}.snd.note{top:400px;font-size:62px}"""
+.caps{position:absolute;left:60px;right:60px;top:1240px;text-align:center}.caps.up{top:290px}.caps.low{top:1420px}.caps.mid{top:510px}.caps.foot{top:1440px}.cp{visibility:hidden;font-size:76px;line-height:1.3;color:#fff;-webkit-text-stroke:18px #1c2440;paint-order:stroke fill;margin-bottom:6px}.cp.c{color:#fff;-webkit-text-stroke-color:#e0457b;font-size:70px}
+.lb{display:inline-block;background:#ffd98a;color:#2b2b3a;font-size:54px;border-radius:12px;padding:8px 30px 12px;margin-top:20px;line-height:1.45}.lb small{font-size:42px}
+.card{position:absolute;left:0;right:0;top:1230px;text-align:center;font-size:130px;color:#fff;-webkit-text-stroke:22px #1c2440;paint-order:stroke fill}.card.hi{top:480px;font-size:110px}.card.mid{top:850px;font-size:110px}
+.snd{position:absolute;top:1290px;left:0;right:0;text-align:center;font-size:96px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill;transform:rotate(-5deg)}.snd.note{top:400px;font-size:56px}
+.after{position:absolute;top:1370px;left:0;right:0;text-align:center;font-size:92px;color:#ffe14a;-webkit-text-stroke:20px #1c2440;paint-order:stroke fill}
+.minus{position:absolute;top:390px;left:0;right:0;text-align:center;font-size:58px;color:#fff;-webkit-text-stroke:18px #d92626;paint-order:stroke fill}
+.money small{display:block;font-size:34px;line-height:1.2}.money{position:absolute;top:1550px;left:190px;right:190px;text-align:center;font-size:104px;color:#1c2440;background:#ffe14a;border-radius:24px;padding:2px 0 16px;line-height:1.25}"""
 
 SEEK = """t=>{const S=window.S;S.forEach((s,i)=>{const e=document.getElementById('s'+i);const on=t>=s.t0&&(t<s.t1||i==S.length-1);e.style.visibility=on?'visible':'hidden';
 if(!on){e.querySelectorAll('*').forEach(x=>x.style.visibility='');return}
 const u=t-s.t0,d=s.t1-s.t0,p=s.hold?0:u/d,im=e.querySelector('img');const z=1.03+(s.zoom||.05)*p,k=(s.shake||0)*(1-.5*p);
 im.style.transform=`scale(${z}) translate(${Math.sin(u*47)*k}px,${Math.cos(u*39)*k}px)`;
 s.caps.forEach((c,j)=>{const el=document.getElementById(`c${i}_${j}`),v=t-c.t0;el.style.visibility=v>=-0.001?'visible':'hidden';const q=(i==0&&j==0)?1:Math.min(1,Math.max(0,v/.12));el.style.transform=`scale(${.75+.25*q})`});
+const af=e.querySelector('.after');if(af)af.style.visibility=u>=s.t_after?'visible':'hidden';
 const sn=e.querySelector('.snd');if(sn)sn.style.transform=`rotate(-5deg) scale(${1+.05*Math.sin(u*11)})`;});
 document.querySelector('.title').style.visibility=S.some((s,i)=>s.title&&t>=s.t0&&(t<s.t1||i==S.length-1))?'visible':'hidden'}"""
 
@@ -184,13 +259,16 @@ def page_html(name, story, shots):
         img = art.bg_path(s["bg"]) if s["bg"] else HERE / "art" / f"{s['art'] or name + '-' + str(s['img'])}.jpg"
         body += f'<div class="sh" id="s{i}"><img src="{uri(img)}">'
         if s["card"]:
-            body += f'<div class="card{" mid" if s["bg"] else ""}">{s["card"]}</div>'
+            body += f'<div class="card{" mid" if s["bg"] else " hi" if s["cap"] == "hi" else ""}">{s["card"]}</div>'
+        for key in ("minus", "money", "after"):
+            if s[key]:
+                body += f'<div class="{key}" id="{key}{i}">{s[key]}</div>'
         if s["note"]:
             body += f'<div class="snd note">{s["note"]}</div>'
         if s["sound"]:
             body += f'<div class="snd">{s["sound"]}</div>'
         # 題が消えたあとの場面は、顔にかからないよう上に出す
-        body += f'<div class="caps{" up" if s["label"] and not s["title"] else " low" if s["card"] else ""}">' + "".join(f'<div class="cp {c["who"]}" id="c{i}_{j}">{c["html"]}</div>' for j, c in enumerate(s["caps"]))
+        body += f'<div class="caps{" " + s["cap"] if s["cap"] else " up" if s["label"] and not s["title"] else " low" if s["card"] else ""}">' + "".join(f'<div class="cp {c["who"]}" id="c{i}_{j}">{c["html"]}</div>' for j, c in enumerate(s["caps"]))
         body += (f'<div class="lb">{s["label"]}</div>' if s["label"] else "") + "</div></div>"
     return (f'<meta charset="utf-8"><style>{CSS}</style><div class="title">{story["title"]}</div>{body}'
             f'<script>window.S={json.dumps(shots, ensure_ascii=False)};window.seek={SEEK}</script>')

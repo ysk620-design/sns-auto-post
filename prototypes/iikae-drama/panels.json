@@ -34,5 +34,53 @@
    "the PARENT kneels at the left with a defeated, half-laughing tired smile, and the CHILD at the right wrapped in toilet paper grins proudly, both facing the viewer, both faces large and fully visible",
    "the PARENT sits on the floor laughing helplessly and hugging the CHILD, both covered in toilet paper"
   ]
+ },
+ "okashi": {
+  "cast": "PARENT: a Japanese parent in their thirties with short brown bobbed hair, cream sweater and dark-blue jeans. CHILD: a chubby-cheeked 3-year-old with short brown hair, yellow T-shirt and light-blue shorts",
+  "place": "the same bright cozy Japanese open kitchen and living room in the afternoon, with a low wooden kitchen counter and a play mat with wooden blocks",
+  "panels": [
+   "the CHILD sits in front playing with blocks, back to the PARENT, completely ignoring; behind, the PARENT stands calling with one hand beside the mouth",
+   "the PARENT crouches hidden behind the kitchen counter, sneaky smile, carefully opening a small plain chocolate bag with both hands, a drop of sweat on the cheek, no child visible",
+   "close-up: the CHILD on the play mat has snapped the head around toward the viewer, eyes huge and sparkling, blocks falling from the hands",
+   "the CHILD stands right beside the crouching PARENT, leaning in with huge sparkling eyes; the PARENT is frozen with a stuffed cheek and wide eyes",
+   "close-up: the PARENT with both cheeks puffed full, one hand covering the mouth, eyes looking away guiltily, shaking the head",
+   "the PARENT and the CHILD sit side by side on the kitchen floor, happily eating small pieces of chocolate, both smiling at each other"
+  ]
+ },
+ "omocha": {
+  "cast": "PARENT: a Japanese parent in their thirties with short brown bobbed hair, cream sweater and dark-blue jeans and a beige coat. CHILD: a chubby-cheeked 3-year-old with short brown hair, yellow T-shirt and light-blue shorts and a small red jacket",
+  "place": "the same colorful bright toy store with shelves of plain unbranded toys",
+  "panels": [
+   "the CHILD sits on the store floor crying loudly and hugging a toy robot box, the PARENT kneels beside with an angry face and a pointing finger",
+   "the CHILD lies face-up on the store floor wailing with arms and legs spread, the PARENT kneels beside, embarrassed, red-faced, looking around",
+   "just outside the glass entrance of the toy store, the PARENT crouches at the CHILD's eye level holding up one finger with a warm smile, the CHILD nods seriously",
+   "inside the store, the CHILD holds up a toy robot box with shining eyes, the PARENT crouches beside with a warm understanding smile",
+   "inside the store, the PARENT crouches and takes a picture of the CHILD with a smartphone, the CHILD proudly poses holding the toy robot box, big smile",
+   "the PARENT and the CHILD walk away hand in hand outside the toy store in evening light, both smiling at each other, the CHILD waves goodbye to the store, empty-handed"
+  ]
+ },
+ "jibun": {
+  "cast": "PARENT: a Japanese parent in their thirties with short brown bobbed hair, cream sweater and dark-blue jeans. CHILD: a chubby-cheeked 3-year-old with short brown hair, yellow T-shirt and light-blue shorts",
+  "place": "the same bright Japanese genkan entrance in the morning with a wooden step, a shoe shelf and a round wall clock without numbers",
+  "panels": [
+   "the CHILD sits on the wooden step holding a pair of small socks, proudly pushing away the helping hand of the PARENT who kneels beside, surprised",
+   "the CHILD sits on the step struggling hard to pull a sock onto one foot, tongue out in concentration, the PARENT sits beside waiting with a gentle smile",
+   "the CHILD sits on the step with a sock stuck on one hand like a glove, puzzled, the PARENT beside glances up with a forced smile and drops of sweat",
+   "the CHILD stands on the step with both arms raised in triumph, wearing mismatched socks and small sneakers on the wrong feet, enormous proud smile, no parent visible",
+   "the PARENT kneels and claps with tears of joy in the eyes, touched, facing the viewer, no child visible",
+   "the PARENT hugs the CHILD on the wooden step, both laughing, the open front door with morning light behind"
+  ]
+ },
+ "tedori": {
+  "cast": "WORKER: a young Japanese office worker with short black hair, white shirt and navy tie",
+  "place": "the same bright pastel office corridor",
+  "panels": [
+   "the WORKER stands happily hugging a big bulging cloth bag full of gold coins with no symbols, eyes sparkling",
+   "a smiling friendly grandfather character in a brown cardigan scoops a big armful of gold coins out of the WORKER's bag, the WORKER is shocked with an open mouth",
+   "a cheerful nurse character in white takes a handful of gold coins out of the WORKER's bag, the WORKER looks worried",
+   "a polite city hall clerk character with glasses and arm covers takes a handful of gold coins out of the WORKER's bag, the WORKER has teary eyes",
+   "a serious tax office clerk character in a gray suit with a calculator takes a few gold coins out of the WORKER's bag, the WORKER stares blankly",
+   "the WORKER stands alone holding the same cloth bag, now clearly smaller and saggy, looking into it with a stunned, comical empty face"
+  ]
  }
 }
