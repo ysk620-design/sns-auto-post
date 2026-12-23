@@ -74,8 +74,8 @@
         {
           "left": "帰りは1月5日です",
           "ng": "Return 1/5.",
-          "right": "We fly back on January 5th.",
-          "right_sub": "ウィ フライ バック オン ジャニュアリー フィフス",
+          "right": "We fly back on the 5th.",
+          "right_sub": "ウィ フライ バック オン ザ フィフス",
           "icon": "a calendar with a small airplane"
         }
       ],
