@@ -44,11 +44,11 @@
           "icon": "a cute father with a suitcase waving"
         },
         {
-          "left": "家族で一緒に並んでいい？",
-          "ng": "Family together OK?",
-          "right": "Can we go together?",
-          "right_sub": "キャン ウィ ゴウ トゥゲザー",
-          "icon": "a cute family of four standing in line"
+          "left": "（泣いていて）眠いだけです",
+          "ng": "Baby angry.",
+          "right": "She's just tired.",
+          "right_sub": "シーズ ジャスト タイアード",
+          "icon": "a sleepy little girl rubbing her eyes"
         },
         {
           "left": "子どものパスポートです",
@@ -65,11 +65,11 @@
           "icon": "a baby bottle and a can of formula"
         },
         {
-          "left": "ベビーカーはどこ？",
-          "ng": "Baby car where?",
-          "right": "Where's my stroller?",
-          "right_sub": "ウェアズ マイ ストローラー",
-          "icon": "a baby stroller at an airport"
+          "left": "（抱っこで）寝ています",
+          "ng": "Child sleeping.",
+          "right": "He's asleep.",
+          "right_sub": "ヒーズ アスリープ",
+          "icon": "a parent holding a sleeping child"
         },
         {
           "left": "帰りは1月5日です",
@@ -85,7 +85,7 @@
       "bg": "A bright airport arrival hall with families and big windows"
     }
   ],
-  "caption": "入国審査で子どもについて聞かれて「My child girl.」…通じそうで、親子なのか伝わらないことも。She's my daughter. と言えば一言で済みます。\n入国審査の第4弾は、年末年始に多い子連れ・家族旅行の場面です。9つのうち、いくつ言えた？\n\n✕ Baby car where? → ○ Where's my stroller?（ベビーカーはどこ？）\n✕ Baby milk. → ○ It's baby formula.（粉ミルクが入っています）\n✕ Family together OK? → ○ Can we go together?（家族で一緒に並んでいい？）\n\nベビーカーは和製英語で、英語では stroller（イギリスでは pushchair）。家族で一緒に審査を受けられるかは国や空港によるので、係員の指示に従ってください。粉ミルクなどの持ち込みは行き先の公式情報で確認を。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に子連れで海外へ行く友だちに送ってあげて\n📌 保存して空港で見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "caption": "入国審査で子どもについて聞かれて「My child girl.」…通じそうで、親子なのか伝わらないことも。She's my daughter. と言えば一言で済みます。\n入国審査の第4弾は、年末年始に多い子連れ・家族旅行の場面です。9つのうち、いくつ言えた？\n\n✕ Child sleeping. → ○ He's asleep.（抱っこで寝ています）\n✕ Baby milk. → ○ It's baby formula.（粉ミルクが入っています）\n✕ Baby angry. → ○ She's just tired.（泣いていて、眠いだけです）\n\n子どもが寝ていても、顔の確認で起こしてと言われることがあります。係員の指示に従ってください。粉ミルクなどの持ち込みは行き先の公式情報で確認を。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に子連れで海外へ行く友だちに送ってあげて\n📌 保存して空港で見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
   "hashtags": [
     "#英会話",
     "#入国審査",
@@ -93,5 +93,5 @@
     "#海外旅行英語",
     "#それ通じません英語"
   ],
-  "review_notes": "【続編】【当たり狙い】12/23 7時の入国審査③が、これまでで一番届いたため、2〜3日以内の続編として12/24 7時に差し込み（theft-lost は12/27 7時へ）。①〜③と重ねず、場面を「子連れ・家族」に変えた（子どもの続柄・年齢・祖父母に会う・夫があとから・一緒に並ぶ・子のパスポート・粉ミルク・ベビーカー・帰りの日）。ベビーカーは和製英語（stroller／英 pushchair）。家族一緒の審査や粉ミルクの持ち込みは国ごとなので、キャプションで確認を促した。"
+  "review_notes": "【続編】【当たり狙い】12/23 7時の入国審査③が、これまでで一番届いたため、2〜3日以内の続編として12/24 7時に差し込み（theft-lost は12/27 7時へ）。①〜③と重ねず、場面を「子連れ・家族」に変えた（子どもの続柄・年齢・祖父母に会う・夫があとから・泣いている・子のパスポート・粉ミルク・寝ている・帰りの日）。家族一緒の審査や粉ミルクの持ち込みは国ごとなので、キャプションで確認を促した。 Geminiの指摘で、12/12（子育て）のベビーカーと③の「一緒に」と重なる2行を「眠いだけ」「寝ています」に差し替え。"
 }
