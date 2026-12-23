@@ -1,0 +1,18 @@
+{
+  "account": "kabu_nande",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "reel_style": "movie",
+  "post_hour_jst": 21,
+  "cover_at": 1.2,
+  "title": "日経平均は上がった。でも、わたしの株はマイナス",
+  "caption": "日経平均が1,000円上がった日に、自分の株だけマイナス。これ、おかしなことではありません。\n\n① 日経平均が見ているのは225社だけ（上場は約3,700社）\n② 株価が高い会社ほど、強く効く\n③ 数社が大きく上がると、全体も上がって見える\n\n市場全体の動きを見たいときは「TOPIX」も一緒に見ると、ちがいがわかります。\n\n※株の仕組みの説明です。図の数字は説明用の例で、特定の銘柄や売買をすすめるものではありません。\n\n💬 日経平均とTOPIX、ニュースでどっちを見てる？\n📌 保存して、次のニュースで思い出してね\n👤 ニュースの株の「なんで？」を毎日 → @kabu_nande",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "本人が試作を見て「すばらしい」（12/23）。日経平均は225銘柄（https://indexes.nikkei.co.jp/nkave/archives/file/nikkei_stock_average_guidebook_jp.pdf）、上場3,695社（https://www.jpx.co.jp/listing/co/index.html、12/21時点）。②は「株価換算係数」が同じ会社どうしの単純な比較。確認日 2026-12-23。動画の作り方は prototypes/kabu-nande（話の名前 nikkei）。声はGeminiの読み上げ、音楽・効果音は自作"
+}
