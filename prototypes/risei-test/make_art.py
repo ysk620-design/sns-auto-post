@@ -40,13 +40,18 @@ JOBS = {
         "the man resting his chin on his hand at a cafe table, listening and smiling at the viewer",
         "the man offering his coat to the woman on a chilly street",
     ])),
-    "kaori": ("3:2", "2K",
-              "A sprite sheet of 6 separate generic perfume bottles with original unbranded designs in an invisible grid of "
-              "3 columns and 2 rows on a plain pure white background, each alone and centered with wide white space, "
-              "photorealistic luxury product render. In reading order: 1. round clear bottle with white soap-like bubbles "
-              "beside it. 2. frosted white bottle with cotton flowers. 3. square dark amber bottle with sandalwood pieces. "
-              "4. pale gold bottle with vanilla pods. 5. light green bottle with fig and citrus slices. "
-              "6. deep wine-red bottle with a dark rose."),
+    # 実名の香水を出す回。本物と見まちがえる瓶を描かないよう、瓶は出さず香りの素材だけにする
+    "kaori-sozai": ("3:2", "2K",
+                    GRID.split(" Style for every panel")[0].replace("2 columns and 3 rows", "3 columns and 2 rows")
+                    .replace("each wider than tall (3:2)", "each square")
+                    + " Moody close-up still life photographs, dark wine-red background, warm golden side light, rich and "
+                    "luxurious. No bottles, no perfume, no packaging, no people.\n" + "\n".join([
+                        "Panel 1: a creamy white bar of soap with glistening soap bubbles.",
+                        "Panel 2: soft white cotton flowers on folded white knit fabric.",
+                        "Panel 3: sandalwood sticks and shavings with a thin wisp of smoke.",
+                        "Panel 4: vanilla pods and a vanilla flower.",
+                        "Panel 5: fresh figs cut open with green fig leaves.",
+                        "Panel 6: a deep dark-red velvet rose."])),
     "kyori": ("3:2", "2K",
               "Two people standing far apart in strict side profile facing each other on a plain pure white background: on "
               "the far left " + CAST.split(";")[0] + ", facing right; on the far right a Japanese woman aged about 30 with "
