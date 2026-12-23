@@ -1,0 +1,56 @@
+{
+  "account": "risei_test",
+  "date": "2026-12-29",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "恋人を取られそう、一番キツいのは？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "恋人を取られそう<br><span class=\"hl\">一番キツいのは？</span>",
+      "tag": "略奪編",
+      "ask": "想像して一番ムリなのは何番？",
+      "items": [
+        {
+          "label": "自分の親友と",
+          "sub": "2人で笑ってる",
+          "art": "seen through a cafe window at night: the woman laughing with another man aged about 35 with wavy brown hair and a grey jacket, while the man stands outside in the street looking in"
+        },
+        {
+          "label": "知らない上着で",
+          "sub": "帰ってきた",
+          "art": "the woman arriving at an apartment entrance wearing an oversized men's grey coat over her clothes, the man noticing it"
+        },
+        {
+          "label": "名前を",
+          "sub": "呼びまちがえた",
+          "art": "the man and the woman at a dinner table, the woman covering her mouth in shock, the man frozen with chopsticks in hand"
+        },
+        {
+          "label": "自分には見せない",
+          "sub": "顔をしてた",
+          "art": "close-up of the woman smiling shyly at someone outside the frame at a party, the man watching from the background"
+        },
+        {
+          "label": "元恋人と再会",
+          "sub": "「久しぶり」",
+          "art": "the woman and another man aged about 35 with wavy brown hair and a grey jacket meeting by chance on a night street, both surprised, the man beside her looking uneasy"
+        },
+        {
+          "label": "犬がもう",
+          "sub": "なついてる",
+          "art": "a happy shiba inu dog jumping up at another man aged about 35 with wavy brown hair and a grey jacket, the man holding an empty leash with a shocked face, comical"
+        }
+      ]
+    }
+  ],
+  "caption": "男性も女性も、自分の恋人で想像してください。\n一番キツいのは何番？\n\n①を選んだ人：恋人と親友、両方なくすのが怖い「信頼が命」タイプ\n②を選んだ人：聞けないまま上着だけ見つめる「証拠に弱い」タイプ\n③を選んだ人：一回の言いまちがいを一生覚えてる「記憶力がいい」タイプ\n④を選んだ人：自分だけの特別がほしい「独占欲」タイプ\n⑤を選んだ人：過去には勝てないと思ってる「元恋人アレルギー」タイプ\n⑥を選んだ人：家族ごと持っていかれた「完全敗北」タイプ\n\nコメントは「男・①」「女・④」みたいに書いてもらえると、男女の差が見えておもしろいです。\n\n毎晩22時に1問、理性を試すテストを出しています。次は「すれ違った瞬間、振り返る香り」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#嫉妬",
+    "#恋愛あるある",
+    "#心理テスト"
+  ],
+  "review_notes": "【型の試し】本人の案（12/24「NTR要素も」「男と女もターゲット」）。嫉妬・略奪のドキドキを言葉と場面だけで見せ、性的な場面は出さない。診断は遊び。"
+}
