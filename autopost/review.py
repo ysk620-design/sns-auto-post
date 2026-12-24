@@ -16,7 +16,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from . import config, posts
+from . import config, posts, usage
 from .pr_preview import changed_posts
 
 API = "https://generativelanguage.googleapis.com/v1beta"
@@ -31,7 +31,9 @@ def _call(model: str, body: dict, key: str) -> tuple[int, dict]:
                                  headers={"Content-Type": "application/json", "x-goog-api-key": key})
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
-            return r.status, json.loads(r.read())
+            status, res = r.status, json.loads(r.read())
+        usage.record(model, "generateContent", status, res)
+        return status, res
     except urllib.error.HTTPError as e:
         try:
             return e.code, json.loads(e.read())

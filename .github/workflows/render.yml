@@ -31,6 +31,8 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      USAGE_LOG: /tmp/gemini-usage.jsonl
     steps:
       - uses: actions/checkout@v5
 
@@ -160,3 +162,8 @@ jobs:
           rm -rf /tmp/review && python -m autopost.review /tmp/review || true
           ls /tmp/review/review-*.md >/dev/null 2>&1 || { echo "レビューする投稿はありません"; exit 0; }
           for f in /tmp/review/review-*.md; do gh pr comment "$pr" --body-file "$f"; done
+
+      - name: Geminiの使用量を記録する（usage-log ブランチ。月ごとの利用額の集計用）
+        if: always()
+        continue-on-error: true
+        run: python -m autopost.usage push
