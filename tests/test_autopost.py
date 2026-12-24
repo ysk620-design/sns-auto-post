@@ -4,6 +4,7 @@ import os
 import shutil
 import tempfile
 import unittest
+import unittest.mock
 from datetime import datetime
 from pathlib import Path
 
@@ -32,6 +33,41 @@ class ValidateTest(unittest.TestCase):
         self.assertIn("ストーリーズ", errors)
         self.assertIn("# を書かない", errors)
         self.assertIn("unknown", errors)
+
+
+class PickTest(unittest.TestCase):
+    """選ぶ型（理性テスト）"""
+
+    def setUp(self):
+        self.accounts = config.load_accounts()
+        self.data = json.loads((ROOT / "examples/risei_test/post.json").read_text(encoding="utf-8"))
+
+    def test_checks_art_and_grid(self):
+        self.data["slides"][0]["items"][0]["art"] = "日本語の説明"
+        self.data["slides"][0]["cols"] = 4
+        errors = " ".join(validate.validate_post(self.data, self.accounts))
+        self.assertIn("英語で", errors)
+        self.assertIn("組み合わせ", errors)
+
+    def test_pr_badge_only_when_pr(self):
+        from autopost import pick
+
+        cfg = self.accounts["risei_test"]
+        self.assertNotIn("<i>PR</i>", pick.build_html(self.data, cfg))
+        self.assertIn("<i>PR</i>", pick.build_html({**self.data, "pr": True}, cfg))
+
+    def test_prompt_always_has_safety_rules(self):
+        from autopost import pick
+
+        for look in ("scene", "photo"):
+            text = pick.prompt({**self.data["slides"][0], "look": look}, "")[0]
+            self.assertIn(pick.RULES, text)
+
+    def test_other_layouts_keep_their_hash(self):
+        data = {"slides": [{"layout": "pop"}]}
+        cfg = self.accounts["iikae_ikuji"]
+        with unittest.mock.patch("autopost.pick.state", side_effect=AssertionError):
+            posts.render_hash(data, cfg)
 
 
 class TemplateTest(unittest.TestCase):

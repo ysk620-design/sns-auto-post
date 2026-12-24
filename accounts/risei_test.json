@@ -1,0 +1,33 @@
+{
+  "handle": "risei_test",
+  "name": "理性テスト｜あなたは何番で負ける？",
+  "ig_user_id": "",
+  "token_secret": "IG_TOKEN_RISEI_TEST",
+  "enabled": false,
+  "post_hour_jst": 22,
+  "post_window_hours": 3,
+  "series": "理性テスト",
+  "reel": {
+    "enabled": false,
+    "delay_days": 1,
+    "post_hour_jst": 12,
+    "post_window_hours": 3,
+    "share_to_feed": false
+  },
+  "theme": {
+    "main": "#c2274d",
+    "base": "#160a14",
+    "accent": "#e8c27a",
+    "accent_soft": "#ff7a94",
+    "muted": "#a58a94",
+    "ink": "#160a14",
+    "hot": "#ff7a94"
+  },
+  "reel_follow": "毎晩1問、理性をテスト",
+  "art": {
+    "cast": "a Japanese man aged about 32 with short black hair; a Japanese woman aged about 30 with shoulder-length dark brown hair"
+  },
+  "reel_only_seconds": [
+    7
+  ]
+}

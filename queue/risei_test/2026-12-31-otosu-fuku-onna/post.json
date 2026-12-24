@@ -1,0 +1,57 @@
+{
+  "account": "risei_test",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "女を落とす服装、一番効くのは？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "女を落とす服装<br><span class=\"hl\">一番効くのは？</span>",
+      "tag": "服装編",
+      "cols": 3,
+      "ask": "女性のみんな、正直に何番？",
+      "items": [
+        {
+          "label": "白シャツ腕まくり",
+          "sub": "結局これ説",
+          "art": "the man in a white shirt with sleeves rolled to the elbow and dark trousers"
+        },
+        {
+          "label": "黒タートル",
+          "sub": "首元で勝負",
+          "art": "the man in a black turtleneck and a long coat"
+        },
+        {
+          "label": "三つ揃いスーツ",
+          "sub": "袖口を直す瞬間",
+          "art": "the man in a sharp navy three-piece suit, adjusting his cuff"
+        },
+        {
+          "label": "エプロン",
+          "sub": "「座ってて」",
+          "art": "the man in a knit sweater and an apron in a kitchen, holding a frying pan"
+        },
+        {
+          "label": "甲冑",
+          "sub": "守られたい",
+          "art": "the man in a full suit of samurai armour on a city street, proud pose, comical"
+        },
+        {
+          "label": "露出MAX",
+          "sub": "※気温0℃",
+          "art": "the man in a T-shirt and knee-length shorts in heavy falling snow, shivering with a brave smile, comical"
+        }
+      ]
+    }
+  ],
+  "caption": "女性のみなさん、今度はこっちの番です。何番？\n\n①を選んだ人：王道に正直な「結局これ」タイプ\n②を選んだ人：余裕のある人に弱い「大人の色気」タイプ\n③を選んだ人：手元の動きを見てしまう「しぐさ重視」タイプ\n④を選んだ人：胃袋より「座ってて」に落ちる「甘やかされたい」タイプ\n⑤を選んだ人：頼れるなら時代は問わない「守られたい」タイプ\n⑥を選んだ人：風邪を心配して恋が始まる「世話焼き」タイプ\n\n男性は、気になる人が何番を選ぶか予想してから見せてみて。年始に着る服の参考にどうぞ。⑤以外で。\n\n毎晩22時に1問、理性を試すテストを出しています。次は「23時のLINE」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#メンズコーデ",
+    "#女性心理",
+    "#モテ服"
+  ],
+  "review_notes": "題は本人の案。⑥は真冬の半袖のネタ。診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}

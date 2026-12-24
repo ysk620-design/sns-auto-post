@@ -1,0 +1,57 @@
+{
+  "account": "risei_test",
+  "date": "2026-12-28",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "男を落とす服装、一番効くのは？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "男を落とす服装<br><span class=\"hl\">一番効くのは？</span>",
+      "tag": "服装編",
+      "cols": 3,
+      "ask": "彼に「何番？」って送ってみて",
+      "items": [
+        {
+          "label": "ゆるニット",
+          "sub": "袖が長いほど強い",
+          "art": "the woman in a loose cream knit sweater and a long skirt, hands hidden in the sleeves"
+        },
+        {
+          "label": "黒のロングドレス",
+          "sub": "予約した店で待つ",
+          "art": "the woman in a long-sleeved high-necked ankle-length black dress at a restaurant entrance"
+        },
+        {
+          "label": "スーツ×メガネ",
+          "sub": "仕事中の顔",
+          "art": "the woman in a grey pantsuit and glasses, holding a folder"
+        },
+        {
+          "label": "部屋着のまま",
+          "sub": "気を許した証拠",
+          "art": "the woman in an oversized hoodie and wide sweatpants, holding a mug"
+        },
+        {
+          "label": "恐竜",
+          "sub": "もう好き",
+          "art": "the woman in a full-body fluffy green dinosaur costume, proud pose, comical"
+        },
+        {
+          "label": "露出MAX",
+          "sub": "※想像におまかせ",
+          "art": "no person: a shop fitting room with its heavy red curtain completely closed, a spotlight on it"
+        }
+      ]
+    }
+  ],
+  "caption": "男性のみなさん、見栄を張らずに答えてください。何番？\n\n①を選んだ人：守りたくなる空気に弱い「包容力」タイプ\n②を選んだ人：非日常にときめく「特別な夜」タイプ\n③を選んだ人：真剣な横顔に落ちる「尊敬から恋」タイプ\n④を選んだ人：自分だけが知ってる顔がほしい「独占欲」タイプ\n⑤を選んだ人：笑わせてくれる人が最強だと知ってる「結婚向き」タイプ\n⑥を選んだ人：カーテンを見ただけで選んだ「正直すぎる」タイプ\n\n女性は「彼は何番を選びそうか」を予想してから送ってみて。答え合わせはコメントで。\n\n毎晩22時に1問、理性を試すテストを出しています。次は「恋人を取られそう」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#デートコーデ",
+    "#男性心理",
+    "#モテ服"
+  ],
+  "review_notes": "【当たり狙い】題と「露出高めも」は本人の案。肌を見せる絵は使わず、⑥はカーテンのネタにした。診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}

@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from . import art, config, story
+from . import art, config, pick, story
 
 PACKAGE_DIR = Path(__file__).resolve().parent
 
@@ -111,6 +111,8 @@ def render_hash(data: dict, account_cfg: dict) -> str:
     if any(isinstance(s, dict) and s.get("layout") in art.POP_LAYOUTS for s in data.get("slides") or []):
         # 絵（アイコン・背景）があとからできたら作り直す
         payload["art"] = art.state(data, account_cfg)
+    if pick.is_pick(data):
+        payload["pick"] = pick.state(data, account_cfg)
     if data.get("reel_style") == "quiz":
         payload["quiz_reel"] = {"style": "quiz", "questions": data.get("reel_questions"), "title": data.get("reel_title"),
                                 "on": quiz_reel_wanted(data, account_cfg), "code": quiz_fingerprint()}
