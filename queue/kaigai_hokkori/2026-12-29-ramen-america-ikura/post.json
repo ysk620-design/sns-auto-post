@@ -1,0 +1,76 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2026-12-29",
+ "type": "reel_only",
+ "post_hour_jst": 18,
+ "title": "そのラーメン、アメリカだといくら？",
+ "slides": [
+  {
+   "layout": "pop",
+   "kicker": "日本とアメリカの値段くらべ",
+   "bubble": "同じ1杯が\n4倍以上!?",
+   "title": "そのラーメン、<br><span class=\"hl\">アメリカ</span>だといくら？",
+   "head": [
+    "日本では",
+    "アメリカだと"
+   ],
+   "items": [
+    {
+     "left": "ラーメン",
+     "left_sub": "一風堂｜約1,000円",
+     "right": "約4,600円",
+     "right_sub": "NYの店。税とチップ込み",
+     "icon": "a bowl of creamy pork bone ramen"
+    },
+    {
+     "left": "回転ずし",
+     "left_sub": "スシロー｜1皿120円〜",
+     "right": "約800円〜",
+     "right_sub": "NYの店。1皿5ドルから",
+     "icon": "a plate with two pieces of salmon nigiri sushi"
+    },
+    {
+     "left": "ビッグマック",
+     "left_sub": "500円",
+     "right": "約1,000円",
+     "right_sub": "6.22ドル",
+     "icon": "a big double hamburger with sesame bun"
+    },
+    {
+     "left": "ダイソー",
+     "left_sub": "基本の値段110円",
+     "right": "約280円",
+     "right_sub": "1.75ドルが中心",
+     "icon": "a shopping basket full of colorful household goods"
+    },
+    {
+     "left": "地下鉄",
+     "left_sub": "東京のきっぷ180円〜",
+     "right": "約490円",
+     "right_sub": "NYはどこまでも3ドル",
+     "icon": "a subway train arriving at a platform"
+    },
+    {
+     "left": "チップ",
+     "left_sub": "0円",
+     "right": "会計の約2割",
+     "right_sub": "座って食べる店の目安",
+     "icon": "a few dollar bills left on a restaurant table next to a receipt"
+    }
+   ],
+   "note": "※1ドル＝約162円で計算",
+   "ask": "いちばん驚いたのは何番？",
+   "follow": "フォローで、海外から見た日本が毎日わかる",
+   "bg": "a busy New York street at dusk with yellow taxis and warm restaurant lights"
+  }
+ ],
+ "caption": "「ラーメン1杯で約4,600円」。同じ一風堂でも、ニューヨークの店で食べるとこうなります。\n\n白丸が1杯22ドル。そこに税金が約9%、チップが約20%のって、およそ28ドル。1ドル162円で計算すると約4,600円です。日本なら約1,000円なので、4倍以上。\n\nスシローも11月にニューヨークへ上陸して、1皿5ドル（約800円）から。それでもチップがいらないので、現地では「安い」と行列ができたそうです。\n\n海外から来た人が、日本のラーメン屋さんで値段を二度見する理由がわかる気がします。\n\n💬 いちばん驚いたのは何番？ 海外で食べて高かったものも教えてください。\n保存しておくと、旅行の予算を考えるときに使えます。\n\n※2026年12月に調べた値段です。店や地域で変わります\n※ビッグマックはアメリカの代表的な値段、ダイソーは税別\n\n👤 フォローすると、海外から見た日本の話が毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#ラーメン",
+  "#ニューヨーク",
+  "#物価",
+  "#スシロー"
+ ],
+ "review_notes": "【18時の試し枠】12/25 本人が選択。18時の「世界の〇〇」を休ませ、違う型を1本ずつ出して、再生とフォローで比べる。案7「値段くらべ」。12/22のお金編（お金の扱い方）とは別の切り口。計算：1ドル＝162円（12/24のNY終値は161.81円 https://www.zaikei.co.jp/article/20261225/884298.html ）。一風堂NY 22ドル×（1＋税8.875%＋チップ20%）＝約28.4ドル＝約4,600円。出典（確認日 2026-12-25）：一風堂NY https://www.ramen-nyc.com/restaurants/ippudo-ny ／一風堂 日本は850円と990円の2つの情報があり「約1,000円」と丸めた https://kanko-map.com/en/ramen-chain-compare/ https://docchinano.com/ippudo-akamaru-shiromaru/ ／税・チップ https://www.nyctourism.com/plan-your-trip/basic-information/tipping-sales-tax ／スシロー https://note.com/takanaomurano/n/nef4365a6fe8d https://mediadogs.jp/2026/11/21/sushiro-new-york-times-square-price/ ／ビッグマック（2026年7月） https://www.burgernomics.org/big-mac-prices ／ダイソー https://briefglance.com/articles/daisos-normal-debut-signals-new-era-for-value-retail-in-illinois ／NYの地下鉄 https://www.mta.info/press-release/mta-board-adopts-fare-and-toll-increases-take-effect-january-2026 ／東京メトロ https://www.tokyometro.jp/ticket/types/regular/"
+}
