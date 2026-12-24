@@ -10,32 +10,25 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
 from autopost import imagegen  # noqa: E402
 
-# スタジオ写真ではなく、常連さんがスマホで撮った1枚に見せる
-PHONE = (
-    "A real, candid smartphone snapshot with the default camera app (HDR, sharp, 24mm main camera), taken by a friend sitting right next to her, about 60 cm away. "
-    "Her face is large and close, nearly frontal, looking straight into the lens. Daytime: soft neutral window light falls on her face from the front, the window is reflected as a small "
-    "pale rectangle in her pupils. Neutral white balance on the skin, not orange. Bright fair skin with a natural pink flush on the cheeks, fine real texture, a small soft highlight on the nose. "
-    "Every hair strand crisp, thin bangs separated into fine strands, messy flyaway hairs on top of the head. The room behind stays detailed and cluttered, only slightly soft. "
-    "No text overlay, no watermark. "
-)
+# 指示を細かく書きすぎると不自然になる（瞳の反射・画面の時計などが写り込む）ので、短く書く
+PHONE = "A candid photo of a woman at a bar counter, taken on a phone by the friend sitting next to her. Close, face large in the frame, looking at the lens. "
 WOMAN = (
-    "A fictional, entirely invented Japanese woman whose face does not resemble any real person or celebrity, a grown woman aged 32, the owner of a tiny snack bar. "
-    "Pretty, elegant and gentle, approachable and sweet with calm grown-up charm. Dark brown long silky hair with light see-through bangs. "
-    "Minimal natural makeup, soft peach blush, glossy rose-pink lips, fresh even skin, no moles, no beauty marks, no wrinkles, no smile lines, no eye bags. "
-    "Black fine-knit turtleneck, thin gold necklace, tiny plain gold stud earrings, no other jewelry. "
+    "She is a fictional Japanese woman aged 32 who does not resemble any real person or celebrity: pretty, gentle, elegant. "
+    "Dark brown long wavy hair with thin see-through bangs, light natural makeup, soft pink blush, glossy rose-pink lips, clear fair skin. "
+    "Black turtleneck, thin gold necklace, tiny gold stud earrings. "
 )
-CHIN = "She rests her cheek lightly on one hand, elbow on the counter. "
+CHIN = "Cheek resting on one hand. "
 FACES = {
-    "11": CHIN + "Soft oval face, gentle eyes, loose waves. A quiet, slightly teasing closed-lip smile. ",
-    "12": CHIN + "Soft oval face, gentle eyes, loose waves. A natural happy smile showing her upper teeth. ",
-    "13": CHIN + "Heart-shaped face, big calm eyes, loose waves. A small amused closed-lip smile, head tilted. ",
-    "14": "Soft oval face, gentle eyes, loose waves. Both forearms on the counter, leaning in, a quiet closed-lip smile. ",
+    "21": CHIN + "Quiet, slightly teasing closed-lip smile. ",
+    "22": CHIN + "Natural happy smile. ",
+    "23": "Leaning toward the camera with a soft closed-lip smile. ",
+    "24": CHIN + "Head tilted, small amused closed-lip smile, soft oval face. ",
 }
 PLACE = (
-    "Inside a small Japanese bar before opening time: worn wooden counter with visible grain, shelves of whisky bottles, open kitchen with hanging pans and a steel hood, "
-    "ceiling air conditioner, green exit sign, paper napkin stand, folded hand towel, a glass of iced tea and a glass of water. "
+    "A small dim wooden bar in Japan, whisky bottles on dark wood shelves, open kitchen, paper napkins and a glass of iced tea on the counter. "
+    "Soft neutral light on her face, darker background. "
 )
-FULL = "Head and shoulders fill most of the frame, vertical snapshot. "
+FULL = "Looks like a real everyday photo, not a studio portrait. Only the photograph itself, no phone screen interface. "
 
 
 def main() -> int:
