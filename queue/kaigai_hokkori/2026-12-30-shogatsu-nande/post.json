@@ -31,6 +31,20 @@
           "icon": "small decorated envelopes with coins"
         },
         {
+          "left": "ポチ袋",
+          "left_sub": "「ポチって犬の名前？」",
+          "right": "「これっぽっち」のポチ",
+          "right_sub": "関西の言葉で「ほんの少し」",
+          "icon": "a single small colorful Japanese gift envelope with a cute pattern"
+        },
+        {
+          "left": "お雑煮",
+          "left_sub": "「餅の形が違うのは？」",
+          "right": "東は四角、西は丸",
+          "right_sub": "江戸は切るほうが早かったという",
+          "icon": "a bowl of Japanese ozoni soup with a grilled square rice cake"
+        },
+        {
           "left": "鏡もち",
           "left_sub": "「どこが鏡なの？」",
           "right": "昔の丸い鏡に似ている",
@@ -45,13 +59,6 @@
           "icon": "a pair of New Year bamboo decorations at a shop entrance"
         },
         {
-          "left": "初日の出",
-          "left_sub": "「太陽を拝むの？」",
-          "right": "神様が来る瞬間",
-          "right_sub": "年神様は日の出と来るという",
-          "icon": "people watching the first sunrise of the year on a beach"
-        },
-        {
           "left": "初詣",
           "left_sub": "「みんな電車で行く？」",
           "right": "広めたのは鉄道",
@@ -64,13 +71,6 @@
           "right": "始まりは布の切れ端",
           "right_sub": "江戸の呉服屋が袋で安売り",
           "icon": "lucky bags lined up at a store entrance"
-        },
-        {
-          "left": "除夜の鐘",
-          "left_sub": "「108回も鳴らすの？」",
-          "right": "煩悩が108個あるから",
-          "right_sub": "四苦八苦＝4×9＋8×9の説も",
-          "icon": "a monk striking a big temple bell at night"
         }
       ],
       "note": "※由来には諸説あります",
@@ -79,7 +79,7 @@
       "bg": "a cozy Japanese living room at New Year with kagami mochi and a small pine decoration, warm lights"
     }
   ],
-  "caption": "「おせちは、なぜ全部冷たいの？」と外国人に聞かれたら、答えられますか？ 日本人も意外と知らない、お正月の「なんで？」を8つ集めました。\n\nおせちは、三が日は台所仕事を休み、かまどの神様にも休んでもらうために作り置きしたのが理由のひとつ。\nお年玉は、もともとお金ではなく、神様に供えたお餅を分けたものだったと言われています。\n初詣が今のような形で広まったのは、明治に鉄道が開通して、電車でお参りに行く人が増えたから。\n家族や親せきが集まるお正月、話のネタにどうぞ。\n\n💬 8つのうち、何個知ってた？\n\n※由来には諸説あります\n👤 フォローすると、日本の「なんで？」がとどきます → @kaigai_hokkori",
+  "caption": "「おせちは、なぜ全部冷たいの？」と外国人に聞かれたら、答えられますか？ 日本人も意外と知らない、お正月の「なんで？」を8つ集めました。\n保存して、家族や親せきとの話のネタにどうぞ。\n\nおせちは、三が日は台所仕事を休み、かまどの神様にも休んでもらうために作り置きしたのが理由のひとつ。\nお年玉は、もともとお金ではなく、神様に供えたお餅を分けたものだったと言われています。\n初詣が今のような形で広まったのは、明治に鉄道が開通して、電車でお参りに行く人が増えたから。\nポチ袋の「ポチ」は犬の名前ではなく、「これっぽっち」のポチなんだとか。\n\n💬 8つのうち、何個知ってた？\n\n※由来には諸説あります\n👤 フォローすると、日本の「なんで？」がとどきます → @kaigai_hokkori",
   "hashtags": [
     "#海外の反応",
     "#お正月",
@@ -87,5 +87,5 @@
     "#お年玉",
     "#日本のなんで"
   ],
-  "review_notes": "【お試し枠・外国人の「なんで？」第1弾】12/24 本人「シリーズに入れてもいい。ただ試験か現行と並行で。メインに持っていくシリーズではない」。7・18・22時の3本はそのままで、12時に1本足す（12/30の3本は週次の投稿づくりで別に作る）。12/12のお正月編と題材は同じだが、中身を「驚き」から「理由」に変えて、保存とフォローを比べる。疑問は「あるある」として作ったもので、実在の人の発言ではない。出典（確認日 2026-12-24）：おせち https://event.rakuten.co.jp/toshikoshi/guide/meaning/ https://media.jreast.co.jp/articles/1793 ／お年玉 https://news.mynavi.jp/article/20211227-2227795/ ／鏡もち https://www.maff.go.jp/j/pr/aff/2001/spe2_01.html ／門松 https://imidas.jp/rekigyoji/detail/L-55-067-07-12-G222.html ／初日の出 https://macaro-ni.jp/162013 ／初詣 https://www.ndl.go.jp/kaleido/entry/32/5.html ／福袋 https://www.tobu.co.jp/monthly/lifestyle/202601.html ／除夜の鐘 https://imidas.jp/rekigyoji/detail/L-55-066-07-12-G222.html 。ここに実体験を一言（子どものころのお年玉など）"
+  "review_notes": "【お試し枠・外国人の「なんで？」第1弾】12/24 本人「シリーズに入れてもいい。ただ試験か現行と並行で。メインに持っていくシリーズではない」。7・18・22時の3本はそのままで、12時に1本足す（12/30の3本は週次の投稿づくりで別に作る）。12/12のお正月編と題材は同じだが、中身を「驚き」から「理由」に変えて、保存とフォローを比べる。疑問は「あるある」として作ったもので、実在の人の発言ではない。出典（確認日 2026-12-24）：おせち https://event.rakuten.co.jp/toshikoshi/guide/meaning/ https://media.jreast.co.jp/articles/1793 ／お年玉 https://news.mynavi.jp/article/20211227-2227795/ ／鏡もち https://www.maff.go.jp/j/pr/aff/2001/spe2_01.html ／門松 https://imidas.jp/rekigyoji/detail/L-55-067-07-12-G222.html ／初詣 https://www.ndl.go.jp/kaleido/entry/32/5.html ／福袋 https://www.tobu.co.jp/monthly/lifestyle/202601.html ／お雑煮 https://weathernews.jp/news/202412/300145/ ／ポチ袋 https://www.jprime.jp/articles/-/30319 https://intojapanwaraku.com/lifestyle/292087/ 。ここに実体験を一言（子どものころのお年玉など） 【Geminiのレビュー】新しさ2.0（12/12と7項目かぶり）を受けて、初日の出・除夜の鐘をお雑煮・ポチ袋に入れかえ、保存のひと言をキャプションの上に移した。題（止まるか4.0）はそのまま。次回予告は、第2弾が決まっていないので入れない。動きを付ける案は、12/12の回と条件をそろえて比べるため見送り"
 }
