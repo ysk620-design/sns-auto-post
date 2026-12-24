@@ -14,19 +14,19 @@ from autopost import imagegen  # noqa: E402
 PHONE = "A candid photo of a woman at a bar counter, taken on a phone by the friend sitting next to her. Close, face large in the frame, looking at the lens. "
 WOMAN = (
     "She is a fictional Japanese woman aged 32 who does not resemble any real person or celebrity: pretty, gentle, elegant. "
-    "Dark brown long wavy hair with thin see-through bangs, light natural makeup, soft pink blush, glossy rose-pink lips, clear fair skin. "
+    "Dark brown long wavy hair with thin see-through bangs, light natural makeup, glossy rose-pink lips. Real, unretouched skin with natural texture and slight unevenness, no beauty filter. "
     "Black turtleneck, thin gold necklace, tiny gold stud earrings. "
 )
 CHIN = "Cheek resting on one hand. "
 FACES = {
-    "21": CHIN + "Quiet, slightly teasing closed-lip smile. ",
-    "22": CHIN + "Natural happy smile. ",
-    "23": "Leaning toward the camera with a soft closed-lip smile. ",
-    "24": CHIN + "Head tilted, small amused closed-lip smile, soft oval face. ",
+    "31": "Soft oval face. Leaning toward the camera, head tilted, soft closed-lip smile. ",
+    "32": "Soft oval face, very long hair. Leaning in close, head slightly tilted, quiet teasing closed-lip smile. ",
+    "33": CHIN + "Soft oval face. Head tilted, quiet teasing closed-lip smile. ",
+    "34": CHIN + "Soft oval face, very long hair. Natural small smile. ",
 }
 PLACE = (
     "A small dim wooden bar in Japan, whisky bottles on dark wood shelves, open kitchen, paper napkins and a glass of iced tea on the counter. "
-    "Soft neutral light on her face, darker background. "
+    "The room is dark; one ordinary ceiling light falls softly on her face. "
 )
 FULL = "Looks like a real everyday photo, not a studio portrait. Only the photograph itself, no phone screen interface. "
 
