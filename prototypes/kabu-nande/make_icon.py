@@ -11,21 +11,21 @@ sys.path.insert(0, str(HERE.parents[1]))
 from autopost import imagegen  # noqa: E402
 
 BASE = (
-    "Photorealistic luxury cosmetics advertising photograph, square profile picture. A fictional, entirely invented elegant Japanese "
-    "woman in her early forties, the witty owner of a small old-school Tokyo snack bar. The frame is cropped so that only the lower half "
-    "of her face is visible: the top edge of the picture cuts just above the tip of the nose, her eyes are never shown, so her identity "
-    "stays a mystery. Lips closed in a calm, knowing, slightly mischievous smile, flawless classic red lipstick with a satin finish, "
-    "a tiny beauty mark just below the left corner of the mouth. Realistic skin texture with fine pores, natural proportions. "
-    "Tasteful and dignified, fully covered neckline. The lips are the brightest, sharpest point and sit in the exact center, large enough "
-    "to read instantly as a 40-pixel circle. Shot on an 85mm lens, shallow depth of field, cinematic lighting. "
+    "Photorealistic beauty-brand advertising photograph, square profile picture. A fictional, entirely invented cute and stylish Japanese "
+    "woman, clearly an adult aged 28, charming like the popular older sister everyone adores. Tight crop on the lower half of her face: "
+    "the top edge of the picture cuts across the middle of the nose, her eyes are never shown, so her identity stays a mystery. "
+    "The mouth is in the exact center of the picture and wide enough to read instantly in a tiny circle. Soft rounded cheeks, slim youthful "
+    "jawline, dewy luminous skin with a very light natural blush, fresh and healthy. Completely clear skin: no moles, no beauty marks, no freckles, no "
+    "wrinkles, no smile lines. Full neat lips, natural proportions. Tasteful and wholesome, fully covered neckline. Bright flattering "
+    "soft beauty-dish light, clean airy colors, 85mm lens, high-end Japanese cosmetics campaign look. "
 )
 DESIGNS = {
-    "1-gold": "Black high-collar kimono. Plain rich golden yellow studio backdrop (#ffc800), crisp soft-box light, bold two-color look: yellow and black with red lips.",
-    "2-bar": "Black high-collar kimono. Dark intimate bar at night behind her, warm amber bokeh lights, golden rim light along the jaw.",
-    "3-newspaper": "She holds a folded Japanese-style newspaper just below her chin with black lace-free satin gloves, golden yellow backdrop.",
-    "4-glass": "She holds a small whisky glass with amber light close to her chin, dark background with golden glow.",
-    "5-finger": "She holds one index finger upright in front of her lips in a 'it is a secret' gesture, dark red manicure, deep black background with golden side light.",
-    "6-turnip": "She holds a small fresh white Japanese turnip with green leaves next to her chin, playful and stylish, golden yellow backdrop, black high-collar kimono.",
+    "a-smile": "Glossy coral-red lips in a bright friendly closed smile with lifted corners, brown bob hair framing the cheeks, plain sunny yellow backdrop (#ffc800), black turtleneck.",
+    "b-turnip": "Glossy cherry-red lips, playful smile. She holds one small fresh white Japanese turnip with green leaves right beside her cheek with her fingertips, sunny yellow backdrop, black turtleneck.",
+    "c-secret": "Glossy rose-red lips, playful smile, one index finger lightly held upright just beside the lips in a cute 'secret' gesture without covering the mouth, short glossy pink nails, warm peach backdrop, cream knit turtleneck.",
+    "d-grin": "Glossy red lips in a happy open smile showing neat white teeth, light brown wavy hair touching the cheeks, sunny yellow backdrop, black turtleneck.",
+    "e-bar": "Glossy cherry-red lips, gentle smile, dark brown hair, she holds a glass of golden ginger ale with a slice of lemon near her cheek, pretty bokeh of warm bar lights, black turtleneck.",
+    "f-turnip-lips": "Glossy cherry-red lips, cheeky closed smile. A tiny white Japanese turnip with green leaves hangs as an earring beside her jaw, dark brown hair tucked behind the ear, sunny yellow backdrop, black turtleneck.",
 }
 
 
