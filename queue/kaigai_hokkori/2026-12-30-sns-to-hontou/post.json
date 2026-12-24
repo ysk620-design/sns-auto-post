@@ -1,0 +1,75 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2026-12-30",
+ "type": "reel_only",
+ "post_hour_jst": 18,
+ "title": "SNSの日本と、本当の日本",
+ "slides": [
+  {
+   "layout": "pop",
+   "kicker": "海外で人気の「理想の日本」",
+   "bubble": "現実は\nこっち",
+   "title": "SNSの日本と、<br><span class=\"hl\">本当の日本</span>",
+   "head": [
+    "SNSの日本",
+    "本当の日本"
+   ],
+   "items": [
+    {
+     "left": "朝は焼き魚とみそ汁",
+     "right": "食パンを立ち食い",
+     "right_sub": "あと3分で家を出る",
+     "icon": "a slice of toast with a bite taken out"
+    },
+    {
+     "left": "電車は静かで正確",
+     "right": "満員で腕が動かない",
+     "right_sub": "スマホも出せない",
+     "icon": "a very crowded train car full of squeezed commuters"
+    },
+    {
+     "left": "家は畳と障子の和室",
+     "right": "部屋干しの服を着る",
+     "right_sub": "たたむ日は来ない",
+     "icon": "a small apartment room with laundry hanging on a line"
+    },
+    {
+     "left": "富士山がくっきり",
+     "right": "だいたい雲の中",
+     "right_sub": "「あのへんにあるはず」",
+     "icon": "Mount Fuji almost completely hidden behind clouds"
+    },
+    {
+     "left": "着物で街歩き",
+     "right": "成人式から着ていない",
+     "right_sub": "ひとりでは着られない",
+     "icon": "a folded kimono stored in a wooden drawer"
+    },
+    {
+     "left": "仕事のあと居酒屋",
+     "right": "コンビニに寄って寝る",
+     "right_sub": "レジ横のからあげがごほうび",
+     "icon": "a tired office worker holding a convenience store bag at night"
+    },
+    {
+     "left": "こたつでみかん",
+     "right": "寝落ちして怒られる",
+     "right_sub": "朝、のどがカラカラ",
+     "icon": "a person asleep under a kotatsu table with mouth open"
+    }
+   ],
+   "ask": "何個あてはまった？",
+   "follow": "フォローで、海外から見た日本が毎日わかる",
+   "bg": "a Japanese residential street with power lines and a convenience store at dusk"
+  }
+ ],
+ "caption": "海外のSNSで見る日本は、いつも静かで、きれいで、ていねい。…で、本当の日本はこちらです。\n\n朝ごはんは焼き魚とみそ汁 → 食パンを立ち食い\n富士山はいつもくっきり → だいたい雲の中\n畳と障子の和室 → 部屋干しの服をそのまま着る\nこたつでみかん → 寝落ちして怒られる\n\n日本の何げない毎日を映画のように撮った動画は、海外でも人気です。でも、右側の日本もけっこう好きだったりしませんか？\n\n💬 7つのうち、何個あてはまった？ 「うちの本当の日本」もコメントで教えてください。\n「これ完全にあなた」という人に送ってみてください。\n\n👤 フォローすると、海外から見た日本の話が毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#日本あるある",
+  "#理想と現実",
+  "#一人暮らし",
+  "#富士山"
+ ],
+ "review_notes": "【18時の試し枠】12/25 本人が選択。18時の「世界の〇〇」を休ませ、違う型を1本ずつ出して、再生とフォローで比べる。案4「SNSの日本 vs 本当の日本」。右側は「あるある」の作り話で、調査や実在の人の話ではない。海外で日本の日常の動画が人気という話の元（確認日 2026-12-25）：The Star の「Japan effect」の記事（thestar.com.my）。ここに実体験を一言（こたつで寝た話など） 【Geminiのレビュー】反応3.8→3行目を突っ込みたくなる中身に。題は本人が見た案のまま"
+}
