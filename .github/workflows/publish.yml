@@ -32,6 +32,7 @@ jobs:
     env:
       IG_TOKEN_EIGO_1PHRASE: ${{ secrets.IG_TOKEN_EIGO_1PHRASE }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      USAGE_LOG: /tmp/gemini-usage.jsonl
       IG_TOKEN_GENSEN_OTOKU: ${{ secrets.IG_TOKEN_GENSEN_OTOKU }}
       IG_TOKEN_SHIGOTO_NO_SA: ${{ secrets.IG_TOKEN_SHIGOTO_NO_SA }}
       IG_TOKEN_KYOKOU_ZUKAN: ${{ secrets.IG_TOKEN_KYOKOU_ZUKAN }}
@@ -89,3 +90,8 @@ jobs:
       - name: 投稿する
         if: steps.check.outputs.due == 'true'
         run: python -m autopost.publish run --account "$ACCOUNT" $MODE_FLAGS
+
+      - name: Geminiの使用量を記録する（usage-log ブランチ。月ごとの利用額の集計用）
+        if: always()
+        continue-on-error: true
+        run: python -m autopost.usage push
