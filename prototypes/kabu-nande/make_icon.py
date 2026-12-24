@@ -12,9 +12,9 @@ from autopost import imagegen  # noqa: E402
 
 # スタジオ写真ではなく、常連さんがスマホで撮った1枚に見せる
 PHONE = (
-    "An ordinary, unedited smartphone photo, taken casually by a regular customer sitting at the counter, main camera about 26mm equivalent, "
-    "close distance with slight wide-angle perspective, almost everything in focus, no studio lighting, no portrait-mode blur, no film look. "
-    "Framing slightly off-center and a little tilted. Real skin texture with fine pores and a natural slight shine, a few flyaway hairs, slight high-ISO phone noise. "
+    "An ordinary, unedited smartphone photo, taken casually by a regular customer sitting at the counter, about 40mm equivalent, "
+    "almost everything in focus, no studio lighting, no portrait-mode blur, no film look. "
+    "Framing slightly off-center . Flattering soft front light like a Japanese beauty-camera app: bright fair clear matte skin, no oily shine, no visible pores, a few flyaway hairs. Camera slightly above her eye level. "
     "No text overlay, no watermark. "
 )
 WOMAN = (
@@ -24,12 +24,10 @@ WOMAN = (
     "Black fine-knit turtleneck, thin gold necklace, tiny plain gold stud earrings, no other jewelry. "
 )
 FACES = {
-    "1": "Round soft face. Hair worn down. A serene closed-lip smile. ",
-    "2": "Heart-shaped face. Hair worn down over one shoulder. A gentle smile showing a little of her upper teeth. ",
-    "3": "Long slender face. Chin resting lightly on one hand, a teasing closed-lip smile. ",
-    "4": "Round soft face with slightly drooping eyes. Hair in a loose low bun with a few loose strands. A warm closed-lip smile. ",
-    "5": "Small square-ish face with full cheeks. Hair in soft loose waves. A bright happy smile. ",
-    "6": "Heart-shaped face with sleepy gentle eyes. Hair in a half-up style. Cheek resting on one hand, a quiet closed-lip smile. ",
+    "7": "Heart-shaped face with big gentle eyes. Hair worn down in soft loose waves. A serene closed-lip smile. ",
+    "8": "Round soft face with slightly drooping eyes. Hair in soft loose waves. Chin resting lightly on one hand, a teasing closed-lip smile. ",
+    "9": "Small face with full cheeks and round eyes. Hair in a loose low bun, bangs kept, a few loose strands. A warm closed-lip smile. ",
+    "10": "Heart-shaped face with sleepy gentle eyes. Hair in a half-up style, bangs kept. A sweet smile showing a little of her upper teeth. ",
 }
 PLACE = (
     "Late evening inside a small lived-in bar: wooden counter, shelves of whisky bottles with plain unreadable labels, a glass of iced tea, "
