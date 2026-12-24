@@ -11,21 +11,23 @@ sys.path.insert(0, str(HERE.parents[1]))
 from autopost import imagegen  # noqa: E402
 
 BASE = (
-    "Photorealistic beauty-brand advertising photograph, square profile picture. A fictional, entirely invented cute and stylish Japanese "
-    "woman, clearly an adult aged 28, charming like the popular older sister everyone adores. Tight crop on the lower half of her face: "
-    "the top edge of the picture cuts across the middle of the nose, her eyes are never shown, so her identity stays a mystery. "
-    "The mouth is in the exact center of the picture and wide enough to read instantly in a tiny circle. Soft rounded cheeks, slim youthful "
-    "jawline, dewy luminous skin with a very light natural blush, fresh and healthy. Completely clear skin: no moles, no beauty marks, no freckles, no "
-    "wrinkles, no smile lines. Full neat lips, natural proportions. Tasteful and wholesome, fully covered neckline. Bright flattering "
-    "soft beauty-dish light, clean airy colors, 85mm lens, high-end Japanese cosmetics campaign look. "
+    "Photorealistic high-end perfume and lipstick campaign photograph, square profile picture, dark and moody. A fictional, entirely "
+    "invented beautiful and cute Japanese woman, clearly an adult aged 28, the mysterious young owner of a small Tokyo snack bar at night. "
+    "Tight crop on the lower half of her face: the top edge of the picture cuts across the middle of the nose, her eyes are never shown. "
+    "The mouth is close to the center of the picture and wide enough to read instantly in a tiny circle. Low-key film-noir lighting: most of the "
+    "picture falls into deep black shadow, one soft warm key light sculpts the lips, the cheek and the jawline, so the glossy lips glow out of the dark. "
+    "Slim youthful jawline, smooth luminous skin. Completely clear skin: no moles, no beauty marks, no freckles, no wrinkles, no smile lines. "
+    "Lips closed in a quiet, confident, slightly teasing smile, natural proportions. Elegant and dignified, black high-neck top, nothing revealing. "
+    "85mm lens, shallow depth of field, rich contrast, subtle film grain. "
 )
+EARRING = "A tiny white Japanese turnip with green leaves hangs as an earring beside her jaw, catching the light clearly. "
 DESIGNS = {
-    "a-smile": "Glossy coral-red lips in a bright friendly closed smile with lifted corners, brown bob hair framing the cheeks, plain sunny yellow backdrop (#ffc800), black turtleneck.",
-    "b-turnip": "Glossy cherry-red lips, playful smile. She holds one small fresh white Japanese turnip with green leaves right beside her cheek with her fingertips, sunny yellow backdrop, black turtleneck.",
-    "c-secret": "Glossy rose-red lips, playful smile, one index finger lightly held upright just beside the lips in a cute 'secret' gesture without covering the mouth, short glossy pink nails, warm peach backdrop, cream knit turtleneck.",
-    "d-grin": "Glossy red lips in a happy open smile showing neat white teeth, light brown wavy hair touching the cheeks, sunny yellow backdrop, black turtleneck.",
-    "e-bar": "Glossy cherry-red lips, gentle smile, dark brown hair, she holds a glass of golden ginger ale with a slice of lemon near her cheek, pretty bokeh of warm bar lights, black turtleneck.",
-    "f-turnip-lips": "Glossy cherry-red lips, cheeky closed smile. A tiny white Japanese turnip with green leaves hangs as an earring beside her jaw, dark brown hair tucked behind the ear, sunny yellow backdrop, black turtleneck.",
+    "a-noir-earring": "Deep red glossy lips, glossy black hair tucked behind the ear. " + EARRING + "Pure black background.",
+    "b-amber-bar": "Deep red glossy lips, dark brown hair. " + EARRING + "Behind her a dim bar with a few small amber lights far out of focus.",
+    "c-neon": "Deep red glossy lips, black bob hair. Thin magenta neon rim light on one side and warm amber light on the other, black background, Tokyo night-street mood. " + EARRING,
+    "d-half": "Deep wine-red glossy lips. Dramatic side light: exactly one half of the face is lit, the other half melts into black. " + EARRING,
+    "e-secret": "Deep red glossy lips, one slender index finger held upright just beside the lips, wine-red nails, without covering the mouth. Black background, warm side light.",
+    "f-whisky": "Deep red glossy lips, she holds a crystal whisky glass near her cheek, its amber glow lights her jaw and lips. Dark bar. " + EARRING,
 }
 
 
