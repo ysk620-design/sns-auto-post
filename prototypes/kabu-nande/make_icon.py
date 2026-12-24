@@ -19,17 +19,17 @@ PHONE = (
 )
 WOMAN = (
     "A fictional, entirely invented Japanese woman whose face does not resemble any real person or celebrity, a grown woman aged 32, the owner of a tiny snack bar. "
-    "Strikingly beautiful, glamorous and elegant, with calm grown-up charm and a warm, slightly teasing expression. Polished evening makeup, smooth healthy skin, "
-    "no moles, no beauty marks, no wrinkles, no deep smile lines, no eye bags. "
+    "Pretty, elegant and gentle, approachable and sweet with calm grown-up charm. Dark brown long silky hair with light see-through bangs. "
+    "Minimal natural makeup, soft peach blush, glossy rose-pink lips, fresh even skin, no moles, no beauty marks, no wrinkles, no smile lines, no eye bags. "
     "Black fine-knit turtleneck, thin gold necklace, tiny plain gold stud earrings, no other jewelry. "
 )
 FACES = {
-    "1": "Long glossy black hair in loose waves, side part, deep rose lipstick. A quiet closed-lip smile. ",
-    "2": "Black hair in an elegant loose low bun with a few strands around the face, glossy red lipstick. A quiet closed-lip smile. ",
-    "3": "Long dark brown wavy hair swept over one shoulder, glossy red lipstick. Chin resting lightly on one hand, a teasing closed-lip smile. ",
-    "4": "Straight long black hair tucked behind one ear, glossy wine-red lipstick. A soft smile showing a little of her upper teeth. ",
-    "5": "Shoulder-length chestnut brown hair with soft curls and long side bangs, glossy rose-red lipstick. A gentle closed-lip smile. ",
-    "6": "Black hair in a half-up style with soft waves and light bangs, glossy red lipstick. A playful closed-lip smile. ",
+    "1": "Round soft face. Hair worn down. A serene closed-lip smile. ",
+    "2": "Heart-shaped face. Hair worn down over one shoulder. A gentle smile showing a little of her upper teeth. ",
+    "3": "Long slender face. Chin resting lightly on one hand, a teasing closed-lip smile. ",
+    "4": "Round soft face with slightly drooping eyes. Hair in a loose low bun with a few loose strands. A warm closed-lip smile. ",
+    "5": "Small square-ish face with full cheeks. Hair in soft loose waves. A bright happy smile. ",
+    "6": "Heart-shaped face with sleepy gentle eyes. Hair in a half-up style. Cheek resting on one hand, a quiet closed-lip smile. ",
 }
 PLACE = (
     "Late evening inside a small lived-in bar: wooden counter, shelves of whisky bottles with plain unreadable labels, a glass of iced tea, "
