@@ -14,7 +14,7 @@ from autopost import imagegen  # noqa: E402
 PHONE = (
     "An ordinary, unedited smartphone photo, taken casually by a regular customer sitting at the counter, about 40mm equivalent, "
     "almost everything in focus, no studio lighting, no portrait-mode blur, no film look. "
-    "Framing slightly off-center . Flattering soft front light like a Japanese beauty-camera app: bright fair clear matte skin, no oily shine, no visible pores, a few flyaway hairs. Camera slightly above her eye level. "
+    "Framing slightly off-center. Flattering soft front light like a Japanese beauty-camera app: bright fair clear matte skin, no oily shine, no visible pores, a few flyaway hairs. Camera slightly above her eye level. "
     "No text overlay, no watermark. "
 )
 WOMAN = (
