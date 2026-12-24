@@ -18,22 +18,21 @@ PHONE = (
     "No text overlay, no watermark. "
 )
 WOMAN = (
-    "A fictional, entirely invented Japanese woman who does not resemble any celebrity, a grown adult aged 27, who runs a tiny snack bar. "
-    "Very cute and pretty, bright and approachable with a hint of grown-up charm. Soft rounded cheeks, big clear eyes, smooth fresh skin with a healthy blush, "
-    "no moles, no beauty marks, no wrinkles, no smile lines, no eye bags. "
-    "Black fine-knit turtleneck, thin gold necklace with a small pendant, tiny plain gold stud earrings, no other jewelry. "
+    "A fictional, entirely invented Japanese woman whose face does not resemble any real person or celebrity, a grown woman aged 32, the owner of a tiny snack bar. "
+    "Strikingly beautiful, glamorous and elegant, with calm grown-up charm and a warm, slightly teasing expression. Polished evening makeup, smooth healthy skin, "
+    "no moles, no beauty marks, no wrinkles, no deep smile lines, no eye bags. "
+    "Black fine-knit turtleneck, thin gold necklace, tiny plain gold stud earrings, no other jewelry. "
 )
-LONG = "Black semi-long softly wavy hair with thin see-through bangs, glossy rose-red lips. "
 FACES = {
-    "1": LONG + "Round friendly eyes. A quiet closed-lip smile, head slightly tilted. ",
-    "2": LONG + "Gently drooping eyes. A happy smile showing her upper teeth. ",
-    "3": "Dark brown collarbone-length hair with side-swept bangs, gently drooping eyes, glossy red lips. A teasing closed-lip smile, chin resting on one hand. ",
-    "4": "Dark brown collarbone-length hair with side-swept bangs, big almond eyes, glossy coral-red lips. A soft smile with lips slightly parted. ",
-    "5": "Black hair in a loose low bun with thin bangs and a few loose strands around the face, round eyes, glossy red lips. A closed-lip smile. ",
-    "6": "Ash-brown soft bob with thin bangs, cat-like eyes, glossy cherry-red lips. A mischievous closed-lip smile. ",
+    "1": "Long glossy black hair in loose waves, side part, deep rose lipstick. A quiet closed-lip smile. ",
+    "2": "Black hair in an elegant loose low bun with a few strands around the face, glossy red lipstick. A quiet closed-lip smile. ",
+    "3": "Long dark brown wavy hair swept over one shoulder, glossy red lipstick. Chin resting lightly on one hand, a teasing closed-lip smile. ",
+    "4": "Straight long black hair tucked behind one ear, glossy wine-red lipstick. A soft smile showing a little of her upper teeth. ",
+    "5": "Shoulder-length chestnut brown hair with soft curls and long side bangs, glossy rose-red lipstick. A gentle closed-lip smile. ",
+    "6": "Black hair in a half-up style with soft waves and light bangs, glossy red lipstick. A playful closed-lip smile. ",
 }
 PLACE = (
-    "Evening inside a small lived-in bar: wooden counter, shelves of whisky bottles with plain unreadable labels, a glass of iced tea, "
+    "Late evening inside a small lived-in bar: wooden counter, shelves of whisky bottles with plain unreadable labels, a glass of iced tea, "
     "a paper napkin stand, ordinary clutter. Warm soft even light on her face, no harsh flash, dimmer background. "
 )
 FULL = "She sits at the counter leaning toward the phone, head and shoulders filling most of the frame, face turned almost straight to the camera, looking into the lens. "
