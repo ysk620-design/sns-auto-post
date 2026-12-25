@@ -11,22 +11,23 @@ sys.path.insert(0, str(HERE.parents[1]))
 from autopost import imagegen  # noqa: E402
 
 # 指示を細かく書きすぎると不自然になる（瞳の反射・画面の時計などが写り込む）ので、短く書く
-PHONE = "A candid photo of a woman at a bar counter, taken on a phone by the friend sitting next to her. Close, face large in the frame, looking at the lens. "
+PHONE = "A candid photo of the woman who runs a tiny bar, standing behind her counter, taken on a phone by a customer sitting across the counter from her. Close, face large in the frame, looking at the lens. "
 WOMAN = (
     "She is a fictional Japanese woman aged 32 who does not resemble any real person or celebrity: pretty, gentle, elegant. "
-    "Dark brown long wavy hair with thin see-through bangs, light natural makeup, glossy rose-pink lips. Real, unretouched skin with natural texture and slight unevenness, no beauty filter. "
+    "Dark brown long wavy hair with thin see-through bangs, light natural makeup, glossy rose-pink lips. Real, unretouched skin with natural texture, healthy and clear, no blemishes, no moles, no beauty filter. "
     "Black turtleneck, thin gold necklace, tiny gold stud earrings. "
 )
 CHIN = "Cheek resting on one hand. "
+CHIN = "She leans on the counter from the inside, cheek resting on one hand. "
 FACES = {
-    "31": "Soft oval face. Leaning toward the camera, head tilted, soft closed-lip smile. ",
-    "32": "Soft oval face, very long hair. Leaning in close, head slightly tilted, quiet teasing closed-lip smile. ",
-    "33": CHIN + "Soft oval face. Head tilted, quiet teasing closed-lip smile. ",
-    "34": CHIN + "Soft oval face, very long hair. Natural small smile. ",
+    "41": CHIN + "Soft oval face. Lips closed, only one corner of the mouth raised in a knowing half-smile, eyes straight at the camera. ",
+    "42": CHIN + "Soft round face, gentle eyes. Lips closed, a warm teasing half-smile, eyes straight at the camera. ",
+    "43": CHIN + "Heart-shaped face, big calm eyes. An amused smile as if she just heard something silly. ",
+    "44": CHIN + "Soft oval face, gentle eyes, hair loosely tied back with bangs. Lips closed, a knowing half-smile. ",
 }
 PLACE = (
-    "A small dim wooden bar in Japan, whisky bottles on dark wood shelves, open kitchen, paper napkins and a glass of iced tea on the counter. "
-    "The room is dark; one ordinary ceiling light falls softly on her face. "
+    "The bottle shelves are directly behind her in the dark, the wooden counter is between her and the camera with a customer's glass at the bottom edge. "
+    "One warm yellow bulb lights her from the side. "
 )
 FULL = "Looks like a real everyday photo, not a studio portrait. Only the photograph itself, no phone screen interface. "
 
