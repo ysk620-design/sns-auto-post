@@ -47,6 +47,21 @@ PHOTO = {
             "blown out, thin smoke trail. Plain near-black burgundy background. Candle and flame centred, filling 75% of the frame." + END,
 }
 
+EYE2 = ("Square candid photo snapped on a smartphone by a friend at the next seat in a dim bar. Very tight close-up of a fictional Japanese woman "
+        "in her late twenties, clearly adult, soft dry dark hair, dark wine-red turtleneck visible at the bottom. She {pose}. "
+        "Neutral whitish light on her face, plain very dark wine-red background, natural skin, no rings." + END)
+PHOTO |= {
+    "q1": EYE2.format(pose="hides her face behind one open hand, relaxed natural fingers with the thumb by her cheek, and one smiling eye looks at "
+                           "the camera through the gap between index and middle finger, that eye in the centre of the picture"),
+    "q2": EYE2.format(pose="covers her face with both hands, laughing, and peeks at the camera with one eye through a gap in her fingers, that eye in "
+                           "the centre of the picture"),
+    "q3": EYE2.format(pose="rests one hand over half of her face, covering one eye, thumb on her cheek; the other eye looks at the camera with a "
+                           "mischievous half smile"),
+    "q-comic": BASE + COMIC + "Very tight close-up of a clearly adult Japanese woman aged about 30 in a wine-red turtleneck that covers her whole "
+               "neck, hair down. She hides her face behind one open hand with relaxed natural fingers, no rings, and one large curious eye, in the "
+               "centre of the picture, peeks through the gap, blushing with a mischievous smile.",
+}
+
 
 def run(job):
     name, prompt = job
