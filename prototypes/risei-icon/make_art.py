@@ -18,6 +18,12 @@ POSES = {
     "r4": "She hides half of her face behind one hand; one bright eye and the corner of a shy smile can be seen",
     "r5": "She holds a small cocktail menu card over the lower half of her face and peeks over it with bright, mischievous eyes",
     "r6": "Shy after being teased, she hides behind the long knit sleeve over her hand, and looks sideways at the camera with one eye, smiling",
+    "s1": "She has pulled the high collar of her knit up over her mouth and most of her nose with her fingertips, only her bright eyes and bangs show, "
+          "eyes open and softly smiling at the camera, a calm grown-up woman with only a hint of blush",
+    "s2": "She hides behind the high collar of her knit, pulled up over her mouth and nose, head tilted a little, looking up at the camera with "
+          "big bright teasing eyes, a grown-up woman, very light blush",
+    "s3": "She holds up the high collar of her knit over her mouth and nose with one hand, chin tucked in, glancing sideways at the camera with "
+          "bright eyes as if keeping a secret, a grown-up woman, very light blush",
 }
 
 
