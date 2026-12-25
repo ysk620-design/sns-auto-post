@@ -32,12 +32,28 @@ JOBS = {
 }
 
 
+END = " Everything important inside the central circle, strong contrast, readable when tiny. No text, no logo. Does not resemble any real person."
+EYE = ("Square candid photo snapped on a smartphone by a friend at the next seat in a dark bar. Tight close-up of a fictional "
+       "Japanese {who} in their late twenties, clearly adult, in a dark wine-red turtleneck, covering the face with one hand, two fingers parted wide "
+       "so one bright eye peeks through, {mood}. Soft light on the face, dark background, natural skin, no rings.")
+PHOTO = {
+    "p-me1": EYE.format(who="woman", mood="amused, a smile in the eye") + END,
+    "p-me2": EYE.format(who="woman", mood="embarrassed but unable to look away; the eye is exactly centred and very large in the frame") + END,
+    "p-me3": EYE.format(who="man", mood="embarrassed and amused") + END,
+    "p-sode": "Square realistic smartphone photo at night, extreme close-up of one adult hand gripping the sleeve of another person's black wool "
+              "coat, as if to say don't go yet. The hand wears a deep crimson knit cuff, short plain nails, no rings. No faces. One warm "
+              "streetlight from the side, dark blurred background. Hand large, filling 65% of the frame." + END,
+    "p-hi": "Square realistic photograph, one short deep-red candle with a single large flame bending sharply sideways, as if about to be "
+            "blown out, thin smoke trail. Plain near-black burgundy background. Candle and flame centred, filling 75% of the frame." + END,
+}
+
+
 def run(job):
     name, prompt = job
     out = HERE / "art" / f"{name}.jpg"
     if not out.exists():
-        imagegen.generate(BASE + prompt, out, aspect="1:1", size="1K", kind="comic", models=["gemini-nano-banana-2.1"])
+        imagegen.generate((prompt if name in PHOTO else BASE + prompt), out, aspect="1:1", size="1K", kind="comic", models=["gemini-nano-banana-2.1"])
 
 
 with ThreadPoolExecutor(3) as ex:
-    list(ex.map(run, JOBS.items()))
+    list(ex.map(run, [*JOBS.items(), *PHOTO.items()]))
