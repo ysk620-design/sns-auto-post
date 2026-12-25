@@ -11,24 +11,26 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
 from autopost import imagegen  # noqa: E402
 
-PHOTO = "A real everyday photo taken on a phone at night in Japan, square. The main subject is large and centered and reads clearly even as a tiny round profile picture. "
+PHOTO = "A real everyday photo taken on a phone at night in Japan. The main subject is large and centered and reads clearly even as a tiny round profile picture. "
 SIGN = "The only text in the picture is the Japanese word 「かぶ子」 in bold brush lettering, written correctly and very large. No other text, no logos. "
-SHADOW = (
-    "A close-up of a glowing yellow light-box sign of a small old Japanese snack bar at night; the glowing yellow panel fills almost the whole picture, dark alley only at the corners. "
-    "A real, crisp black shadow falls on the panel: the profile of an elegant woman, hair in a loose bun with a hairpin, long neck, clear nose, lips and chin. "
+GLASS = (
+    "Seen from a dark alley at night: the amber-lit frosted glass of a small Japanese snack bar. Behind the glass, a real elegant woman in a turtleneck, hair in a loose bun, "
+    "seen only as a soft, slightly blurred natural shadow, the way a person really looks through frosted glass, not a paper cut-out. No text anywhere. "
 )
 DESIGNS = {
-    "g-shadow-right": SHADOW + "The shadow profile is large on the right side, facing left. On the left side, written vertically in big black letters, the name. " + SIGN,
-    "h-shadow-left": SHADOW + "The shadow profile is large on the left side, facing right toward the name, which is written vertically in big black letters on the right side. " + SIGN,
-    "i-window": "The glowing yellow frosted-glass window of a small snack bar at night, filling almost the whole picture. Behind the glass stands an elegant woman, seen only as a crisp black silhouette in profile, "
-                "hair in a loose bun with a hairpin, raising a whisky glass. Painted on the glass beside her in big black letters, vertical, the name. " + SIGN,
+    "j-icon": GLASS + "Her head and shoulders in profile fill about seventy percent of the picture. ",
+    "k-icon": GLASS + "Her head and shoulders in profile fill about seventy percent of the picture, chin resting on one hand, a hint of dark hair colour and red lips just visible through the glass. ",
+}
+SCENES = {
+    "m-end": GLASS + "Tall vertical picture: the glass door fills the frame, she stands behind it in the lower half, one hand resting on the glass, the upper part is plain glowing glass with empty space. ",
 }
 
 
 def main() -> int:
-    todo = {k: v for k, v in DESIGNS.items() if not (HERE / "icon" / f"{k}.jpg").exists()}
+    jobs = {k: (v, "1:1") for k, v in DESIGNS.items()} | {k: (v, "9:16") for k, v in SCENES.items()}
+    todo = {k: v for k, v in jobs.items() if not (HERE / "icon" / f"{k}.jpg").exists()}
     with ThreadPoolExecutor(6) as ex:
-        done = list(ex.map(lambda x: imagegen.generate(PHOTO + x[1], HERE / "icon" / f"{x[0]}.jpg", size="2K",
+        done = list(ex.map(lambda x: imagegen.generate(PHOTO + x[1][0], HERE / "icon" / f"{x[0]}.jpg", aspect=x[1][1], size="2K",
                                                        models=["gemini-3-pro-image", "gemini-nano-banana-2.1"]), todo.items()))
     return 0 if all(done) else 1
 
