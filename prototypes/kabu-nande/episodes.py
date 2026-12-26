@@ -1,4 +1,4 @@
-"""「株のなんで？」リールの話。1話＝場面のリスト（つかみ → でも → 手がかり3つ → 答え）。
+"""「スナックかぶ子」のリールの話。1話＝場面のリスト（つかみ → でも → 手がかり3つ → 答え）。
 
 各場面: html（data-c="n" は n 番目のセリフと同時に出す。data-to は数字が増えていく）、
 lines は [(声, 字幕, 話し始めるまでの間)]。字幕は17文字まで。図の数字は説明用の例
@@ -65,7 +65,7 @@ EPISODES = {
         clue("③", "数社が大きく上がると<br><b>全体も上がって見える</b>", dots(100, 30, "#5b8fd6") + '<div class="cap"><em style="color:#e8352e">●</em> 上がった　<em style="color:#5b8fd6">●</em> 下がった<br><small>（イメージ）</small></div>',
              "k8", "全体も、上がって見える", 1.0),
         answer("日経平均は<br><b>「日本の株ぜんぶ」<br>ではない</b>", icon(IDEA), "k9", "日本の株ぜんぶ、ではない", "k10", "保存して、次のニュースで", "次は「TOPIX」も見てみよう"),
-        mama("いつもの席、<br>今日も空いてる。", "w1"),
+        mama("いつもの席、<br>今日も空いてるよ。", "w1"),
     ],
     # 過去最高の利益。でも、株価は下がった
     "rieki": [
@@ -78,6 +78,7 @@ EPISODES = {
         clue("③", "<b>来年の見通し</b>が<br>弱かった", bars((400, RED, "110億円", "今年の利益"), (300, BLUE, "90億円", "来年の見通し")) + '<div class="cap"><small>（例）</small></div>',
              "r5", "来年の見通しが、弱かった"),
         answer("株価が見ているのは<br>今より<b>「これから」</b>", icon("a-character-holding-a-crystal-ball"), "r6", "今より「これから」を見ている"),
+        mama("おばあちゃんは、株だけは<br>教えてくれなかった。", "w2"),
     ],
     # 50%下がって、50%上がった。でも、元に戻らない
     "modoru": [
@@ -106,6 +107,7 @@ EPISODES = {
         clue("②", "みんなが売りたくて<br><b>買う人がいない</b>", dots(100, 3, "#5b8fd6") + '<div class="cap"><em style="color:#5b8fd6">●</em> 売りたい人　<em style="color:#e8352e">●</em> 買いたい人<br><small>（イメージ）</small></div>', "s4", "売りたい人だらけ、買う人がいない"),
         clue("③", "売れ残ったまま<br><b>その日が終わる</b>ことも", '<div class="row"><div>15:30<small>取引おわり</small></div>→<div class="off">まだ<small>売れてない</small></div></div>' + icon("a-line-of-cute-characters-waiting"), "s5", "売れ残ったまま、終わることも"),
         answer("これが<b>「ストップ安」</b><br>買う人がいて<br>はじめて売れる", icon(IDEA), "s6", "買う人がいて、はじめて売れる"),
+        mama("その話、前にも<br>誰かにしたな。", "w3"),
     ],
     # 20万円もうかった。でも、受け取りは約16万円
     "zeikin": [
@@ -115,6 +117,7 @@ EPISODES = {
         clue("②", "税金がかかるのは<br><b>もうけの分だけ</b>", '<div class="stack"><div style="height:140px;background:#e8352e;color:#fff">もうけ 20万円 ← 税金</div><div style="height:480px;font-size:76px">元のお金 100万円<br>税金なし</div></div>', "z4", "かかるのは、もうけの分だけ"),
         clue("③", "自動で引かれる口座だと<br><b>気づきにくい</b>", icon("a-payslip-with-scissors-cutting-it") + '<div class="cap">「特定口座・源泉徴収あり」なら<br>売ったときに自動で引かれる</div>', "z5", "自動で引かれると気づきにくい"),
         answer("もうけは<b>8割</b>で考える", '<div class="row"><div>ふつうの口座<small>20万円 → 約16万円</small></div></div><div class="row" style="margin-top:24px"><div class="y">NISA<small>20万円 → 20万円</small></div></div><div style="height:30px"></div>', "z6", "NISAなら、この税金はゼロ"),
+        mama("今日は、もう少しだけ<br>開けとくね。", "w4"),
     ],
     # 配当をもらえる権利。でも次の日、株価が下がった
     "haito": [
