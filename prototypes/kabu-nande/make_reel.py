@@ -52,7 +52,7 @@ CSS = """*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overfl
 table{margin:20px auto 0;border-collapse:collapse;font-size:62px;font-weight:900;background:#fff}td{border:5px solid #1f1d2b;padding:12px 40px;line-height:1.3}tr:first-child td{background:#1f1d2b;color:#ffc800;font-size:48px}
 .stack{width:640px;margin:36px auto 0;border:6px solid #1f1d2b;border-radius:24px;overflow:hidden;font-size:60px;font-weight:900;line-height:1.25}.stack div{display:flex;align-items:center;justify-content:center;background:#fff}
 .sub{position:absolute;left:36px;right:36px;top:1490px;font-size:58px;font-weight:900;color:#fff;background:#1f1d2bee;border-radius:18px;padding:20px 8px 24px;text-align:center;white-space:nowrap;visibility:hidden}.sub:empty{display:none}
-.mama{position:absolute;inset:0;overflow:hidden;background:#000}.mama i{position:absolute;inset:0;background-size:cover}.mama p{position:absolute;left:0;right:0;top:1330px;font-family:"Noto Serif CJK JP";font-size:82px;font-weight:700;line-height:1.5;color:#fff;text-shadow:0 0 26px #000,0 0 8px #000}"""
+.mama{position:absolute;inset:0;overflow:hidden;background:#000}.mama i{position:absolute;inset:0;background-size:cover}.mama p{position:absolute;left:0;right:0;top:1330px;font-size:82px;font-weight:700;line-height:1.5;color:#fff;text-shadow:0 0 26px #000,0 0 8px #000}"""
 
 SEEK = """t=>{const S=window.S,pop=v=>v<0?0:Math.min(1,v/.18),back=q=>q<=0?0:1+2.2*Math.pow(q-1,3)+1.2*Math.pow(q-1,2);
 S.forEach((s,i)=>{const e=document.getElementById('s'+i),on=t>=s.t0&&(t<s.t1||i==S.length-1),u=t-s.t0;e.style.visibility=on?'visible':'hidden';
