@@ -31,7 +31,8 @@ GitHub Actions「Instagramに投稿」（毎時チェック）
 | @eigo_1phrase | `IG_TOKEN_EIGO_1PHRASE` |
 | @gensen_otoku | `IG_TOKEN_GENSEN_OTOKU` |
 | @iikae_ikuji | `IG_TOKEN_IIKAE_IKUJI` |
-| @kabu_nande（準備中） | `IG_TOKEN_KABU_NANDE` |
+| @snack_kabuko（準備中） | `IG_TOKEN_SNACK_KABUKO` |
+| @risei_test | `IG_TOKEN_RISEI_TEST` |
 
 トークンはパスワードと同じです。ここ以外（チャットやファイル）には貼らないでください。
 

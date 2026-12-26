@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2026-12-28",
+ "type": "reel_only",
+ "post_hour_jst": 18,
+ "title": "この中で日本だけなのは、どれ？",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "家族にも出してみて｜日本クイズ",
+   "bubble": "5つは\n外国にもある",
+   "title": "この中で<br><span class=\"hl\">日本だけ</span>なのは、どれ？",
+   "cols": 2,
+   "pic_side": true,
+   "tiles": [
+    {
+     "label": "干支",
+     "a": "来年はひつじ年",
+     "b": "年を動物で<br>数える",
+     "icon": "twelve small zodiac animal figurines arranged in a circle, no letters"
+    },
+    {
+     "label": "おみくじ",
+     "a": "初詣の楽しみ",
+     "b": "神様に<br>運勢を聞く",
+     "icon": "a wooden Japanese fortune stick box with bamboo sticks and folded paper slips, no letters"
+    },
+    {
+     "label": "指切り",
+     "a": "約束するとき",
+     "b": "小指と小指を<br>からめる",
+     "icon": "two hands making a pinky promise with little fingers hooked together"
+    },
+    {
+     "label": "交番",
+     "a": "道も聞ける",
+     "b": "街角に<br>おまわりさん",
+     "icon": "a friendly Japanese police officer saluting next to a red lamp post, plain background, no signs"
+    },
+    {
+     "label": "元号",
+     "a": "昭和・平成・令和",
+     "b": "時代ごとに<br>名前が変わる",
+     "icon": "a calligraphy brush resting on a black ink stone beside a completely blank white paper scroll"
+    },
+    {
+     "label": "たい焼き",
+     "a": "冬の屋台の味",
+     "b": "魚の形の<br>あんこ菓子",
+     "icon": "a golden fish-shaped taiyaki cake with red bean filling"
+    }
+   ],
+   "ask": "何番だと思う？",
+   "follow": "フォローで、海外から見た日本が毎日わかる",
+   "bg": "a bright Japanese shopping street in winter with paper lanterns, soft daylight"
+  }
+ ],
+ "caption": "この6つのうち、日本にしかないものは1つだけ。何番だと思いますか？ 先に番号をコメントしてから、下の答えを見てください👇\n\n・\n・\n・\n\n【答え】⑤ 元号\n時代ごとに名前が変わる元号を今も使っているのは、世界で日本だけと言われています。\n\nほかの5つは、外国にもよく似たものがあります。\n① 干支 → 中国や韓国にもあります。ベトナムでは、うさぎの代わりに「猫年」\n② おみくじ → 台湾のお寺でも、木の棒を引いて運勢を聞きます\n③ 指切り → アメリカや韓国でも、約束のときに小指をからめます\n④ 交番 → 日本の仕組みを手本に、シンガポールやブラジルにも広がりました\n⑥ たい焼き → 韓国の「プンオパン」。冬の屋台の定番です\n\n💬 当たった人は「⑤」、外れた人は選んだ番号を教えてください。\nお正月に集まる家族や友だちにも、答えを言わずに送ってみてください。\n\n👤 フォローすると、海外から見た日本の話が毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#日本クイズ",
+  "#元号",
+  "#干支",
+  "#日本文化"
+ ],
+ "review_notes": "【18時の試し枠】12/25 本人が選択。18時の「世界の〇〇」を休ませ、違う型を1本ずつ出して、再生とフォローで比べる。案1「選ばせるクイズ」。答えは画像に出さず、キャプションに書く。出典（確認日 2026-12-25）：元号 https://news.allabout.co.jp/articles/o/81222/ ／干支 https://www.afpbb.com/articles/-/2784458 https://www.daily.co.jp/society/life/2022/02/22/0015084146.shtml ／おみくじ https://rurubu.jp/andmore/article/11675 ／指切り https://en.wikipedia.org/wiki/Pinky_swear ／交番 https://www.jica.go.jp/english/information/topics/2025/p20251202_01.html https://en.wikipedia.org/wiki/Neighbourhood_police_post ／たい焼き https://www.afpbb.com/articles/-/3551131 【Geminiのレビュー】送りたくなるか3.0→「家族にも出してみて」を画像とキャプションに追加。「9割が間違える」「正解率10%」は根拠の数字が無いので入れない。絵の中の文字が崩れていた2つを描き直し"
+}

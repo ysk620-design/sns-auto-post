@@ -12,6 +12,11 @@ for weight in Regular Medium Bold Black; do
   [ -s "$file" ] || curl -fsSL --retry 3 -o "$file" "$cjk/NotoSansCJKjp-$weight.otf"
 done
 
+# 選ぶ型（autopost/pick.py）の題に使う明朝体
+mincho="$dir/ShipporiMincho-ExtraBold.ttf"
+[ -s "$mincho" ] || curl -fsSL --retry 3 -o "$mincho" \
+  "https://raw.githubusercontent.com/google/fonts/main/ofl/shipporimincho/ShipporiMincho-ExtraBold.ttf"
+
 emoji="$dir/NotoColorEmoji.ttf"
 [ -s "$emoji" ] || curl -fsSL --retry 3 -o "$emoji" \
   "https://raw.githubusercontent.com/googlefonts/noto-emoji/main/2D/fonts/NotoColorEmoji.ttf"

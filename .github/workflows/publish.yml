@@ -32,10 +32,12 @@ jobs:
     env:
       IG_TOKEN_EIGO_1PHRASE: ${{ secrets.IG_TOKEN_EIGO_1PHRASE }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      USAGE_LOG: /tmp/gemini-usage.jsonl
       IG_TOKEN_GENSEN_OTOKU: ${{ secrets.IG_TOKEN_GENSEN_OTOKU }}
       IG_TOKEN_SHIGOTO_NO_SA: ${{ secrets.IG_TOKEN_SHIGOTO_NO_SA }}
       IG_TOKEN_KYOKOU_ZUKAN: ${{ secrets.IG_TOKEN_KYOKOU_ZUKAN }}
       IG_TOKEN_IIKAE_IKUJI: ${{ secrets.IG_TOKEN_IIKAE_IKUJI }}
+      IG_TOKEN_RISEI_TEST: ${{ secrets.IG_TOKEN_RISEI_TEST }}
       ACCOUNT: ${{ inputs.account }}
       MODE_FLAGS: ${{ inputs.mode == 'now' && '--force' || (inputs.mode == 'dry-run' && '--dry-run' || '') }}
     steps:
@@ -56,7 +58,7 @@ jobs:
         if: steps.check.outputs.due == 'true'
         with:
           path: ~/.local/share/fonts
-          key: fonts-noto-cjk-jp-v1
+          key: fonts-noto-cjk-jp-v2
 
       - name: 画像・リール動画を作る準備
         if: steps.check.outputs.due == 'true' && !contains(env.MODE_FLAGS, 'dry-run')
@@ -89,3 +91,8 @@ jobs:
       - name: 投稿する
         if: steps.check.outputs.due == 'true'
         run: python -m autopost.publish run --account "$ACCOUNT" $MODE_FLAGS
+
+      - name: Geminiの使用量を記録する（usage-log ブランチ。月ごとの利用額の集計用）
+        if: always()
+        continue-on-error: true
+        run: python -m autopost.usage push

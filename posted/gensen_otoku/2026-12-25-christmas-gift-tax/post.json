@@ -1,0 +1,73 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-25",
+  "type": "reel_only",
+  "post_hour_jst": 10,
+  "title": "クリスマスプレゼントに税金はかかる？",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "引かれるお金｜クリスマスの贈与税",
+      "bubble": "あげた人じゃ\nないの！？",
+      "title": "高いプレゼントの<br><span class=\"hl\">税金はもらった側</span>",
+      "big_label": "恋人から500万円の腕時計をもらうと、贈与税は",
+      "big": "53<small>万円</small>",
+      "sub": "1年にもらった合計が110万円までなら0円",
+      "head": [
+        "もらった物",
+        "贈与税"
+      ],
+      "items": [
+        {
+          "left": "ゲーム機",
+          "right": "0円",
+          "left_sub": "5万円",
+          "icon": "a handheld game console with a red ribbon"
+        },
+        {
+          "left": "温泉旅行",
+          "right": "0円",
+          "left_sub": "20万円",
+          "icon": "a steaming outdoor hot spring in snow"
+        },
+        {
+          "left": "ブランドのバッグ",
+          "right": "0円",
+          "left_sub": "100万円",
+          "icon": "an elegant leather handbag with a ribbon"
+        },
+        {
+          "left": "現金",
+          "right": "9万円",
+          "left_sub": "200万円",
+          "icon": "a stack of banknotes tied with a ribbon"
+        },
+        {
+          "left": "車",
+          "right": "19万円",
+          "left_sub": "300万円",
+          "icon": "a shiny red car with a big ribbon on top"
+        },
+        {
+          "left": "高級腕時計",
+          "right": "53万円",
+          "left_sub": "500万円",
+          "icon": "a luxury gold wristwatch in a gift box"
+        }
+      ],
+      "note": "※恋人・夫婦などから、その年にほかの贈与がない場合の目安",
+      "ask": "いちばん高いプレゼントは？",
+      "follow": "知らないと損するお金を毎日1枚",
+      "bg": "A luxurious gift box with a red ribbon in front of a glowing Christmas tree"
+    }
+  ],
+  "caption": "恋人から500万円の腕時計をもらうと、贈与税は53万円。しかも払うのは、あげた側ではなく「もらった側」です。\n\n✅ 1月1日〜12月31日にもらった合計が110万円までなら0円\n✅ 超えた分に10%〜55%の税金がかかる\n✅ 200万円なら9万円、300万円なら19万円、500万円なら53万円\n✅ 110万円を超えたら、もらった人が翌年2月1日〜3月15日に申告\n\n計算は（もらった合計−110万円）×税率−控除額。物でもらったときは、その物の値打ち（時価）で計算します。\n\nふつうのプレゼントは心配いりません。季節の贈り物やお祝いで、世間の常識の範囲のものには、もともと贈与税はかかりません。\n\n⚠️ 恋人・夫婦などからもらい、その年にほかの贈与がない場合の目安です。18歳以上の人が親や祖父母からもらうと、税率が変わることがあります。\n\n💬 今までもらった、いちばん高いプレゼントは？\n高いプレゼントをもらっていそうな友だちに送ってあげて\n\n📌 保存して、あとで見返してね\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#贈与税",
+    "#クリスマスプレゼント",
+    "#税金",
+    "#お金の知識",
+    "#お金の勉強"
+  ],
+  "review_notes": "【クリスマスのゲリラ】【要確認：お金の新しい金額】【計算】一般税率。200万：(200−110)×10%＝9万。300万：(300−110)×10%＝19万。500万：(500−110)×20%−25万＝53万（国税庁の計算例と同じ）。出典：国税庁 No.4408 贈与税の計算と税率（令和8年4月1日現在） https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4408.htm 、No.4405 贈与税がかからない場合（年末年始の贈答・祝物などで社会通念上相当と認められるもの） https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4405.htm 、No.4402 贈与税がかかる場合 https://www.nta.go.jp/taxes/shiraberu/taxanswer/zoyo/4402.htm 。確認日 2026-12-24"
+}

@@ -31,6 +31,8 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      USAGE_LOG: /tmp/gemini-usage.jsonl
     steps:
       - uses: actions/checkout@v5
 
@@ -42,7 +44,7 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: ~/.local/share/fonts
-          key: fonts-noto-cjk-jp-v1
+          key: fonts-noto-cjk-jp-v2
 
       - name: 日本語フォントを用意
         run: bash scripts/setup_fonts.sh
@@ -160,3 +162,8 @@ jobs:
           rm -rf /tmp/review && python -m autopost.review /tmp/review || true
           ls /tmp/review/review-*.md >/dev/null 2>&1 || { echo "レビューする投稿はありません"; exit 0; }
           for f in /tmp/review/review-*.md; do gh pr comment "$pr" --body-file "$f"; done
+
+      - name: Geminiの使用量を記録する（usage-log ブランチ。月ごとの利用額の集計用）
+        if: always()
+        continue-on-error: true
+        run: python -m autopost.usage push

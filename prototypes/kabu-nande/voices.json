@@ -1,274 +1,264 @@
 {
  "cast": {
   "n": {
-   "fallback": "Sulafat"
+   "fallback": "Despina"
   }
  },
  "lines": {
   "k1": [
    "n",
    "日経平均、せんえん高！",
-   "bright and excited, like hearing good news"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: bright and excited, like hearing good news"
   ],
   "k2": [
    "n",
    "でも、わたしの株は、マイナス。",
-   "deflated and puzzled"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: deflated and puzzled"
   ],
   "k3": [
    "n",
    "なんで？",
-   "short, genuinely puzzled question"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: short, genuinely puzzled question"
   ],
   "k4": [
    "n",
    "ひとつめ。見ているのは、にひゃくにじゅうごしゃだけ。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "k5": [
    "n",
    "上場している会社の、たった6パーセントです。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "k6": [
    "n",
    "ふたつめ。株価が高い会社ほど、強く効きます。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "k7": [
    "n",
    "同じ1パーセントでも、動く大きさが、ひゃくばい違う。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "k8": [
    "n",
    "みっつめ。数社が大きく上がると、全体も上がって見える。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "k9": [
    "n",
    "日経平均は、日本の株全部じゃないんです。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, satisfying conclusion"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "k10": [
    "n",
    "次のニュースで、トピックスも見てみて。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, warm invitation"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "r1": [
    "n",
    "利益が、過去最高！",
-   "bright and excited, like hearing good news"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: bright and excited, like hearing good news"
   ],
   "r2": [
    "n",
    "でも、株価は下がった。",
-   "deflated and puzzled"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: deflated and puzzled"
   ],
   "r3": [
    "n",
    "ひとつめ。株価は発表の前に、期待で上がっていた。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "r4": [
    "n",
    "ふたつめ。過去最高でも、みんなの予想には届かなかった。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "r5": [
    "n",
    "みっつめ。来年の見通しが、弱かった。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "r6": [
    "n",
    "株価が見ているのは、今より、これからなんです。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, satisfying conclusion"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "m1": [
    "n",
    "50パーセント下がって、50パーセント上がった！",
-   "bright and excited, like hearing good news"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: bright and excited, like hearing good news"
   ],
   "m2": [
    "n",
    "でも、にじゅうごまん円、足りない。",
-   "deflated and puzzled"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: deflated and puzzled"
   ],
   "m3": [
    "n",
    "ひとつめ。ひゃくまん円が半分になると、ごじゅうまん円。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "m4": [
    "n",
    "ふたつめ。ごじゅうまん円の50パーセントは、にじゅうごまん円だけ。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "m5": [
    "n",
    "みっつめ。元に戻るには、にばいになる必要がある。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "m6": [
    "n",
    "大きく下がるほど、戻るのは大変なんです。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, satisfying conclusion"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "b1": [
    "n",
    "株価が、1日で半分！",
-   "surprised and alarmed, but light and playful"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: surprised and alarmed, but light and playful"
   ],
   "b2": [
    "n",
    "でも、持っている人の損は、ゼロ。",
-   "deflated and puzzled"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: deflated and puzzled"
   ],
   "b3": [
    "n",
    "ひとつめ。1株が、2株に分けられた。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "b4": [
    "n",
    "ふたつめ。値段は半分。でも、株の数はにばい。合わせると、前と同じなんです。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "b5": [
    "n",
    "みっつめ。会社のねらいは、買いやすくすること。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "b6": [
    "n",
    "ケーキを切り分けただけ。これが、株式分割です。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, satisfying conclusion"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "s1": [
    "n",
    "この株、いますぐ売りたい！",
-   "surprised and alarmed, but light and playful"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: surprised and alarmed, but light and playful"
   ],
   "s2": [
    "n",
    "でも、売れない。",
-   "deflated and puzzled"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: deflated and puzzled"
   ],
   "s3": [
    "n",
    "ひとつめ。1日に下がっていい幅は、決まっている。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "s4": [
    "n",
    "ふたつめ。みんなが売りたくて、買う人がいない。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "s5": [
    "n",
    "みっつめ。売れ残ったまま、その日が終わっちゃうこともある。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "s6": [
    "n",
    "これが、ストップ安。株は、買う人がいて、はじめて売れるんです。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, satisfying conclusion"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "z1": [
    "n",
    "株で、にじゅうまん円もうかった！",
-   "bright and excited, like hearing good news"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: bright and excited, like hearing good news"
   ],
   "z2": [
    "n",
    "でも、受け取りは、約じゅうろくまん円。",
-   "deflated and puzzled"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: deflated and puzzled"
   ],
   "z3": [
    "n",
    "ひとつめ。もうけから、約20パーセントの税金が引かれる。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "z4": [
    "n",
    "ふたつめ。税金がかかるのは、もうけの分だけ。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "z5": [
    "n",
    "みっつめ。自動で引かれる口座だと、気づきにくい。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "z6": [
    "n",
    "もうけは、はちわりで考えよう。ニーサなら、この税金はゼロなんです。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, satisfying conclusion"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "h1": [
    "n",
    "配当をもらえる権利、ゲット！",
-   "bright and excited, like hearing good news"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: bright and excited, like hearing good news"
   ],
   "h2": [
    "n",
    "でも次の日、株価が下がった。",
-   "deflated and puzzled"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; for this line: deflated and puzzled"
   ],
   "h3": [
    "n",
    "ひとつめ。配当をもらえる人は、前の日で締め切られた。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "h4": [
    "n",
    "ふたつめ。きょう買っても、今回の配当はもらえない。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "h5": [
    "n",
    "みっつめ。だから配当の分だけ、株価が安くなりやすい。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "h6": [
    "n",
    "配当は、おまけじゃなくて、会社のお金から出ているんです。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, satisfying conclusion"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "x1": [
    "n",
    "保存して、次のニュースで思い出してね。",
-   "friendly, clear, curious explainer talking to a friend; natural conversational Tokyo Japanese, unhurried, not an announcer, warm invitation"
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; explaining something simply and clearly"
   ],
   "w1": [
    "n",
-   "いつもの席、今日も空いてる。",
-   "low, quiet and close to the microphone; a relaxed bar owner murmuring to a regular at closing time, with a faint smile in her voice; slow, a small pause after the comma; not an announcer"
+   "いつもの席、今日も空いてるよ。",
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; the voice is quiet, close to the microphone, affectionate and unhurried, with a small pause after the comma"
   ],
-  "t1": [
-   "t1",
-   "日経平均、せんえん高！でも、わたしの株は、マイナス。なんで？……いつもの席、今日も空いてるよ。",
-   "a cute, sweet adult woman in her late twenties; bright, soft and airy, smiling, a little playful and teasing, like chatting with a favourite regular; the last sentence is quieter, close to the microphone and affectionate; natural Tokyo Japanese, not an announcer, not a child"
+  "w2": [
+   "n",
+   "おばあちゃんは、株だけは、教えてくれなかった。",
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; the voice is quiet, close to the microphone, affectionate and unhurried, with a small pause after the comma"
   ],
-  "t2": [
-   "t2",
-   "日経平均、せんえん高！でも、わたしの株は、マイナス。なんで？……いつもの席、今日も空いてるよ。",
-   "a cute, sweet adult woman in her late twenties; bright, soft and airy, smiling, a little playful and teasing, like chatting with a favourite regular; the last sentence is quieter, close to the microphone and affectionate; natural Tokyo Japanese, not an announcer, not a child"
+  "w3": [
+   "n",
+   "その話、前にも、誰かにしたな。",
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; the voice is quiet, close to the microphone, affectionate and unhurried, with a small pause after the comma"
   ],
-  "t3": [
-   "t3",
-   "日経平均、せんえん高！でも、わたしの株は、マイナス。なんで？……いつもの席、今日も空いてるよ。",
-   "a cute, sweet adult woman in her late twenties; bright, soft and airy, smiling, a little playful and teasing, like chatting with a favourite regular; the last sentence is quieter, close to the microphone and affectionate; natural Tokyo Japanese, not an announcer, not a child"
-  ],
-  "t4": [
-   "t4",
-   "日経平均、せんえん高！でも、わたしの株は、マイナス。なんで？……いつもの席、今日も空いてるよ。",
-   "a cute, sweet adult woman in her late twenties; bright, soft and airy, smiling, a little playful and teasing, like chatting with a favourite regular; the last sentence is quieter, close to the microphone and affectionate; natural Tokyo Japanese, not an announcer, not a child"
-  ],
-  "t5": [
-   "t5",
-   "日経平均、せんえん高！でも、わたしの株は、マイナス。なんで？……いつもの席、今日も空いてるよ。",
-   "a cute, sweet adult woman in her late twenties; bright, soft and airy, smiling, a little playful and teasing, like chatting with a favourite regular; the last sentence is quieter, close to the microphone and affectionate; natural Tokyo Japanese, not an announcer, not a child"
+  "w4": [
+   "n",
+   "今日は、もう少しだけ、開けとくね。",
+   "a cute, sweet adult woman in her late twenties, a snack bar owner chatting with a favourite regular; bright, soft and airy, smiling, a little playful and teasing; natural Tokyo Japanese, not an announcer, not a child; the voice is quiet, close to the microphone, affectionate and unhurried, with a small pause after the comma"
   ]
  }
 }

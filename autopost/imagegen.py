@@ -19,6 +19,7 @@ import time
 import urllib.error
 import urllib.request
 from pathlib import Path
+from . import usage
 
 API = "https://generativelanguage.googleapis.com/v1beta"
 # 用途ごとのモデル（上から順に試す）
@@ -114,6 +115,7 @@ def generate(prompt: str, out_path: Path, aspect: str = "1:1", size: str = "1K",
                                     "image_size": size},
             }, key)
             img = _find_image(res) if status == 200 else None
+            usage.record(model, "interactions", status, res, images=1 if img else 0, size=size)
             how = "interactions"
             if img is None:
                 log(f"  {model}（interactions）: {status} {_error_text(res)}")
@@ -123,6 +125,7 @@ def generate(prompt: str, out_path: Path, aspect: str = "1:1", size: str = "1K",
                                          "imageConfig": {"aspectRatio": aspect, "imageSize": size}},
                 }, key)
                 img = _find_image(res) if status == 200 else None
+                usage.record(model, "generateContent", status, res, images=1 if img else 0, size=size)
                 how = "generateContent"
                 if img is None:
                     log(f"  {model}（generateContent）: {status} {_error_text(res)}")

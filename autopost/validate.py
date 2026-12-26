@@ -14,7 +14,7 @@ from pathlib import Path
 
 import re
 
-from . import config, cover_art, posts, story
+from . import config, cover_art, pick, posts, story
 
 LAYOUT_FIELDS = {
     "cover": ({"top"}, {"kicker", "ng", "bottom", "big", "sub", "badge", "foot", "tag", "top_size", "ng_size", "big_size", "art", "art_labels"}),
@@ -33,10 +33,11 @@ LAYOUT_FIELDS = {
     "tree": ({"title", "stages", "routes"}, {"kicker", "bubble", "sub", "big", "big_label", "unit", "note", "follow", "bg", "ask", "tag"}),
     "bars": ({"title", "items"}, {"kicker", "bubble", "sub", "big", "big_label", "note", "follow", "bg", "ask", "tag"}),
     "vs": ({"title", "left", "right", "rows"}, {"kicker", "bubble", "sub", "verdict", "note", "follow", "bg", "ask", "tag"}),
+    "pick": ({"title", "items"}, {"tag", "look", "cols", "ask"}),
     "zukan": ({"name", "hook_top", "hook_bottom", "feature", "ochi", "plate"},
               {"no", "latin", "group", "ask", "voice", "scene", "follow", "opener_focus", "opener_start"}),
 }
-TALL_LAYOUTS = ("matome", "pop", "tiles", "tier", "podium", "bars", "tree", "vs", "zukan")  # 縦長の1枚（リールだけの投稿で使う）
+TALL_LAYOUTS = ("matome", "pop", "tiles", "tier", "podium", "bars", "tree", "vs", "pick", "zukan")  # 縦長の1枚（リールだけの投稿で使う）
 POST_FIELDS = {
     "account", "date", "type", "no", "title", "slides", "caption", "hashtags", "pr", "review_notes",
     "reel", "reel_title", "reel_style", "reel_questions", "post_hour_jst", "quiz_end_title",
@@ -92,6 +93,8 @@ def _check_slide(i: int, s, errors: list[str]) -> None:
             errors.append(f"{i}枚目（matome）: items は [状況, 金額, 制度名] の3つを並べてください")
         if "head" in s and not (isinstance(s["head"], list) and len(s["head"]) == 2):
             errors.append(f"{i}枚目（matome）: head は列の見出しを2つにしてください")
+    if layout == "pick":
+        pick.check(f"{i}枚目（pick）", s, errors)
     if layout == "table":
         rows = s.get("rows")
         if not isinstance(rows, list) or not 1 <= len(rows) <= 6:
@@ -492,7 +495,7 @@ def validate_post(data, accounts: dict, folder: Path | None = None) -> list[str]
                 errors.append("cover_at（表紙にする場面。動画の何秒目か）は0以上の数にしてください")
         elif not (isinstance(slides, list) and len(slides) == 1 and isinstance(slides[0], dict)
                   and slides[0].get("layout") in TALL_LAYOUTS):
-            errors.append("type が reel_only のときは、slides を matome・pop・tiles・tier・podium・bars・tree・vs・zukan のどれか1枚にしてください")
+            errors.append("type が reel_only のときは、slides を matome・pop・tiles・tier・podium・bars・tree・vs・pick・zukan のどれか1枚にしてください")
     elif "post_hour_jst" in data:
         errors.append("post_hour_jst は type が reel_only のときだけ書けます")
     if kind == "story" or posts.is_movie(data):
@@ -506,7 +509,7 @@ def validate_post(data, accounts: dict, folder: Path | None = None) -> list[str]
             errors.append("type が image のときは1枚にしてください")
         for i, s in enumerate(slides, 1):
             _check_slide(i, s, errors)
-            if isinstance(s, dict) and s.get("layout") in ("pop", "tiles", "tier", "podium", "bars", "tree", "vs", "zukan") and kind != "reel_only":
+            if isinstance(s, dict) and s.get("layout") in ("pop", "tiles", "tier", "podium", "bars", "tree", "vs", "pick", "zukan") and kind != "reel_only":
                 errors.append(f"{i}枚目: {s['layout']} は縦長なので、type が reel_only の投稿でだけ使えます")
     caption = data.get("caption")
     if not isinstance(caption, str) or not caption.strip():

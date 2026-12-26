@@ -18,7 +18,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from . import art, config, gridcover, posts, story, templates
+from . import art, config, gridcover, pick, posts, story, templates
 
 # 文字が多くて枠からはみ出すときは、少しずつ縮小して収める
 FIT_JS = """
@@ -132,6 +132,15 @@ async def render_posts(items: list[tuple[Path, dict, dict]]) -> list[str]:
             if posts.is_movie(data):
                 render_movie_cover(folder, data, cfg)
                 continue
+            if pick.is_pick(data):
+                over = await pick.render(page, folder, data, cfg)
+                problems += [f"{folder.name}: 「{text}」が枠に収まりません。短くしてください" for text in over]
+                info = {"hash": posts.render_hash(data, cfg), "slides": 1,
+                        "rendered_at": config.now_jst().isoformat(timespec="seconds")}
+                (folder / "render.json").write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                make_preview(folder)
+                print(f"🖼  {folder.name}: 1枚")
+                continue
             from . import zukan as _zk
 
             html_data = _zk.with_frame(folder, data) if _zk.is_zukan(data) else data
@@ -233,6 +242,7 @@ def main(argv=None) -> int:
     if not args.check_voice:
         # 1枚まとめに入れる絵で足りないものを、先にまとめて作る（GEMINI_API_KEY があるときだけ）
         art.ensure([(post.data, cfg) for post, cfg in loaded])
+        pick.ensure([(post.data, cfg) for post, cfg in loaded])
     for post, cfg in loaded:
         if args.all or post.needs_render(cfg):
             items.append((post.folder, post.data, cfg))
