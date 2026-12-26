@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-28",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "「なるほどです」は損 相づちの言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "相づち｜上司・取引先と話すとき",
+      "bubble": "聞き方で\n話しやすさが変わる",
+      "title": "<span class=\"hl\">「なるほどです」</span>は損<br>相づちの言いかえ8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "話に納得したとき",
+          "right": "そういうことだったんですね",
+          "ng": "なるほどです",
+          "right_sub": "目上には「なるほど」より自然",
+          "icon": "a cute character nodding with a light bulb"
+        },
+        {
+          "left": "説明を受けて",
+          "right": "よくわかりました、ありがとうございます",
+          "ng": "了解です",
+          "right_sub": "わかったことを伝える",
+          "icon": "a notebook and a pen"
+        },
+        {
+          "left": "驚いたとき",
+          "right": "それは知りませんでした",
+          "ng": "マジですか",
+          "right_sub": "くだけすぎない驚き方",
+          "icon": "a surprised face with sparkles"
+        },
+        {
+          "left": "同意するとき",
+          "right": "おっしゃるとおりです",
+          "ng": "たしかに",
+          "right_sub": "目上に使える同意",
+          "icon": "two people agreeing at a table"
+        },
+        {
+          "left": "話を広げたい",
+          "right": "そのときは、どうされたんですか？",
+          "ng": "へえー",
+          "right_sub": "質問で続きを聞く",
+          "icon": "a speech bubble with a question mark"
+        },
+        {
+          "left": "苦労話を聞いて",
+          "right": "それは大変でしたね。どう乗り切ったんですか？",
+          "ng": "大変ですね",
+          "right_sub": "共感＋質問",
+          "icon": "a cup of tea on a desk"
+        },
+        {
+          "left": "ほめられた話に",
+          "right": "〇〇まで考えていたんですね",
+          "ng": "すごいですね",
+          "right_sub": "どこがすごいかを言う",
+          "icon": "a gold star badge"
+        },
+        {
+          "left": "話を聞き終えて",
+          "right": "今のお話、〇〇に生かしてみます",
+          "ng": "はい、はい",
+          "right_sub": "聞いたことを行動につなげる",
+          "icon": "a check list with a pen"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "つい言う相づちは？",
+      "bg": "A cozy modern cafe with a laptop and coffee on a wooden table near the window",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "上司との会話が続かない後輩に送ってあげて。\n「なるほどです」「たしかに」…悪気はなくても、目上の人には少し軽く聞こえることがあります。相づちを変えるだけで「話しやすい人」になれます。\n\n✅ 「なるほどです」→「そういうことだったんですね」\n✅ 「了解です」→「よくわかりました、ありがとうございます」\n✅ 「マジですか」→「それは知りませんでした」\n\n8個のうち、言ったことがあるのはどれ？番号でコメントしてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "新しい切り口（相づち）。12/6 第1弾の口ぐせ（了解しました・なるほど系）と重なる言葉がないか要確認。 数字・制度の話はないので出典なし。言葉は queue・posted の言いかえ表と重ならないようにした（同じ言葉があれば Gemini の指摘で差し替える）。ここに実体験を一言（言われた・言ってしまった話）。"
+}

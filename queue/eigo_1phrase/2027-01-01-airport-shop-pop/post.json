@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：空港のお店で伝わってない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜空港のおみやげ店",
+      "bubble": "最後の買い物で\n焦らない",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>空港のお店の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "機内に持ち込める？",
+          "right": "Can I take this on the plane?",
+          "ng": "Can I bring in airplane?",
+          "right_sub": "キャナイ テイク ディス オン ザ プレイン",
+          "icon": "a bottle of liquid with an airplane icon"
+        },
+        {
+          "left": "袋を密封して",
+          "right": "Can you seal the bag?",
+          "ng": "Close the bag strongly.",
+          "right_sub": "キャニュー スィール ザ バッグ",
+          "icon": "a sealed clear shopping bag"
+        },
+        {
+          "left": "搭乗券いりますか？",
+          "right": "Do you need my boarding pass?",
+          "ng": "Do you need ticket?",
+          "right_sub": "ドゥ ユー ニード マイ ボーディング パス",
+          "icon": "a boarding pass on a store counter"
+        },
+        {
+          "left": "プレゼント用に包んで",
+          "right": "Could you gift-wrap it?",
+          "ng": "Wrap for present.",
+          "right_sub": "クッジュー ギフト ラップ イット",
+          "icon": "a gift box with a ribbon"
+        },
+        {
+          "left": "別々の袋に入れて",
+          "right": "Can I get separate bags?",
+          "ng": "Bag, separate please.",
+          "right_sub": "キャナイ ゲット セパレット バッグズ",
+          "icon": "three small shopping bags"
+        },
+        {
+          "left": "賞味期限はいつ？",
+          "right": "What's the expiration date?",
+          "ng": "When is taste limit?",
+          "right_sub": "ワッツ ズィ エクスピレイション デイト",
+          "icon": "a box of chocolates with a small calendar"
+        },
+        {
+          "left": "日本円で払える？",
+          "right": "Do you take Japanese yen?",
+          "ng": "Japan yen OK?",
+          "right_sub": "ドゥ ユー テイク ジャパニーズ イェン",
+          "icon": "a few yen coins on a counter"
+        },
+        {
+          "left": "小銭を使いきりたい",
+          "right": "Can I use up my coins?",
+          "ng": "I want to use all coin.",
+          "right_sub": "キャナイ ユーズ アップ マイ コインズ",
+          "icon": "a pile of mixed foreign coins"
+        },
+        {
+          "left": "残りはカードで",
+          "right": "I'll put the rest on my card.",
+          "ng": "Remain is card.",
+          "right_sub": "アイル プット ザ レスト オン マイ カード",
+          "icon": "a credit card and a few coins"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "空港で最後に何買う？",
+      "bg": "A bright airport duty free shopping area with glass shelves"
+    }
+  ],
+  "caption": "帰りの空港で最後のおみやげ。小銭を使いきりたいとき、I want to use all coin. では伝わりにくい。\n空港のお店で使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Can I bring in airplane? → ○ Can I take this on the plane?（機内に持ち込める？）\n✕ Close the bag strongly. → ○ Can you seal the bag?（袋を密封して）\n✕ Do you need ticket? → ○ Do you need my boarding pass?（搭乗券いりますか？）\n\n液体のおみやげは、保安検査のあとに買って袋を密封してもらうと持ち込みやすいです（乗り継ぎがあるときは確認を）。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#空港英語",
+    "#旅行英語",
+    "#おみやげ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・1/1 7時・pop・旅の帰り道：空港のおみやげ店】12/25 免税の手続き、12/19 プレゼントの渡し方とは場面を分けた（空港の店・小銭・持ち込み）。液体の持ち込みは国や乗り継ぎで違うので『確認を』と書いた。expiration date は米、英は best-before date も。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

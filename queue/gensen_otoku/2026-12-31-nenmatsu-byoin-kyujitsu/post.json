@@ -1,0 +1,80 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "12/29〜1/3の病院は窓口で追加料金",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "知らずに払うお金｜年末年始の病院",
+      "bubble": "1/3まで\nずっと休日",
+      "title": "12/29〜1/3の病院<br>窓口で<span class=\"hl\">追加料金</span>",
+      "big_label": "大人が休日に初めて受診すると、いつもより",
+      "big": "+750<small>円</small>",
+      "head": [
+        "受診のしかた",
+        "上乗せ（窓口）"
+      ],
+      "items": [
+        {
+          "left": "大人・夜22時〜朝6時",
+          "right": "+1,440円",
+          "left_sub": "初診の深夜加算480点",
+          "icon": "a dark night clinic with a single light on"
+        },
+        {
+          "left": "6歳未満・深夜",
+          "right": "+1,390円",
+          "left_sub": "初診の深夜加算695点（2割）",
+          "icon": "a sleepy toddler with a parent at night"
+        },
+        {
+          "left": "大人・初めての受診",
+          "right": "+750円",
+          "left_sub": "初診の休日加算250点",
+          "icon": "a hospital reception counter"
+        },
+        {
+          "left": "6歳未満・初めて",
+          "right": "+730円",
+          "left_sub": "初診の休日加算365点（2割）",
+          "icon": "a small child holding a parent's hand at a clinic"
+        },
+        {
+          "left": "大人・2回目から",
+          "right": "+570円",
+          "left_sub": "再診の休日加算190点",
+          "icon": "a doctor with a stethoscope smiling"
+        },
+        {
+          "left": "休日になる日",
+          "right": "12/29〜1/3 全部",
+          "left_sub": "日曜・祝日も同じ",
+          "icon": "a calendar with new year days highlighted"
+        },
+        {
+          "left": "子どもの医療費助成",
+          "right": "0円のことも",
+          "left_sub": "住む市区町村による",
+          "icon": "a happy child with a band-aid"
+        }
+      ],
+      "arrow": false,
+      "note": "※大人3割・6歳未満2割で計算（2026年6月改定の点数）。具合が悪いときは迷わず受診を",
+      "bg": "a quiet Japanese street at night in winter with a lit clinic sign without letters",
+      "ask": "年末に病院行った？",
+      "follow": "申請しないと0円のお金を毎日1枚",
+      "rank": true
+    }
+  ],
+  "caption": "12月29日から1月3日までは、病院では全部「休日」の扱いです。休日に初めて受診すると、大人は窓口でいつもより750円上乗せ。夜22時〜朝6時なら1,440円上乗せです。\n\n✅ 初診の休日加算は250点（大人3割で750円）\n✅ 6歳未満は休日365点（2割で730円）、深夜695点（2割で1,390円）\n✅ 2回目からの受診（再診）の休日加算は190点（大人で570円）\n✅ 子どもの医療費助成がある市区町村では、窓口0円のことも\n\n高いから行かない、ではなく「知っておく」ための話です。具合が悪いときは、迷わず受診してね。\n\n⚠️ 2026年6月の診療報酬改定後の点数で計算。病院の基本の料金に上乗せされる分です。\n\n💬 年末年始に病院へ行ったことある？コメントで教えてね\n小さい子がいる友だちにも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#年末年始",
+    "#休日診療",
+    "#医療費",
+    "#子育て",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "8時「知らずに払っているお金」。【点数】令和8年度改定後：初診の加算 6歳以上 時間外85・休日250・深夜480、6歳未満 200・365・695。再診の加算 6歳以上 休日190。https://www.mhlw.go.jp/content/12400000/001686842.pdf ／休日＝日曜・祝日・12/29〜12/31・1/2・1/3（1/1は祝日）https://kouseikyoku.mhlw.go.jp/tokaihokuriku/kyuujitsukasan.html 。計算：250点×10円×3割＝750円、480×3＝1,440円、365×2割＝730円、695×2割＝1,390円、190×3＝570円。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。 『行かない方がいい』と受け取られないよう、受診をすすめる一言を入れた。"
+}

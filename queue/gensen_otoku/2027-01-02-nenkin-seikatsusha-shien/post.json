@@ -1,0 +1,71 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "親の年金に月5,620円上乗せ、請求しないと0円（年金生活者支援給付金）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "申請しないと0円 第19弾｜親の年金",
+      "bubble": "緑の封筒が\n届いたら",
+      "title": "親の年金に月5,620円<br><span class=\"hl\">請求しないと0円</span>",
+      "big_label": "対象の親が請求すると、1年でもらえる額（老齢・基準額）",
+      "big": "67,440<small>円</small>",
+      "head": [
+        "もらう人",
+        "月の額（2026年度）"
+      ],
+      "items": [
+        {
+          "left": "10年もらうと",
+          "right": "約67万円",
+          "left_sub": "老齢・基準額",
+          "icon": "a stack of yen bills growing taller"
+        },
+        {
+          "left": "障害年金1級の人",
+          "right": "7,025円",
+          "icon": "a person in a wheelchair smiling"
+        },
+        {
+          "left": "老齢年金の人（基準額）",
+          "right": "5,620円",
+          "left_sub": "所得などの条件あり",
+          "icon": "an elderly woman holding a pension book"
+        },
+        {
+          "left": "障害年金2級の人",
+          "right": "5,620円",
+          "icon": "a person with a cane smiling"
+        },
+        {
+          "left": "遺族年金の人",
+          "right": "5,620円",
+          "icon": "an elderly woman with a family photo"
+        },
+        {
+          "left": "請求した月",
+          "right": "翌月分から",
+          "left_sub": "原則さかのぼれない",
+          "icon": "a calendar with an arrow to next month"
+        }
+      ],
+      "arrow": false,
+      "note": "※老齢は65歳以上・家族全員が住民税非課税・年金などの収入が一定以下の人。額は人によって違う",
+      "bg": "a Japanese mailbox at an old house with a green envelope",
+      "ask": "親に聞いてみた？",
+      "follow": "申請しないと0円のお金を毎日1枚",
+      "rank": true
+    }
+  ],
+  "caption": "年金が少ない人には、年金に上乗せされる「年金生活者支援給付金」があります。老齢の基準額は月5,620円（2026年度）、1年で67,440円。でも、請求書を出さないと0円です。\n\n✅ 65歳以上で、家族全員が住民税非課税、年金などの収入が一定以下の人\n✅ 対象になりそうな人には、日本年金機構から請求書が届く\n✅ 請求した月の翌月分から。原則としてさかのぼれない\n✅ 障害年金・遺族年金の人にもある（障害1級は月7,025円）\n\n届いた封筒をしまったままにしていないか、親に聞いてみてね。\n\n⚠️ 額は保険料を納めた期間などで人によって違います。詐欺の電話・メールに注意（手数料を求められることはありません）。\n\n💬 親に聞いてみた？コメントで教えてね\n実家の親にも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#年金生活者支援給付金",
+    "#年金",
+    "#親のお金",
+    "#給付金",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "【当たり狙い】22時『申請しないと0円 第19弾』。【新しい制度】queue・posted でまだ主役にしていない制度なので、マージ前に本人の確認が必要（CLAUDE.md）。【数字】令和8年度 老齢の基準額 月5,620円（前年度から+3.2%）、障害1級7,025円、障害2級・遺族5,620円 https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html ／請求しないと支給されない・請求月の翌月分から https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/shienkyufukin/20190805.html 。【計算】5,620×12＝67,440、×10＝674,400。老齢の額は納付期間で変わる（基準額と明記）。『緑の封筒』は一般的な案内の色として書いた（要確認。違えば bubble を『封筒が届いたら』に）。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。"
+}

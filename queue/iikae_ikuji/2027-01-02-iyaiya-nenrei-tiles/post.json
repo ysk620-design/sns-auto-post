@@ -1,0 +1,67 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "年齢別「イヤ！」への返し方",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "「イヤ！」の中身は年齢で違う",
+      "bubble": "2歳と6歳の\nイヤはちがう",
+      "title": "「イヤ！」への返し方<br><span class=\"hl\">年齢別</span>6選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "2歳のイヤ",
+          "a": "自分でやりたい",
+          "b": "○「自分でやる？手伝う？」",
+          "icon": "a toddler holding a spoon proudly"
+        },
+        {
+          "label": "3歳のイヤ",
+          "a": "言葉にできない",
+          "b": "○「〇〇がイヤだったんだね」",
+          "icon": "a small child pouting"
+        },
+        {
+          "label": "4歳のイヤ",
+          "a": "友だちと比べる",
+          "b": "○「〇〇くんはそうなんだね」",
+          "icon": "two kids standing side by side"
+        },
+        {
+          "label": "5歳のイヤ",
+          "a": "はずかしい",
+          "b": "○「あとで2人のときにね」",
+          "icon": "a child hiding behind a parent"
+        },
+        {
+          "label": "6歳のイヤ",
+          "a": "理由がある",
+          "b": "○「どうしてイヤか教えて」",
+          "icon": "a child explaining with hands"
+        },
+        {
+          "label": "小学生のイヤ",
+          "a": "自分で決めたい",
+          "b": "○「じゃあ、どうしたい？」",
+          "icon": "a child thinking with a light bulb"
+        }
+      ],
+      "ask": "うちの子は何歳？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日",
+      "note": "※年齢は目安。合う言い方は子どもによって違います"
+    }
+  ],
+  "caption": "同じ「イヤ！」でも、2歳と6歳では中身が違うと言われています。\n年齢別の「イヤ！」の理由と返し方をまとめました。\n\n✅ 2歳：自分でやりたい →「自分でやる？手伝う？」\n✅ 3歳：言葉にできない →「〇〇がイヤだったんだね」\n✅ 6歳：理由がある →「どうしてイヤか教えて」\n\n年齢は目安です。合う言い方は子どもによって違います。\n\n💬 うちの子は何歳？コメントで教えてください\n📌 保存して見返してね\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#イヤイヤ期"
+  ],
+  "review_notes": "【型の試し】年齢別 tiles の2本目（12/29の片付けと比べる）。研究名・数字なし。年齢ごとの特徴は一般的な説明で、目安と書いた。"
+}

@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-27",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：和製英語 スポーツ編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜和製英語 スポーツ編",
+      "bubble": "駅伝・箱根の\n季節に",
+      "title": "「ガッツポーズ」は通じない<br><span class=\"hl\">和製英語</span> スポーツ編9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "ゲームセット",
+          "a": "game set＝？",
+          "b": "◯ That's the game.",
+          "icon": "a scoreboard shape at the end of a baseball game without letters"
+        },
+        {
+          "label": "ガッツポーズ",
+          "a": "guts pose＝？",
+          "b": "◯ a fist pump",
+          "icon": "a cute character doing a fist pump"
+        },
+        {
+          "label": "ランニングマシーン",
+          "a": "running＝走る",
+          "b": "◯ a treadmill",
+          "icon": "a treadmill in a gym"
+        },
+        {
+          "label": "ジャージ",
+          "a": "jersey＝ユニフォーム",
+          "b": "◯ a tracksuit",
+          "icon": "a navy tracksuit jacket"
+        },
+        {
+          "label": "サイン（有名人の）",
+          "a": "sign＝標識",
+          "b": "◯ an autograph",
+          "icon": "a signed baseball"
+        },
+        {
+          "label": "ハイタッチ",
+          "a": "high touch＝？",
+          "b": "◯ a high five",
+          "icon": "two hands giving a high five"
+        },
+        {
+          "label": "デッドボール",
+          "a": "dead ball＝別の意味",
+          "b": "◯ hit by a pitch",
+          "icon": "a baseball flying toward a batter"
+        },
+        {
+          "label": "フォアボール",
+          "a": "four ball＝？",
+          "b": "◯ a walk",
+          "icon": "a batter walking to first base"
+        },
+        {
+          "label": "スタメン",
+          "a": "start men＝？",
+          "b": "◯ the starting lineup",
+          "icon": "a soccer team lined up on a field"
+        }
+      ],
+      "note": "※地域や人によって違います。通じる場面もあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A bright sports stadium with green field and blue sky"
+    }
+  ],
+  "caption": "スポーツ観戦で「ガッツポーズ！」…英語では a fist pump。\nスポーツの和製英語をまとめました。9つのうち、いくつ知ってた？\n\nゲームセットは That's the game.（試合終了）。\nジャージは英語の jersey だと「ユニフォームのシャツ」の意味になることが多いです。\nサインをもらうなら an autograph。\n\n💬 いくつ知ってたかコメントで\n📤 英語を勉強中の友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#スポーツ英語",
+    "#英単語",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【リールだけ・12/27 18時・tiles・和製英語 スポーツ編】【次のシリーズ探し】18時の tiles（plans：和製英語・米英の違い）。年末年始のスポーツ観戦の時期に合わせた。dead ball は英語では『プレーが止まったボール』の意味。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

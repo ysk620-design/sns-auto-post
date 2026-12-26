@@ -1,0 +1,71 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "年下の配偶者がいると年金に年42万円上乗せ（加給年金）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "申請しないと0円 第18弾｜年金の上乗せ",
+      "bubble": "届け出ないと\nつかない",
+      "title": "年下の配偶者がいると<br>年金に<span class=\"hl\">年42万円</span>上乗せ",
+      "big_label": "配偶者との年の差が5歳なら、上乗せの合計",
+      "big": "約212<small>万円</small>",
+      "head": [
+        "こんな家",
+        "上乗せ（加給年金）"
+      ],
+      "items": [
+        {
+          "left": "年の差5歳",
+          "right": "約212万円",
+          "left_sub": "配偶者が65歳になるまで",
+          "icon": "an elderly husband and younger wife walking together"
+        },
+        {
+          "left": "年の差3歳",
+          "right": "約127万円",
+          "icon": "an elderly husband and younger wife walking together"
+        },
+        {
+          "left": "年の差1歳",
+          "right": "約42万円",
+          "icon": "a retired couple drinking tea"
+        },
+        {
+          "left": "1年あたり",
+          "right": "42万3,700円",
+          "left_sub": "2026年度・特別加算込み",
+          "icon": "a calendar with coins stacked in front"
+        },
+        {
+          "left": "18歳の年度末までの子",
+          "right": "1人 年24万3,800円",
+          "left_sub": "1人目・2人目",
+          "icon": "a parent with a child in a school uniform"
+        },
+        {
+          "left": "条件",
+          "right": "厚生年金20年以上",
+          "left_sub": "届け出が必要",
+          "icon": "a pension book with a stamp"
+        }
+      ],
+      "arrow": false,
+      "note": "※配偶者が厚生年金20年以上で自分の年金をもらえるときは止まる。配偶者の収入の条件あり",
+      "bg": "a cozy Japanese home of a retired couple with a garden view in winter",
+      "ask": "親の家は年の差ある？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "厚生年金に20年以上入った人が65歳になったとき、年下の配偶者（65歳未満）がいれば、年金に「加給年金」が上乗せされます。2026年度は年42万3,700円。届け出をしないとつきません。\n年の差5歳なら、配偶者が65歳になるまでの合計で約212万円です。\n\n✅ 本人が厚生年金に20年以上入っていること\n✅ 配偶者が65歳になるまで（配偶者の収入の条件あり）\n✅ 18歳の年度末までの子がいる場合も上乗せ\n✅ 配偶者が厚生年金20年以上で、自分の年金をもらえるようになると止まる\n\n親がもうすぐ65歳なら、年金の請求のときに家族のことも書いたか確認してみてね。\n\n⚠️ 2026年度の額です。条件はくわしく年金事務所で確認を。\n\n💬 親の家は年の差ある？コメントで教えてね\nもうすぐ65歳になる親がいる兄弟にも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#加給年金",
+    "#年金",
+    "#親のお金",
+    "#厚生年金",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "22時『申請しないと0円 第18弾』（元日）。【新しい制度】queue・posted でまだ主役にしていない制度なので、マージ前に本人の確認が必要（CLAUDE.md）。【数字】令和8年度 配偶者243,800円＋特別加算179,900円（受給者が昭和18年4月2日以後生まれ）＝423,700円、子（1・2人目）243,800円。条件：厚生年金20年以上・配偶者65歳未満・届出が必要・配偶者が老齢厚生年金（20年以上）の受給権を持つと停止 https://www.nenkin.go.jp/service/jukyu/roureinenkin/kakyu-hurikae/20150401.html https://www.nenkin.go.jp/service/yougo/kagyo/kakyunenkin.html 。配偶者の年収850万円未満の条件は加給年金のページでは確かめきれていない（キャプションは『収入の条件あり』だけ）。【計算】423,700×5＝2,118,500、×3＝1,271,100。将来の年度は額が変わる（目安）。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。"
+}

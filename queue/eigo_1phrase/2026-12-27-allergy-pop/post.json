@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-27",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：レストランでアレルギーを伝えるときに危ない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜食物アレルギー・苦手",
+      "bubble": "伝わらないと\n本当に危ない",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>アレルギーの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "えびアレルギーです",
+          "right": "I'm allergic to shrimp.",
+          "ng": "I'm shrimp allergy.",
+          "right_sub": "アイム アラージック トゥ シュリンプ",
+          "icon": "a shrimp with a red warning circle"
+        },
+        {
+          "left": "ナッツは入ってる？",
+          "right": "Does this have nuts?",
+          "ng": "Nuts are in?",
+          "right_sub": "ダズ ディス ハヴ ナッツ",
+          "icon": "a small bowl of peanuts"
+        },
+        {
+          "left": "卵を抜いて",
+          "right": "Can you make it without egg?",
+          "ng": "Egg cut, please.",
+          "right_sub": "キャニュー メイク イット ウィズアウト エッグ",
+          "icon": "an egg with a cross"
+        },
+        {
+          "left": "少しでもダメです",
+          "right": "Even a little is dangerous.",
+          "ng": "Little is NG.",
+          "right_sub": "イーヴン ア リトゥル イズ デインジャラス",
+          "icon": "a warning sign shape without letters"
+        },
+        {
+          "left": "同じ油で揚げてる？",
+          "right": "Is it fried in the same oil?",
+          "ng": "Same oil?",
+          "right_sub": "イズ イット フライド イン ザ セイム オイル",
+          "icon": "a deep fryer with oil"
+        },
+        {
+          "left": "お肉が食べられない",
+          "right": "I don't eat meat.",
+          "ng": "I can't eat meat body.",
+          "right_sub": "アイ ドウント イート ミート",
+          "icon": "a plate of vegetables only"
+        },
+        {
+          "left": "生ものは苦手です",
+          "right": "I'm not into raw food.",
+          "ng": "Raw is weak.",
+          "right_sub": "アイム ノット イントゥ ロー フード",
+          "icon": "a plate of sashimi with a question mark"
+        },
+        {
+          "left": "原材料を見せて",
+          "right": "Can I see the ingredients?",
+          "ng": "Show me materials.",
+          "right_sub": "キャナイ スィー ズィ イングリーディエンツ",
+          "icon": "a food label with a magnifying glass"
+        },
+        {
+          "left": "薬を持っています",
+          "right": "I carry an EpiPen.",
+          "ng": "I have medicine already.",
+          "right_sub": "アイ キャリー アン エピペン",
+          "icon": "a small medical pouch"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "苦手な食べ物ある？",
+      "bg": "A cozy restaurant interior with warm lights and wooden tables"
+    }
+  ],
+  "caption": "海外のレストランで「えびアレルギーです」。I'm shrimp allergy. だと「私はえびアレルギー（そのもの）です」に聞こえてしまいます。\nアレルギーや苦手な食べ物を伝える英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I'm shrimp allergy. → ○ I'm allergic to shrimp.（えびアレルギーです）\n✕ Nuts are in? → ○ Does this have nuts?（ナッツは入ってる？）\n✕ Egg cut, please. → ○ Can you make it without egg?（卵を抜いて）\n\nアレルギーは allergic to 〜 の形で。重いアレルギーの人は、英語のカードを作って見せるのが確実です。\n\n💬 いくつ言えたかコメントで\n📤 食物アレルギーがある友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#レストラン英語",
+    "#海外旅行準備",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・12/27 21時・pop・旅で困る場面：アレルギー】送りたくなる（アレルギーの家族・友だちへ）・誰でも心配・最初の1秒で止まる（伝わらないと危ない）。EpiPen は商品名だが、英語圏では自己注射薬の呼び名としてふつうに使われる。体のことなので、キャプションでカードを見せる方法をすすめた。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "1枚まとめ：海外で困りたくないなら覚える3語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜Sorry?・Just・Actually",
+      "bubble": "この3語で\nだいたい乗り切れる",
+      "title": "海外で困りたくないなら<br><span class=\"hl\">この3語</span>を覚えろ",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "聞き取れなかった",
+          "right": "Sorry?",
+          "ng": "Please one more.",
+          "right_sub": "ソーリー？（語尾を上げる）",
+          "icon": "a cute character with a hand cupped to its ear"
+        },
+        {
+          "left": "ぶつかっちゃった",
+          "right": "Sorry!",
+          "ng": "Excuse me, I'm bad.",
+          "right_sub": "ソーリー",
+          "icon": "two people bumping shoulders on a street"
+        },
+        {
+          "left": "早口でわからない",
+          "right": "Sorry, say that again?",
+          "ng": "Speak slow.",
+          "right_sub": "ソーリー セイ ザット アゲン",
+          "icon": "a fast talking clerk with speech lines"
+        },
+        {
+          "left": "見てるだけです",
+          "right": "Just looking.",
+          "ng": "I see only.",
+          "right_sub": "ジャスト ルッキング",
+          "icon": "a cute character looking at a store window"
+        },
+        {
+          "left": "水だけでいい",
+          "right": "Just water, please.",
+          "ng": "Water is enough.",
+          "right_sub": "ジャスト ウォーター プリーズ",
+          "icon": "a glass of water"
+        },
+        {
+          "left": "1人です",
+          "right": "Just one.",
+          "ng": "I am one.",
+          "right_sub": "ジャスト ワン",
+          "icon": "a single traveler at a restaurant entrance"
+        },
+        {
+          "left": "やっぱり、いいです",
+          "right": "Actually, I'm good.",
+          "ng": "After all, no.",
+          "right_sub": "アクチュアリー アイム グッド",
+          "icon": "a cute character waving a hand politely"
+        },
+        {
+          "left": "やっぱり店内で",
+          "right": "Actually, it's for here.",
+          "ng": "After all, eat here.",
+          "right_sub": "アクチュアリー イッツ フォー ヒア",
+          "icon": "a tray of food on a cafe table"
+        },
+        {
+          "left": "注文を変えたい",
+          "right": "Actually, can I change it?",
+          "ng": "Order change.",
+          "right_sub": "アクチュアリー キャナイ チェインジ イット",
+          "icon": "a menu with a pen"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "どれが一番使えそう？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "海外で困りたくないなら、この3語を覚えて。Sorry? ・Just・Actually。\n聞き返す、「〜だけ」と言う、「やっぱり」と言い直す。旅先の困ったは、だいたいこの3語で乗り切れます。\n9つのうち、いくつ言えた？\n\n✕ Please one more. → ○ Sorry?（聞き取れなかった）\n✕ Excuse me, I'm bad. → ○ Sorry!（ぶつかっちゃった）\n✕ Speak slow. → ○ Sorry, say that again?（早口でわからない）\n\nSorry? は語尾を上げると「もう一度いいですか？」。下げると「ごめんなさい」。言い方ひとつで意味が変わります。\n\n💬 いくつ言えたかコメントで\n📤 はじめて海外に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行準備",
+    "#英語初心者",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【競合の型】plans/2026-12-27.md の指定：12/30 12時は命令形の題「海外で困りたくないなら、この3語を覚えろ」（言い切りの題＋コメントを誘う）。【今週の検証】命令形の題が、その週の英語の平均よりはっきり届くか。中身はいつもの pop（9行）で、3語×3場面。Just looking.（12/26ほか）・Just one. は過去の回にも出ている可能性がある（復習として3行まで）。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

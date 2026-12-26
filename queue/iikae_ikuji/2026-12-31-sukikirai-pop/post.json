@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "おせちの「好き嫌いしないの！」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「これ、たべない！」（黒豆を指さす）",
+      "bubble": "ごちそうなのに\n食べない…",
+      "title": "おせち・ごちそうの<br>「<span class=\"hl\">好き嫌い</span>しないの！」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "好き嫌いしないの！",
+          "right": "ひと口だけ、においをかいでみる？",
+          "left_sub": "→「やだ！」",
+          "right_sub": "→「くんくん」",
+          "icon": "a small bowl of sweet black beans"
+        },
+        {
+          "left": "せっかく作ったのに！",
+          "right": "どれが一番おいしそう？",
+          "left_sub": "→「…」",
+          "right_sub": "→「たまご！」",
+          "icon": "a colorful osechi box"
+        },
+        {
+          "left": "全部食べなさい！",
+          "right": "食べられる分だけ、自分でとってみて",
+          "left_sub": "→「むり」",
+          "right_sub": "→「これだけ」",
+          "icon": "a child serving food onto a small plate"
+        },
+        {
+          "left": "お兄ちゃんは食べてるよ",
+          "right": "これ、どんな味がすると思う？",
+          "left_sub": "→「ぼくはぼく！」",
+          "right_sub": "→「あまい？」",
+          "icon": "a curious child looking at food"
+        },
+        {
+          "left": "もったいないでしょ",
+          "right": "今日はママが食べるね。また今度ね",
+          "left_sub": "→「いらない」",
+          "right_sub": "→「こんどね」",
+          "icon": "a parent smiling at the dinner table"
+        },
+        {
+          "left": "いい加減にして",
+          "right": "伊達巻、何の形に見える？",
+          "left_sub": "→「わーん」",
+          "right_sub": "→「うずまき！」",
+          "icon": "a sliced datemaki roll"
+        },
+        {
+          "left": "お正月だから食べて",
+          "right": "黒豆は、元気に過ごせますようにって意味だよ",
+          "left_sub": "→「なんで？」",
+          "right_sub": "→「げんきになる！」",
+          "icon": "a lucky black bean with sparkles"
+        },
+        {
+          "left": "食べないならおしまい",
+          "right": "1こ食べられたら、すごいね",
+          "left_sub": "→「…」",
+          "right_sub": "→「たべた！」",
+          "icon": "a child holding a fork with a small bite"
+        }
+      ],
+      "note": "なぜ効く？ 無理に食べさせるより、においや形に興味をもつところから始めると、受け入れやすいと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "大みそかとお正月のごちそう。でも子どもは「これたべない！」…。好き嫌いの言いかえです。\n\n✕ 好き嫌いしないの！ → ○ ひと口だけ、においをかいでみる？\n✕ せっかく作ったのに！ → ○ どれが一番おいしそう？\n✕ 全部食べなさい！ → ○ 食べられる分だけ、自分でとってみて\n\nなぜ効く？ 無理に食べさせるより、においや形に興味をもつところから始めると、受け入れやすいと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#おせち"
+  ],
+  "review_notes": "新しい場面（好き嫌い）。おせちの意味（黒豆＝まめに暮らす）は一般的な言い伝えとして『元気に過ごせますように』と書いた。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}

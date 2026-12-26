@@ -1,0 +1,73 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-27",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第8弾 ホテル編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第8弾｜ホテル編",
+      "bubble": "パジャマが\nない!?",
+      "title": "<span class=\"hl\">パジャマ</span>が置いてない!?<br>海外のホテルの当たり前",
+      "bg": "a softly blurred hotel room in a european city with a big window",
+      "tiles": [
+        {
+          "label": "パジャマなし",
+          "icon": "an empty hotel bed without pajamas",
+          "a": "海外：自分で持っていく",
+          "b": "日本：浴衣や部屋着がある"
+        },
+        {
+          "label": "歯ブラシなし",
+          "icon": "a bathroom counter with only soap",
+          "a": "海外：アメニティは少なめ",
+          "b": "日本：歯ブラシもくしもある"
+        },
+        {
+          "label": "スリッパなし",
+          "icon": "shoes on a hotel carpet",
+          "a": "海外：靴のまま部屋へ",
+          "b": "日本：部屋にスリッパ"
+        },
+        {
+          "label": "枕にチップ",
+          "icon": "a few dollar bills on a pillow",
+          "a": "海外：米国は毎日数ドル",
+          "b": "日本：チップはいらない"
+        },
+        {
+          "label": "湯船なし",
+          "icon": "a glass shower booth without a bathtub",
+          "a": "海外：シャワーだけが多い",
+          "b": "日本：ユニットバスでも湯船"
+        },
+        {
+          "label": "電気ケトルなし",
+          "icon": "a hotel desk without a kettle",
+          "a": "海外：部屋にない国も",
+          "b": "日本：お茶セットつき"
+        },
+        {
+          "label": "デポジット",
+          "icon": "a credit card at a hotel front desk",
+          "a": "海外：カードで保証金",
+          "b": "日本：あまり取られない"
+        }
+      ],
+      "note": "※国・地域・お店によって違います",
+      "ask": "いちばん困るのは？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "パジャマが置いてない!? 海外では当たり前なのに、日本のホテルにはあるもの。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n海外のホテルでは、パジャマや歯ブラシ、スリッパがないのはよくあること。アメリカでは枕元に数ドルのチップを置く人も多いです。\nシャワーだけで湯船がない部屋、電気ケトルがない部屋もあります。\n日本のホテルの「全部そろってる」は、海外の人には驚きの当たり前です。\n\n💬 いちばん困るのは？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外では当たり前シリーズ",
+    "#海外ホテル",
+    "#海外旅行",
+    "#旅行準備"
+  ],
+  "review_notes": "【リールだけ・12/27 22時・海外では当たり前 第8弾 ホテル編】逆向き編の続き（毎回ちがうテーマ）。国・ホテルで違う（note）。12/15 旅館の当たり前とは逆向きで切り口が別。確認日 2026-12-26。"
+}

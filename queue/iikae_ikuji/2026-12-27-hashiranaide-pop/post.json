@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-27",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "お店で「走らないで！」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「キャー！」と通路をダッシュ…",
+      "bubble": "年末の買い出し\nあるある",
+      "title": "年末のスーパーで<br>「<span class=\"hl\">走らない</span>で！」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "走らないで！",
+          "right": "カートの横を歩けるかな？",
+          "left_sub": "→「キャハハ！」（もっと走る）",
+          "right_sub": "→「できるよ！」",
+          "icon": "a small child walking beside a shopping cart"
+        },
+        {
+          "left": "危ないでしょ！",
+          "right": "ここはカートがいっぱい。ぶつかると痛いよ",
+          "left_sub": "→「だいじょうぶ！」",
+          "right_sub": "→「あ、ほんとだ」",
+          "icon": "many shopping carts in a busy aisle"
+        },
+        {
+          "left": "じっとしてて！",
+          "right": "牛乳をさがす係、お願いできる？",
+          "left_sub": "→「つまんない！」",
+          "right_sub": "→「やる！」",
+          "icon": "a child holding a milk carton proudly"
+        },
+        {
+          "left": "触らないで！",
+          "right": "見るだけね。手はポケットでお散歩",
+          "left_sub": "→「なんで？」",
+          "right_sub": "→「ポケット！」",
+          "icon": "small hands in coat pockets"
+        },
+        {
+          "left": "置いていくよ！",
+          "right": "赤い看板のところで待ち合わせしよう",
+          "left_sub": "→「やだー！」（泣く）",
+          "right_sub": "→「わかった！」",
+          "icon": "a red round shape at the end of a store aisle without letters"
+        },
+        {
+          "left": "いい子にしてて",
+          "right": "レジまで歩けたら、シールを貼ろう",
+          "left_sub": "→「…？」",
+          "right_sub": "→「がんばる！」",
+          "icon": "a sticker sheet with stars"
+        },
+        {
+          "left": "もう連れてこない！",
+          "right": "次はどのお店に行くか、一緒に決めよう",
+          "left_sub": "→「やだやだ！」",
+          "right_sub": "→「つぎはおかし！」",
+          "icon": "a shopping list with a crayon drawing"
+        },
+        {
+          "left": "何回言ったらわかるの",
+          "right": "（しゃがんで目を見て）歩くよ",
+          "left_sub": "→「…」（聞いてない）",
+          "right_sub": "→「うん」",
+          "icon": "a parent kneeling at eye level with a child"
+        }
+      ],
+      "note": "なぜ効く？ 「しないで」より「〇〇してね」の方が、何をすればいいかが伝わりやすいと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A sunny Japanese park playground in soft afternoon light",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "年末のスーパー、通路をダッシュする子どもに「走らないで！」。何度言ってもとまらない…という場面の言いかえです。\n\n✕ 走らないで！ → ○ カートの横を歩けるかな？\n✕ 危ないでしょ！ → ○ ここはカートがいっぱい。ぶつかると痛いよ\n✕ じっとしてて！ → ○ 牛乳をさがす係、お願いできる？\n\nなぜ効く？ 「しないで」より「〇〇してね」の方が、何をすればいいかが伝わりやすいと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#年末年始"
+  ],
+  "review_notes": "新しい場面（お店で走る）。12/24『やめて！』の言いかえ Tier と重なる言葉がないよう、お店の場面に絞った。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}

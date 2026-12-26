@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：ホテルに忘れ物をしたときに通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜ホテルへの忘れ物の連絡",
+      "bubble": "帰ってから\n気づいたら",
+      "title": "それ、<span class=\"hl\">通じません</span><br>忘れ物の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "部屋に忘れ物をした",
+          "right": "I left something in my room.",
+          "ng": "I forgot in room.",
+          "right_sub": "アイ レフト サムスィング イン マイ ルーム",
+          "icon": "a phone charger left on a hotel bed"
+        },
+        {
+          "left": "305号室に泊まりました",
+          "right": "I stayed in room 305.",
+          "ng": "I was 305.",
+          "right_sub": "アイ ステイド イン ルーム スリーオウファイヴ",
+          "icon": "a hotel room door with a number plate without letters"
+        },
+        {
+          "left": "充電器を見なかった？",
+          "right": "Did anyone find a charger?",
+          "ng": "Did you see charger?",
+          "right_sub": "ディド エニワン ファインド ア チャージャー",
+          "icon": "a phone charger cable"
+        },
+        {
+          "left": "落とし物の担当は？",
+          "right": "Can I talk to lost and found?",
+          "ng": "Who is lost thing?",
+          "right_sub": "キャナイ トーク トゥ ロスト アンド ファウンド",
+          "icon": "a box of lost items on a shelf"
+        },
+        {
+          "left": "黒いポーチです",
+          "right": "It's a small black pouch.",
+          "ng": "It's black pouch.",
+          "right_sub": "イッツ ア スモール ブラック パウチ",
+          "icon": "a small black zipper pouch"
+        },
+        {
+          "left": "日本に送ってほしい",
+          "right": "Could you ship it to Japan?",
+          "ng": "Please send Japan.",
+          "right_sub": "クッジュー シップ イット トゥ ジャパン",
+          "icon": "a parcel with an airplane sticker"
+        },
+        {
+          "left": "送料は払います",
+          "right": "I'll cover the shipping.",
+          "ng": "I pay the send money.",
+          "right_sub": "アイル カヴァー ザ シッピング",
+          "icon": "a credit card next to a parcel"
+        },
+        {
+          "left": "メールで連絡して",
+          "right": "Please email me.",
+          "ng": "Contact me mail.",
+          "right_sub": "プリーズ イーメイル ミー",
+          "icon": "an envelope flying out of a laptop"
+        },
+        {
+          "left": "取りに行きます",
+          "right": "I'll come pick it up.",
+          "ng": "I go to take.",
+          "right_sub": "アイル カム ピック イット アップ",
+          "icon": "a traveler walking back to a hotel"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "旅先で忘れ物したことある？",
+      "bg": "A charming street in London with red double-decker buses and old brick buildings"
+    }
+  ],
+  "caption": "家に帰ってスーツケースを開けたら…充電器がない！ホテルに連絡するとき I forgot in room. では伝わりにくい。\nホテルへの忘れ物の連絡で使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I forgot in room. → ○ I left something in my room.（部屋に忘れ物をした）\n✕ I was 305. → ○ I stayed in room 305.（305号室に泊まりました）\n✕ Did you see charger? → ○ Did anyone find a charger?（充電器を見なかった？）\n\nforget は「持ってくるのを忘れた」。置き忘れは left を使います。メールで送るときも、この文をそのまま使えます。\n\n💬 いくつ言えたかコメントで\n📤 旅行から帰ってきた友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#ホテル英語",
+    "#旅行英語",
+    "#英語メール",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・1/2 7時・pop・旅の帰り道：ホテルへの忘れ物の連絡】12/27 盗まれた・なくした（街・電車・警察）とは場面を分けた（帰ったあとにホテルへ連絡）。left の説明は12/27と同じ考え方だが、フレーズは重ねていない。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

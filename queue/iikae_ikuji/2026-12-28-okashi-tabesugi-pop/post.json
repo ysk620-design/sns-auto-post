@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-28",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "お菓子の「もう食べすぎ！」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「もう1こ！」がもう5こ目…",
+      "bubble": "年末年始は\nお菓子が多い",
+      "title": "年末年始の<br>「もう<span class=\"hl\">食べすぎ</span>！」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "もう食べすぎ！",
+          "right": "今日はあと1こ。どれにする？",
+          "left_sub": "→「まだたべる！」",
+          "right_sub": "→「これ！」",
+          "icon": "a small plate with one cookie"
+        },
+        {
+          "left": "ごはん食べられなくなるよ",
+          "right": "ごはんのあとに、デザートで食べよう",
+          "left_sub": "→「たべられるもん！」",
+          "right_sub": "→「やったー！」",
+          "icon": "a cookie waiting beside a dinner plate"
+        },
+        {
+          "left": "隠れて食べない！",
+          "right": "食べたくなったら、ママに言ってね",
+          "left_sub": "→「…」（隠す）",
+          "right_sub": "→「ちょうだい」",
+          "icon": "a cookie jar on a high shelf"
+        },
+        {
+          "left": "太るよ！",
+          "right": "お菓子はおやつの時間に、だよ",
+          "left_sub": "→「ふとらないもん」",
+          "right_sub": "→「3じ？」",
+          "icon": "a wall clock pointing to three"
+        },
+        {
+          "left": "いい加減にして！",
+          "right": "袋に入れて、明日の分をとっておこう",
+          "left_sub": "→「やだー！」",
+          "right_sub": "→「あしたのぶん！」",
+          "icon": "a small paper bag with a ribbon"
+        },
+        {
+          "left": "虫歯になるよ",
+          "right": "食べたら、歯みがきマンが来るよ",
+          "left_sub": "→「ならない！」",
+          "right_sub": "→「しゅっしゅ！」",
+          "icon": "a cute toothbrush character"
+        },
+        {
+          "left": "全部食べちゃだめ",
+          "right": "みんなで分けよう。数えてくれる？",
+          "left_sub": "→「なんで？」",
+          "right_sub": "→「いち、に…」",
+          "icon": "candies lined up for counting"
+        },
+        {
+          "left": "おばあちゃんにもらっても…",
+          "right": "ばあばにありがとうして、1こだけね",
+          "left_sub": "→「ばあばがいいって」",
+          "right_sub": "→「ありがとー！」",
+          "icon": "a grandmother giving a small treat"
+        }
+      ],
+      "note": "なぜ効く？ 量を先に決めて、子どもに選ばせると「もっと」が減りやすいと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A warm Japanese genkan entrance with small kids shoes in the morning light",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "年末年始はお菓子が家にいっぱい。「もう1こ！」がいつの間にか5こ目…。そんなときの言いかえです。\n\n✕ もう食べすぎ！ → ○ 今日はあと1こ。どれにする？\n✕ ごはん食べられなくなるよ → ○ ごはんのあとに、デザートで食べよう\n✕ 隠れて食べない！ → ○ 食べたくなったら、ママに言ってね\n\nなぜ効く？ 量を先に決めて、子どもに選ばせると「もっと」が減りやすいと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#おやつ"
+  ],
+  "review_notes": "新しい場面（お菓子の食べすぎ）。12/26 お菓子の袋の音の動画とは別（言葉の表）。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}
