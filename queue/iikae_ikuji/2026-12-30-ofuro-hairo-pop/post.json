@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "「お風呂入りなさい！」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「あとこれだけ！」がもう30分…",
+      "bubble": "寒い日の\nお風呂バトル",
+      "title": "冬の夜の<br>「<span class=\"hl\">お風呂</span>入りなさい！」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "お風呂入りなさい！",
+          "right": "お風呂で、このおもちゃ使ってみる？",
+          "left_sub": "→「あとで！」",
+          "right_sub": "→「つかう！」",
+          "icon": "a rubber duck floating in a bath"
+        },
+        {
+          "left": "早くして！",
+          "right": "タイマーが鳴ったら、お風呂に出発！",
+          "left_sub": "→「やだー」",
+          "right_sub": "→「しゅっぱつ！」",
+          "icon": "a small kitchen timer"
+        },
+        {
+          "left": "寒いから早く！",
+          "right": "お風呂、もうあったかいよ。手だけ入れてみて",
+          "left_sub": "→「さむいからやだ」",
+          "right_sub": "→「あったかい！」",
+          "icon": "warm steam rising from a bath"
+        },
+        {
+          "left": "いつまで遊んでるの！",
+          "right": "このブロック、お風呂のあとに続きしよう",
+          "left_sub": "→「まだ！」",
+          "right_sub": "→「とっとく！」",
+          "icon": "a half built block tower"
+        },
+        {
+          "left": "服脱いで！",
+          "right": "上と下、どっちから脱ぐ？",
+          "left_sub": "→「できない」",
+          "right_sub": "→「うえ！」",
+          "icon": "small clothes folded on a basket"
+        },
+        {
+          "left": "もう入らなくていい！",
+          "right": "今日はシャワーだけにする？",
+          "left_sub": "→「…」（泣く）",
+          "right_sub": "→「シャワーにする」",
+          "icon": "a hand shower with water drops"
+        },
+        {
+          "left": "頭洗うよ！",
+          "right": "上を向いて、天井のお星さま見てて",
+          "left_sub": "→「いやー！」",
+          "right_sub": "→「みてる！」",
+          "icon": "star stickers on a bathroom ceiling"
+        },
+        {
+          "left": "早く出なさい",
+          "right": "10数えたら出ようね。一緒に数えよう",
+          "left_sub": "→「まだあそぶ」",
+          "right_sub": "→「いーち、にー」",
+          "icon": "a towel wrapped child smiling"
+        }
+      ],
+      "note": "なぜ効く？ 「入りなさい」より、お風呂でする楽しいことを先に言うと、切りかえやすいと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "寒い夜、「お風呂入りなさい！」が一番もめる時間。服を脱ぐまでに30分…そんな夜の言いかえです。\n\n✕ お風呂入りなさい！ → ○ お風呂で、このおもちゃ使ってみる？\n✕ 早くして！ → ○ タイマーが鳴ったら、お風呂に出発！\n✕ 寒いから早く！ → ○ お風呂、もうあったかいよ。手だけ入れてみて\n\nなぜ効く？ 「入りなさい」より、お風呂でする楽しいことを先に言うと、切りかえやすいと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#お風呂"
+  ],
+  "review_notes": "新しい場面（お風呂）。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}

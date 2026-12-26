@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "「歯みがきしなさい！」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「みがいたもん！」（ぬれてない歯ブラシ）",
+      "bubble": "お菓子が多い\n年末に",
+      "title": "年末の<br>「<span class=\"hl\">歯みがき</span>しなさい！」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "歯みがきしなさい！",
+          "right": "歯ブラシ、青と緑、どっちにする？",
+          "left_sub": "→「あとで」",
+          "right_sub": "→「みどり！」",
+          "icon": "two kids toothbrushes in a cup"
+        },
+        {
+          "left": "虫歯になるよ！",
+          "right": "お菓子のバイキン、やっつけに行こう",
+          "left_sub": "→「ならないもん」",
+          "right_sub": "→「やっつける！」",
+          "icon": "a cute toothbrush hero character"
+        },
+        {
+          "left": "ちゃんとみがいて！",
+          "right": "ママがチェックする係ね。あーんして",
+          "left_sub": "→「みがいた！」",
+          "right_sub": "→「あーん」",
+          "icon": "a parent checking a child's teeth"
+        },
+        {
+          "left": "口あけて！",
+          "right": "ライオンのお口、できるかな？",
+          "left_sub": "→「いやー」（とじる）",
+          "right_sub": "→「がおー！」",
+          "icon": "a cute lion with a big open mouth"
+        },
+        {
+          "left": "動かないで！",
+          "right": "10数えたら、反対の歯ね",
+          "left_sub": "→「…」",
+          "right_sub": "→「いーち…」",
+          "icon": "a small timer and a toothbrush"
+        },
+        {
+          "left": "自分でできないの？",
+          "right": "最初は自分で、最後はママね",
+          "left_sub": "→「できない」",
+          "right_sub": "→「じぶんでやる！」",
+          "icon": "a child holding a toothbrush proudly"
+        },
+        {
+          "left": "もう寝る時間なのに",
+          "right": "ねむいね。今日はすばやくみがこう",
+          "left_sub": "→「ねむい」",
+          "right_sub": "→「すばやく！」",
+          "icon": "a sleepy child with a toothbrush"
+        },
+        {
+          "left": "ちゃんとしないと歯医者さん",
+          "right": "きれいにできたら、歯医者さんにほめられるよ",
+          "left_sub": "→「こわい！」",
+          "right_sub": "→「ほめられたい！」",
+          "icon": "a friendly dentist smiling"
+        }
+      ],
+      "note": "なぜ効く？ おどすより、選ばせる・遊びにする方が、毎日続けやすいと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "年末はお菓子がいっぱい。なのに歯みがきは毎晩バトル…。「歯みがきしなさい！」の言いかえです。\n\n✕ 歯みがきしなさい！ → ○ 歯ブラシ、青と緑、どっちにする？\n✕ 虫歯になるよ！ → ○ お菓子のバイキン、やっつけに行こう\n✕ ちゃんとみがいて！ → ○ ママがチェックする係ね。あーんして\n\nなぜ効く？ おどすより、選ばせる・遊びにする方が、毎日続けやすいと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#歯みがき"
+  ],
+  "review_notes": "新しい場面（歯みがき）。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}

@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-29",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "1枚まとめ：屋台・フードコートで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜屋台・フードコート",
+      "bubble": "辛さを\n選べますか？",
+      "title": "それ、<span class=\"hl\">通じません</span><br>屋台の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "これを1つ",
+          "right": "I'll have one of these.",
+          "ng": "This one piece.",
+          "right_sub": "アイル ハヴ ワン オヴ ズィーズ",
+          "icon": "a street food stall with skewers"
+        },
+        {
+          "left": "辛くしないで",
+          "right": "Not spicy, please.",
+          "ng": "No hot.",
+          "right_sub": "ノット スパイスィ プリーズ",
+          "icon": "a red chili pepper with a cross"
+        },
+        {
+          "left": "ちょっとだけ辛く",
+          "right": "Just a little spicy.",
+          "ng": "Little hot.",
+          "right_sub": "ジャスト ア リトゥル スパイスィ",
+          "icon": "a small red chili pepper"
+        },
+        {
+          "left": "シェアしたい",
+          "right": "Can we share this?",
+          "ng": "We share eat.",
+          "right_sub": "キャン ウィー シェア ディス",
+          "icon": "two forks and one big plate"
+        },
+        {
+          "left": "取り皿ください",
+          "right": "Can I get an extra plate?",
+          "ng": "Small plate give.",
+          "right_sub": "キャナイ ゲッタン エクストラ プレイト",
+          "icon": "a stack of small plates"
+        },
+        {
+          "left": "この席空いてる？",
+          "right": "Is anyone sitting here?",
+          "ng": "This seat empty?",
+          "right_sub": "イズ エニワン スィッティング ヒア",
+          "icon": "an empty chair at a food court table"
+        },
+        {
+          "left": "どれが人気？",
+          "right": "What's your best seller?",
+          "ng": "Which is popular one?",
+          "right_sub": "ワッツ ユア ベスト セラー",
+          "icon": "a sizzling grill with a crowd"
+        },
+        {
+          "left": "パクチー抜きで",
+          "right": "No cilantro, please.",
+          "ng": "No pakuchi.",
+          "right_sub": "ノウ スィラントロウ プリーズ",
+          "icon": "a bunch of cilantro with a cross"
+        },
+        {
+          "left": "番号で呼ばれる？",
+          "right": "Will you call my number?",
+          "ng": "Number call?",
+          "right_sub": "ウィル ユー コール マイ ナンバー",
+          "icon": "a buzzer pager on a tray"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "屋台で何食べたい？",
+      "bg": "A lively Asian night market with lanterns and food stalls"
+    }
+  ],
+  "caption": "海外の屋台、パクチー抜きでと言いたくて No pakuchi. …それ、通じません。\n屋台・フードコートで使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ This one piece. → ○ I'll have one of these.（これを1つ）\n✕ No hot. → ○ Not spicy, please.（辛くしないで）\n✕ Little hot. → ○ Just a little spicy.（ちょっとだけ辛く）\n\nパクチーはアメリカでは cilantro、イギリスでは coriander。国で呼び名が違います。\n\n💬 いくつ言えたかコメントで\n📤 辛いのが苦手な友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外グルメ",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/29 12時・pop・旅の場面：屋台・フードコート】12/26 レストランの注文、12/2 注文（ファストフード）とは場面を分けた（屋台・相席・辛さ・番号札）。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

@@ -1,0 +1,86 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-28",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "「早くして！」の言いかえ 動きやすさTier表",
+  "slides": [
+    {
+      "layout": "tier",
+      "kicker": "朝の「早く！」に効くのは？",
+      "bubble": "独断です",
+      "title": "「<span class=\"hl\">早くして</span>！」の言いかえ<br>動きやすさTier表",
+      "tiers": [
+        {
+          "rank": "S",
+          "label": "すぐ動く",
+          "items": [
+            {
+              "name": "タイマー競争",
+              "icon": "a small kitchen timer"
+            },
+            {
+              "name": "どっちを先にする？",
+              "icon": "two small socks"
+            }
+          ]
+        },
+        {
+          "rank": "A",
+          "label": "わりと動く",
+          "items": [
+            {
+              "name": "あと何分？",
+              "icon": "a wall clock"
+            },
+            {
+              "name": "できたらハイタッチ",
+              "icon": "two hands giving a high five"
+            }
+          ]
+        },
+        {
+          "rank": "B",
+          "label": "日による",
+          "items": [
+            {
+              "name": "先に行ってるね",
+              "icon": "a parent at a front door"
+            },
+            {
+              "name": "〇時の電車だよ",
+              "icon": "a small train"
+            }
+          ]
+        },
+        {
+          "rank": "C",
+          "label": "逆に止まる",
+          "items": [
+            {
+              "name": "早くして！",
+              "icon": "a frustrated face"
+            },
+            {
+              "name": "置いていくよ！",
+              "icon": "a closed door"
+            }
+          ]
+        }
+      ],
+      "note": "※独断のランキング。合う言い方は子どもによって違います",
+      "ask": "うちのSは？",
+      "bg": "A warm Japanese genkan entrance with small kids shoes in the morning light",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "朝の「早くして！」、言えば言うほど止まる気がしませんか？\n言いかえを、動きやすさで独断のTier表にしました。\n\n✅ S：タイマー競争・「どっちを先にする？」\n✅ A：「あと何分？」・できたらハイタッチ\n✅ C：「早くして！」「置いていくよ！」\n\n冬休み明けの朝の前に、どれか1つ試してみてください。合う言い方は子どもによって違います。\n\n💬 うちのSは？コメントで教えてください\n📌 保存して見返してね\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#朝の支度"
+  ],
+  "review_notes": "【型の試し】tier の2本目（12/24『やめて！』の Tier 表と比べる）。『独断』と添えた（CLAUDE.md のOKなもの）。冬休み明けの朝の前に。数字・研究なし。ここに実体験を一言（どれが効いたか）。"
+}

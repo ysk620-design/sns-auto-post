@@ -1,0 +1,74 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-29",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "親を扶養に入れると税金が年10万円減る（老人扶養控除）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "申請しないと0円 第15弾｜親の扶養",
+      "bubble": "別居でも\nOKの場合あり",
+      "title": "親を扶養に入れると<br>税金が<span class=\"hl\">年10万円</span>減る",
+      "big_label": "70歳以上の親と同居・税率10%の人なら、1年で",
+      "big": "約10.3<small>万円</small>",
+      "head": [
+        "親の状況",
+        "税金が減る目安/年"
+      ],
+      "items": [
+        {
+          "left": "同居・税率20%の人",
+          "right": "約16.1万円",
+          "left_sub": "70歳以上の親・所得税20%",
+          "icon": "an elderly parent and adult child having tea together"
+        },
+        {
+          "left": "70歳以上・同居",
+          "right": "約10.3万円",
+          "left_sub": "所得税58万＋住民税45万の控除",
+          "icon": "an elderly parent and adult child having tea together"
+        },
+        {
+          "left": "70歳以上・別居（仕送り）",
+          "right": "約8.6万円",
+          "left_sub": "所得税48万＋住民税38万の控除",
+          "icon": "a parcel and money envelope being sent to parents"
+        },
+        {
+          "left": "69歳以下の親",
+          "right": "約7.1万円",
+          "left_sub": "一般の扶養 38万＋33万",
+          "icon": "a middle aged parent smiling"
+        },
+        {
+          "left": "親の条件（年金だけ）",
+          "right": "年金172万円以下",
+          "left_sub": "65歳以上・2026年分の目安",
+          "icon": "a pension book with a calculator"
+        },
+        {
+          "left": "書き忘れたら",
+          "right": "5年さかのぼれる",
+          "left_sub": "確定申告で戻る",
+          "icon": "a tax return form on a desk"
+        }
+      ],
+      "arrow": false,
+      "note": "※税率10%（20%の行は所得税20%）・住民税10%の目安。同居は「いつも一緒に住んでいる」こと",
+      "bg": "a warm Japanese home with an elderly parent and grown child at a kotatsu",
+      "ask": "親を扶養に入れてる？",
+      "follow": "申請しないと0円のお金を毎日1枚",
+      "rank": true
+    }
+  ],
+  "caption": "親の収入が少なければ、子どもの扶養に入れられます。70歳以上の親と同居なら、税率10%の人で税金が年約10.3万円減ります。年末調整か確定申告で書かないと0円です。\n\n✅ 70歳以上・同居：所得税58万円、住民税45万円の控除\n✅ 70歳以上・別居でも、仕送りをしていれば48万円（住民税38万円）\n✅ 親の所得の条件は62万円以下（2026年分）。65歳以上で年金だけなら、年金収入172万円以下が目安\n✅ 書き忘れても、5年さかのぼって確定申告で取り戻せる\n\n健康保険の扶養とは別の話です（税の扶養だけ入れることもできる）。\n\n⚠️ 税率や親の収入で変わります。きょうだいで同じ親を二重に扶養に入れることはできません。\n\n💬 親を扶養に入れてる？コメントで教えてね\n親と同居しているきょうだいにも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#扶養控除",
+    "#親の扶養",
+    "#年末調整",
+    "#節税",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "【当たり狙い】22時『申請しないと0円 第15弾』。plans の判定で強い『親』。【新しい制度】queue・posted でまだ主役にしていない制度なので、マージ前に本人の確認が必要（CLAUDE.md）。【数字】所得税 同居老親等58万・それ以外48万、令和8年分から親族の所得要件62万円以下 https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm https://www.nta.go.jp/publication/pamph/gensen/2026kaisei.pdf ／住民税（令和8年度）同居45万・それ以外38万 江戸川区 https://www.city.edogawa.tokyo.jp/e013/kurashi/zeikin/juminzei/zei_gaiyo/shotokukojyo.html ／『70歳以上』は江戸川区のページで確認（国税庁のページでは見つけられていない）。年金172万円は公的年金等控除110万＋62万の計算（公式の数字ではない。『目安』と書いた）。【計算】同居：58万×10%＋45万×10%＝10.3万、税率20%：11.6万＋4.5万＝16.1万、別居：4.8＋3.8＝8.6万、一般：3.8＋3.3＝7.1万。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。 12/27 18時の年末調整の回とは、親の行が重ならないようにした"
+}

@@ -1,0 +1,73 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第11弾 車・道路編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第11弾｜車・道路編",
+      "bubble": "赤信号でも\n曲がれる!?",
+      "title": "赤信号でも<span class=\"hl\">右に曲がれる</span>!?<br>海外の道路の当たり前",
+      "bg": "a softly blurred american highway with yellow lines at sunset",
+      "tiles": [
+        {
+          "label": "赤でも右折",
+          "icon": "a car turning right at a red light",
+          "a": "海外：米国の多くの州で",
+          "b": "日本：赤は止まる"
+        },
+        {
+          "label": "右側通行",
+          "icon": "a road with cars driving on the right",
+          "a": "海外：多くの国は右側",
+          "b": "日本：左側を走る"
+        },
+        {
+          "label": "ロータリー",
+          "icon": "a roundabout from above",
+          "a": "海外：英国は信号なしの円",
+          "b": "日本：交差点に信号"
+        },
+        {
+          "label": "クラクション",
+          "icon": "a car horn icon with sound waves",
+          "a": "海外：あいさつで鳴らす国も",
+          "b": "日本：あまり鳴らさない"
+        },
+        {
+          "label": "ガソリンは自分で",
+          "icon": "a self service gas pump",
+          "a": "海外：セルフが当たり前",
+          "b": "日本：店員さんが入れる店も"
+        },
+        {
+          "label": "オートマ少なめ",
+          "icon": "a manual gear stick",
+          "a": "海外：欧州はマニュアル多め",
+          "b": "日本：ほぼオートマ"
+        },
+        {
+          "label": "スクールバス停車",
+          "icon": "a yellow school bus with a stop sign shape without letters",
+          "a": "海外：追い越し禁止",
+          "b": "日本：あまり見ない"
+        }
+      ],
+      "note": "※国・地域・お店によって違います",
+      "ask": "海外で運転できる？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "赤信号でも右に曲がれる!? 海外では当たり前なのに、日本にはない道路のルール。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nアメリカの多くの州では、赤信号でも一度止まってから右に曲がれます。イギリスは信号のない円形の交差点（ラウンドアバウト）が多く、ヨーロッパではマニュアル車がまだ多い国も。\nアメリカでは、止まったスクールバスを追い越してはいけない決まりがあります。\n年末年始に海外で運転する人は、気をつけてね。\n\n💬 海外で運転できる？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外では当たり前シリーズ",
+    "#海外ドライブ",
+    "#アメリカ",
+    "#海外旅行"
+  ],
+  "review_notes": "【リールだけ・12/30 22時・海外では当たり前 第11弾 車・道路編】赤信号での右折（米国の多くの州。NYCなど禁止の所もある）、英国のラウンドアバウト、スクールバスの停止義務は一般的な交通ルールの説明。州・国で違う（note）。確認日 2026-12-26。"
+}

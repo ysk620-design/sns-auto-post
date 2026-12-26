@@ -1,0 +1,61 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "新年の目標が続く家と続かない家",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "子どもの「今年の目標」",
+      "title": "子どもの目標<br><span class=\"hl\">続く家</span>",
+      "left": {
+        "label": "続かない家",
+        "icon": "a Japanese parent with short hair holding a long list with a stern face"
+      },
+      "right": {
+        "label": "続く家",
+        "icon": "a Japanese parent with short hair giving a thumbs up to a child pointing at a sticker chart"
+      },
+      "rows": [
+        {
+          "ng": "親が目標を決める",
+          "ok": "子どもが決める"
+        },
+        {
+          "ng": "大きな目標1つ",
+          "ok": "小さな目標を1つ"
+        },
+        {
+          "ng": "できなかったら叱る",
+          "ok": "できた日を数える"
+        },
+        {
+          "ng": "毎日ちゃんとやる",
+          "ok": "週3日でOK"
+        },
+        {
+          "ng": "紙に書いて終わり",
+          "ok": "見える所に貼る"
+        },
+        {
+          "ng": "年末にふり返る",
+          "ok": "毎週ふり返る"
+        }
+      ],
+      "verdict": "目標は「小さく・子どもが決める」",
+      "ask": "うちの目標は？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "あけましておめでとうございます。子どもの「今年の目標」、続く家と続かない家をくらべてみました。\n\n✅ 親が決める → 子どもが決める\n✅ 大きな目標 → 小さな目標を1つ\n✅ できなかったら叱る → できた日を数える\n\n目標そのものより、「できた！」を数える方が続きやすいと言われています。合うやり方は子どもによって違います。\n\n💬 うちの目標は？コメントで教えてください\n📌 保存して見返してね\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#新年の目標"
+  ],
+  "review_notes": "【型の試し】vs の4本目（元日の夜）。新しい場面（子どもの目標）。数字・研究なし。ここに実体験を一言（今年の子どもの目標）。"
+}

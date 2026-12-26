@@ -1,0 +1,74 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-27",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "年末調整の出し忘れ、1月中なら会社で直せる",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "1月で消える｜年末調整のやり直し",
+      "bubble": "気づいたら\nすぐ会社へ",
+      "title": "年末調整の出し忘れ<br><span class=\"hl\">1/31</span>を過ぎると会社で直せない",
+      "big_label": "会社に言えば年末調整をやり直せるのは",
+      "big": "1/31<small>まで</small>",
+      "head": [
+        "出し忘れたもの",
+        "戻る目安（税率10%）"
+      ],
+      "items": [
+        {
+          "left": "配偶者を書き忘れ",
+          "right": "約7.1万円",
+          "left_sub": "配偶者控除38万円",
+          "icon": "a married couple holding hands"
+        },
+        {
+          "left": "子ども（16歳以上）を書き忘れ",
+          "right": "約7.1万円",
+          "left_sub": "扶養控除38万円",
+          "icon": "a teenager with a school bag"
+        },
+        {
+          "left": "iDeCoの証明書",
+          "right": "約5.5万円",
+          "left_sub": "年27.6万円払った人",
+          "icon": "a retirement savings book with coins"
+        },
+        {
+          "left": "生命保険の証明書",
+          "right": "最大 約1.9万円",
+          "left_sub": "控除の上限まで払った人",
+          "icon": "an insurance certificate with a pen"
+        },
+        {
+          "left": "前の会社の源泉徴収票",
+          "right": "出さないと確定申告に",
+          "left_sub": "年の途中で転職した人",
+          "icon": "an envelope with a tax slip from a previous company"
+        },
+        {
+          "left": "2月を過ぎたら",
+          "right": "自分で確定申告",
+          "left_sub": "5年さかのぼれる",
+          "icon": "a tax return form on a desk"
+        }
+      ],
+      "arrow": false,
+      "note": "※所得税10%・住民税10%の人の目安（所得税と住民税の合計）。控除の額は2026年分",
+      "bg": "a Japanese office desk in January with a calendar and an envelope",
+      "ask": "出し忘れあった？",
+      "follow": "申請しないと0円のお金を毎日1枚",
+      "rank": true
+    }
+  ],
+  "caption": "年末調整の出し忘れ、1月31日を過ぎると会社では直せません。今なら、会社に言えばやり直してもらえます。\n2月を過ぎても大丈夫。自分で確定申告をすれば、5年さかのぼって取り戻せます。\n\n✅ 配偶者や16歳以上の子の書き忘れは、税率10%の人で約7.1万円\n✅ iDeCoを年27.6万円払った人は約5.5万円\n✅ 生命保険の証明書は最大で約1.9万円\n✅ 年の途中で転職した人は、前の会社の源泉徴収票を出さないと、自分で確定申告が必要に\n✅ 会社のやり直しの期限は1月31日（源泉徴収票を渡す期限と同じ）\n\n年明けに届いた証明書が机に残っていないか、見てみてね。\n\n⚠️ 所得税10%・住民税10%の人の目安です。税率や控除の額で変わります。\n\n💬 出し忘れ、あった？コメントで教えてね\n年末調整を急いで出した同僚にも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#年末調整",
+    "#確定申告",
+    "#節税",
+    "#源泉徴収票",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "18時「1月で消えるお金」。plans の指定（年末調整で出し忘れた控除は確定申告で取り戻せる・5年）。12/24の『年末調整で書き忘れると0円』の続きなので、切り口を『1/31までなら会社でやり直せる・過ぎたら確定申告』に変えた。【根拠】やり直しは翌年1月31日まで https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/112.pdf https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2671.htm ／還付申告は5年 https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm 。【計算】配偶者・一般扶養：所得税38万×10%＋住民税33万×10%＝7.1万。iDeCo 27.6万×20%＝55,200。生命保険：所得税12万×10%＋住民税7万×10%＝1.9万。地震：所得税5万×10%＋住民税2.5万×10%＝7,500。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。 住民税は会社が市区町村へ出す給与支払報告書で直る前提の目安。 【Geminiの指摘で直した】新しさ2・最後まで見るか2.5→題を損の形『1/31を過ぎると会社で直せない』に（確定申告でまだ戻るので『消える』とは書いていない）。12/24と重なりやすい地震保険の行を『前の会社の源泉徴収票』に差し替え。"
+}

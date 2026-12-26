@@ -1,0 +1,61 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-27",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "平成の言い方 vs 令和の言い方",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "親世代はこう言われてた",
+      "title": "<span class=\"hl\">平成</span>の言い方<br>令和の言い方",
+      "left": {
+        "label": "平成の言い方",
+        "icon": "a Japanese parent with short hair with a stern face pointing a finger, in a retro 1990s style room"
+      },
+      "right": {
+        "label": "令和の言い方",
+        "icon": "a Japanese parent with short hair kneeling at eye level and smiling gently at a child"
+      },
+      "rows": [
+        {
+          "ng": "早くしなさい！",
+          "ok": "あと何分でできる？"
+        },
+        {
+          "ng": "泣かないの！",
+          "ok": "くやしかったね"
+        },
+        {
+          "ng": "お兄ちゃんでしょ",
+          "ok": "先に使ってたね"
+        },
+        {
+          "ng": "好き嫌いしない！",
+          "ok": "ひと口だけ試す？"
+        },
+        {
+          "ng": "ちゃんとしなさい",
+          "ok": "くつをそろえよう"
+        },
+        {
+          "ng": "何回言わせるの",
+          "ok": "目を見て1回"
+        }
+      ],
+      "verdict": "責めるより「何をするか」を伝える",
+      "ask": "どっちで育った？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "自分が子どものころに言われていた言葉、気づくと同じように言っていませんか？\n平成の定番の言い方と、今よくすすめられる言い方をくらべてみました。\n\n✅ 「早くしなさい！」→「あと何分でできる？」\n✅ 「泣かないの！」→「くやしかったね」\n✅ 「ちゃんとしなさい」→「くつをそろえよう」（何をするかを具体的に）\n\nどちらが正しいではなく、選べる言い方が増えた、くらいで大丈夫。合う言い方は子どもによって違います。\n\n💬 どっちで育った？コメントで教えてください\n📌 保存して見返してね\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#令和の子育て"
+  ],
+  "review_notes": "【型の試し】【競合の型】plans の指定『平成の言い方 vs 令和の言い方（vs）』。vs の3本目（12/23 寝かしつけ・12/26 ほめ方と比べる）。『平成』をダメな側にしたのは型の都合で、キャプションで『どちらが正しいではなく』と添えた。1/2 7時の『泣かないの！』の表と1行重なる（同じ週）。気になれば vs の2行目を差し替え。数字・研究なし。ここに実体験を一言（自分が言われていた言葉）。"
+}

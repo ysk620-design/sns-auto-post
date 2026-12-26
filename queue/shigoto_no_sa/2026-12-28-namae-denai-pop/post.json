@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-28",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "名前が出てこないときの言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "人の名前を忘れたとき",
+      "bubble": "聞き直しても\n失礼にならない",
+      "title": "「えっと、誰だっけ…」<br><span class=\"hl\">名前が出てこない</span>ときの返し方8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "話しかけられた",
+          "right": "ご無沙汰しています。前回は〇〇のときでしたね",
+          "ng": "えーと…どなたでしたっけ",
+          "right_sub": "会った場面から話す",
+          "icon": "a cute character with a question mark over its head"
+        },
+        {
+          "left": "どうしても思い出せない",
+          "right": "失礼ですが、もう一度お名前を伺ってもいいですか",
+          "ng": "すみません、誰でしたっけ",
+          "right_sub": "「もう一度」で聞く",
+          "icon": "a business card held out with both hands"
+        },
+        {
+          "left": "漢字があいまい",
+          "right": "お名前の漢字を確認させてください",
+          "ng": "（メールで勝手に書く）",
+          "right_sub": "まちがえる方が失礼",
+          "icon": "a pen writing on paper"
+        },
+        {
+          "left": "人に紹介するとき",
+          "right": "こちら、同じチームの方です（本人に名乗ってもらう）",
+          "ng": "この人、えーと",
+          "right_sub": "本人に名乗ってもらう",
+          "icon": "three people meeting with smiles"
+        },
+        {
+          "left": "先に名乗る",
+          "ng": "（固まる）",
+          "right": "改めまして、〇〇部の△△です",
+          "right_sub": "名乗ると相手も名乗ってくれる",
+          "icon": "a cute character with a name badge"
+        },
+        {
+          "left": "同僚にこっそり",
+          "ng": "あの人誰だっけ？（大声）",
+          "right": "あの方、どちらの部署でしたっけ？",
+          "right_sub": "小声で部署から聞く",
+          "icon": "two coworkers whispering"
+        },
+        {
+          "left": "連絡先から確かめる",
+          "ng": "（名前を呼ばずに話す）",
+          "right": "よければ名刺をいただけますか",
+          "right_sub": "もらい直してもOK",
+          "icon": "a business card held out with both hands"
+        },
+        {
+          "left": "まちがえて呼んだ",
+          "right": "失礼しました、〇〇さんでしたね",
+          "ng": "（気づかないふり）",
+          "right_sub": "すぐ言い直せばOK",
+          "icon": "a cute character bowing slightly"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "名前忘れたことある？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "人の名前を覚えるのが苦手な同期に送ってあげて。\n年末年始のあいさつ回り、名前が出てこなくて「えーと…」。聞き直すのは失礼ではありません。会った場面から話す・もう一度伺う、の2つで乗り切れます。\n\n✅ 「えーと…どなたでしたっけ」→「ご無沙汰しています。前回は〇〇のときでしたね」\n✅ 「すみません、誰でしたっけ」→「失礼ですが、もう一度お名前を伺ってもいいですか」\n✅ 「（メールで勝手に書く）」→「お名前の漢字を確認させてください」\n\n8個のうち、言ったことがあるのはどれ？番号でコメントしてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "新しい場面（人の名前）。年始のあいさつ回りの前に。 数字・制度の話はないので出典なし。言葉は queue・posted の言いかえ表と重ならないようにした（同じ言葉があれば Gemini の指摘で差し替える）。ここに実体験を一言（言われた・言ってしまった話）。 【Geminiの指摘で直した】期待を裏切らないか3・最後まで見るか2→題と合っていなかった5〜7行目（名刺・宛名・会議）を、名前を忘れたときの返し方（先に名乗る・同僚にこっそり・名刺をもらい直す）に差し替え。題を『えっと、誰だっけ…』で始めた。"
+}

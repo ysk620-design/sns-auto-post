@@ -1,0 +1,111 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-28",
+  "type": "carousel",
+  "title": "楽しかった",
+  "reel_title": "「楽しかった！」英語で言える？",
+  "slides": [
+    {
+      "layout": "cover",
+      "top": "旅行の感想で「楽しかった！」を",
+      "ng": "I was fun!",
+      "bottom": "って言ってない？",
+      "sub": "I was fun. は<b>「私はおもしろい人でした」</b>。<br>正解は<span class=\"hl\">場面で6つ</span>"
+    },
+    {
+      "layout": "callout",
+      "style": "ng",
+      "label": "✕ 直訳しがち",
+      "title": "I was fun!",
+      "body": "私は（一緒にいて）楽しい人でした。（？）",
+      "note": "fun は「楽しいもの・楽しい人」。楽しかったのが旅行なら、主語は旅行（It）。自分の気持ちを言うなら I had fun. が自然です。"
+    },
+    {
+      "layout": "cards",
+      "title": "旅行が楽しかった",
+      "cards": [
+        [
+          "It was so much fun!",
+          "すごく楽しかった！"
+        ],
+        [
+          "I had a great time.",
+          "最高の時間だった"
+        ]
+      ]
+    },
+    {
+      "layout": "cards",
+      "title": "相手にお礼を言う",
+      "cards": [
+        [
+          "Thanks for having me!",
+          "（泊めて・招いて）ありがとう！"
+        ],
+        [
+          "I had a blast with you.",
+          "一緒にいて最高に楽しかった"
+        ]
+      ],
+      "note": "blast は「とても楽しい時間」のくだけた言い方。友だち同士で使います。"
+    },
+    {
+      "layout": "cards",
+      "title": "また行きたい",
+      "cards": [
+        [
+          "I'd love to come back.",
+          "また来たいな"
+        ],
+        [
+          "I didn't want to leave!",
+          "帰りたくなかった！"
+        ]
+      ]
+    },
+    {
+      "layout": "table",
+      "title": "「楽しかった」早見表",
+      "rows": [
+        [
+          "すごく楽しかった",
+          "It was so much fun!"
+        ],
+        [
+          "最高の時間だった",
+          "I had a great time."
+        ],
+        [
+          "招いてくれてありがとう",
+          "Thanks for having me!"
+        ],
+        [
+          "一緒で最高だった",
+          "I had a blast with you."
+        ],
+        [
+          "また来たい",
+          "I'd love to come back."
+        ],
+        [
+          "帰りたくなかった",
+          "I didn't want to leave!"
+        ]
+      ]
+    },
+    {
+      "layout": "quiz",
+      "question": "ホームステイ先に「楽しかったです！」<br>A. I was fun!<br>B. I had a great time!<br>どっち？",
+      "cta": "📌 保存して、明日さっそく使おう<br>👤 フォローで、通じる英語を毎日1つ"
+    }
+  ],
+  "caption": "旅行から帰って「楽しかった！」を I was fun! と言っていませんか？\n\n✕ I was fun!（私はおもしろい人でした、に聞こえることも）\n○ It was so much fun!\n○ I had a great time.\n○ Thanks for having me!（招いてくれてありがとう）\n\n年末年始の旅行や帰省のあと、お礼のメッセージにどうぞ。\n\n💬 AかBか、コメントで\n📤 旅行から帰ってきた友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#日常英会話",
+    "#英語フレーズ",
+    "#直訳しがちな英語"
+  ],
+  "review_notes": "【カルーセル・12/28 7時台】先週と同じく週1本。plans の『旅の帰り道』に合わせて、旅の感想・お礼。I was fun. は文法的には言えるが『私は楽しい人だった』の意味になる、という説明（強く『通じない』とは言っていない）。1/2 21時の時差ぼけの回の The trip was amazing! とは表現を分けた。【実体験】ここに『旅先でお礼を言った話』を一言入れると強い。"
+}

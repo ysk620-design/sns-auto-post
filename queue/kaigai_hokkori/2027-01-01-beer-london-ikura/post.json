@@ -1,0 +1,69 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "そのビール、ロンドンだといくら？",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "日本とロンドンの値段くらべ",
+      "bubble": "同じ1杯が\n3倍以上!?",
+      "title": "そのビール、<br><span class=\"hl\">ロンドン</span>だといくら？",
+      "head": [
+        "日本では",
+        "ロンドンだと"
+      ],
+      "items": [
+        {
+          "left": "スタバのラテ",
+          "right": "約820円",
+          "left_sub": "トール｜515円〜",
+          "right_sub": "3.95ポンド",
+          "icon": "a cup of caffe latte with foam art"
+        },
+        {
+          "left": "地下鉄",
+          "right": "約640円",
+          "left_sub": "東京メトロ初乗り178円",
+          "right_sub": "1区間3.10ポンド",
+          "icon": "a london style underground train at a platform"
+        },
+        {
+          "left": "ヒートテック",
+          "right": "約3,080円",
+          "left_sub": "セール中990円",
+          "right_sub": "14.90ポンド",
+          "icon": "a folded thermal long sleeve shirt"
+        },
+        {
+          "left": "映画館",
+          "right": "約1,660円",
+          "left_sub": "TOHOシネマズ 2,000円〜",
+          "right_sub": "イギリス平均8.01ポンド",
+          "icon": "a cinema screen with red seats"
+        },
+        {
+          "left": "ビール1杯",
+          "right": "約1,360円",
+          "left_sub": "鳥貴族 410円",
+          "right_sub": "パブの平均6.55ポンド",
+          "icon": "a pint of beer on a pub table"
+        }
+      ],
+      "note": "※1ポンド＝約207円で計算。映画はロンドンではなくイギリス全体の平均",
+      "ask": "いちばん驚いたのは何番？",
+      "follow": "フォローで、世界と日本のちがいを毎日",
+      "bg": "a london street at dusk with a red double decker bus and warm pub lights"
+    }
+  ],
+  "caption": "「ビール1杯、約1,360円」。ロンドンのパブで飲むと、これがふつうです。\n\nロンドンのパブの生ビール（1パイント）は平均6.55ポンド。1ポンド207円で計算すると約1,360円。日本の居酒屋チェーンなら410円の店もあるので、3倍以上です（量はパイントの方が多め）。\n\n地下鉄の初乗りも、東京は178円、ロンドンは約640円。ヒートテックはイギリスだと約3,080円。\nでも映画館だけは逆転。イギリスの平均は約1,660円で、東京の2,000円〜より安いんです。\n\n💬 いちばん驚いたのは何番？ 海外で飲んで高かったものも教えてください。\n保存しておくと、旅行の予算を考えるときに使えます。\n\n※2026年に調べた値段です。店や時期で変わります\n※日本のヒートテックはセール中の値段。映画はイギリス全体の平均（2025年）\n\n👤 フォローすると、海外から見た日本の話が毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#ロンドン",
+    "#物価",
+    "#イギリス",
+    "#海外旅行"
+  ],
+  "review_notes": "【18時の試し枠】12/31 以降の順番：今日は『値段くらべ』（12/29 アメリカ編と同じ型・都市違い。12/29 にあった地下鉄の行は都市が違うので残した。ビッグマックは外した）。計算：1ポンド＝207円（12/24の終値207.22円 https://www.poundsterlinglive.com/data/currencies/gbp-pairs/GBPJPY-exchange-rate/history/2026 ）。ラテ 3.95×207＝818（英は非公式の集計 https://fastfoodsmenu.com/starbucks-menu-prices-uk/ 、日本515円〜 https://www.pricey.jp/web/articles/7429 ）。地下鉄 3.10×207＝642（ピーク時、https://www.london.gov.uk/md3464-march-2026-transport-london-fare-changes 、東京メトロIC178円 https://www.tokyometro.jp/ticket/types/pasmo/index.html ）。ヒートテック 14.90×207＝3,084（英の公式は女性のページ https://www.uniqlo.com/uk/en/women/heattech/tops 、日本は1/7までのセール990円 https://www.uniqlo.com/jp/ja/men/heattech/tops 。通常の値段は未確認）。映画 8.01×207＝1,658（イギリス全体の2025年平均 https://www.which.co.uk/news/article/how-to-get-cheap-cinema-tickets-9-ways-to-save-aYqQC9o5Gtxo 、TOHOシネマズ2,000〜2,200円 https://natalie.mu/eiga/news/674317 ）。ビール 6.55×207＝1,356（ロンドン平均 https://www.morningadvertiser.co.uk/Article/2026/05/21/average-pint-price-rises-33-to-534-the-morning-advertiser-finds/ 、鳥貴族410円 https://gendai.media/articles/-/171563 。鳥貴族の410円は量が書かれていない。パイントは568ml）。確認日 2026-12-26。"
+}

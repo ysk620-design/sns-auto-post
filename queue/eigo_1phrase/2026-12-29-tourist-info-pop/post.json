@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-29",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：観光案内所で伝わってない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜観光案内所",
+      "bubble": "地図だけ\nもらって帰らない",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>観光案内所の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "地図をください",
+          "right": "Can I get a map?",
+          "ng": "Map, please give.",
+          "right_sub": "キャナイ ゲッタ マップ",
+          "icon": "a folded paper city map"
+        },
+        {
+          "left": "半日で回れるところは？",
+          "right": "What can I see in half a day?",
+          "ng": "Half day where?",
+          "right_sub": "ワット キャナイ スィー イン ハーフ ア デイ",
+          "icon": "a clock with half shaded and a camera"
+        },
+        {
+          "left": "地元の人が行く店は？",
+          "right": "Where do locals eat?",
+          "ng": "Local people shop?",
+          "right_sub": "ウェア ドゥ ロウカルズ イート",
+          "icon": "a small local diner with warm lights"
+        },
+        {
+          "left": "歩いて行ける？",
+          "right": "Is it within walking distance?",
+          "ng": "Can I go by walk?",
+          "right_sub": "イズ イット ウィズイン ウォーキング ディスタンス",
+          "icon": "walking shoes on a cobblestone street"
+        },
+        {
+          "left": "今日開いてる？",
+          "right": "Is it open today?",
+          "ng": "Today open?",
+          "right_sub": "イズ イット オウプン トゥデイ",
+          "icon": "a shop door with an open sign shape without letters"
+        },
+        {
+          "left": "混んでますか？",
+          "right": "Is it busy right now?",
+          "ng": "Is it crowded people?",
+          "right_sub": "イズ イット ビズィ ライト ナウ",
+          "icon": "a crowd of tourists at a landmark"
+        },
+        {
+          "left": "無料のイベントある？",
+          "right": "Anything free going on?",
+          "ng": "Free event is?",
+          "right_sub": "エニスィング フリー ゴウイング オン",
+          "icon": "a street festival with balloons"
+        },
+        {
+          "left": "ここに丸をつけて",
+          "right": "Could you mark it on the map?",
+          "ng": "Circle here, please.",
+          "right_sub": "クッジュー マーク イット オン ザ マップ",
+          "icon": "a pen circling a spot on a map"
+        },
+        {
+          "left": "安全な地域ですか？",
+          "right": "Is this area safe at night?",
+          "ng": "Is safe area?",
+          "right_sub": "イズ ディス エアリア セイフ アット ナイト",
+          "icon": "a quiet city street at night with street lamps"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "旅先で何を聞く？",
+      "bg": "A charming European old town square with a small information kiosk"
+    }
+  ],
+  "caption": "観光案内所で地図だけもらって帰っていませんか？Where do locals eat?（地元の人はどこで食べる？）と聞くと旅が変わります。\n観光案内所で使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Map, please give. → ○ Can I get a map?（地図をください）\n✕ Half day where? → ○ What can I see in half a day?（半日で回れるところは？）\n✕ Local people shop? → ○ Where do locals eat?（地元の人が行く店は？）\n\nCould you mark it on the map? と言えば、地図に丸をつけてもらえます。迷子防止にも。\n\n💬 いくつ言えたかコメントで\n📤 海外旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/29 21時・pop・旅で困る場面：観光案内所】12/9 道案内（道を聞く）とは場面を分けた（案内所で情報を聞く）。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

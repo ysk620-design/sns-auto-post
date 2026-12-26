@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：海外のセールで伝わってない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜海外のセール・初売り",
+      "bubble": "50% OFF の\n読み違いに注意",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>セールの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "これ、セール品？",
+          "right": "Is this on sale?",
+          "ng": "This is bargain?",
+          "right_sub": "イズ ディス オン セイル",
+          "icon": "a red sale price tag"
+        },
+        {
+          "left": "割引後はいくら？",
+          "right": "What's the sale price?",
+          "ng": "After discount how much?",
+          "right_sub": "ワッツ ザ セイル プライス",
+          "icon": "a price tag with a crossed out number"
+        },
+        {
+          "left": "1つ買うと1つ無料",
+          "right": "Buy one, get one free",
+          "ng": "One buy one free",
+          "right_sub": "バイ ワン ゲット ワン フリー",
+          "icon": "two identical gift boxes side by side"
+        },
+        {
+          "left": "返品できない品？",
+          "right": "Is this final sale?",
+          "ng": "Can't return goods?",
+          "right_sub": "イズ ディス ファイナル セイル",
+          "icon": "a shopping bag with a lock"
+        },
+        {
+          "left": "ほかの色はある？",
+          "right": "Any other colors?",
+          "ng": "Other color is?",
+          "right_sub": "エニ アザー カラーズ",
+          "icon": "a rack of sweaters in many colors"
+        },
+        {
+          "left": "在庫ありますか？",
+          "right": "Do you have more in the back?",
+          "ng": "Stock is there?",
+          "right_sub": "ドゥ ユー ハヴ モア イン ザ バック",
+          "icon": "stacked boxes in a store stockroom"
+        },
+        {
+          "left": "取り置きできる？",
+          "right": "Can you hold this for me?",
+          "ng": "Can you keep it?",
+          "right_sub": "キャニュー ホウルド ディス フォー ミー",
+          "icon": "a shopping bag behind a counter"
+        },
+        {
+          "left": "並んでますか？",
+          "right": "Are you in line?",
+          "ng": "Are you standing?",
+          "right_sub": "アー ユー イン ライン",
+          "icon": "people waiting in line at a store entrance"
+        },
+        {
+          "left": "見てるだけです",
+          "right": "I'm just browsing.",
+          "ng": "I'm only see.",
+          "right_sub": "アイム ジャスト ブラウズィング",
+          "icon": "a cute character looking at a store window"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "セールで何買う？",
+      "bg": "A bright shopping mall decorated for New Year sales with shopping bags"
+    }
+  ],
+  "caption": "年末年始は海外もセールの季節。でも「これバーゲン？」は This is bargain? では伝わりにくい。\nセール・初売りで使える英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ This is bargain? → ○ Is this on sale?（これ、セール品？）\n✕ After discount how much? → ○ What's the sale price?（割引後はいくら？）\n✕ One buy one free → ○ Buy one, get one free（1つ買うと1つ無料）\n\nFinal sale は「返品・交換できない」の意味。安くてもサイズはしっかり確かめてね。\n\n💬 いくつ言えたかコメントで\n📤 海外で買い物する予定の友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#買い物英語",
+    "#旅行英語",
+    "#海外旅行",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/30 7時・pop・旅の帰り道：セール・初売り】plans の『初売り・セールの一言』。12/22 サイズと返品（試着・返品の手続き）、11/27 買い物とは、セールの値段・在庫・行列に寄せて分けた。bargain は『掘り出し物』で、セール品は on sale が自然。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

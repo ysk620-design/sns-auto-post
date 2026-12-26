@@ -1,0 +1,80 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "4〜6月の残業で1年ずっと保険料が増える",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "引かれるお金｜社会保険の決まり方",
+      "bubble": "春の残業\n要注意",
+      "title": "4〜6月の残業で<br><span class=\"hl\">1年ずっと</span>引かれる額が増える",
+      "big_label": "月給28万円の人が4〜6月だけ月3万円残業すると",
+      "big": "+約6.8<small>万円</small>",
+      "head": [
+        "4〜6月の残業代",
+        "1年で増える保険料"
+      ],
+      "items": [
+        {
+          "left": "月5万円",
+          "right": "+約10.2万円",
+          "left_sub": "標準報酬 28万→34万",
+          "icon": "a tired office worker at a desk late at night"
+        },
+        {
+          "left": "月4万円",
+          "right": "+約6.8万円",
+          "left_sub": "標準報酬 28万→32万",
+          "icon": "an office clock showing late evening"
+        },
+        {
+          "left": "月3万円",
+          "right": "+約6.8万円",
+          "left_sub": "標準報酬 28万→32万",
+          "icon": "an office clock showing late evening"
+        },
+        {
+          "left": "月2万円",
+          "right": "+約3.4万円",
+          "left_sub": "標準報酬 28万→30万",
+          "icon": "a laptop on a desk at dusk"
+        },
+        {
+          "left": "月1万円",
+          "right": "+約3.4万円",
+          "left_sub": "標準報酬 28万→30万",
+          "icon": "a laptop on a desk at dusk"
+        },
+        {
+          "left": "決まる月",
+          "right": "4〜6月の平均",
+          "left_sub": "7月以外の月の残業は入らない",
+          "icon": "a calendar with April May June circled"
+        },
+        {
+          "left": "使われる期間",
+          "right": "9月〜翌年8月",
+          "left_sub": "この1年ずっと同じ額",
+          "icon": "a long calendar with a highlighted year"
+        }
+      ],
+      "arrow": false,
+      "note": "※月給28万円・40歳未満・協会けんぽ平均で計算。厚生年金が増える分、将来の年金も少し増える",
+      "bg": "a Japanese office floor in the evening with city lights outside",
+      "ask": "春に残業してた？",
+      "follow": "申請しないと0円のお金を毎日1枚",
+      "rank": true
+    }
+  ],
+  "caption": "給料から引かれる健康保険と厚生年金は、4〜6月の3か月の給料の平均で1年分が決まります。\nだから、月給28万円の人が4〜6月だけ月3万円残業すると、9月から1年間、保険料が合わせて約6.8万円増えます。\n\n✅ 決まるのは4〜6月の平均（交通費や残業代も入る）\n✅ 9月から翌年8月まで、その額で引かれ続ける\n✅ 給料が大きく変わったときは、途中で見直されることもある\n✅ 厚生年金が増えた分、将来の年金も少し増える\n\n春の残業は、手取りの増え方が思ったより小さくなります。\n\n⚠️ 月給28万円・40歳未満・協会けんぽの全国平均（9.9%）で計算した目安です。\n\n💬 春に残業してた？コメントで教えてね\n4月から新しい部署に行く友だちにも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#社会保険料",
+    "#標準報酬月額",
+    "#残業代",
+    "#手取り",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "8時「引かれる・減るお金」（『なぜそうなるか』の回）。【計算】本人負担率＝健保4.95%＋厚年9.15%＋子ども・子育て支援金0.115%＝14.215%。標準報酬の等級：27万〜29万未満→28万、29〜31万→30万、31〜33万→32万、33〜35万→34万。差2万円×14.215%＝2,843円×12か月＝34,116円、差4万円→68,232円、差6万円→102,348円。定時決定（4〜6月平均、9月〜翌8月）https://www.nenkin.go.jp/faq/kounen/hyoujunhoushu/20140602-02.html ／協会けんぽ平均9.9% https://www.kyoukaikenpo.or.jp/news/r08_jan/2574.html 。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。 新しい制度・金額なし。"
+}

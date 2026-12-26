@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "「すごいですね」だけの人 伝わるほめ方",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "同僚・後輩・上司をほめるとき",
+      "bubble": "ほめ方で\n信頼が変わる",
+      "title": "<span class=\"hl\">「すごいですね」</span>だけの人<br>伝わるほめ方8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "資料をほめる",
+          "right": "この表、ひと目でわかりますね",
+          "ng": "すごいですね",
+          "right_sub": "どこがよいかを言う",
+          "icon": "a clear chart on a document"
+        },
+        {
+          "left": "後輩の仕事",
+          "right": "〇〇まで調べたんだ、助かった",
+          "ng": "いいじゃん",
+          "right_sub": "調べた・考えたことをほめる",
+          "icon": "a junior worker smiling with a folder"
+        },
+        {
+          "left": "上司に",
+          "right": "〇〇の進め方、まねさせてください",
+          "ng": "さすがですね",
+          "right_sub": "目上には「学びたい」で",
+          "icon": "a manager giving a presentation"
+        },
+        {
+          "left": "発表のあと",
+          "right": "最後の〇〇の話がいちばん響きました",
+          "ng": "よかったです",
+          "right_sub": "印象に残った所を1つ",
+          "icon": "a microphone on a stand"
+        },
+        {
+          "left": "助けてもらった",
+          "right": "〇〇さんのおかげで間に合いました",
+          "ng": "ありがとう、神",
+          "right_sub": "結果を伝える",
+          "icon": "a clock with a check mark"
+        },
+        {
+          "left": "チームに",
+          "right": "〇〇さんの段取りで早く終わりました",
+          "ng": "みんなお疲れ",
+          "right_sub": "名前を出してほめる",
+          "icon": "a team high five"
+        },
+        {
+          "left": "服や見た目",
+          "right": "そのペン使いやすそうですね",
+          "ng": "（見た目だけほめる）",
+          "right_sub": "職場では持ち物・仕事寄りに",
+          "icon": "a nice pen on a desk"
+        },
+        {
+          "left": "ほめ返し",
+          "right": "ありがとうございます、〇〇さんのおかげです",
+          "ng": "いえいえ私なんて",
+          "right_sub": "受け取って返す",
+          "icon": "a gold star badge"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "最近ほめられた？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "後輩をもつ同期に送ってあげて。\n「すごいですね」「さすがです」は、言われた方は「どこが？」がわからない一言。どこがよかったかを1つ言うだけで、ほめ言葉は「ちゃんと見てくれている」に変わります。\n\n✅ 「すごいですね」→「この表、ひと目でわかりますね」\n✅ 「いいじゃん」→「〇〇まで調べたんだ、助かった」\n✅ 「さすがですね」→「〇〇の進め方、まねさせてください」\n\n8個のうち、言ったことがあるのはどれ？番号でコメントしてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#コミュニケーション",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "新しい切り口（ほめ方）。言いかえ育児の12/26 ほめ方の vs とは別アカウント・別の場面（職場）。12/13 英語の褒め言葉とは別。 数字・制度の話はないので出典なし。言葉は queue・posted の言いかえ表と重ならないようにした（同じ言葉があれば Gemini の指摘で差し替える）。ここに実体験を一言（言われた・言ってしまった話）。"
+}

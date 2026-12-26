@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：米と英で違う英語 家・暮らし編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜米と英 家・暮らし編",
+      "bubble": "ホームステイ・\n留学の前に",
+      "title": "「ゴミ」が違う？<br><span class=\"hl\">米と英</span>で違う英語 家編",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "ゴミ",
+          "a": "米 trash",
+          "b": "◯ 英 rubbish",
+          "icon": "a full trash bag"
+        },
+        {
+          "label": "アパート・マンション",
+          "a": "米 apartment",
+          "b": "◯ 英 flat",
+          "icon": "an apartment building"
+        },
+        {
+          "label": "掃除機をかける",
+          "a": "米 vacuum",
+          "b": "◯ 英 hoover",
+          "icon": "a vacuum cleaner"
+        },
+        {
+          "label": "掛け布団",
+          "a": "米 comforter",
+          "b": "◯ 英 duvet",
+          "icon": "a fluffy duvet on a bed"
+        },
+        {
+          "label": "庭",
+          "a": "米 yard",
+          "b": "◯ 英 garden",
+          "icon": "a small green yard with a fence"
+        },
+        {
+          "label": "ソファ",
+          "a": "米 couch",
+          "b": "◯ 英 sofa",
+          "icon": "a comfy couch"
+        },
+        {
+          "label": "引っ越す",
+          "a": "米 move",
+          "b": "◯ 英 move house",
+          "icon": "moving boxes in an empty room"
+        },
+        {
+          "label": "一戸建て",
+          "a": "米 house",
+          "b": "◯ 英 detached house",
+          "icon": "a detached house with a garden"
+        },
+        {
+          "label": "クローゼット",
+          "a": "米 closet",
+          "b": "◯ 英 wardrobe",
+          "icon": "a wooden wardrobe with clothes"
+        }
+      ],
+      "note": "※地域や人によって違います。通じる場面もあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A cozy British home living room with a fireplace"
+    }
+  ],
+  "caption": "イギリスで「掃除機をかける」は hoover。アメリカなら vacuum。\n家・暮らしの英語は、アメリカとイギリスで違うものがたくさん。9つのうち、いくつ知ってた？\n\nゴミは米 trash、英 rubbish。\nアパートは米 apartment、英 flat。\n布団（掛け布団）は米 comforter、英 duvet。\n\n💬 いくつ知ってたかコメントで\n📤 英語を勉強中の友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#米英の違い",
+    "#イギリス英語",
+    "#アメリカ英語",
+    "#留学"
+  ],
+  "review_notes": "【リールだけ・12/31 18時・tiles・米と英の違い 家・暮らし編】12/17 和製英語 家の中（コンセントなど）とは別の切り口（米英）。過去の米英の回と同じマスがあれば validate で出る。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

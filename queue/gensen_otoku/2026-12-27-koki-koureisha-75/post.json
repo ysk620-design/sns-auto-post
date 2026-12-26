@@ -1,0 +1,79 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-27",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "親が75歳で保険料0円が終わる（後期高齢者医療）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "引かれるお金｜親が75歳になったら",
+      "bubble": "扶養の親は\n要チェック",
+      "title": "親が75歳で<br><span class=\"hl\">保険料0円</span>が終わる",
+      "big_label": "75歳からの保険料 全国平均（2026・27年度）",
+      "big": "月7,989<small>円</small>",
+      "head": [
+        "75歳で変わること",
+        "いくら"
+      ],
+      "items": [
+        {
+          "left": "子の会社の健保の扶養",
+          "right": "自分で払う",
+          "left_sub": "75歳の誕生日で外れる",
+          "icon": "an elderly Japanese couple smiling at home"
+        },
+        {
+          "left": "全国平均の保険料",
+          "right": "月7,989円",
+          "left_sub": "医療分・2026〜27年度",
+          "icon": "a calendar with coins stacked in front"
+        },
+        {
+          "left": "1年にすると",
+          "right": "約9.6万円",
+          "left_sub": "平均の場合",
+          "icon": "a piggy bank with yen coins"
+        },
+        {
+          "left": "元・扶養の人の均等割",
+          "right": "5割軽減",
+          "left_sub": "加入から2年間",
+          "icon": "a discount tag with a half circle"
+        },
+        {
+          "left": "元・扶養の人の所得割",
+          "right": "0円",
+          "left_sub": "かからない",
+          "icon": "a shield protecting a coin"
+        },
+        {
+          "left": "病院の窓口負担",
+          "right": "1割",
+          "left_sub": "一定以上の所得は2割・3割",
+          "icon": "a hospital reception counter"
+        },
+        {
+          "left": "払い方",
+          "right": "年金から天引き",
+          "left_sub": "年金が年18万円以上なら",
+          "icon": "a pension book and an envelope of money"
+        }
+      ],
+      "arrow": false,
+      "note": "※保険料は都道府県で違う。2026年度から子ども・子育て支援金の分も加わる",
+      "bg": "a warm Japanese living room with an elderly couple's tea set and soft winter light",
+      "ask": "親はもう75歳？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "親が75歳になると、子どもの会社の健康保険の扶養から外れて、保険料0円が終わります。\n75歳からは全員「後期高齢者医療制度」に移り、2026・27年度の保険料は全国平均で月7,989円（医療分）。1年で約9.6万円です。\n\n✅ 75歳の誕生日に、扶養から自動で外れる\n✅ 扶養だった人は、所得割がかからず、均等割も加入から2年間は5割軽減\n✅ 窓口負担は1割（一定以上の所得は2割・3割）\n✅ 年金が年18万円以上なら、保険料は年金から天引き\n\n親の年金から急に引かれる額が増えても、慌てないように。\n\n⚠️ 保険料は住んでいる都道府県と所得で変わります。平均は国の見込みの額です。\n\n💬 親はもう75歳？コメントで教えてね\nもうすぐ75歳の親がいる兄弟にも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#後期高齢者医療制度",
+    "#親のお金",
+    "#健康保険",
+    "#扶養",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "8時「引かれる・減るお金」。plans/2026-12-27.md の指定（親の75歳からの保険料）。【数字】全国平均 月7,989円（令和8・9年度見込み、医療分。令和6・7年度は7,411円）https://www.mhlw.go.jp/stf/newpage_72371.html ／元被扶養者の軽減（所得割なし・均等割2年間5割）名古屋市 https://www.city.nagoya.jp/kurashi/hoken/1016449/1016476/1016482.html 神奈川県 https://www.pref.kanagawa.jp/docs/n5p/cnt/f7137/p316069.html ／1年 7,989×12＝95,868円。年金18万円以上で天引き・窓口1割は制度の基本。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。 12/25の介護保険料（65歳）とは別の制度。ここに実体験を一言（親が75歳になったとき）"
+}

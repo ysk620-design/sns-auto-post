@@ -1,0 +1,71 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "親の家の手すり、20万円の工事が2万円に",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "家計の比べっこ｜親の家の工事",
+      "bubble": "帰省したら\n見てあげて",
+      "title": "親の家の手すり<br>20万円の工事が<span class=\"hl\">2万円</span>に",
+      "big_label": "介護保険を使うと、20万円の工事で戻るお金（1割負担）",
+      "big": "18<small>万円</small>",
+      "head": [
+        "工事・道具",
+        "払うのは（1割負担）"
+      ],
+      "items": [
+        {
+          "left": "手すり・段差の工事 20万円",
+          "right": "2万円",
+          "left_sub": "住宅改修（上限20万円）",
+          "icon": "a handrail in a Japanese hallway"
+        },
+        {
+          "left": "同じ工事（2割負担の人）",
+          "right": "4万円",
+          "icon": "a handrail in a Japanese hallway"
+        },
+        {
+          "left": "同じ工事（3割負担の人）",
+          "right": "6万円",
+          "icon": "a handrail in a Japanese hallway"
+        },
+        {
+          "left": "入浴用のいす・手すり",
+          "right": "1年10万円まで",
+          "left_sub": "福祉用具の購入（1割で1万円）",
+          "icon": "a shower chair in a bathroom"
+        },
+        {
+          "left": "工事の前に申請しないと",
+          "right": "0円",
+          "left_sub": "あとからは戻らない",
+          "icon": "a form with a red exclamation mark"
+        },
+        {
+          "left": "自分で全額払うと",
+          "right": "20万円",
+          "left_sub": "介護保険を使わない場合",
+          "icon": "a stack of yen bills"
+        }
+      ],
+      "arrow": false,
+      "note": "※要支援・要介護の認定が必要。ケアマネジャーなどに相談してから工事する",
+      "bg": "a traditional Japanese house entrance with a step and a wooden floor in winter",
+      "ask": "親の家、段差ある？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "親の家に手すりを付ける、段差をなくす。20万円の工事でも、介護保険を使えば自己負担は2万円（1割負担の人）。18万円が戻ってきます。\n\n✅ 住宅改修は上限20万円（2割負担なら4万円、3割負担なら6万円）\n✅ 入浴用のいすなどの福祉用具は、1年で10万円まで\n✅ 要支援・要介護の認定を受けている人が対象\n✅ 工事の前に申請が必要。先に工事すると戻らない\n\n帰省のときに、玄関・お風呂・トイレの段差を見てあげてね。\n\n⚠️ 市区町村によって、一度全額払ってからあとで戻る方式と、最初から1割だけ払う方式があります。\n\n💬 親の家、段差ある？コメントで教えてね\n実家に帰省する兄弟にも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#介護",
+    "#親の介護",
+    "#住宅改修",
+    "#介護保険",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "18時「家計の比べっこ」（自分で払う vs 介護保険）。plans で強かった『親の介護』。12/07『親の介護で戻るお金5選』に住宅改修が1行入っていた可能性があるが、主役にするのは初めて（要確認）。【根拠】住宅改修 上限20万円・1割なら18万円（2割16万・3割14万）・工事前の申請 横浜市 https://www.city.yokohama.lg.jp/kurashi/fukushi-kaigo/koreisha-kaigo/kaigo-hoken/kaishuhi/juukai.html （2026年9月更新）／特定福祉用具購入 年10万円 大阪市 https://www.city.osaka.lg.jp/fukushi/cmsfiles/contents/0000596/596293/R8_P20.pdf 。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。"
+}

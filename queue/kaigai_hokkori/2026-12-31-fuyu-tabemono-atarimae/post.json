@@ -1,0 +1,85 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第42弾 冬の食べ物編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第42弾｜冬の食べ物編",
+      "bubble": "冬だけの\nごちそう",
+      "title": "冬になると<span class=\"hl\">街で売り出す</span>!?<br>日本の冬の食べ物",
+      "bg": "a softly blurred snowy Japanese street with food stalls and warm lights",
+      "tiles": [
+        {
+          "label": "肉まん",
+          "icon": "a steaming white pork bun",
+          "a": "日本：コンビニのレジ横で",
+          "b": "海外：「パンが湯気を出してる」"
+        },
+        {
+          "label": "焼きいも",
+          "icon": "a roasted sweet potato split open with steam",
+          "a": "日本：冬はスーパーの店先で",
+          "b": "海外：「いもがデザート!?」"
+        },
+        {
+          "label": "おしるこ",
+          "icon": "a bowl of sweet red bean soup with mochi",
+          "a": "日本：甘いあずきのスープ",
+          "b": "海外：「豆が甘い!?」"
+        },
+        {
+          "label": "甘栗",
+          "icon": "a paper bag of roasted chestnuts",
+          "a": "日本：屋台で量り売り",
+          "b": "海外：「ヨーロッパの焼き栗と似てる」"
+        },
+        {
+          "label": "冬いちご",
+          "icon": "a box of shiny red strawberries",
+          "a": "日本：クリスマスから春が旬",
+          "b": "海外：「冬にいちご!?」"
+        },
+        {
+          "label": "鍋のしめ",
+          "icon": "a hot pot with rice porridge at the end",
+          "a": "日本：最後に雑炊やうどん",
+          "b": "海外：「スープで2回楽しむ」"
+        },
+        {
+          "label": "ホットの缶",
+          "icon": "a hot can of coffee in a gloved hand",
+          "a": "日本：自販機で温かい",
+          "b": "海外：「缶がアツアツ」"
+        },
+        {
+          "label": "たこ焼き",
+          "icon": "takoyaki balls with steam",
+          "a": "日本：冬の屋台の定番",
+          "b": "海外：「中がやけどしそう」"
+        },
+        {
+          "label": "七草がゆ",
+          "icon": "a bowl of rice porridge with green herbs",
+          "a": "日本：1月7日に食べる",
+          "b": "海外：「お正月の胃をいたわる」"
+        }
+      ],
+      "note": "※国・地域・お店によって違います",
+      "ask": "冬に食べたいのは？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "冬になるとコンビニのレジ横で、パンが湯気を出している!? 日本の冬の食べ物が、海外の人には新鮮です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n肉まんが当たり前のようにコンビニのレジ横に並び、スーパーの店先では焼きいも。日本のいちごは冬が旬で、海外の人には「冬にいちご!?」と驚かれます。鍋は最後に雑炊で2回楽しむ。\n大みそかの朝、今日はどれを食べますか？\n\n💬 冬に食べたいのは？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本では当たり前シリーズ",
+    "#冬の食べ物",
+    "#海外の人が驚く日本",
+    "#肉まん"
+  ],
+  "review_notes": "【リールだけ・12/31 7時・日本では当たり前 第42弾 冬の食べ物編】12/15 コンビニ飯（ゆで卵など）・12/10 鍋 Tier・12/09 焼き芋の漫画と同じマスは validate で確認済み（ラベルが重なれば差し替え）。焼き栗は海外にもあるので『似てる』と書いた。確認日 2026-12-26。"
+}

@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-28",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：ホテルのチェックアウトで伝わってない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜ホテルのチェックアウト",
+      "bubble": "最終日の朝に\n焦らない",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>チェックアウトの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "チェックアウトします",
+          "right": "I'd like to check out.",
+          "ng": "I'm check out.",
+          "right_sub": "アイド ライク トゥ チェック アウト",
+          "icon": "a hotel front desk with a small bell"
+        },
+        {
+          "left": "荷物を預かって",
+          "right": "Can you hold my bags?",
+          "ng": "Please keep my baggage.",
+          "right_sub": "キャニュー ホウルド マイ バッグズ",
+          "icon": "suitcases stored behind a hotel counter"
+        },
+        {
+          "left": "何時まで預かれる？",
+          "right": "Until when can you keep them?",
+          "ng": "Until what time keep?",
+          "right_sub": "アンティル ウェン キャニュー キープ ゼム",
+          "icon": "a wall clock in a hotel lobby"
+        },
+        {
+          "left": "この料金は何？",
+          "right": "What's this charge for?",
+          "ng": "What is this money?",
+          "right_sub": "ワッツ ディス チャージ フォー",
+          "icon": "a hotel bill with a magnifying glass"
+        },
+        {
+          "left": "冷蔵庫のは使ってない",
+          "right": "I didn't use the minibar.",
+          "ng": "I didn't touch fridge.",
+          "right_sub": "アイ ディドゥント ユーズ ザ ミニバー",
+          "icon": "a small hotel minibar fridge with drinks"
+        },
+        {
+          "left": "レシートください",
+          "right": "Can I get a receipt?",
+          "ng": "Receipt, give me.",
+          "right_sub": "キャナイ ゲッタ リスィート",
+          "icon": "a printed receipt on a counter"
+        },
+        {
+          "left": "レイトチェックアウトできる？",
+          "right": "Is late checkout possible?",
+          "ng": "Late check out OK?",
+          "right_sub": "イズ レイト チェックアウト ポッスィブル",
+          "icon": "a hotel room with a do not disturb style door hanger without letters"
+        },
+        {
+          "left": "空港までのタクシーを",
+          "right": "Could you call me a taxi?",
+          "ng": "Taxi call, please.",
+          "right_sub": "クッジュー コール ミー ア タクスィ",
+          "icon": "a taxi waiting in front of a hotel entrance"
+        },
+        {
+          "left": "楽しく過ごせました",
+          "right": "I really enjoyed my stay.",
+          "ng": "I was enjoy.",
+          "right_sub": "アイ リアリー エンジョイド マイ ステイ",
+          "icon": "a happy traveler waving goodbye at a hotel door"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "最終日に困ったのは？",
+      "bg": "A bright hotel lobby with a big window and suitcases near the front desk"
+    }
+  ],
+  "caption": "旅の最終日、フロントで「I'm check out.」…通じるけど、ちょっと惜しい。\nホテルのチェックアウトで使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I'm check out. → ○ I'd like to check out.（チェックアウトします）\n✕ Please keep my baggage. → ○ Can you hold my bags?（荷物を預かって）\n✕ Until what time keep? → ○ Until when can you keep them?（何時まで預かれる？）\n\n見覚えのない料金があったら、その場で What's this charge for? と聞けばOK。あとからだと直してもらいにくいです。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#ホテル英語",
+    "#旅行英語",
+    "#海外旅行準備",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/28 7時・pop・旅の帰り道：ホテルのチェックアウト】12/17 チェックイン、12/8 ホテルのトラブルとは場面を分けた（最終日の精算・荷物・タクシー）。I'd like to check out. / Can you hold my bags? はどちらも定番。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：配車アプリ・送迎で通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜配車アプリ・空港送迎",
+      "bubble": "空港へ向かう\n最後の朝",
+      "title": "それ、<span class=\"hl\">通じません</span><br>配車アプリの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "私の車ですか？",
+          "right": "Are you my driver?",
+          "ng": "You are my car?",
+          "right_sub": "アー ユー マイ ドライヴァー",
+          "icon": "a car pulling up at a hotel entrance with a smiling driver"
+        },
+        {
+          "left": "名前は〇〇です",
+          "right": "It's for Sato.",
+          "ng": "My name is Sato desu.",
+          "right_sub": "イッツ フォー サトウ",
+          "icon": "a smartphone showing a car on a map"
+        },
+        {
+          "left": "今どこにいますか？",
+          "right": "Where are you right now?",
+          "ng": "Where are you now place?",
+          "right_sub": "ウェア アー ユー ライト ナウ",
+          "icon": "a smartphone map with a moving pin"
+        },
+        {
+          "left": "正面入口にいます",
+          "right": "I'm at the main entrance.",
+          "ng": "I am in front door.",
+          "right_sub": "アイム アット ザ メイン エントランス",
+          "icon": "the main entrance of a hotel"
+        },
+        {
+          "left": "トランク開けて",
+          "right": "Could you pop the trunk?",
+          "ng": "Open the trunk, please do.",
+          "right_sub": "クッジュー ポップ ザ トランク",
+          "icon": "a car with its trunk open and a suitcase"
+        },
+        {
+          "left": "空港の第2ターミナル",
+          "right": "Terminal 2, please.",
+          "ng": "Airport second terminal",
+          "right_sub": "ターミナル トゥー プリーズ",
+          "icon": "an airport terminal building from outside"
+        },
+        {
+          "left": "急いでいます",
+          "right": "I'm in a hurry.",
+          "ng": "I am hurry.",
+          "right_sub": "アイム イン ア ハリー",
+          "icon": "a cute character running with a suitcase"
+        },
+        {
+          "left": "ここで止めて",
+          "right": "You can drop me off here.",
+          "ng": "Stop here, OK?",
+          "right_sub": "ユー キャン ドロップ ミー オフ ヒア",
+          "icon": "a car stopped at a curb"
+        },
+        {
+          "left": "キャンセルしたい",
+          "right": "I need to cancel the ride.",
+          "ng": "I want cancel.",
+          "right_sub": "アイ ニード トゥ キャンセル ザ ライド",
+          "icon": "a smartphone with a cancel button shape without letters"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "配車アプリ使う派？",
+      "bg": "A cozy New York street with yellow taxis and brownstone buildings in autumn"
+    }
+  ],
+  "caption": "帰りの朝、配車アプリで呼んだ車が来た！でも You are my car? だと「あなたが私の車？」に。\n配車アプリ・空港送迎で使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ You are my car? → ○ Are you my driver?（私の車ですか？）\n✕ My name is Sato desu. → ○ It's for Sato.（名前は〇〇です）\n✕ Where are you now place? → ○ Where are you right now?（今どこにいますか？）\n\n乗る前に Are you my driver? と聞いて、車のナンバーを確かめるのが安心です。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行準備",
+    "#タクシー英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/31 7時・pop・旅の帰り道：配車アプリ・送迎】12/14 タクシー（流しのタクシー・行き先・お釣り）とは、アプリで呼んだ車との待ち合わせに寄せて分けた。pop the trunk は米。英は boot。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}
