@@ -66,8 +66,22 @@ class Client:
                 raise InstagramError(f"Instagramにつながりません: {e.reason}") from None
         raise InstagramError("Instagram APIの呼び出しに失敗しました")
 
+    # AIで作った絵・声を使っているので、全部の投稿に Instagram の「AI情報」の表示を付ける（2026-12-26 本人が選択）。
+    # カルーセルの子には付けない（Meta がエラーにする）。Meta が受け付けなかったときは、付けずに投稿を続ける。
+    ai_label = True
+
+    def _create(self, params: dict) -> dict:
+        if self.ai_label and params.get("is_carousel_item") != "true":
+            try:
+                return self._call("POST", f"{self.ig_user_id}/media", {**params, "is_ai_generated": "true"})
+            except InstagramError as e:
+                if "is_ai_generated" not in str(e):
+                    raise
+                print(f"（AIの表示が受け付けられなかったので、付けずに投稿します：{str(e)[:120]}）")
+        return self._call("POST", f"{self.ig_user_id}/media", params)
+
     def create_container(self, **params) -> str:
-        return self._call("POST", f"{self.ig_user_id}/media", params)["id"]
+        return self._create(params)["id"]
 
     def wait_ready(self, container_id: str, timeout: int = 300, interval: int = 5) -> None:
         waited = 0
@@ -116,7 +130,7 @@ class Client:
             params["cover_url"] = cover_url
         if collaborators:
             params["collaborators"] = json.dumps(collaborators[:3])
-        res = self._call("POST", f"{self.ig_user_id}/media", params)
+        res = self._create(params)
         cid = res["id"]
         uri = res.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{self.version}/{cid}"
         self._upload(uri, Path(video_path))

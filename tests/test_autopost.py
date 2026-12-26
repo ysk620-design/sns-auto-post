@@ -271,6 +271,37 @@ class InstagramTest(unittest.TestCase):
         client.publish_reel_url("https://x/r.mp4", "cap", True)
         self.assertNotIn("collaborators", calls[-3][2])
 
+    def test_ai_label_on_all_posts(self):
+        from autopost.instagram import InstagramError
+        calls = []
+
+        def fake_call(method, path, params=None, retries=3):
+            calls.append((method, path, dict(params or {})))
+            if path.endswith("/media") and method == "POST":
+                return {"id": f"c{len(calls)}"}
+            if path.endswith("/media_publish"):
+                return {"id": "media1"}
+            return {"status_code": "FINISHED"}
+
+        client = Client("EAAdummy", "123", sleep=lambda s: None)
+        client._call = fake_call
+        client.publish_carousel(["https://x/1.jpg", "https://x/2.jpg"], "cap")
+        made = [c[2] for c in calls if c[1].endswith("/media")]
+        self.assertEqual([m.get("is_ai_generated") for m in made], [None, None, "true"])  # 子には付けない
+        calls.clear()
+        client.publish_story_image("https://x/s.jpg")
+        client.publish_reel_url("https://x/r.mp4", "cap", True)
+        self.assertTrue(all(c[2].get("is_ai_generated") == "true" for c in calls if c[1].endswith("/media")))
+
+        # Meta が受け付けないときは、付けずに投稿を続ける
+        def refuse(method, path, params=None, retries=3):
+            if path.endswith("/media") and (params or {}).get("is_ai_generated"):
+                raise InstagramError("(#100) Invalid parameter is_ai_generated")
+            return fake_call(method, path, params, retries)
+
+        client._call = refuse
+        self.assertEqual(client.publish_story_image("https://x/s.jpg"), "media1")
+
 
 if __name__ == "__main__":
     unittest.main()
