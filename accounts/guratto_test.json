@@ -1,8 +1,8 @@
 {
-  "handle": "risei_test",
+  "handle": "guratto_test",
   "name": "理性テスト｜あなたは何番で負ける？",
   "ig_user_id": "",
-  "token_secret": "IG_TOKEN_RISEI_TEST",
+  "token_secret": "IG_TOKEN_GURATTO_TEST",
   "enabled": false,
   "post_hour_jst": 22,
   "post_window_hours": 3,

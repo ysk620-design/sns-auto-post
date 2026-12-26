@@ -1,11 +1,11 @@
-# @risei_test の投稿方針（新アカウント・立ち上げ準備中）
+# @guratto_test の投稿方針（新アカウント・立ち上げ準備中）
 
 ## 最新の運用（2026-12-23 本人と決めた）
 
 - **コンセプト**：毎晩22時に1問だけ「あなたの理性、何番で負ける？」と聞く。際どさは**言葉と場面で想像させるまで**
 - **読者**：20〜30代の**男女どちらも**（12/24 本人）。題は「恋人」のように男女どちらも自分ごとにできる言葉を基本にし、女性目線・男性目線の回を交互に混ぜる。本文では男女両方に呼びかけ、「男・①」のように性別つきのコメントを誘う
-- **立ち上げまで `enabled` は false**。本人がアカウントを作り、トークンをシークレット `IG_TOKEN_RISEI_TEST` に入れ、`ig_user_id` を入れたら true にする
-- **1日1本、22時**。`"type": "reel_only"`、layout は `pick`（書き方は `autopost/pick.py` の先頭、見本は `examples/risei_test/post.json`）。カルーセルは出さない
+- **立ち上げまで `enabled` は false**。本人がアカウントを作り、トークンをシークレット `IG_TOKEN_GURATTO_TEST` に入れ、`ig_user_id` を入れたら true にする
+- **1日1本、22時**。`"type": "reel_only"`、layout は `pick`（書き方は `autopost/pick.py` の先頭、見本は `examples/guratto_test/post.json`）。カルーセルは出さない
 
 ## 題の作り方
 

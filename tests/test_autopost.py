@@ -40,7 +40,7 @@ class PickTest(unittest.TestCase):
 
     def setUp(self):
         self.accounts = config.load_accounts()
-        self.data = json.loads((ROOT / "examples/risei_test/post.json").read_text(encoding="utf-8"))
+        self.data = json.loads((ROOT / "examples/guratto_test/post.json").read_text(encoding="utf-8"))
 
     def test_checks_art_and_grid(self):
         self.data["slides"][0]["items"][0]["art"] = "日本語の説明"
@@ -52,7 +52,7 @@ class PickTest(unittest.TestCase):
     def test_pr_badge_only_when_pr(self):
         from autopost import pick
 
-        cfg = self.accounts["risei_test"]
+        cfg = self.accounts["guratto_test"]
         self.assertNotIn("<i>PR</i>", pick.build_html(self.data, cfg))
         self.assertIn("<i>PR</i>", pick.build_html({**self.data, "pr": True}, cfg))
 
