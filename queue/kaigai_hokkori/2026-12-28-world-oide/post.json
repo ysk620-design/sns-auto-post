@@ -1,0 +1,68 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-28",
+  "type": "reel_only",
+  "post_hour_jst": 9,
+  "title": "世界の「おいで」のしぐさ",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "世界の〇〇シリーズ｜しぐさ編",
+      "sub": "指の数え方の続き。手まねきも国でちがう",
+      "bubble": "手のひら\n上？下？",
+      "title": "日本の<span class=\"hl\">「おいで」</span>は<br>海外で「あっち行け」!?",
+      "bg": "a softly blurred busy airport arrival hall with travelers waving",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "日本",
+          "icon": "a hand beckoning with the palm facing down",
+          "a": "手のひらを下に",
+          "b": "上下にパタパタ振る"
+        },
+        {
+          "label": "アメリカ",
+          "icon": "a hand beckoning with the palm up and one finger curling",
+          "a": "手のひらを上に",
+          "b": "人差し指を曲げて呼ぶ"
+        },
+        {
+          "label": "イギリス",
+          "icon": "a hand beckoning with the palm facing up and fingers curling",
+          "a": "手のひらを上に",
+          "b": "日本式は「あっち行け」に見えることも"
+        },
+        {
+          "label": "フィリピン",
+          "icon": "a pointing index finger crossed out with a small red mark",
+          "a": "指1本で呼ぶのは失礼",
+          "b": "犬を呼ぶしぐさとされる"
+        },
+        {
+          "label": "韓国",
+          "icon": "a hand beckoning gently with the palm down",
+          "a": "手のひらを下に",
+          "b": "日本と近い"
+        },
+        {
+          "label": "インド",
+          "icon": "a hand waving inward with the palm down",
+          "a": "手のひらを下に",
+          "b": "指1本で人を呼ぶのは失礼"
+        }
+      ],
+      "note": "※地域・人によって違います",
+      "ask": "あなたの「おいで」は？",
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "日本の「おいで」の手まねき、海外では「あっち行け」に見えることも!? 世界の「おいで」のしぐさです。前回の「指の数え方」の続きです。\n\n日本は手のひらを下に向けて、上下にパタパタ振って呼びますよね。アメリカやイギリスでは手のひらを上に向けて、指を曲げて呼ぶのがふつう。日本式の手まねきは「あっち行け」に見えることもあります。\nフィリピンやインドでは、人差し指1本で人を呼ぶのは失礼とされます。韓国は日本と近い呼び方です。\n\n💬 あなたの「おいで」は、手のひら上？下？\n\n※地域・人によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#ジェスチャー",
+    "#手招き",
+    "#海外旅行",
+    "#世界の文化"
+  ],
+  "review_notes": "【伸びた回の続編】12/25 18時「世界の指の数え方」が18時の中央値の数十倍に届いたので、同じ「手のしぐさで国がバレる」の場面を変えた第2弾。12/28〜30の18時は別スレッドの試し枠なので、朝9時に追加（クリスマスの朝の追加が届いたため）。中身はよく紹介される一般的な違い（日本・韓国の手のひら下の手まねき、米英の手のひら上、フィリピンなどで人差し指で人を呼ぶのは失礼）。確認日 2026-12-26。地域・人で違うことは画像とキャプションに書いた。Geminiのレビュー（新しさ3点：12/25と題の形がかぶる）を受けて、題を「国がバレる」から案2「日本の「おいで」は海外で「あっち行け」!?」に変えた。逮捕の話（案3）は確かめられないので使わない"
+}
