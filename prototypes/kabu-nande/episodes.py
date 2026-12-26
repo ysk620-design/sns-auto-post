@@ -46,6 +46,13 @@ def answer(mid, figure, vid, show, last="x1", last_show="保存して、次の�
             "lines": [(vid, show, 0.2), (last, last_show, 0.35)], "sfx": "ding", "tail": 1.6}
 
 
+def mama(show, vid):
+    """最後の3秒。すりガラス越しのママが、気になる一言だけ言う（顔は見せない。画像は mama.jpg）。"""
+    img = base64.b64encode((Path(__file__).resolve().parent / "mama.jpg").read_bytes()).decode()
+    return {"html": f'<div class="mama"><i style="background-image:url(data:image/jpeg;base64,{img})"></i><p data-c="0">{show}</p></div>',
+            "lines": [(vid, "", 0.5)], "sfx": "none", "tail": 1.0}
+
+
 EPISODES = {
     # 日経平均が上がった。でも、わたしの株はマイナス
     "nikkei": [
@@ -58,6 +65,7 @@ EPISODES = {
         clue("③", "数社が大きく上がると<br><b>全体も上がって見える</b>", dots(100, 30, "#5b8fd6") + '<div class="cap"><em style="color:#e8352e">●</em> 上がった　<em style="color:#5b8fd6">●</em> 下がった<br><small>（イメージ）</small></div>',
              "k8", "全体も、上がって見える", 1.0),
         answer("日経平均は<br><b>「日本の株ぜんぶ」<br>ではない</b>", icon(IDEA), "k9", "日本の株ぜんぶ、ではない", "k10", "保存して、次のニュースで", "次は「TOPIX」も見てみよう"),
+        mama("いつもの席、<br>今日も空いてる。", "w1"),
     ],
     # 過去最高の利益。でも、株価は下がった
     "rieki": [

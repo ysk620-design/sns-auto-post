@@ -51,7 +51,8 @@ CSS = """*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overfl
 .row{display:flex;justify-content:center;align-items:center;gap:26px;margin-top:44px;font-size:76px;font-weight:900}.row div{background:#fff;border:6px solid #1f1d2b;border-radius:28px;padding:26px 30px;line-height:1.3}.row div small{display:block;font-size:46px;font-weight:700}.row div.y{background:#ffc800}.row div.off{border-color:#c9c5d3;color:#8d8a99;background:#f1eff5}
 table{margin:20px auto 0;border-collapse:collapse;font-size:62px;font-weight:900;background:#fff}td{border:5px solid #1f1d2b;padding:12px 40px;line-height:1.3}tr:first-child td{background:#1f1d2b;color:#ffc800;font-size:48px}
 .stack{width:640px;margin:36px auto 0;border:6px solid #1f1d2b;border-radius:24px;overflow:hidden;font-size:60px;font-weight:900;line-height:1.25}.stack div{display:flex;align-items:center;justify-content:center;background:#fff}
-.sub{position:absolute;left:36px;right:36px;top:1490px;font-size:58px;font-weight:900;color:#fff;background:#1f1d2bee;border-radius:18px;padding:20px 8px 24px;text-align:center;white-space:nowrap;visibility:hidden}"""
+.sub{position:absolute;left:36px;right:36px;top:1490px;font-size:58px;font-weight:900;color:#fff;background:#1f1d2bee;border-radius:18px;padding:20px 8px 24px;text-align:center;white-space:nowrap;visibility:hidden}.sub:empty{display:none}
+.mama{position:absolute;inset:0;overflow:hidden;background:#000}.mama i{position:absolute;inset:0;background-size:cover}.mama p{position:absolute;left:0;right:0;top:1330px;font-family:"Noto Serif CJK JP";font-size:82px;font-weight:700;line-height:1.5;color:#fff;text-shadow:0 0 26px #000,0 0 8px #000}"""
 
 SEEK = """t=>{const S=window.S,pop=v=>v<0?0:Math.min(1,v/.18),back=q=>q<=0?0:1+2.2*Math.pow(q-1,3)+1.2*Math.pow(q-1,2);
 S.forEach((s,i)=>{const e=document.getElementById('s'+i),on=t>=s.t0&&(t<s.t1||i==S.length-1),u=t-s.t0;e.style.visibility=on?'visible':'hidden';
@@ -61,6 +62,7 @@ e.querySelectorAll('[data-c]').forEach(x=>{const q=pop(t-s.caps[+x.dataset.c].t0
 const first=e.querySelector('.demo,.tag');if(first){const q=pop(u);first.style.transform=`rotate(${first.className=='demo'?-4:0}deg) scale(${.5+.5*back(q)})`}
 const im=e.querySelector('img');if(im)im.style.transform=`translateY(${Math.sin(u*(i==0?9:4))*(i==0?16:8)}px)`;
 e.querySelectorAll('.dots i').forEach((d,k)=>{d.style.transform=`scale(${pop(u-.35-k*.009)*(k<+d.parentNode.dataset.hot?1+.1*Math.sin(u*6):1)})`});
+const mm=e.querySelector('.mama i');if(mm){mm.style.transform=`scale(${1.12+.03*u})`;mm.style.opacity=Math.min(1,u/.35)}
 const b0=e.querySelector('.bars');if(b0){const v=Math.min(1,Math.max(0,(t-s.caps[0].t0-.5)/.8));e.querySelectorAll('.bars u').forEach(x=>x.style.transform=`scaleY(${1-Math.pow(1-v,3)})`)}
 e.querySelectorAll('[data-to]').forEach(x=>x.textContent=Math.round(x.dataset.to*(.9+.1*Math.min(1,u/.5))).toLocaleString())})}"""
 
@@ -100,7 +102,7 @@ def bgm(total):
 def audio(scenes, sounds, total):
     a = bgm(total)
     for s in scenes:
-        notes = {"up": (784, 988, 1175), "down": (392, 330, 262), "pop": (880,), "ding": (1047, 1319, 1568)}[s["sfx"]]
+        notes = {"up": (784, 988, 1175), "down": (392, 330, 262), "pop": (880,), "ding": (1047, 1319, 1568), "none": ()}[s["sfx"]]
         for k, f in enumerate(notes):
             put(a, s["t0"] + k * 0.09, tone(f, 0.5, 9, 0.09))
     for at, x in sounds:
@@ -111,7 +113,7 @@ def audio(scenes, sounds, total):
 def page_html(episode, scenes):
     body = "".join(f'<div class="sc" id="s{i}">{s["html"]}</div>' + "".join(
         f'<div class="sub" id="c{i}_{j}">{c["text"]}</div>' for j, c in enumerate(scenes[i]["caps"])) for i, s in enumerate(episode))
-    return (f'<meta charset="utf-8"><style>{CSS}</style><div class="top">株のなんで？</div>{body}'
+    return (f'<meta charset="utf-8"><style>{CSS}</style><div class="top">スナックかぶ子</div>{body}'
             f"<script>window.S={json.dumps(scenes, ensure_ascii=False)};window.seek={SEEK}</script>")
 
 
