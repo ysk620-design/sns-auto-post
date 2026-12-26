@@ -8,7 +8,7 @@
     {
       "layout": "pop",
       "kicker": "保存版｜美術館・博物館",
-      "bubble": "写真OKか\n聞けますか？",
+      "bubble": "Take picture OK?\nは惜しい",
       "title": "それ、<span class=\"hl\">通じません</span><br>美術館の言いかえ9選",
       "head": [
         "日本語",
@@ -18,7 +18,7 @@
         {
           "left": "写真を撮ってもいい？",
           "right": "Can I take pictures here?",
-          "ng": "Photo OK desu ka?",
+          "ng": "Take picture OK?",
           "right_sub": "キャナイ テイク ピクチャーズ ヒア",
           "icon": "a camera in front of a museum painting"
         },
@@ -37,25 +37,25 @@
           "icon": "a museum coat check counter with hangers"
         },
         {
-          "left": "日本語のガイドある？",
-          "right": "Any audio guides in Japanese?",
-          "ng": "Japanese guide is?",
-          "right_sub": "エニ オーディオ ガイズ イン ジャパニーズ",
-          "icon": "an audio guide device with headphones"
+          "left": "モナリザはどこ？",
+          "ng": "Where Mona Lisa?",
+          "right": "Where's the Mona Lisa?",
+          "right_sub": "ウェアズ ザ モナリザ",
+          "icon": "a famous style portrait painting in a gold frame"
         },
         {
-          "left": "学生割引ある？",
-          "right": "Is there a student discount?",
-          "ng": "Student service?",
-          "right_sub": "イズ ゼア ア ステューデント ディスカウント",
-          "icon": "a student ID card and a ticket"
+          "left": "触ってもいい？",
+          "ng": "Touch OK?",
+          "right": "Am I allowed to touch this?",
+          "right_sub": "アム アイ アラウド トゥ タッチ ディス",
+          "icon": "a hand hovering near an ancient statue"
         },
         {
-          "left": "再入場できる？",
-          "right": "Can I come back in later?",
-          "ng": "Can I enter again?",
-          "right_sub": "キャナイ カム バック イン レイター",
-          "icon": "a hand stamp on a wrist"
+          "left": "これ、本物？",
+          "ng": "This is real?",
+          "right": "Is this the original?",
+          "right_sub": "イズ ディス ズィ オリジナル",
+          "icon": "a magnifying glass over a painting"
         },
         {
           "left": "おすすめの展示は？",
@@ -72,20 +72,20 @@
           "icon": "a museum corridor with an arrow on the floor"
         },
         {
-          "left": "何時に閉まる？",
-          "right": "What time do you close?",
-          "ng": "What time close?",
-          "right_sub": "ワット タイム ドゥ ユー クロウズ",
-          "icon": "a wall clock in a museum lobby"
+          "left": "ショップはどこ？",
+          "ng": "Where is shop?",
+          "right": "Where's the gift shop?",
+          "right_sub": "ウェアズ ザ ギフト ショップ",
+          "icon": "a museum gift shop with postcards"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",
       "follow": "フォローで、海外で焦らない英語を毎日1枚",
-      "ask": "海外の美術館、行ったことある？",
+      "ask": "何番が出てこなかった？",
       "bg": "A grand European museum hall with paintings and a skylight"
     }
   ],
-  "caption": "海外の美術館で「写真OKですか？」。Photo OK desu ka? でも気持ちは伝わるけど、ちゃんと聞ければ安心。\n美術館・博物館で使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Photo OK desu ka? → ○ Can I take pictures here?（写真を撮ってもいい？）\n✕ No flash is OK? → ○ Is it OK without flash?（フラッシュなしなら？）\n✕ Where is luggage keep? → ○ Where's the coat check?（荷物はどこに預ける？）\n\nWhat shouldn't I miss?（見逃しちゃいけないのはどれ？）は、おすすめを聞くときの便利な一言です。\n\n💬 いくつ言えたかコメントで\n📤 海外旅行が好きな友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "caption": "今年ヨーロッパに行く人へ。海外の美術館で「写真OKですか？」。Take picture OK? では、ちょっと惜しい。作品の前で注意されないように、ちゃんと聞ければ安心。\n美術館・博物館で使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Photo OK desu ka? → ○ Can I take pictures here?（写真を撮ってもいい？）\n✕ No flash is OK? → ○ Is it OK without flash?（フラッシュなしなら？）\n✕ Where is luggage keep? → ○ Where's the coat check?（荷物はどこに預ける？）\n\nWhat shouldn't I miss?（見逃しちゃいけないのはどれ？）は、おすすめを聞くときの便利な一言です。\n\n💬 何番がとっさに出てこなかった？番号でコメントで\n📤 海外旅行が好きな友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
   "hashtags": [
     "#英会話",
     "#旅行英語",
@@ -93,5 +93,5 @@
     "#英語フレーズ",
     "#それ通じません英語"
   ],
-  "review_notes": "【リールだけ・12/27 12時・pop・旅の場面：美術館・博物館】12時台の4本目（本人の選択で1/3まで続ける）。これまでの場面と重ならない新しい場面。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+  "review_notes": "【リールだけ・12/27 12時・pop・旅の場面：美術館・博物館】12時台の4本目（本人の選択で1/3まで続ける）。これまでの場面と重ならない新しい場面。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。 【Geminiの指摘で直した】新しさ1・止まるか2→12/25 チケット売り場と近い行（日本語ガイド・学生割引・再入場・閉館時間）を、美術館ならではの行（モナリザはどこ・触っていい・本物？・ショップ）に差し替え。1行目のNGを Take picture OK? に。問いかけを番号で答える形に。"
 }

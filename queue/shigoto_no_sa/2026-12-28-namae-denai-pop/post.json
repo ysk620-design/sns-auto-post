@@ -9,7 +9,7 @@
       "layout": "pop",
       "kicker": "人の名前を忘れたとき",
       "bubble": "聞き直しても\n失礼にならない",
-      "title": "名前が出てこない…<br><span class=\"hl\">「えーと…」で止まる人</span>8選",
+      "title": "「えっと、誰だっけ…」<br><span class=\"hl\">名前が出てこない</span>ときの返し方8選",
       "head": [
         "場面とNG",
         "こう言いかえ"
@@ -44,25 +44,25 @@
           "icon": "three people meeting with smiles"
         },
         {
-          "left": "名刺をもらったら",
-          "right": "〇〇さん、ですね。よろしくお願いします",
-          "ng": "（すぐしまう）",
-          "right_sub": "一度声に出すと覚える",
-          "icon": "a business card on a small case"
+          "left": "先に名乗る",
+          "ng": "（固まる）",
+          "right": "改めまして、〇〇部の△△です",
+          "right_sub": "名乗ると相手も名乗ってくれる",
+          "icon": "a cute character with a name badge"
         },
         {
-          "left": "メールの宛名",
-          "right": "〇〇様、△△様",
-          "ng": "各位",
-          "right_sub": "大事な相手は名前で",
-          "icon": "an envelope with a name tag shape"
+          "left": "同僚にこっそり",
+          "ng": "あの人誰だっけ？（大声）",
+          "right": "あの方、どちらの部署でしたっけ？",
+          "right_sub": "小声で部署から聞く",
+          "icon": "two coworkers whispering"
         },
         {
-          "left": "会議で名前を呼ぶ",
-          "right": "〇〇さんはどう思われますか",
-          "ng": "あの、そちらの方",
-          "right_sub": "名前で呼ぶと覚えてもらえる",
-          "icon": "a meeting table with name cards"
+          "left": "連絡先から確かめる",
+          "ng": "（名前を呼ばずに話す）",
+          "right": "よければ名刺をいただけますか",
+          "right_sub": "もらい直してもOK",
+          "icon": "a business card held out with both hands"
         },
         {
           "left": "まちがえて呼んだ",
@@ -86,5 +86,5 @@
     "#20代",
     "#シゴトの差"
   ],
-  "review_notes": "新しい場面（人の名前）。年始のあいさつ回りの前に。 数字・制度の話はないので出典なし。言葉は queue・posted の言いかえ表と重ならないようにした（同じ言葉があれば Gemini の指摘で差し替える）。ここに実体験を一言（言われた・言ってしまった話）。"
+  "review_notes": "新しい場面（人の名前）。年始のあいさつ回りの前に。 数字・制度の話はないので出典なし。言葉は queue・posted の言いかえ表と重ならないようにした（同じ言葉があれば Gemini の指摘で差し替える）。ここに実体験を一言（言われた・言ってしまった話）。 【Geminiの指摘で直した】期待を裏切らないか3・最後まで見るか2→題と合っていなかった5〜7行目（名刺・宛名・会議）を、名前を忘れたときの返し方（先に名乗る・同僚にこっそり・名刺をもらい直す）に差し替え。題を『えっと、誰だっけ…』で始めた。"
 }
