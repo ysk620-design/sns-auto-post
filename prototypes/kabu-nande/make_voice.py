@@ -14,7 +14,7 @@ spec = importlib.util.spec_from_file_location("drama_voice", HERE.parent / "iika
 voice = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(voice)
 voice.HERE, voice.OUT = HERE, HERE / "voice"
-GOOD = 8  # この点以上なら、読み直さない（読み上げの回数の上限にかかりやすいため）
+GOOD = 0  # この点以上なら、読み直さない（読み上げの回数の上限にかかりやすいため）
 
 
 def speak(who, text, style, key):
