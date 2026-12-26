@@ -35,6 +35,7 @@ jobs:
       USAGE_LOG: /tmp/gemini-usage.jsonl
       IG_TOKEN_GENSEN_OTOKU: ${{ secrets.IG_TOKEN_GENSEN_OTOKU }}
       IG_TOKEN_SHIGOTO_NO_SA: ${{ secrets.IG_TOKEN_SHIGOTO_NO_SA }}
+      IG_TOKEN_KABU_KO225: ${{ secrets.IG_TOKEN_KABU_KO225 }}
       IG_TOKEN_KYOKOU_ZUKAN: ${{ secrets.IG_TOKEN_KYOKOU_ZUKAN }}
       IG_TOKEN_IIKAE_IKUJI: ${{ secrets.IG_TOKEN_IIKAE_IKUJI }}
       IG_TOKEN_RISEI_TEST: ${{ secrets.IG_TOKEN_RISEI_TEST }}
