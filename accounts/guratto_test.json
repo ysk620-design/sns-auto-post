@@ -1,9 +1,9 @@
 {
   "handle": "guratto_test",
   "name": "理性テスト｜あなたは何番で負ける？",
-  "ig_user_id": "",
+  "ig_user_id": "17841466083576582",
   "token_secret": "IG_TOKEN_GURATTO_TEST",
-  "enabled": false,
+  "enabled": true,
   "post_hour_jst": 22,
   "post_window_hours": 3,
   "series": "理性テスト",
