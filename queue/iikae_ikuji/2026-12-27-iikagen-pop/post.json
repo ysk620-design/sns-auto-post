@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-27",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "帰省先で甘やかされたあとの「いい加減にしなさい」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「おばあちゃんはいいって言った！」…",
+      "bubble": "帰省の\n2日目あたりに",
+      "title": "甘やかされたあとの<br>「いい加減に<span class=\"hl\">しなさい</span>」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "いい加減にしなさい！",
+          "right": "おばあちゃんちは特別、おうちはいつもどおりね",
+          "left_sub": "→「やだ！」",
+          "right_sub": "→「うん…わかった」",
+          "icon": "a grandmother and a small child sharing a snack"
+        },
+        {
+          "left": "わがまま言わない！",
+          "right": "ばあばのお家のルールなんだね。ママのルールはこれ",
+          "left_sub": "→「ばあばはいいって！」",
+          "right_sub": "→「ふーん、ちがうんだ」",
+          "icon": "two little houses side by side"
+        },
+        {
+          "left": "お菓子ばっかり！",
+          "right": "あと1こ選んだら、ごはんにしよう",
+          "left_sub": "→「もっと！」",
+          "right_sub": "→「じゃあこれ！」",
+          "icon": "a small bowl of colorful candies"
+        },
+        {
+          "left": "もう寝なさい！",
+          "right": "いとこと遊べて楽しかったね。続きは明日",
+          "left_sub": "→「まだあそぶ！」",
+          "right_sub": "→「あしたもね！」",
+          "icon": "children sleeping on futons in a tatami room"
+        },
+        {
+          "left": "調子に乗らない！",
+          "right": "うれしくて止まらないんだね",
+          "left_sub": "→「ふざけてないもん」",
+          "right_sub": "→「…うん」",
+          "icon": "a giggling child with sparkles"
+        },
+        {
+          "left": "帰ったら許さないよ",
+          "right": "おうちに帰ったら、またいつもの時間にしようね",
+          "left_sub": "→「ぎゃー！」",
+          "right_sub": "→「はーい」",
+          "icon": "a family car driving home at sunset"
+        },
+        {
+          "left": "迷惑でしょ！",
+          "right": "おじいちゃん、少し休みたいって",
+          "left_sub": "→「…」（すねる）",
+          "right_sub": "→「じゃあ静かにする」",
+          "icon": "a grandfather resting in a chair with tea"
+        },
+        {
+          "left": "甘えすぎ！",
+          "right": "いっぱい甘えられてよかったね",
+          "left_sub": "→「ママきらい！」",
+          "right_sub": "→「えへへ」",
+          "icon": "a child hugging a grandmother"
+        }
+      ],
+      "note": "なぜ効く？ ルールは家ごとに違ってOKと伝えると、子どもは「どっちが正しいの？」で混乱しにくいと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "帰省2日目。おばあちゃんに甘やかされて、ルールが全部どこかへ…。つい「いい加減にしなさい！」と言いたくなる場面の言いかえです。\n\n✕ いい加減にしなさい！ → ○ おばあちゃんちは特別、おうちはいつもどおりね\n✕ わがまま言わない！ → ○ ばあばのお家のルールなんだね。ママのルールはこれ\n✕ お菓子ばっかり！ → ○ あと1こ選んだら、ごはんにしよう\n\nなぜ効く？ ルールは家ごとに違ってOKと伝えると、子どもは「どっちが正しいの？」で混乱しにくいと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#帰省"
+  ],
+  "review_notes": "plans の指定（帰省先で祖父母に甘やかされたあとの『いい加減にしなさい』）。12/25 祖父母に言われがち『甘やかしすぎ』（祖父母への返し方）とは、子どもへの言い方で分けた。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}

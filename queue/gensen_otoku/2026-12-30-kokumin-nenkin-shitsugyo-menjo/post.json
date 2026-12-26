@@ -1,0 +1,73 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "仕事を辞めたら国民年金は申請で0円に（失業の特例免除）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "申請しないと0円 第16弾｜辞めたあと",
+      "bubble": "払わないと\n未納のまま",
+      "title": "仕事を辞めたら<br>国民年金は<span class=\"hl\">申請で0円</span>に",
+      "big_label": "辞めたあとの1年、払わなくてよくなる国民年金",
+      "big": "約21.5<small>万円</small>",
+      "head": [
+        "辞めたあと",
+        "どうなる"
+      ],
+      "items": [
+        {
+          "left": "1年の保険料",
+          "right": "約21.5万円",
+          "left_sub": "月17,920円（2026年度）",
+          "icon": "a stack of yen bills"
+        },
+        {
+          "left": "申請して全額免除",
+          "right": "0円",
+          "left_sub": "本人の所得はないものとして審査",
+          "icon": "a stamp approving a form"
+        },
+        {
+          "left": "免除でも将来の年金",
+          "right": "1年で約1.06万円/年",
+          "left_sub": "満額の半分がつく",
+          "icon": "a pension book with a heart"
+        },
+        {
+          "left": "申請せず払わないと",
+          "right": "未納",
+          "left_sub": "障害年金が出ないことも",
+          "icon": "a red warning sign over a form"
+        },
+        {
+          "left": "あとから払うと",
+          "right": "満額に戻せる",
+          "left_sub": "10年以内なら追納できる",
+          "icon": "a calendar with ten years marked"
+        },
+        {
+          "left": "申請に必要なもの",
+          "right": "離職票など",
+          "left_sub": "市区町村か年金事務所で",
+          "icon": "a folder with documents"
+        }
+      ],
+      "arrow": false,
+      "note": "※家族（世帯主・配偶者）の所得で免除にならないこともある。半額免除などもある",
+      "bg": "a quiet Japanese city hall service counter with a numbered ticket machine without letters",
+      "ask": "辞めたとき申請した？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "会社を辞めて国民年金に切りかわると、保険料は月17,920円（2026年度）。1年で約21.5万円です。\n収入がないときは「失業の特例免除」を申請すると、0円になります。申請しないで払わないと、ただの未納です。\n\n✅ 辞めた本人の所得はないものとして審査してくれる\n✅ 全額免除でも、その期間の年金は満額の半分がつく\n✅ 10年以内なら、あとから払って満額に戻せる（追納）\n✅ 未納のままだと、もしものときの障害年金が出ないことがある\n\n離職票か雇用保険の受給資格者証を持って、市区町村の窓口か年金事務所へ。\n\n⚠️ 世帯主や配偶者の所得によっては免除にならないこともあります。\n\n💬 辞めたとき、申請した？コメントで教えてね\n退職したばかりの友だちにも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#国民年金",
+    "#退職",
+    "#免除",
+    "#年金",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "22時『申請しないと0円 第16弾』。【新しい制度】queue・posted でまだ主役にしていない制度なので、マージ前に本人の確認が必要（CLAUDE.md）。【数字】国民年金保険料 令和8年度 月17,920円 https://www.nenkin.go.jp/service/kokunen/hokenryo/hokenryo.html ×12＝215,040円。失業の特例免除（退職者の所得をゼロとして審査）https://www.nenkin.go.jp/tokusetsu/taishoku_menjo.html 。全額免除の期間は国庫負担分（2分の1）がつく：70,608×12÷40÷2＝10,591円/年。追納10年は制度の基本。12/17の『年金の払い忘れ2年』は払い忘れの時効で、こちらは免除の申請（切り口が別）。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。"
+}

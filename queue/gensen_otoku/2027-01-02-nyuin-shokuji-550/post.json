@@ -1,0 +1,76 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "入院の食事代は1か月約5万円、高額療養費で戻らない",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "戻らないお金｜入院の食事代",
+      "bubble": "2026年6月に\n値上がり",
+      "title": "入院の食事代<br><span class=\"hl\">1か月約5万円</span>は戻らない",
+      "big_label": "入院30日の食事代（一般の人）",
+      "big": "49,500<small>円</small>",
+      "head": [
+        "入院の長さ",
+        "食事代（自己負担）"
+      ],
+      "items": [
+        {
+          "left": "1か月（30日）",
+          "right": "49,500円",
+          "left_sub": "1食550円×3食",
+          "icon": "a hospital meal tray with rice soup and fish"
+        },
+        {
+          "left": "2週間",
+          "right": "23,100円",
+          "icon": "a hospital meal tray with rice soup and fish"
+        },
+        {
+          "left": "1週間",
+          "right": "11,550円",
+          "icon": "a hospital bed with a small meal table"
+        },
+        {
+          "left": "1日（3食）",
+          "right": "1,650円",
+          "icon": "a bowl of rice and miso soup on a tray"
+        },
+        {
+          "left": "2025年3月まで",
+          "right": "30日で44,100円",
+          "left_sub": "1食490円",
+          "icon": "a calendar from last year"
+        },
+        {
+          "left": "高額療養費",
+          "right": "対象外",
+          "left_sub": "上限をこえても戻らない",
+          "icon": "a receipt with a red cross mark"
+        },
+        {
+          "left": "差額ベッド代",
+          "right": "全額自己負担",
+          "left_sub": "個室などを希望したとき",
+          "icon": "a private hospital room"
+        }
+      ],
+      "arrow": false,
+      "note": "※一般の人の額（指定難病・小児慢性特定疾病の人は1食330円など、所得で違う額もある）",
+      "bg": "a bright clean Japanese hospital room with a window and winter sunlight",
+      "ask": "入院したことある？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "入院したときの食事代は、2026年6月から1食550円になりました。30日入院すると49,500円です。\nこの食事代は、医療費の上限（高額療養費）の対象外。上限をこえても戻ってきません。\n\n✅ 1食550円×1日3食＝1,650円\n✅ 2025年3月までは1食490円だった（30日で44,100円）\n✅ 差額ベッド代も対象外で全額自己負担\n✅ 住民税が非課税の家などは、申請すると食事代が安くなる\n\n入院の備えは「医療費の上限＋食事代＋その他」で考えておくと安心です。\n\n⚠️ 一般の人の額です。所得や病気によって違う額があります。\n\n💬 入院したとき、食事代に驚いた？コメントで教えてね\n親の入院の準備をしている友だちにも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#入院",
+    "#高額療養費",
+    "#医療費",
+    "#入院準備",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "8時「引かれる・減る（戻らない）お金」。【数字】入院時食事療養費の標準負担額：令和7年4月〜令和8年5月 510円、令和8年6月1日から550円（指定難病・小児慢性特定疾病 300→330円）協会けんぽ https://www.kyoukaikenpo.or.jp/benefit/mynumber_insurance_card/002 福岡市 https://www.city.fukuoka.lg.jp/hofuku/hokennenkin/hp/kokuminkenkouhoken/07-02_2.html 。490円（2025年3月まで）は改定前の額として既知。【要確認】住民税非課税の人の額は書いていない（キャプションは『安くなる』だけ）。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。"
+}

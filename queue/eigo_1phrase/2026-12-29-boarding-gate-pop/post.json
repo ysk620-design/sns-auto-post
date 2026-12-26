@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-29",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：搭乗口で危ない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜搭乗口・ボーディング",
+      "bubble": "聞き逃すと\n乗れない",
+      "title": "それ、<span class=\"hl\">危ないかも</span><br>搭乗口の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "搭乗口はどこ？",
+          "right": "Where's gate 25?",
+          "ng": "Where is boarding mouth?",
+          "right_sub": "ウェアズ ゲイト トゥエンティファイヴ",
+          "icon": "an airport gate area with big windows and a plane"
+        },
+        {
+          "left": "搭乗口が変わった？",
+          "right": "Has the gate changed?",
+          "ng": "Gate is changing?",
+          "right_sub": "ハズ ザ ゲイト チェインジド",
+          "icon": "an airport departure board with arrows without letters"
+        },
+        {
+          "left": "もう乗れる？",
+          "right": "Are we boarding yet?",
+          "ng": "Can I ride now?",
+          "right_sub": "アー ウィー ボーディング イェット",
+          "icon": "passengers lining up at an airport gate"
+        },
+        {
+          "left": "私の番？",
+          "right": "Is my group boarding?",
+          "ng": "My turn?",
+          "right_sub": "イズ マイ グループ ボーディング",
+          "icon": "a boarding pass held in a hand"
+        },
+        {
+          "left": "この便、遅れてる？",
+          "right": "Is this flight delayed?",
+          "ng": "This flight is late?",
+          "right_sub": "イズ ディス フライト ディレイド",
+          "icon": "a clock and an airplane at a window"
+        },
+        {
+          "left": "最終案内ですか？",
+          "right": "Is this the final call?",
+          "ng": "Last guide?",
+          "right_sub": "イズ ディス ザ ファイナル コール",
+          "icon": "a loudspeaker on an airport ceiling"
+        },
+        {
+          "left": "席を替えてほしい",
+          "right": "Could I change my seat?",
+          "ng": "Change my seat, please.",
+          "right_sub": "クダイ チェインジ マイ スィート",
+          "icon": "rows of airplane seats"
+        },
+        {
+          "left": "荷物が入らない",
+          "right": "My bag won't fit.",
+          "ng": "My bag doesn't enter.",
+          "right_sub": "マイ バッグ ウォウント フィット",
+          "icon": "a small suitcase stuck in an overhead bin"
+        },
+        {
+          "left": "トイレに行ってもいい？",
+          "right": "Time for the restroom?",
+          "ng": "Can I go to toilet?",
+          "right_sub": "ドゥ アイ ハヴ タイム フォー ザ レストルーム",
+          "icon": "a restroom sign shaped icon without letters next to an airport gate"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "乗り遅れそうになった？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "帰りの空港、搭乗口が変わったのに気づかなかった…は本当に危ない。\n搭乗口で聞き逃さないための英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Where is boarding mouth? → ○ Where's gate 25?（搭乗口はどこ？）\n✕ Gate is changing? → ○ Has the gate changed?（搭乗口が変わった？）\n✕ Can I ride now? → ○ Are we boarding yet?（もう乗れる？）\n\nアナウンスが聞き取れなかったら、近くの係の人に Has the gate changed? と聞くのがいちばん早いです。\n\n💬 いくつ言えたかコメントで\n📤 年末年始に海外へ行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#空港英語",
+    "#旅行英語",
+    "#海外旅行準備",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/29 7時・pop・旅の帰り道：搭乗口】12/26 帰国の空港のチェックイン、12/20 保安検査、12/19 欠航・遅延、12/24 乗り継ぎとは場面を分けた（ゲート前）。restroom は米、toilet は英でふつうに通じるが、ng は直訳の文として出している。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

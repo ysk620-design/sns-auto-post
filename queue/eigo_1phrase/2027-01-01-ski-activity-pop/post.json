@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：スキー場・アクティビティで伝わってない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜スキー場・アクティビティ",
+      "bubble": "道具を借りる\nときに",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>スキー場の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "スキーを借りたい",
+          "right": "I'd like to rent skis.",
+          "ng": "Ski rental, please do.",
+          "right_sub": "アイド ライク トゥ レント スキーズ",
+          "icon": "a pair of skis and poles"
+        },
+        {
+          "left": "足のサイズは25です",
+          "right": "I'm a size 7.",
+          "ng": "My foot is 25.",
+          "right_sub": "アイム ア サイズ セヴン",
+          "icon": "a ski boot with a ruler"
+        },
+        {
+          "left": "初心者です",
+          "right": "I'm a beginner.",
+          "ng": "I'm beginner man.",
+          "right_sub": "アイム ア ビギナー",
+          "icon": "a cute character wobbling on skis"
+        },
+        {
+          "left": "リフト券1日分",
+          "right": "A day pass, please.",
+          "ng": "Lift ticket one day.",
+          "right_sub": "ア デイ パス プリーズ",
+          "icon": "a ski lift going up a snowy mountain"
+        },
+        {
+          "left": "初心者コースはどこ？",
+          "right": "Where are the easy runs?",
+          "ng": "Where beginner course?",
+          "right_sub": "ウェア アー ズィ イーズィ ランズ",
+          "icon": "a gentle snowy slope with a green marker"
+        },
+        {
+          "left": "レッスンを受けたい",
+          "right": "Can I book a lesson?",
+          "ng": "I want lesson.",
+          "right_sub": "キャナイ ブック ア レッスン",
+          "icon": "a ski instructor teaching a child"
+        },
+        {
+          "left": "ブーツがきつい",
+          "right": "These boots are too tight.",
+          "ng": "Boots are tight feeling.",
+          "right_sub": "ズィーズ ブーツ アー トゥー タイト",
+          "icon": "a ski boot with pressure lines"
+        },
+        {
+          "left": "ロッカーある？",
+          "right": "Is there a locker?",
+          "ng": "Locker is?",
+          "right_sub": "イズ ゼア ア ロッカー",
+          "icon": "a row of lockers in a ski lodge"
+        },
+        {
+          "left": "ちょっと休みたい",
+          "right": "I need a quick break.",
+          "ng": "I want break little.",
+          "right_sub": "アイ ニード ア クウィック ブレイク",
+          "icon": "a cup of hot cocoa in a ski lodge"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "スキー派？スノボ派？",
+      "bg": "A snowy mountain ski resort with chairlifts under a blue sky"
+    }
+  ],
+  "caption": "海外のスキー場で「足のサイズは25です」。My foot is 25. では伝わりません（アメリカのサイズは別の数字）。\nスキー場・アクティビティで使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Ski rental, please do. → ○ I'd like to rent skis.（スキーを借りたい）\n✕ My foot is 25. → ○ I'm a size 7.（足のサイズは25です）\n✕ I'm beginner man. → ○ I'm a beginner.（初心者です）\n\n靴のサイズは国で数字が違います。日本の25cmは、アメリカの男性で7くらい（目安）。お店で測ってもらうのが確実です。\n\n💬 いくつ言えたかコメントで\n📤 スキーに行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#スキー",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・1/1 21時・pop・旅の場面：スキー場】12/27 7時の海外反応のスキー場（日本のスキー場）とは別アカウント。靴のサイズ換算は目安（25cm≒US男性7前後）。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

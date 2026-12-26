@@ -1,0 +1,77 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-28",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "パートの社会保険、引かれた分は年金で戻る",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "引かれるお金の続き｜パートの社会保険",
+      "bubble": "引かれるだけ\nじゃない",
+      "title": "パートの社会保険<br>引かれた分は<span class=\"hl\">年金で戻る</span>",
+      "big_label": "月8.8万円で10年入ると、65歳から毎年",
+      "big": "+約5.8<small>万円</small>",
+      "head": [
+        "パートで社保に入ると",
+        "増えるお金"
+      ],
+      "items": [
+        {
+          "left": "月8.8万円で10年",
+          "right": "年金 +約5.8万円/年",
+          "left_sub": "65歳から一生",
+          "icon": "a smiling elderly woman holding a pension book"
+        },
+        {
+          "left": "月8.8万円で20年",
+          "right": "年金 +約11.6万円/年",
+          "left_sub": "65歳から一生",
+          "icon": "a smiling elderly woman holding a pension book"
+        },
+        {
+          "left": "月10.4万円で10年",
+          "right": "年金 +約6.8万円/年",
+          "left_sub": "週4日くらいの人",
+          "icon": "a calendar with coins stacked in front"
+        },
+        {
+          "left": "月12.6万円で10年",
+          "right": "年金 +約8.3万円/年",
+          "icon": "a calendar with coins stacked in front"
+        },
+        {
+          "left": "月15万円で10年",
+          "right": "年金 +約9.9万円/年",
+          "icon": "a stack of yen coins growing taller"
+        },
+        {
+          "left": "病気で休んだら",
+          "right": "給料の約3分の2",
+          "left_sub": "傷病手当金（国保にはない）",
+          "icon": "a person resting in bed with a thermometer"
+        },
+        {
+          "left": "産休中",
+          "right": "給料の約3分の2",
+          "left_sub": "出産手当金（国保にはない）",
+          "icon": "a pregnant woman relaxing on a sofa"
+        }
+      ],
+      "arrow": false,
+      "note": "※厚生年金の報酬比例（標準報酬×5.481/1000×月数）だけの目安。年金の改定は入れていない",
+      "bg": "a bright Japanese supermarket checkout area with a part-time worker smiling",
+      "ask": "入る？入らない？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "パートで社会保険に入ると、給料から厚生年金が引かれます。でも、その分は年金で戻ってきます。\n月8.8万円で10年入ると、65歳からの年金が毎年約5.8万円増えて、それが一生続きます。\n\n✅ 厚生年金の分は、国民年金（基礎年金）に上乗せ\n✅ 病気で休んだときの傷病手当金、産休中の出産手当金も、会社の健康保険ならもらえる（国保にはない）\n✅ 障害年金・遺族年金も厚くなる\n\n引かれる額（月8.8万円なら厚生年金だけで月約8千円）と、増える年金をくらべて決めてね。\n\n⚠️ 年金は今の計算式での目安。働き方や将来の改定で変わります。\n\n💬 入る派？入らない派？コメントで教えてね\n社保に入るか迷っているパートの友だちにも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#パート",
+    "#社会保険",
+    "#厚生年金",
+    "#年金",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "8時「引かれる・減るお金」。plans の判定で強かった「パートの社会保険の続き」（12/16・12/18の続き。切り口を『戻るお金』に変えた）。【計算】標準報酬月額×5.481/1000×12か月×年数：88,000→年5,788円×10年＝57,880円（20年 115,757円）、104,000→68,399、126,000→82,872、150,000→98,658。月8.8万円の厚生年金保険料は 88,000×9.15%＝8,052円。乗率 https://www.nenkin.go.jp/service/yougo/hagyo/hoshuhirei.html ／最低等級88,000円・料率18.3% https://www.nenkin.go.jp/service/kounen/hokenryo/hoshu/20150515-01.html 。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。 年金の改定率（2026年度 報酬比例+2.0%）は入れていない。"
+}

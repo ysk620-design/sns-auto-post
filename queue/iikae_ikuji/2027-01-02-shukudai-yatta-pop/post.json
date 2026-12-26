@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "冬休みの「宿題やったの？」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「あとでやるってば！」…",
+      "bubble": "冬休みの\n後半戦",
+      "title": "冬休みの<br>「<span class=\"hl\">宿題</span>やったの？」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "宿題やったの？",
+          "right": "今日の宿題、どれからやる？",
+          "left_sub": "→「あとで！」",
+          "right_sub": "→「かんじから」",
+          "icon": "a child's notebook and pencil"
+        },
+        {
+          "left": "まだやってないの！",
+          "right": "何時から始める？自分で決めていいよ",
+          "left_sub": "→「いまやろうと…」",
+          "right_sub": "→「3じから！」",
+          "icon": "a wall clock pointing to three"
+        },
+        {
+          "left": "早くやりなさい！",
+          "right": "ママも隣で本読むね。一緒にやろう",
+          "left_sub": "→「やだー」",
+          "right_sub": "→「いっしょなら」",
+          "icon": "a parent reading next to a child doing homework"
+        },
+        {
+          "left": "全部終わらないよ！",
+          "right": "残り、何枚あるか数えてみよう",
+          "left_sub": "→「むり…」",
+          "right_sub": "→「あと5まい」",
+          "icon": "a small stack of worksheets"
+        },
+        {
+          "left": "ちゃんと書きなさい",
+          "right": "この字、すごくていねい！",
+          "left_sub": "→「かいてるもん」",
+          "right_sub": "→「ほんと？」",
+          "icon": "a neat handwritten character with a star"
+        },
+        {
+          "left": "ゲームの前に宿題！",
+          "right": "1枚終わったら、ゲーム10分ね",
+          "left_sub": "→「えー」",
+          "right_sub": "→「やる！」",
+          "icon": "a game controller and a worksheet"
+        },
+        {
+          "left": "毎年ギリギリ！",
+          "right": "今年は、どうやったら間に合いそう？",
+          "left_sub": "→「…」",
+          "right_sub": "→「まいにち1まい」",
+          "icon": "a calendar with small check marks"
+        },
+        {
+          "left": "できないなら手伝わない",
+          "right": "どこまでわかった？そこから一緒に",
+          "left_sub": "→「わかんない…」",
+          "right_sub": "→「ここまで」",
+          "icon": "a pencil pointing at a math problem"
+        }
+      ],
+      "note": "なぜ効く？ 「やったの？」は責められている感じがしやすい。順番や時間を子どもに選ばせると、始めやすいと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A warm Japanese genkan entrance with small kids shoes in the morning light",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "冬休みの後半、まだ白いドリル…。「宿題やったの？」と聞くと、毎回「あとで！」。そんなときの言いかえです。\n\n✕ 宿題やったの？ → ○ 今日の宿題、どれからやる？\n✕ まだやってないの！ → ○ 何時から始める？自分で決めていいよ\n✕ 早くやりなさい！ → ○ ママも隣で本読むね。一緒にやろう\n\nなぜ効く？ 「やったの？」は責められている感じがしやすい。順番や時間を子どもに選ばせると、始めやすいと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#冬休みの宿題"
+  ],
+  "review_notes": "新しい場面（宿題）。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}

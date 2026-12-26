@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：時差ぼけ・旅の疲れで伝わってない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜時差ぼけ・旅の疲れ",
+      "bubble": "帰ってきても\nまだ眠い",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>時差ぼけの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "時差ぼけです",
+          "right": "I'm jet-lagged.",
+          "ng": "I'm time difference.",
+          "right_sub": "アイム ジェット ラッグド",
+          "icon": "a sleepy character with a clock and a plane"
+        },
+        {
+          "left": "くたくたです",
+          "right": "I'm wiped out.",
+          "ng": "I'm tired very much.",
+          "right_sub": "アイム ワイプト アウト",
+          "icon": "a cute character melting on a sofa"
+        },
+        {
+          "left": "全然眠れなかった",
+          "right": "I didn't sleep a wink.",
+          "ng": "I couldn't sleep all time.",
+          "right_sub": "アイ ディドゥント スリープ ア ウィンク",
+          "icon": "a character wide awake in bed at night"
+        },
+        {
+          "left": "昼夜逆転してる",
+          "right": "My sleep is all messed up.",
+          "ng": "Day and night reverse.",
+          "right_sub": "マイ スリープ イズ オール メスト アップ",
+          "icon": "a moon and sun swapping places"
+        },
+        {
+          "left": "頭がぼーっとする",
+          "right": "I'm a bit out of it.",
+          "ng": "My head is boo.",
+          "right_sub": "アイム ア ビット アウト オヴ イット",
+          "icon": "a character with a foggy cloud over its head"
+        },
+        {
+          "left": "ちょっと昼寝する",
+          "right": "I'm gonna take a nap.",
+          "ng": "I do short sleep.",
+          "right_sub": "アイム ガナ テイク ア ナップ",
+          "icon": "a character napping with a small pillow"
+        },
+        {
+          "left": "まだ体が向こうの時間",
+          "right": "I'm still on Hawaii time.",
+          "ng": "My body is still there.",
+          "right_sub": "アイム スティル オン ハワイ タイム",
+          "icon": "a clock with palm tree hands"
+        },
+        {
+          "left": "早く寝なきゃ",
+          "right": "I should turn in early.",
+          "ng": "I must sleep early.",
+          "right_sub": "アイ シュッド ターン イン アーリー",
+          "icon": "a bed with a warm lamp"
+        },
+        {
+          "left": "旅行、最高だった",
+          "right": "The trip was amazing!",
+          "ng": "Travel was best.",
+          "right_sub": "ザ トリップ ワズ アメイズィング",
+          "icon": "a suitcase covered with travel stickers"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "時差ぼけ、強い方？",
+      "bg": "A cozy bedroom with morning light and an open suitcase"
+    }
+  ],
+  "caption": "旅行から帰ってきて「時差ぼけで…」。I'm time difference. では伝わりません。\n時差ぼけ・旅の疲れを言う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I'm time difference. → ○ I'm jet-lagged.（時差ぼけです）\n✕ I'm tired very much. → ○ I'm wiped out.（くたくたです）\n✕ I couldn't sleep all time. → ○ I didn't sleep a wink.（全然眠れなかった）\n\nI'm still on Hawaii time. は「まだハワイ時間で動いてる」。旅先の名前を入れかえて使えます。\n\n💬 いくつ言えたかコメントで\n📤 旅行から帰ってきた友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#英語フレーズ",
+    "#ネイティブ英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・1/2 21時・pop・旅の帰り道：時差ぼけ・旅の疲れ】11/28 気持ちの言いかえと重ならないフレーズにした（tired 系の言いかえで重なりがないか要確認）。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

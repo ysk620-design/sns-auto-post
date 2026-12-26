@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：Happy New Year! への返し方",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜カウントダウンと新年",
+      "bubble": "0時ちょうどに\n言える？",
+      "title": "Happy New Year! に<br><span class=\"hl\">Me too! はおかしい</span><br>返し方9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "あなたもね！",
+          "right": "You too!",
+          "ng": "Me too!",
+          "right_sub": "ユー トゥー",
+          "icon": "two cute characters cheering with party hats"
+        },
+        {
+          "left": "よいお年を（31日）",
+          "right": "Have a great New Year!",
+          "ng": "Good year, please.",
+          "right_sub": "ハヴ ア グレイト ニュー イヤー",
+          "icon": "a calendar page showing December 31"
+        },
+        {
+          "left": "カウントダウンしよう",
+          "right": "Let's do the countdown!",
+          "ng": "Let's count down do.",
+          "right_sub": "レッツ ドゥ ザ カウントダウン",
+          "icon": "a big clock near midnight with confetti"
+        },
+        {
+          "left": "あと10秒！",
+          "right": "Ten seconds to go!",
+          "ng": "10 seconds after!",
+          "right_sub": "テン セカンズ トゥ ゴウ",
+          "icon": "a large digital clock showing ten seconds"
+        },
+        {
+          "left": "あけましておめでとう！",
+          "right": "Happy New Year!",
+          "ng": "Congratulations new year!",
+          "right_sub": "ハッピー ニュー イヤー",
+          "icon": "fireworks over a city skyline"
+        },
+        {
+          "left": "今年もよろしく",
+          "right": "Here's to a great year!",
+          "ng": "Please regard me.",
+          "right_sub": "ヒアズ トゥ ア グレイト イヤー",
+          "icon": "two glasses clinking with sparkles"
+        },
+        {
+          "left": "今年の抱負は？",
+          "right": "Any New Year's resolutions?",
+          "ng": "What is your hope?",
+          "right_sub": "エニ ニュー イヤーズ レゾリューションズ",
+          "icon": "a notebook with a pen and stars"
+        },
+        {
+          "left": "一緒に過ごせてうれしい",
+          "right": "So glad to spend it with you.",
+          "ng": "I'm happy with you time.",
+          "right_sub": "ソウ グラッド トゥ スペンド イット ウィズ ユー",
+          "icon": "friends hugging under fireworks"
+        },
+        {
+          "left": "去年はありがとう",
+          "right": "Thanks for this year.",
+          "ng": "Thank you last year.",
+          "right_sub": "サンクス フォー ディス イヤー",
+          "icon": "a cute character bowing with a gift"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "0時は何してる？",
+      "bg": "A city skyline at midnight with colorful fireworks"
+    }
+  ],
+  "caption": "0時ちょうど、Happy New Year! と言われて Me too! …それだと「私も新年！」みたいに聞こえます。\nカウントダウンと新年のあいさつの英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Me too! → ○ You too!（あなたもね！）\n✕ Good year, please. → ○ Have a great New Year!（よいお年を（31日））\n✕ Let's count down do. → ○ Let's do the countdown!（カウントダウンしよう）\n\n「今年もよろしく」にぴったりの英語はないので、Here's to a great year!（いい年にしよう！）のように前向きな一言で返すのが自然です。\n\n💬 いくつ言えたかコメントで\n📤 海外の友だちがいる人に送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#年末年始",
+    "#英語フレーズ",
+    "#ネイティブ英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・12/31 21時・pop・カウントダウンと Happy New Year への返し方】plans の指定。12/20 年末年始の言いかえ（良いお年を・年賀状など）、12/1 年末の英語9選と重ならないフレーズにした（Have a great New Year! は12/20の回と近い可能性がある。要確認）。12/25 Merry Christmas! への返し方と同じ形の題（前回届いた型）。ここに実体験を一言（海外で年越しした話）【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

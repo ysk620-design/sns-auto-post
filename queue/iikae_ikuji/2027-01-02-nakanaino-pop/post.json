@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "「泣かないの！」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「わーん！」がもう10分…",
+      "bubble": "泣きやまない\nときに",
+      "title": "つい言っちゃう<br>「<span class=\"hl\">泣かない</span>の！」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "泣かないの！",
+          "right": "くやしかったね。泣いてもいいよ",
+          "left_sub": "→「わーん！」（もっと泣く）",
+          "right_sub": "→「…ひっく」",
+          "icon": "a child crying with a parent kneeling beside"
+        },
+        {
+          "left": "いつまで泣いてるの",
+          "right": "泣きおわったら、ぎゅーしよう",
+          "left_sub": "→「わーん！」",
+          "right_sub": "→「…ぎゅー」",
+          "icon": "a parent and child hugging"
+        },
+        {
+          "left": "そんなことで泣かない",
+          "right": "それ、すごく大事だったんだね",
+          "left_sub": "→「だって！」",
+          "right_sub": "→「うん…」",
+          "icon": "a broken toy with a bandage"
+        },
+        {
+          "left": "泣いてもダメ！",
+          "right": "ダメなのは変わらないけど、悲しいのはわかるよ",
+          "left_sub": "→「やだー！」",
+          "right_sub": "→「…かなしい」",
+          "icon": "a soft heart with a raindrop"
+        },
+        {
+          "left": "男の子でしょ！",
+          "right": "泣くのは、がんばった証拠だよ",
+          "left_sub": "→「…」",
+          "right_sub": "→「がんばった」",
+          "icon": "a small superhero cape"
+        },
+        {
+          "left": "うるさい！",
+          "right": "深呼吸、一緒にしよう。すーはー",
+          "left_sub": "→「わーん！」",
+          "right_sub": "→「すーはー」",
+          "icon": "a child breathing with a soft breeze"
+        },
+        {
+          "left": "何で泣いてるの！",
+          "right": "言えるようになったら、教えてね",
+          "left_sub": "→「わかんない」",
+          "right_sub": "→「…あのね」",
+          "icon": "a parent waiting quietly with tea"
+        },
+        {
+          "left": "もう知らない！",
+          "right": "ここにいるよ。落ち着くまで待ってるね",
+          "left_sub": "→「いかないで！」",
+          "right_sub": "→「…うん」",
+          "icon": "a parent sitting close to a child on a sofa"
+        }
+      ],
+      "note": "なぜ効く？ 泣き止ませるより、気持ちに名前をつけてあげると、落ち着くのが早いと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "泣いている子に、つい「泣かないの！」。でも、言うほど泣き声が大きくなる…。そんなときの言いかえです。\n\n✕ 泣かないの！ → ○ くやしかったね。泣いてもいいよ\n✕ いつまで泣いてるの → ○ 泣きおわったら、ぎゅーしよう\n✕ そんなことで泣かない → ○ それ、すごく大事だったんだね\n\nなぜ効く？ 泣き止ませるより、気持ちに名前をつけてあげると、落ち着くのが早いと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#イヤイヤ期"
+  ],
+  "review_notes": "新しい場面（泣いているとき）。『男の子でしょ』の行は、性別で決めつけない言い方への言いかえとして入れた。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}

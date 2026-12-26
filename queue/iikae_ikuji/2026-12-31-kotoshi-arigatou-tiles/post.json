@@ -1,0 +1,84 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1年の最後に子どもに伝えたい一言",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "大みそかの夜に",
+      "bubble": "寝る前に\n1つだけ",
+      "title": "1年の最後に<br>子どもに<span class=\"hl\">伝えたい</span>一言9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "ありがとう",
+          "a": "一緒にいてくれて",
+          "b": "○「今年もありがとう」",
+          "icon": "a parent hugging a child under a blanket"
+        },
+        {
+          "label": "できたこと",
+          "a": "去年はできなかった",
+          "b": "○「1人で〇〇できたね」",
+          "icon": "a child riding a bicycle"
+        },
+        {
+          "label": "がんばったこと",
+          "a": "結果じゃなくて",
+          "b": "○「毎日がんばったね」",
+          "icon": "a small trophy made of paper"
+        },
+        {
+          "label": "うれしかったこと",
+          "a": "親の気持ち",
+          "b": "○「〇〇が一番うれしかった」",
+          "icon": "a family photo frame"
+        },
+        {
+          "label": "ごめんね",
+          "a": "怒りすぎた日",
+          "b": "○「あの日はごめんね」",
+          "icon": "a soft heart with a bandage"
+        },
+        {
+          "label": "大好き",
+          "a": "いつでも",
+          "b": "○「大好きだよ」",
+          "icon": "a big red heart"
+        },
+        {
+          "label": "楽しみ",
+          "a": "来年のこと",
+          "b": "○「来年は〇〇しようね」",
+          "icon": "a calendar with a star"
+        },
+        {
+          "label": "おやすみ",
+          "a": "今年最後の",
+          "b": "○「今年もいい子だったね」",
+          "icon": "a moon and stars over a futon"
+        },
+        {
+          "label": "聞いてみる",
+          "a": "子どもの1年",
+          "b": "○「今年、何が楽しかった？」",
+          "icon": "a child talking happily with hands up"
+        }
+      ],
+      "ask": "どれを言いたい？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "大みそかの夜、寝る前に子どもに1つだけ伝えるなら、どの言葉にしますか？\n1年の最後に伝えたい一言をまとめました。\n\n✅ 「今年もありがとう」\n✅ 「1人で〇〇できたね」\n✅ 「今年、何が楽しかった？」\n\n「ごめんね」も、言っていいんです。来年もよろしくね。\n\n💬 どれを言いたい？コメントで教えてください\n📌 保存して見返してね\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#大みそか"
+  ],
+  "review_notes": "【型の試し】『言うといい一言』の tiles（言いかえではない、ポジティブな言葉の一覧。新しい型）。大みそかの夜に。数字・研究なし。ここに実体験を一言（今年いちばんうれしかったこと）を入れると、とても強くなる。"
+}

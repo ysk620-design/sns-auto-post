@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "1枚まとめ：ビーチ・プールで伝わってない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜ビーチ・プール",
+      "bubble": "年末年始は\nハワイ・グアム",
+      "title": "それ、<span class=\"hl\">伝わってない</span><br>ビーチの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "パラソルを借りたい",
+          "right": "Can I rent an umbrella?",
+          "ng": "Parasol rental?",
+          "right_sub": "キャナイ レント アン アンブレラ",
+          "icon": "a beach umbrella and two chairs on sand"
+        },
+        {
+          "left": "タオルはどこ？",
+          "right": "Where can I get a towel?",
+          "ng": "Where towel?",
+          "right_sub": "ウェア キャナイ ゲッタ タウエル",
+          "icon": "a stack of striped beach towels"
+        },
+        {
+          "left": "この席空いてる？",
+          "right": "Is this chair taken?",
+          "ng": "This chair free?",
+          "right_sub": "イズ ディス チェア テイクン",
+          "icon": "an empty lounge chair by a pool"
+        },
+        {
+          "left": "ここ泳げる？",
+          "right": "Is it safe to swim here?",
+          "ng": "Can swim here?",
+          "right_sub": "イズ イット セイフ トゥ スウィム ヒア",
+          "icon": "a calm turquoise sea with a lifeguard tower"
+        },
+        {
+          "left": "足がつった",
+          "right": "I have a cramp!",
+          "ng": "My leg is cramp.",
+          "right_sub": "アイ ハヴ ア クランプ",
+          "icon": "a cute character holding its leg in the water"
+        },
+        {
+          "left": "日焼けした",
+          "right": "I got sunburned.",
+          "ng": "I'm sunburn.",
+          "right_sub": "アイ ガット サンバーンド",
+          "icon": "a cute character with red sunburned cheeks"
+        },
+        {
+          "left": "荷物を見ていて",
+          "right": "Could you watch my stuff?",
+          "ng": "Watch my luggage.",
+          "right_sub": "クッジュー ウォッチ マイ スタッフ",
+          "icon": "a beach bag and sandals on a towel"
+        },
+        {
+          "left": "浮き輪を借りたい",
+          "right": "Can I rent a float?",
+          "ng": "Ukiwa rental?",
+          "right_sub": "キャナイ レント ア フロウト",
+          "icon": "a colorful swim ring"
+        },
+        {
+          "left": "シャワーはどこ？",
+          "right": "Where are the showers?",
+          "ng": "Where is shower room?",
+          "right_sub": "ウェア アー ザ シャウアーズ",
+          "icon": "an outdoor beach shower"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "年末年始、南の島に行く？",
+      "bg": "A sunny Hawaiian beach with palm trees and turquoise water"
+    }
+  ],
+  "caption": "年末年始のハワイ・グアム。パラソルを借りたいとき Parasol rental? でも、ちょっと伝わりにくい。\nビーチ・プールで使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Parasol rental? → ○ Can I rent an umbrella?（パラソルを借りたい）\n✕ Where towel? → ○ Where can I get a towel?（タオルはどこ？）\n✕ This chair free? → ○ Is this chair taken?（この席空いてる？）\n\nIs this chair taken? は「この席、誰か使ってますか？」。プールでもカフェでも使えます。\n\n💬 いくつ言えたかコメントで\n📤 南の島に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#ハワイ旅行",
+    "#海外旅行準備",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/31 12時・pop・旅の場面：ビーチ・プール】新しい場面。parasol は『日傘』の意味が強く、ビーチでは umbrella がふつう。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

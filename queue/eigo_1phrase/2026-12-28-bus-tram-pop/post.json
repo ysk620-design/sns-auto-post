@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-28",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：海外のバス・トラムで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜バス・トラム",
+      "bubble": "降りる場所\nわかりますか？",
+      "title": "それ、<span class=\"hl\">通じません</span><br>バスの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "このバスは〇〇に行く？",
+          "right": "Does this bus go downtown?",
+          "ng": "This bus go to?",
+          "right_sub": "ダズ ディス バス ゴウ ダウンタウン",
+          "icon": "a red city bus at a stop"
+        },
+        {
+          "left": "どこで切符を買う？",
+          "right": "Where do I get a ticket?",
+          "ng": "Where buy ticket?",
+          "right_sub": "ウェア ドゥ アイ ゲッタ ティケット",
+          "icon": "a ticket machine at a bus stop"
+        },
+        {
+          "left": "カードでタッチできる？",
+          "right": "Can I tap my card?",
+          "ng": "Card touch OK?",
+          "right_sub": "キャナイ タップ マイ カード",
+          "icon": "a card tapping a reader on a bus"
+        },
+        {
+          "left": "〇〇で降りたい",
+          "right": "I'm getting off at Park.",
+          "ng": "I want to get down.",
+          "right_sub": "アイム ゲッティング オフ アット パーク",
+          "icon": "a bus stop button on a pole"
+        },
+        {
+          "left": "着いたら教えて",
+          "right": "Tell me when we're there?",
+          "ng": "When arrive, teach me.",
+          "right_sub": "テル ミー ウェン ウィア ゼア",
+          "icon": "a friendly bus driver smiling"
+        },
+        {
+          "left": "次で降ります",
+          "right": "Next stop, please.",
+          "ng": "Next I go down.",
+          "right_sub": "ネクスト ストップ プリーズ",
+          "icon": "a hand pressing a stop button"
+        },
+        {
+          "left": "何駅目ですか？",
+          "right": "How many stops is it?",
+          "ng": "How many station?",
+          "right_sub": "ハウ メニー ストップス イズ イット",
+          "icon": "a route map with dots"
+        },
+        {
+          "left": "乗り換えは必要？",
+          "right": "Do I need to transfer?",
+          "ng": "Change needed?",
+          "right_sub": "ドゥ アイ ニード トゥ トランスファー",
+          "icon": "two buses at a station"
+        },
+        {
+          "left": "ここ空いてますか？",
+          "right": "Is this seat free?",
+          "ng": "Here is empty?",
+          "right_sub": "イズ ディス スィート フリー",
+          "icon": "an empty seat on a tram"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "海外でバス乗れる？",
+      "bg": "A European city street with a tram and old buildings"
+    }
+  ],
+  "caption": "海外のバス、降りたいときに I want to get down. …「伏せたい」に聞こえるかも。\nバス・トラムで使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ This bus go to? → ○ Does this bus go downtown?（このバスは〇〇に行く？）\n✕ Where buy ticket? → ○ Where do I get a ticket?（どこで切符を買う？）\n✕ Card touch OK? → ○ Can I tap my card?（カードでタッチできる？）\n\n降りる場所が不安なときは、乗るときに運転手さんへ Could you tell me when we get there? と頼むと安心です。\n\n💬 いくつ言えたかコメントで\n📤 海外旅行に行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行準備",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/28 21時・pop・旅で困る場面：バス・トラム】12/18 電車・地下鉄、12/9 道案内とは場面を分けた（バス）。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

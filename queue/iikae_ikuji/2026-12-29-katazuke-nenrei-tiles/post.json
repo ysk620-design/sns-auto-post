@@ -1,0 +1,67 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-29",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "年齢別「片付けて」の伝え方",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "同じ「片付けて」でも",
+      "bubble": "年齢で\n伝わり方が違う",
+      "title": "「片付けて」が伝わる<br><span class=\"hl\">年齢別</span>の言い方6選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "2歳",
+          "a": "「片付けて」は難しい",
+          "b": "○「ブロックさん、おうちに帰そう」",
+          "icon": "a toddler putting a block in a box"
+        },
+        {
+          "label": "3歳",
+          "a": "1つずつならできる",
+          "b": "○「赤いのだけ拾える？」",
+          "icon": "red blocks on a floor"
+        },
+        {
+          "label": "4歳",
+          "a": "競争が好き",
+          "b": "○「タイマーとどっちが早い？」",
+          "icon": "a small kitchen timer"
+        },
+        {
+          "label": "5歳",
+          "a": "係になりたい",
+          "b": "○「片付け隊長、お願い！」",
+          "icon": "a child wearing a paper captain hat"
+        },
+        {
+          "label": "6歳",
+          "a": "自分で決めたい",
+          "b": "○「何時までに片付ける？」",
+          "icon": "a wall clock and a toy box"
+        },
+        {
+          "label": "小学生",
+          "a": "理由がわかると動く",
+          "b": "○「明日の朝、探さなくてすむよ」",
+          "icon": "a school backpack ready by a door"
+        }
+      ],
+      "ask": "うちの子は何歳？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日",
+      "note": "※年齢は目安。合う言い方は子どもによって違います"
+    }
+  ],
+  "caption": "同じ「片付けて」でも、年齢によって伝わり方が違うと言われています。\n2歳から小学生まで、年齢別の言い方をまとめました。\n\n✅ 2歳：「ブロックさん、おうちに帰そう」（遊びにする）\n✅ 4歳：「タイマーとどっちが早い？」（競争にする）\n✅ 6歳：「何時までに片付ける？」（自分で決める）\n\n年齢は目安です。合う言い方は子どもによって違います。\n\n💬 うちの子は何歳？コメントで教えてください\n📌 保存して見返してね\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#片付け"
+  ],
+  "review_notes": "【型の試し】年齢別 tiles（新しい型）。12/28 12時の片付けの表と題材が同じ（同じ週）だが、年齢別の見せ方で比べる。年齢ごとの特徴は一般的な子育ての説明として書き、研究名・数字は出していない。【要確認】同じ週に片付けが2本あること（片付けの表を別の題材にした方がよければ言ってください）。"
+}

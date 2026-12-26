@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-29",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "「寒いから上着着て！」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「さむくない！」と半そでで玄関へ…",
+      "bubble": "冬の朝の\n攻防",
+      "title": "冬の朝の<br>「<span class=\"hl\">上着</span>着て！」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "上着着て！",
+          "right": "上着、着ていく？手に持っていく？",
+          "left_sub": "→「さむくない！」",
+          "right_sub": "→「もってく」",
+          "icon": "a small winter coat on a hook"
+        },
+        {
+          "left": "風邪ひくよ！",
+          "right": "外の温度、窓から見てみよう",
+          "left_sub": "→「ひかない！」",
+          "right_sub": "→「しろいいき！」",
+          "icon": "a child breathing white air at a window"
+        },
+        {
+          "left": "早く着なさい！",
+          "right": "ボタン、どっちが早くとめられるか競争！",
+          "left_sub": "→「やだー！」",
+          "right_sub": "→「よーい、どん！」",
+          "icon": "a child buttoning a coat"
+        },
+        {
+          "left": "見てるだけで寒い",
+          "right": "寒くなったら言ってね。ここに入れておくね",
+          "left_sub": "→「へいき」",
+          "right_sub": "→「うん」",
+          "icon": "a coat folded in a tote bag"
+        },
+        {
+          "left": "言うこと聞いて！",
+          "right": "この上着、恐竜とキツネ、どっちにする？",
+          "left_sub": "→「きかない！」",
+          "right_sub": "→「きょうりゅう！」",
+          "icon": "two kids jackets with dinosaur and fox patterns"
+        },
+        {
+          "left": "ママが寒い！",
+          "right": "ママは寒いから着るね。いっしょに着る？",
+          "left_sub": "→「？」",
+          "right_sub": "→「ぼくも！」",
+          "icon": "a parent and child putting on coats together"
+        },
+        {
+          "left": "帽子もかぶって！",
+          "right": "チクチクしないのはどれかな",
+          "left_sub": "→「チクチクする」",
+          "right_sub": "→「これがいい」",
+          "icon": "a few soft knit hats"
+        },
+        {
+          "left": "ほら、寒いでしょ",
+          "right": "教えてくれてありがとう。今着ようか",
+          "left_sub": "→「…さむい」",
+          "right_sub": "→「きる！」",
+          "icon": "a child zipping up a coat outside"
+        }
+      ],
+      "note": "なぜ効く？ 着るか持つかを選ばせると、自分で決めた感じが出て、受け入れやすいと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "冬の朝、「さむくない！」と上着を拒否。外に出たら「さむい…」。毎朝のバトルの言いかえです。\n\n✕ 上着着て！ → ○ 上着、着ていく？手に持っていく？\n✕ 風邪ひくよ！ → ○ 外の温度、窓から見てみよう\n✕ 早く着なさい！ → ○ ボタン、どっちが早くとめられるか競争！\n\nなぜ効く？ 着るか持つかを選ばせると、自分で決めた感じが出て、受け入れやすいと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#冬の子育て"
+  ],
+  "review_notes": "新しい場面（上着を着ない）。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}

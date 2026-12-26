@@ -1,0 +1,81 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "産休・育休中は社会保険料が0円",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "引かれないお金｜産休・育休",
+      "bubble": "パパの育休も\n対象",
+      "title": "産休・育休中は<br>社会保険料が<span class=\"hl\">0円</span>",
+      "big_label": "月給30万円の人が1年育休をとると、払わなくていい保険料",
+      "big": "約51<small>万円</small>",
+      "head": [
+        "月給",
+        "払わなくていい額"
+      ],
+      "items": [
+        {
+          "left": "1年育休（月給30万円）",
+          "right": "約51万円",
+          "left_sub": "健康保険＋厚生年金",
+          "icon": "a happy father holding a newborn baby"
+        },
+        {
+          "left": "月給36万円",
+          "right": "約5.1万円/月",
+          "icon": "a mother and father with a baby stroller"
+        },
+        {
+          "left": "月給30万円",
+          "right": "約4.3万円/月",
+          "icon": "a mother and father with a baby stroller"
+        },
+        {
+          "left": "月給24万円",
+          "right": "約3.4万円/月",
+          "icon": "a newborn baby wrapped in a blanket"
+        },
+        {
+          "left": "月給20万円",
+          "right": "約2.8万円/月",
+          "icon": "a newborn baby wrapped in a blanket"
+        },
+        {
+          "left": "将来の年金",
+          "right": "減らない",
+          "left_sub": "払ったことになる",
+          "icon": "a pension book with a heart"
+        },
+        {
+          "left": "同じ月に14日以上の育休",
+          "right": "その月は0円",
+          "left_sub": "月末をまたがなくてもOK",
+          "icon": "a calendar with two weeks highlighted"
+        },
+        {
+          "left": "ボーナスの保険料",
+          "right": "0円",
+          "left_sub": "1か月を超える育休のとき",
+          "icon": "a bonus envelope with a ribbon"
+        }
+      ],
+      "arrow": false,
+      "note": "※40歳未満・協会けんぽ平均で計算。手続きは会社がする。住民税は止まらない",
+      "bg": "a cozy Japanese living room with a baby crib and soft morning light",
+      "ask": "育休、何日とる？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "産休・育休のあいだは、健康保険と厚生年金の保険料が0円になります。月給30万円の人なら月約4.3万円、1年育休をとると約51万円です。\nしかも、年金は「払ったことになる」ので、将来の年金は減りません。\n\n✅ 本人の分も会社の分も免除。手続きは会社がする\n✅ 同じ月の中で14日以上の育休なら、月末をまたがなくてもその月は0円\n✅ ボーナスの保険料は、1か月を超える育休のときに0円\n✅ 住民税は止まらないので、その分はよけておく\n\nパパの短い育休も、日数の取り方で保険料が変わります。\n\n⚠️ 40歳未満・協会けんぽの全国平均で計算した目安です（40歳からは介護保険料も免除）。\n\n💬 育休、何日とる？コメントで教えてね\n出産予定の友だちにも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#育休",
+    "#産休",
+    "#社会保険料",
+    "#男性育休",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "8時「引かれない・減るお金」。元日の朝なので、明るい話題にした。【計算】本人負担 健保4.95%＋厚年9.15%＋支援金0.115%＝14.215%。30万→42,645円/月×12＝511,740円。36万→51,174、24万→34,116、20万→28,430。免除と14日ルール・賞与は1か月超 https://www.nenkin.go.jp/shinsei/kounen/tekiyo/menjo/20140403-01.html https://www.nenkin.go.jp/service/kounen/hokenryo/menjo/20140122-01.html 。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。 12/27の出生後休業支援給付（第13弾）で一言ふれたが、主役は別。"
+}

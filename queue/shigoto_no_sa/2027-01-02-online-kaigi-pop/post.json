@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "オンライン会議で損する一言",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "オンライン会議・Web面談",
+      "bubble": "画面越しは\n伝わりにくい",
+      "title": "オンライン会議で<br><span class=\"hl\">「聞こえてますか？」</span>を連発 8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "始まりに",
+          "right": "音声だけ先に確認させてください",
+          "ng": "聞こえてますか？（何度も）",
+          "right_sub": "1回で終わらせる",
+          "icon": "a laptop with a headset"
+        },
+        {
+          "left": "話し始め",
+          "right": "〇〇から1つだけいいですか",
+          "ng": "あ、すみません、どうぞどうぞ",
+          "right_sub": "名前と数を先に",
+          "icon": "two speech bubbles overlapping"
+        },
+        {
+          "left": "意見を求められた",
+          "right": "〇〇に賛成です。理由は△△です",
+          "ng": "特にないです",
+          "right_sub": "賛成の理由を言う",
+          "icon": "a raised hand icon"
+        },
+        {
+          "left": "回線が悪い",
+          "right": "回線が不安定なので、チャットでも送ります",
+          "ng": "（固まったまま）",
+          "right_sub": "チャットで残す",
+          "icon": "a wifi symbol with a cloud"
+        },
+        {
+          "left": "画面共有",
+          "right": "今、〇〇の資料の2ページ目です",
+          "ng": "見えてますか？",
+          "right_sub": "どこを見るか言う",
+          "icon": "a laptop sharing a slide"
+        },
+        {
+          "left": "聞き逃した",
+          "right": "今の〇〇の部分だけ、もう一度お願いします",
+          "ng": "もう一度いいですか",
+          "right_sub": "どこを聞き逃したか",
+          "icon": "a cute character with a hand to its ear"
+        },
+        {
+          "left": "カメラオフで",
+          "right": "（リアクションや「了解です」をチャットで）",
+          "ng": "（ずっと無言）",
+          "right_sub": "オフでも反応を見せる",
+          "icon": "a thumbs up reaction"
+        },
+        {
+          "left": "会議の最後",
+          "right": "〇〇を明日までにやります。失礼します",
+          "ng": "じゃ、落ちます",
+          "right_sub": "自分の宿題を言って退出",
+          "icon": "a door closing softly"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "オンライン会議、多い？",
+      "bg": "A clean Tokyo business district street with glass buildings at golden hour",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "在宅勤務の同期に送ってあげて。\nオンライン会議で「聞こえてますか？」「すみません、どうぞどうぞ」。画面越しは、対面より伝わりにくいもの。最初に名前と数を言う・自分の宿題を言って退出する、だけで印象が変わります。\n\n✅ 「聞こえてますか？（何度も）」→「音声だけ先に確認させてください」\n✅ 「あ、すみません、どうぞどうぞ」→「〇〇から1つだけいいですか」\n✅ 「特にないです」→「〇〇に賛成です。理由は△△です」\n\n8個のうち、言ったことがあるのはどれ？番号でコメントしてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#在宅勤務",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "新しい場面（オンライン会議）。12/17 第4弾 会議の口ぐせとは、オンライン特有の場面に絞って分けた。 数字・制度の話はないので出典なし。言葉は queue・posted の言いかえ表と重ならないようにした（同じ言葉があれば Gemini の指摘で差し替える）。ここに実体験を一言（言われた・言ってしまった話）。"
+}

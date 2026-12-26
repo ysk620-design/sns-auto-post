@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：民泊のホストとのやりとりで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜民泊・Airbnb",
+      "bubble": "ホストへの\nメッセージにも",
+      "title": "それ、<span class=\"hl\">通じません</span><br>民泊の言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "今着きました",
+          "right": "I just got here.",
+          "ng": "I arrived now.",
+          "right_sub": "アイ ジャスト ガット ヒア",
+          "icon": "a traveler with a suitcase at an apartment door"
+        },
+        {
+          "left": "鍵の番号を教えて",
+          "right": "What's the door code?",
+          "ng": "Key number teach.",
+          "right_sub": "ワッツ ザ ドア コウド",
+          "icon": "a keypad door lock"
+        },
+        {
+          "left": "Wi-Fiのパスワードは？",
+          "right": "What's the Wi-Fi password?",
+          "ng": "Wi-Fi password is what?",
+          "right_sub": "ワッツ ザ ワイファイ パスワード",
+          "icon": "a wifi router on a shelf"
+        },
+        {
+          "left": "お湯が出ません",
+          "right": "There's no hot water.",
+          "ng": "Hot water doesn't come.",
+          "right_sub": "ゼアズ ノウ ホット ウォーター",
+          "icon": "a shower head with a cold blue drop"
+        },
+        {
+          "left": "ゴミはどこに出す？",
+          "right": "Where do I put the trash?",
+          "ng": "Where is gomi?",
+          "right_sub": "ウェア ドゥ アイ プット ザ トラッシュ",
+          "icon": "trash bins outside an apartment"
+        },
+        {
+          "left": "早めに入れますか？",
+          "right": "Can I check in early?",
+          "ng": "Early in OK?",
+          "right_sub": "キャナイ チェック イン アーリー",
+          "icon": "a clock and an apartment key"
+        },
+        {
+          "left": "荷物を置いていい？",
+          "right": "Can I drop off my bags early?",
+          "ng": "Can I put baggage?",
+          "right_sub": "キャナイ ドロップ オフ マイ バッグズ アーリー",
+          "icon": "suitcases by an apartment door"
+        },
+        {
+          "left": "鍵はどこに置けば？",
+          "right": "Where should I leave the key?",
+          "ng": "Key, where put?",
+          "right_sub": "ウェア シュダイ リーヴ ザ キー",
+          "icon": "a key on a small table by the door"
+        },
+        {
+          "left": "すてきな部屋でした",
+          "right": "We loved your place!",
+          "ng": "Your room was nice desu.",
+          "right_sub": "ウィー ラヴド ユア プレイス",
+          "icon": "a cozy apartment living room with plants"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "民泊とホテル、どっち派？",
+      "bg": "A cozy apartment living room with plants and a big window in a European city"
+    }
+  ],
+  "caption": "民泊に着いたら鍵が開かない！ Key number teach. では伝わりにくい。\n民泊・Airbnb のホストとのやりとりで使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ I arrived now. → ○ I just got here.（今着きました）\n✕ Key number teach. → ○ What's the door code?（鍵の番号を教えて）\n✕ Wi-Fi password is what? → ○ What's the Wi-Fi password?（Wi-Fiのパスワードは？）\n\nメッセージでもそのまま使えます。最後に We loved your place! と送ると、ホストも喜びます。\n\n💬 いくつ言えたかコメントで\n📤 民泊を使う友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#民泊",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・12/30 21時・pop・旅で困る場面：民泊】ホテルの回（12/8・12/17・12/28）と場面を分けた（ホストとのメッセージ・鍵・ゴミ）。Airbnb はサービス名として kicker にだけ出した。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

@@ -1,0 +1,90 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "きょうだいげんかの「お兄ちゃんでしょ！」の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "「ぼくがさきにつかってたのに！」…",
+      "bubble": "年末年始は\nけんかが増える",
+      "title": "きょうだいげんかの<br>「<span class=\"hl\">お兄ちゃん</span>でしょ！」<br>言いかえ8選",
+      "head": [
+        "つい言う",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "お兄ちゃんでしょ！",
+          "right": "先に使ってたんだね。くやしかったね",
+          "left_sub": "→「ずるい！」",
+          "right_sub": "→「うん…」",
+          "icon": "a frustrated older brother with arms crossed"
+        },
+        {
+          "left": "貸してあげなさい！",
+          "right": "あと何分で貸せそう？",
+          "left_sub": "→「やだ！」",
+          "right_sub": "→「5ふん！」",
+          "icon": "a small kitchen timer next to a toy"
+        },
+        {
+          "left": "けんかしないの！",
+          "right": "1人ずつお話きくね。まずお兄ちゃんから",
+          "left_sub": "→「だって！」",
+          "right_sub": "→「あのね…」",
+          "icon": "a parent listening to two children"
+        },
+        {
+          "left": "どっちが悪いの！",
+          "right": "どうしたら2人とも遊べるかな",
+          "left_sub": "→「あっちが！」",
+          "right_sub": "→「じゅんばん！」",
+          "icon": "two kids sharing a toy car"
+        },
+        {
+          "left": "たたいちゃダメ！",
+          "right": "たたきたくなるくらい、いやだったんだね",
+          "left_sub": "→「わーん！」",
+          "right_sub": "→「…いやだった」",
+          "icon": "a small hand with a soft heart"
+        },
+        {
+          "left": "我慢しなさい",
+          "right": "いつもゆずってくれてありがとう",
+          "left_sub": "→「いつもぼく！」",
+          "right_sub": "→「…えへへ」",
+          "icon": "an older sibling hugging a younger one"
+        },
+        {
+          "left": "もう知らない！",
+          "right": "2人でできたら、ママに見せて",
+          "left_sub": "→「…」",
+          "right_sub": "→「みせる！」",
+          "icon": "two kids building blocks together"
+        },
+        {
+          "left": "ごめんねは？",
+          "right": "どうしたら仲直りできそう？",
+          "left_sub": "→「…ごめん」（小声）",
+          "right_sub": "→「いっしょにあそぶ」",
+          "icon": "two kids high fiving"
+        }
+      ],
+      "note": "なぜ効く？ どちらかを悪者にせず、気持ちを先に言葉にすると、落ち着きやすいと言われています",
+      "ask": "どれ言いそう？",
+      "bg": "A warm Japanese genkan entrance with small kids shoes in the morning light",
+      "follow": "フォローで、伝わる声かけを毎日"
+    }
+  ],
+  "caption": "年末年始、家にいる時間が長いと増えるきょうだいげんか。つい「お兄ちゃんでしょ！」と言いたくなる場面の言いかえです。\n\n✕ お兄ちゃんでしょ！ → ○ 先に使ってたんだね。くやしかったね\n✕ 貸してあげなさい！ → ○ あと何分で貸せそう？\n✕ けんかしないの！ → ○ 1人ずつお話きくね。まずお兄ちゃんから\n\nなぜ効く？ どちらかを悪者にせず、気持ちを先に言葉にすると、落ち着きやすいと言われています\n合う言い方は子どもによって違うので、ひとつずつ試してみてください。\n\n💬 どれ言いそう？番号で教えてください\n📌 保存して、明日つかってみて\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#きょうだい"
+  ],
+  "review_notes": "新しい場面（きょうだいげんか）。お姉ちゃん・下の子の家でも同じように使える、とキャプションに書いてもよい。 【見せ方の改善（plans/2026-12-27.md・本人の決定 12/25）】①kicker を場面の途中のセリフから始める ②子どもの返事を別の色で入れる（つい言う一言の下に灰色で NG の反応、言いかえの下に青で子どもの返事＝right_sub） ③題で赤くするのは1語だけ ④下の注意書き（note）を『なぜ効く？』の短い一言にした。プログラムは変えず、今ある項目の使い方だけ変えた。【今週の検証】この見せ方の表が、これまでの表の2倍届くか。 数字・研究・専門家の名前は出していないので出典なし。ここに実体験を一言（どの言いかえが効いたか）があるとキャプションが強くなる。"
+}

@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：米と英で違う英語 お金・買い物編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜米と英 お金・買い物編",
+      "bubble": "会計で\n迷わない",
+      "title": "「お会計」が違う？<br><span class=\"hl\">米と英</span>で違う英語 お金編",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "お会計（レストラン）",
+          "a": "米 check",
+          "b": "◯ 英 bill",
+          "icon": "a restaurant bill on a small tray"
+        },
+        {
+          "label": "お札",
+          "a": "米 bill",
+          "b": "◯ 英 note",
+          "icon": "a few paper bills"
+        },
+        {
+          "label": "ATM",
+          "a": "米 ATM",
+          "b": "◯ 英 cashpoint",
+          "icon": "a cash machine in a wall"
+        },
+        {
+          "label": "小切手",
+          "a": "米 check",
+          "b": "◯ 英 cheque",
+          "icon": "a blank cheque and a pen"
+        },
+        {
+          "label": "ショッピングカート",
+          "a": "米 cart",
+          "b": "◯ 英 trolley",
+          "icon": "a shopping cart"
+        },
+        {
+          "label": "行列に並ぶ",
+          "a": "米 line",
+          "b": "◯ 英 queue",
+          "icon": "people standing in a line"
+        },
+        {
+          "label": "レジ",
+          "a": "米 checkout",
+          "b": "◯ 英 till",
+          "icon": "a store checkout counter"
+        },
+        {
+          "label": "ショッピングモール",
+          "a": "米 mall",
+          "b": "◯ 英 shopping centre",
+          "icon": "a big indoor shopping center"
+        },
+        {
+          "label": "セール品",
+          "a": "米 on sale",
+          "b": "◯ 英 on offer",
+          "icon": "a red sale price tag"
+        }
+      ],
+      "note": "※地域や人によって違います。通じる場面もあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A charming London shopping street with store windows"
+    }
+  ],
+  "caption": "アメリカでお会計は Check, please. イギリスなら Bill, please.\nお金・買い物の英語は、アメリカとイギリスで違うものがいっぱい。9つのうち、いくつ知ってた？\n\nお札は米 bill、英 note。\nカートは米 shopping cart、英 trolley。\n並ぶは米 stand in line、英 queue。\n\n💬 いくつ知ってたかコメントで\n📤 英語を勉強中の友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#米英の違い",
+    "#イギリス英語",
+    "#アメリカ英語",
+    "#旅行英語"
+  ],
+  "review_notes": "【リールだけ・12/30 18時・tiles・米と英の違い お金・買い物編】12/15 米と英で違う英語（1階など）、12/21 食べ物、12/23 旅、12/25 日常と単語が重ならないか validate で確認。12/15 お会計の言いかえ（pop）に check が出ていた可能性あり。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

@@ -1,0 +1,75 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "海外が思う日本のお正月と、本当のお正月",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "海外で人気の「理想のお正月」",
+      "bubble": "現実は\nこっち",
+      "title": "海外が思う日本のお正月と、<br><span class=\"hl\">本当のお正月</span>",
+      "head": [
+        "理想のお正月",
+        "本当のお正月"
+      ],
+      "items": [
+        {
+          "left": "着物で初詣",
+          "right": "パジャマで駅伝を見る",
+          "right_sub": "気づいたら昼",
+          "icon": "a person in pajamas watching tv under a kotatsu"
+        },
+        {
+          "left": "手作りのおせち",
+          "right": "デパートで予約した",
+          "right_sub": "2日目でカレーに",
+          "icon": "a pot of curry next to an empty osechi box"
+        },
+        {
+          "left": "家族で凧あげ",
+          "right": "スマホで福袋を予約",
+          "right_sub": "寝ながら初売り",
+          "icon": "a smartphone glowing in bed at night"
+        },
+        {
+          "left": "静かに書き初め",
+          "right": "年賀状の返事を急いで書く",
+          "right_sub": "届いてから気づく",
+          "icon": "a pile of new year postcards and a pen"
+        },
+        {
+          "left": "初日の出を拝む",
+          "right": "起きたら10時",
+          "right_sub": "初日の出はテレビで",
+          "icon": "an alarm clock showing ten with sunlight"
+        },
+        {
+          "left": "お年玉をあげる",
+          "right": "財布が軽くなる",
+          "right_sub": "親戚の子が増えた",
+          "icon": "an empty wallet with a moth flying out"
+        },
+        {
+          "left": "新年の抱負",
+          "right": "3日目で忘れる",
+          "right_sub": "来年も同じ抱負",
+          "icon": "a crumpled paper with a goal written on it, no letters"
+        }
+      ],
+      "ask": "何個あてはまった？",
+      "follow": "フォローで、世界と日本のちがいを毎日",
+      "bg": "a Japanese living room on new year's day with a kotatsu and mandarin oranges"
+    }
+  ],
+  "caption": "海外の動画で見る日本のお正月は、着物で初詣、手作りのおせち、静かな書き初め。…で、本当のお正月はこちらです。\n\n着物で初詣 → パジャマで駅伝を見て、気づいたら昼\n手作りのおせち → デパートの予約。2日目でカレーに\n初日の出を拝む → 起きたら10時\n新年の抱負 → 3日目で忘れる\n\nそれでも、こたつでみかんを食べながら家族でだらだらする時間が、いちばんのお正月かもしれません。\n\n💬 7つのうち、何個あてはまった？ 「うちの本当のお正月」もコメントで教えてください。\n「これ完全にあなた」という人に送ってみてください。\n\n👤 フォローすると、海外から見た日本の話が毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#お正月",
+    "#日本あるある",
+    "#理想と現実",
+    "#寝正月"
+  ],
+  "review_notes": "【18時の試し枠】12/31 以降の順番：今日は『理想と現実』（12/30『SNSの日本と、本当の日本』と同じ型・テーマ違い）。右側は『あるある』の作り話で、調査や実在の人の話ではない。12/30 の回と行が重ならないようにした（こたつはキャプションだけ）。ここに実体験を一言（寝正月の話など）。確認日 2026-12-26。"
+}

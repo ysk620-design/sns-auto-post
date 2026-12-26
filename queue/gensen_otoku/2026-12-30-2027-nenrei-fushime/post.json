@@ -1,0 +1,71 @@
+{
+  "account": "gensen_otoku",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "2027年、この年齢の家族はお金が変わる",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "家族の年齢でわかる｜2027年のお金",
+      "bubble": "家族の年齢を\n数えてみて",
+      "title": "2027年、この年齢の家族は<br><span class=\"hl\">お金が変わる</span>",
+      "head": [
+        "2027年に なる年齢",
+        "変わるお金"
+      ],
+      "items": [
+        {
+          "left": "16歳になる子",
+          "right": "親の控除 38万円",
+          "left_sub": "扶養控除が始まる",
+          "icon": "a high school student with a backpack"
+        },
+        {
+          "left": "19歳になる子",
+          "right": "親の控除 63万円",
+          "left_sub": "特定扶養控除（19〜22歳）",
+          "icon": "a university student with books"
+        },
+        {
+          "left": "40歳になる人",
+          "right": "月2,430円 引かれ始める",
+          "left_sub": "介護保険料（月給30万円）",
+          "icon": "an office worker turning forty with a cake"
+        },
+        {
+          "left": "65歳になる人",
+          "right": "月70,608円",
+          "left_sub": "国民年金の満額（2026年度）",
+          "icon": "a smiling elderly man holding a pension book"
+        },
+        {
+          "left": "70歳になる人",
+          "right": "窓口 3割→2割",
+          "left_sub": "現役並みの所得なら3割",
+          "icon": "a hospital reception counter"
+        },
+        {
+          "left": "75歳になる人",
+          "right": "平均 月7,989円",
+          "left_sub": "後期高齢者医療の保険料",
+          "icon": "an elderly Japanese couple smiling at home"
+        }
+      ],
+      "arrow": false,
+      "note": "※控除は12/31の年齢で決まる。介護保険料は協会けんぽの料率1.62%の本人分で計算",
+      "bg": "a Japanese family New Year gathering at a low table with osechi",
+      "ask": "家族に誰かいた？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "2027年に家族の誰かがこの年齢になるなら、お金が変わります。\n\n✅ 16歳：親の扶養控除38万円が始まる（12/31の年齢で決まる）\n✅ 19歳：特定扶養控除63万円（19〜22歳）\n✅ 40歳：給料から介護保険料が引かれ始める（月給30万円で月約2,430円）\n✅ 65歳：年金が始まる（国民年金の満額は月70,608円）\n✅ 70歳：病院の窓口が3割→2割\n✅ 75歳：後期高齢者医療に移る（保険料は全国平均で月7,989円）\n\n年末年始に家族が集まったら、年齢を数えてみてね。\n\n⚠️ 金額は2026年度の目安。控除は年末調整や確定申告で書かないと反映されません。\n\n💬 家族に当てはまる人いた？コメントで教えてね\n実家の家族にも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#お金の知識",
+    "#扶養控除",
+    "#介護保険料",
+    "#年金",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "18時「家計の比べっこ」枠を、年明け前の『年齢で変わるお金』の一覧に。【数字】扶養控除38万（16歳以上）・特定扶養63万（19〜22歳）は所得税の控除額（国税庁 https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm ）。介護保険料率1.62%（協会けんぽ令和8年度。料率ページ https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html に記載）×30万÷2＝2,430円。国民年金満額70,608円 https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html ／窓口負担 https://www.mhlw.go.jp/content/12401000/001492935.pdf ／後期高齢者の平均7,989円 https://www.mhlw.go.jp/stf/newpage_72371.html 。確認日 2026-12-26（調べた担当がページを開いて確認。一部は自治体のページ）。 75歳の行は12/27 8時の主役と重なる（1行だけ）。"
+}

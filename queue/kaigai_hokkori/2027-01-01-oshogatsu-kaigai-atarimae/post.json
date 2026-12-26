@@ -1,0 +1,67 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第13弾 お正月編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第13弾｜お正月編",
+      "bubble": "1月2日から\n仕事!?",
+      "title": "<span class=\"hl\">1月2日</span>から仕事!?<br>海外のお正月の当たり前",
+      "bg": "a softly blurred city skyline with new year fireworks",
+      "tiles": [
+        {
+          "label": "休みは元日だけ",
+          "icon": "a calendar with only january first marked",
+          "a": "海外：米英は2日から仕事も",
+          "b": "日本：三が日は休み"
+        },
+        {
+          "label": "本番はクリスマス",
+          "icon": "a christmas tree with gifts",
+          "a": "海外：年末の方が大事",
+          "b": "日本：お正月が本番"
+        },
+        {
+          "label": "年越しは外で",
+          "icon": "a crowded city square with fireworks",
+          "a": "海外：広場や友だちと",
+          "b": "日本：家で家族と"
+        },
+        {
+          "label": "0時に花火",
+          "icon": "fireworks over a city at midnight",
+          "a": "海外：街中で打ち上げ",
+          "b": "日本：除夜の鐘"
+        },
+        {
+          "label": "旧正月が本番",
+          "icon": "red lanterns and paper decorations",
+          "a": "海外：中国や韓国は1〜2月",
+          "b": "日本：1月1日"
+        },
+        {
+          "label": "年賀状なし",
+          "icon": "a christmas card on a mantel",
+          "a": "海外：カードはクリスマスに",
+          "b": "日本：年賀状を送る"
+        }
+      ],
+      "note": "※国・地域・お店によって違います",
+      "ask": "三が日は休みたい？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "1月2日から仕事!? 海外では当たり前なのに、日本とは違うお正月。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nアメリカやイギリスでは、休みは元日だけで、2日から仕事という人も多いです。家族で過ごす本番はクリスマスで、年越しは広場や友だちと花火を見る日。中国や韓国は、旧正月（1〜2月）がお正月の本番です。\n日本の「三が日はゆっくり」は、海外の人には少しうらやましい当たり前です。\n\n💬 三が日は休みたい？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外では当たり前シリーズ",
+    "#お正月",
+    "#海外の年越し",
+    "#世界の文化"
+  ],
+  "review_notes": "【リールだけ・1/1 22時・海外では当たり前 第13弾 お正月編】12/12 日本のお正月の当たり前・12/04 世界の年越しとマスの名前は重ねていない（中身の『花火』は近い）。休みの日数は国・会社で違う（note）。確認日 2026-12-26。"
+}

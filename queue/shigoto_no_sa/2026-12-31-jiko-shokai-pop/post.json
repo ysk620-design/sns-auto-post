@@ -1,0 +1,90 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "「〇〇部の〇〇です」だけの人 自己紹介の言いかえ",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "年始のあいさつ・異動・初対面",
+      "bubble": "自己紹介で\n覚えてもらう",
+      "title": "<span class=\"hl\">「〇〇部の〇〇です」</span>だけ<br>覚えられる自己紹介8選",
+      "head": [
+        "場面とNG",
+        "こう言いかえ"
+      ],
+      "items": [
+        {
+          "left": "名前を言ったあと",
+          "right": "〇〇部で△△の担当をしている、〇〇です",
+          "ng": "よろしくお願いします",
+          "right_sub": "何をしている人か",
+          "icon": "a cute character with a name badge"
+        },
+        {
+          "left": "仕事を説明",
+          "right": "主に〇〇の数字をまとめています",
+          "ng": "いろいろやってます",
+          "right_sub": "1つにしぼる",
+          "icon": "a chart on a laptop"
+        },
+        {
+          "left": "相手との関係",
+          "right": "〇〇の件で、今後ご一緒することが多いと思います",
+          "ng": "以上です",
+          "right_sub": "相手との接点を言う",
+          "icon": "two people shaking hands"
+        },
+        {
+          "left": "ひと言そえる",
+          "right": "出身は〇〇で、休みの日は△△をしています",
+          "ng": "特にないです",
+          "right_sub": "話のきっかけを1つ",
+          "icon": "a small mountain and a coffee"
+        },
+        {
+          "left": "異動してきた",
+          "right": "前の部署の〇〇の経験を生かしたいです",
+          "ng": "前は〇〇部でした",
+          "right_sub": "前の経験をつなげる",
+          "icon": "an arrow from one box to another"
+        },
+        {
+          "left": "オンラインで",
+          "right": "カメラをオンにして、ゆっくり名前を言う",
+          "ng": "（顔が暗いまま話す）",
+          "right_sub": "画面ではゆっくり",
+          "icon": "a laptop with a video call"
+        },
+        {
+          "left": "最後の締め",
+          "right": "気軽に声をかけてください",
+          "ng": "よろしくお願いします（小声）",
+          "right_sub": "話しかけやすくする",
+          "icon": "a speech bubble with a smile"
+        },
+        {
+          "left": "名刺交換のとき",
+          "right": "〇〇と申します。△△の件でうかがいました",
+          "ng": "（名刺を出すだけ）",
+          "right_sub": "名刺＋用件",
+          "icon": "a business card held out with both hands"
+        }
+      ],
+      "note": "※受け取り方は職場によって違います。言いかえは一例です",
+      "ask": "自己紹介、得意？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "年明けに異動する同期に送ってあげて。\n年明けのあいさつや異動で「〇〇部の〇〇です。よろしくお願いします」。これだけだと、相手の記憶には残りません。何をしている人か・相手との接点を1つずつ足すだけで、覚えてもらえます。\n\n✅ 「よろしくお願いします」→「〇〇部で△△の担当をしている、〇〇です」\n✅ 「いろいろやってます」→「主に〇〇の数字をまとめています」\n✅ 「以上です」→「〇〇の件で、今後ご一緒することが多いと思います」\n\n8個のうち、言ったことがあるのはどれ？番号でコメントしてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#言い換え",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "新しい場面（自己紹介）。年明けのあいさつ回りの前に。 数字・制度の話はないので出典なし。言葉は queue・posted の言いかえ表と重ならないようにした（同じ言葉があれば Gemini の指摘で差し替える）。ここに実体験を一言（言われた・言ってしまった話）。"
+}

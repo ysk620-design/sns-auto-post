@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "1枚まとめ：スパ・マッサージで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜スパ・マッサージ",
+      "bubble": "痛いって\n言えますか？",
+      "title": "それ、<span class=\"hl\">通じません</span><br>マッサージの言いかえ9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "予約したいです",
+          "right": "I'd like to book a massage.",
+          "ng": "Reserve, please.",
+          "right_sub": "アイド ライク トゥ ブック ア マサージ",
+          "icon": "a calm spa reception with orchids"
+        },
+        {
+          "left": "60分のコースで",
+          "right": "The 60-minute one, please.",
+          "ng": "60 minutes course.",
+          "right_sub": "ザ スィクスティ ミニット ワン プリーズ",
+          "icon": "a clock and a rolled towel"
+        },
+        {
+          "left": "もう少し弱く",
+          "right": "A little softer, please.",
+          "ng": "More weak.",
+          "right_sub": "ア リトゥル ソフター プリーズ",
+          "icon": "gentle hands on a shoulder"
+        },
+        {
+          "left": "もっと強く",
+          "right": "A bit harder, please.",
+          "ng": "More strong.",
+          "right_sub": "ア ビット ハーダー プリーズ",
+          "icon": "strong hands pressing a back"
+        },
+        {
+          "left": "そこ、痛いです",
+          "right": "That hurts a little.",
+          "ng": "There is pain.",
+          "right_sub": "ザット ハーツ ア リトゥル",
+          "icon": "a cute character wincing on a massage bed"
+        },
+        {
+          "left": "肩がこっています",
+          "right": "My shoulders are stiff.",
+          "ng": "My shoulder is cool.",
+          "right_sub": "マイ ショウルダーズ アー スティフ",
+          "icon": "a cute character rubbing stiff shoulders"
+        },
+        {
+          "left": "ちょうどいいです",
+          "right": "That's perfect.",
+          "ng": "Just good.",
+          "right_sub": "ザッツ パーフェクト",
+          "icon": "a relaxed character smiling with eyes closed"
+        },
+        {
+          "left": "寒いです",
+          "right": "Could I get another blanket?",
+          "ng": "I'm cold, so.",
+          "right_sub": "クダイ ゲット アナザー ブランケット",
+          "icon": "a folded soft blanket"
+        },
+        {
+          "left": "チップは含まれてる？",
+          "right": "Is the tip included?",
+          "ng": "Tip in?",
+          "right_sub": "イズ ザ ティップ インクルーデッド",
+          "icon": "a few dollar bills on a tray"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "マッサージ、強め派？弱め派？",
+      "bg": "A calm tropical spa room with candles and plants"
+    }
+  ],
+  "caption": "旅先のスパで「肩がこってます」。My shoulder is cool. だと「肩がかっこいい」に…。\nスパ・マッサージで使う英語をまとめました。\n9つのうち、いくつ言えた？\n\n✕ Reserve, please. → ○ I'd like to book a massage.（予約したいです）\n✕ 60 minutes course. → ○ The 60-minute one, please.（60分のコースで）\n✕ More weak. → ○ A little softer, please.（もう少し弱く）\n\n痛いときは我慢しないで That hurts a little. と言ってOK。強さはすぐ変えてもらえます。\n\n💬 いくつ言えたかコメントで\n📤 旅先でマッサージに行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・1/2 12時・pop・旅の場面：スパ・マッサージ】新しい場面。12/3 体調の言いかえ（病院）とは別（stiff は体調の回で使っていないか Gemini で見る）。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。"
+}

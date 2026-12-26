@@ -1,0 +1,57 @@
+{
+  "account": "shigoto_no_sa",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "仕事始めに覚えられる人と埋もれる人",
+  "slides": [
+    {
+      "layout": "vs",
+      "kicker": "仕事始めの日｜1月4日",
+      "title": "仕事始めに<br><span class=\"hl\">覚えられる人</span>の一言",
+      "left": {
+        "label": "埋もれる人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, bowing stiffly with a blank expression"
+      },
+      "right": {
+        "label": "覚えられる人",
+        "icon": "a young Japanese office worker with short black hair and a navy suit, smiling and raising a hand confidently"
+      },
+      "rows": [
+        {
+          "ng": "今年もよろしく",
+          "ok": "今年は〇〇に挑戦"
+        },
+        {
+          "ng": "あけおめです",
+          "ok": "去年の〇〇の御礼"
+        },
+        {
+          "ng": "全員に同じ一言",
+          "ok": "人ごとに一言変える"
+        },
+        {
+          "ng": "メールで済ます",
+          "ok": "顔を見て一言"
+        },
+        {
+          "ng": "休みの話だけ",
+          "ok": "最初の予定を共有"
+        }
+      ],
+      "verdict": "「よろしく」に、1つだけ中身を足す",
+      "ask": "あなたはどっち？",
+      "bg": "A bright modern Japanese office with large windows and green plants in soft morning light",
+      "follow": "フォローで、仕事で損しない言い方を毎日"
+    }
+  ],
+  "caption": "仕事始めが近い同期に送ってあげて。\n「今年もよろしくお願いします」は、みんなが言う一言。そこに1つだけ中身を足すと、覚えてもらえます。\n\n✅ 「今年もよろしく」→「今年は〇〇に挑戦します」\n✅ 「あけおめです」→「去年は〇〇で助けていただきありがとうございました」\n✅ 全員に同じ一言 → 人ごとに一言変える\n\nあなたはどっち？コメントで教えてね👇\n\n📌 保存して見返してね\n👤 20代で差がつく考え方を毎日発信中 → @shigoto_no_sa",
+  "hashtags": [
+    "#仕事術",
+    "#仕事始め",
+    "#ビジネスマナー",
+    "#20代",
+    "#シゴトの差"
+  ],
+  "review_notes": "【型の試し】vs（12/19に『7・12・21時は全部 pop』と決めたが、plans/2026-12-27.md の指定『仕事始めの「今年もよろしくお願いします」の一歩上の言い方（vs）』に合わせて vs にした）。12/26 仕事始めの日の一言（pop）と題材が近いので、こちらは比べる型で『中身を1つ足す』に絞った。キャラクターの説明は方針どおり固定。数字なし。"
+}

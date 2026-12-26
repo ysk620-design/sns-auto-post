@@ -1,0 +1,85 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第41弾 居酒屋編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第41弾｜居酒屋編",
+      "bubble": "頼んでないのに\n出てくる!?",
+      "title": "頼んでないのに<span class=\"hl\">出てくる</span>!?<br>居酒屋の当たり前",
+      "bg": "a softly blurred cozy Japanese izakaya with paper lanterns at night",
+      "tiles": [
+        {
+          "label": "お通し",
+          "icon": "a small bowl of japanese appetizer on a wooden counter",
+          "a": "日本：席につくと小鉢が",
+          "b": "海外：「頼んでないのに!?」"
+        },
+        {
+          "label": "写真のメニュー",
+          "icon": "a menu with food photos on a table, no letters",
+          "a": "日本：料理が全部写真つき",
+          "b": "海外：「指さすだけで頼める」"
+        },
+        {
+          "label": "呼び出しボタン",
+          "icon": "a small call button on a restaurant table",
+          "a": "日本：押すと店員さんが",
+          "b": "海外：「大声で呼ばなくていい」"
+        },
+        {
+          "label": "飲み放題",
+          "icon": "a pitcher of beer with glasses",
+          "a": "日本：2時間で定額",
+          "b": "海外：「お酒が定額って」"
+        },
+        {
+          "label": "とりあえず生",
+          "icon": "several mugs of draft beer clinking",
+          "a": "日本：最初の1杯はそろえる",
+          "b": "海外：「全員同じでいいの？」"
+        },
+        {
+          "label": "小皿で取り分け",
+          "icon": "small plates of yakitori and edamame",
+          "a": "日本：みんなでシェア",
+          "b": "海外：「自分の皿がない」"
+        },
+        {
+          "label": "靴を脱ぐ座敷",
+          "icon": "a tatami room with low tables and shoes outside",
+          "a": "日本：たたみの席",
+          "b": "海外：「靴下に穴があった…」"
+        },
+        {
+          "label": "会計は1つに",
+          "icon": "a single bill on a tray",
+          "a": "日本：まとめて払って割る",
+          "b": "海外：「カードを並べない」"
+        },
+        {
+          "label": "ラストオーダー",
+          "icon": "a wall clock in a cozy izakaya",
+          "a": "日本：閉店の30分前",
+          "b": "海外：「先に教えてくれる」"
+        }
+      ],
+      "note": "※国・地域・お店によって違います",
+      "ask": "どれが好き？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "頼んでないのに小鉢が出てくる!? 日本の居酒屋の当たり前が、海外の人には驚きです。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n席につくと出てくる「お通し」に、海外の人はびっくり。写真つきのメニュー、テーブルの呼び出しボタン、2時間の飲み放題も「日本の発明」と言われることがあります。\n座敷で靴を脱ぐときに「今日の靴下、大丈夫？」となるのは、日本人も同じかもしれません。\n\n💬 どれが好き？\n\n※国・地域・お店によって違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本では当たり前シリーズ",
+    "#居酒屋",
+    "#海外の人が驚く日本",
+    "#忘年会"
+  ],
+  "review_notes": "【リールだけ・12/30 7時・日本では当たり前 第41弾 居酒屋編】12/21 ラーメン屋・12/15 コンビニ飯とは場所を分けた。お通しは有料のことが多い点はキャプションで触れていない（『頼んでないのに』のツッコミにした。気になれば『席料がわり』と一言足す）。確認日 2026-12-26。"
+}

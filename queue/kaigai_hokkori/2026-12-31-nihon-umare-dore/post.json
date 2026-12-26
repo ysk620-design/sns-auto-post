@@ -1,0 +1,67 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "この中で日本生まれじゃないのは、どれ？",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "家族にも出してみて｜日本クイズ",
+      "bubble": "5つは\n日本生まれ",
+      "title": "この中で<br><span class=\"hl\">日本生まれじゃない</span>のは、どれ？",
+      "cols": 2,
+      "pic_side": true,
+      "tiles": [
+        {
+          "label": "カラオケ",
+          "a": "歌うのが好き",
+          "b": "伴奏に合わせて<br>歌う機械",
+          "icon": "a karaoke microphone and a small screen, no letters"
+        },
+        {
+          "label": "カップめん",
+          "a": "お湯で3分",
+          "b": "お湯を注ぐ<br>だけのめん",
+          "icon": "a cup of instant noodles with steam"
+        },
+        {
+          "label": "絵文字",
+          "a": "スマホで毎日",
+          "b": "気持ちを<br>小さな絵で",
+          "icon": "a smartphone with colorful smiley faces, no letters"
+        },
+        {
+          "label": "QRコード",
+          "a": "お会計でも",
+          "b": "四角い<br>しましま",
+          "icon": "a simple black and white square pattern"
+        },
+        {
+          "label": "胃カメラ",
+          "a": "病院で",
+          "b": "おなかの中を<br>のぞく",
+          "icon": "a thin medical camera tube beside a doctor's glove"
+        },
+        {
+          "label": "カリフォルニアロール",
+          "a": "海外のすし屋で",
+          "b": "アボカドの<br>巻きずし",
+          "icon": "a sushi roll with avocado and crab on the outside rice"
+        }
+      ],
+      "ask": "何番だと思う？",
+      "follow": "フォローで、世界と日本のちがいを毎日",
+      "bg": "a bright Japanese living room at new year with a small kagami mochi"
+    }
+  ],
+  "caption": "この6つのうち、日本生まれじゃないものは1つだけ。何番だと思いますか？ 先に番号をコメントしてから、下の答えを見てください👇\n\n・\n・\n・\n\n【答え】⑥ カリフォルニアロール\n名前のとおり、アメリカ（ロサンゼルス）やカナダで生まれたと言われる巻きずしです。のりが苦手な人のために、ごはんを外側にしたのが始まりとされています。\n\nほかの5つは日本生まれ。\n① カラオケ → 1970年代に日本で生まれ、今は世界中で「karaoke」\n② カップめん → 日本の会社が1971年に発売\n③ 絵文字 → 1990年代の日本の携帯電話から。英語でも「emoji」\n④ QRコード → 日本の会社が1994年に開発\n⑤ 胃カメラ → 1950年に日本で実用化\n\n💬 当たった人は「⑥」、外れた人は選んだ番号を教えてください。\nお正月に集まる家族にも、答えを言わずに出してみてください。\n\n👤 フォローすると、海外から見た日本の話が毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本クイズ",
+    "#日本生まれ",
+    "#絵文字",
+    "#カラオケ"
+  ],
+  "review_notes": "【18時の試し枠】12/25 本人の選択。12/31 以降は3つの型を順番に：今日は『選ばせるクイズ』（12/28 の『日本だけなのは、どれ？』と同じ型・テーマ違い）。答えは画像に出さず、キャプションに。【根拠】カラオケ（1970年代・日本。発明者には諸説）、カップめん（日清食品カップヌードル 1971年）、絵文字（NTTドコモのiモード 1999年。英語でも emoji）、QRコード（デンソーウェーブ 1994年）、胃カメラ（オリンパスなど 1950年）、カリフォルニアロール（ロサンゼルス説・バンクーバー説がある）。どれもよく知られた話で、このセッションでは出典ページを開いていない。マージ前に一度見てほしい。確認日 2026-12-26。"
+}

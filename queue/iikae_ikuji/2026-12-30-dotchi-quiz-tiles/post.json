@@ -1,0 +1,55 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "どっちが伝わる？「早く寝て」クイズ",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "寝る前の一言クイズ",
+      "bubble": "答えは\nキャプションに",
+      "title": "どれがいちばん<br><span class=\"hl\">すんなり寝る</span>？",
+      "cols": 2,
+      "tiles": [
+        {
+          "label": "A",
+          "a": "寝る前の一言",
+          "b": "「早く寝なさい！」",
+          "icon": "a parent pointing at a clock at night"
+        },
+        {
+          "label": "B",
+          "a": "寝る前の一言",
+          "b": "「寝ないとおばけ来るよ」",
+          "icon": "a cute ghost peeking from a curtain"
+        },
+        {
+          "label": "C",
+          "a": "寝る前の一言",
+          "b": "「絵本2冊読んだら<br>電気消そうね」",
+          "icon": "two picture books by a night light"
+        },
+        {
+          "label": "D",
+          "a": "寝る前の一言",
+          "b": "「明日早いから寝て」",
+          "icon": "an alarm clock on a nightstand"
+        }
+      ],
+      "ask": "何番だと思う？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日",
+      "pic_side": true
+    }
+  ],
+  "caption": "寝る前の一言、A〜Dのうち、いちばんすんなり寝られると言われているのはどれ？ 先に番号をコメントしてから、下の答えを見てください👇\n\n・\n・\n・\n\n【答え】C「絵本2冊読んだら、電気消そうね」\n終わりを先に伝えると、子どもは「次に何が起こるか」がわかって、切りかえやすいと言われています。\n\nA「早く寝なさい！」→ 何をすればいいかがあいまい\nB「おばけ来るよ」→ こわくて、かえって眠れなくなることも\nD「明日早いから」→ 子どもには理由が遠すぎる\n\n合う言い方は子どもによって違います。\n\n💬 何番だと思う？コメントで教えてください\n📌 保存して見返してね\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#言い換え",
+    "#寝かしつけ"
+  ],
+  "review_notes": "【型の試し】選ばせるクイズ（海外反応の12/28の試し枠と同じ考え方を、育児で初めて試す）。答えは画像に出さずキャプションに。12/23 寝かしつけ vs・12/24 寝かしつけの動画と題材が同じ（『2冊読んだら電気』は動画の言いかえと同じ）。plans の動画『早く寝なさい』は、12/24 に同じ話の動画が出ているので今回は作っていない（下の確認点）。数字・研究なし。"
+}

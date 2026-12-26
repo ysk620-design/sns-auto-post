@@ -1,0 +1,67 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "知ると得する日本 第4弾 福袋",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "知ると得する日本 第4弾｜福袋",
+      "bubble": "中身が\n見えない!?",
+      "title": "中身が<span class=\"hl\">見えない袋</span>に行列!?<br>福袋の知ると得",
+      "bg": "a softly blurred Japanese shopping mall with red and white new year decorations",
+      "tiles": [
+        {
+          "label": "中身は秘密",
+          "icon": "a big red lucky bag tied with a ribbon",
+          "a": "日本：開けるまでわからない",
+          "b": "海外：「ギャンブル!?」"
+        },
+        {
+          "label": "開店前の行列",
+          "icon": "a line of people outside a store on a winter morning",
+          "a": "日本：初売りの朝に並ぶ",
+          "b": "海外：「寒いのに!?」"
+        },
+        {
+          "label": "中身が見える袋",
+          "icon": "a clear bag showing clothes inside",
+          "a": "日本：今は増えている",
+          "b": "得：サイズ違いが減る"
+        },
+        {
+          "label": "予約・ネット",
+          "icon": "a smartphone with a gift box icon",
+          "a": "日本：年末に申し込む",
+          "b": "得：並ばずに買える"
+        },
+        {
+          "label": "食べ物の袋",
+          "icon": "a lucky bag with coffee beans and sweets",
+          "a": "日本：お菓子やコーヒー",
+          "b": "得：外れが少ない"
+        },
+        {
+          "label": "交換会",
+          "icon": "two people swapping small gifts",
+          "a": "日本：外れを交換する人も",
+          "b": "海外：「楽しみ方が上級」"
+        }
+      ],
+      "note": "※お店によって売り方は違います",
+      "ask": "福袋、買う派？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "中身が見えない袋に、朝から行列!? 海外の人がびっくりする、日本の福袋です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n開けるまで中身がわからない福袋は、海外では「ギャンブルみたい」と言われることも。でも最近は、中身が見える福袋や、年末にネットで予約する福袋も増えています。\nサイズが合わない心配が少ない食べ物の福袋も人気。外れたものを家族や友だちと交換するのも、お正月の楽しみ方のひとつです。\n\n💬 福袋、買う派？\n\n※お店によって売り方は違います\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#知ると得する日本",
+    "#福袋",
+    "#初売り",
+    "#お正月"
+  ],
+  "review_notes": "【リールだけ・1/2 7時・知ると得する日本 第4弾（plans の試験の候補『福袋』）】驚き7割・情報3割。12/12 お正月の当たり前に『福袋』『初売り』のマスがあるので、マスの名前は変えた（中身は近い。続編ではなく『知ると得』の切り口）。数字は出していない。確認日 2026-12-26。"
+}
