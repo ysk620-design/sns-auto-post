@@ -107,7 +107,7 @@ EPISODES = {
         clue("②", "みんなが売りたくて<br><b>買う人がいない</b>", dots(100, 3, "#5b8fd6") + '<div class="cap"><em style="color:#5b8fd6">●</em> 売りたい人　<em style="color:#e8352e">●</em> 買いたい人<br><small>（イメージ）</small></div>', "s4", "売りたい人だらけ、買う人がいない"),
         clue("③", "売れ残ったまま<br><b>その日が終わる</b>ことも", '<div class="row"><div>15:30<small>取引おわり</small></div>→<div class="off">まだ<small>売れてない</small></div></div>' + icon("a-line-of-cute-characters-waiting"), "s5", "売れ残ったまま、終わることも"),
         answer("これが<b>「ストップ安」</b><br>買う人がいて<br>はじめて売れる", icon(IDEA), "s6", "買う人がいて、はじめて売れる"),
-        mama("離れたいのに、離れられない。<br>……株の話ね。", "w3"),
+        mama("離れたいのに、<br>離れられない。<br>……株の話ね。", "w3"),
     ],
     # 20万円もうかった。でも、受け取りは約16万円
     "zeikin": [
