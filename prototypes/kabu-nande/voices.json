@@ -10,21 +10,6 @@
    "わたしのも、下がってた。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; an offhand remark to herself, quiet and natural, with a tiny laugh in the voice, as if she forgot the microphone was on"
   ],
-  "w2": [
-   "n",
-   "ほめられた次の日って、ちょっと、こわいよね。",
-   "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; an offhand remark to herself, quiet and natural, with a tiny laugh in the voice, as if she forgot the microphone was on"
-  ],
-  "w3": [
-   "n",
-   "離れたいのに、離れられない。……株の話ね。",
-   "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; an offhand remark to herself, quiet and natural, with a tiny laugh in the voice, as if she forgot the microphone was on"
-  ],
-  "w4": [
-   "n",
-   "よんまん円あったら、なに食べたい？",
-   "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; a light, smiling, curious question to a friend about dinner"
-  ],
   "k1": [
    "n",
    "日経平均、せんえん高！",
@@ -75,34 +60,39 @@
    "次のニュースで、トピックスも見てみて。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
-  "r1": [
+  "x1": [
    "n",
-   "過去最高の、利益！",
+   "保存して、次のニュースで思い出してね。",
+   "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
+  ],
+  "h1": [
+   "n",
+   "配当をもらえる権利、ゲット！",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; for this line: bright and excited, like hearing good news"
   ],
-  "r2": [
+  "h2": [
    "n",
-   "でも、株価は下がった。",
+   "でも次の日、株価が下がった。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; for this line: deflated and puzzled"
   ],
-  "r3": [
+  "h3": [
    "n",
-   "ひとつめ。株価は発表の前に、期待で上がっていた。",
+   "ひとつめ。配当をもらえる人は、前の日で締め切られた。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
-  "r4": [
+  "h4": [
    "n",
-   "ふたつめ。過去最高でも、みんなの予想には届かなかった。",
+   "ふたつめ。きょう買っても、今回の配当はもらえない。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
-  "r5": [
+  "h5": [
    "n",
-   "みっつめ。来年の見通しが、弱かった。",
+   "みっつめ。だから配当の分だけ、株価が安くなりやすい。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
-  "r6": [
+  "h6": [
    "n",
-   "株価が見ているのは、今より、これからなんです。",
+   "配当は、おまけじゃなくて、会社のお金から出ているんです。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
   "m1": [
@@ -165,6 +155,11 @@
    "ケーキを切り分けただけ。これが、株式分割です。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
+  "w3": [
+   "n",
+   "離れたいのに、離れられない。……株の話ね。",
+   "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; an offhand remark to herself, quiet and natural, with a tiny laugh in the voice, as if she forgot the microphone was on"
+  ],
   "s1": [
    "n",
    "この株、いますぐ売りたい！",
@@ -194,6 +189,11 @@
    "n",
    "これが、ストップ安。株は、買う人がいて、はじめて売れるんです。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
+  ],
+  "w4": [
+   "n",
+   "よんまん円あったら、なに食べたい？",
+   "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; a light, smiling, curious question to a friend about dinner"
   ],
   "z1": [
    "n",
@@ -225,39 +225,39 @@
    "もうけは、はちわりで考えよう。ニーサなら、この税金はゼロなんです。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
-  "h1": [
+  "w2": [
    "n",
-   "配当をもらえる権利、ゲット！",
+   "ほめられた次の日って、ちょっと、こわいよね。",
+   "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; an offhand remark to herself, quiet and natural, with a tiny laugh in the voice, as if she forgot the microphone was on"
+  ],
+  "r1": [
+   "n",
+   "過去最高の、利益！",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; for this line: bright and excited, like hearing good news"
   ],
-  "h2": [
+  "r2": [
    "n",
-   "でも次の日、株価が下がった。",
+   "でも、株価は下がった。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; for this line: deflated and puzzled"
   ],
-  "h3": [
+  "r3": [
    "n",
-   "ひとつめ。配当をもらえる人は、前の日で締め切られた。",
+   "ひとつめ。株価は発表の前に、期待で上がっていた。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
-  "h4": [
+  "r4": [
    "n",
-   "ふたつめ。きょう買っても、今回の配当はもらえない。",
+   "ふたつめ。過去最高でも、みんなの予想には届かなかった。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
-  "h5": [
+  "r5": [
    "n",
-   "みっつめ。だから配当の分だけ、株価が安くなりやすい。",
+   "みっつめ。来年の見通しが、弱かった。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ],
-  "h6": [
+  "r6": [
    "n",
-   "配当は、おまけじゃなくて、会社のお金から出ているんです。",
-   "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
-  ],
-  "x1": [
-   "n",
-   "保存して、次のニュースで思い出してね。",
+   "株価が見ているのは、今より、これからなんです。",
    "a cute, sweet young adult woman in her mid twenties chatting with a friend; light, bright, soft and airy voice, smiling, a little playful; natural everyday Tokyo Japanese, no role-play, not mature or husky, not an announcer, not a child; explaining something simply and clearly"
   ]
  }
