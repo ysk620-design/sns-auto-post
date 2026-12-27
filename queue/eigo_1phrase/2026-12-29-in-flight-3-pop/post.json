@@ -53,8 +53,8 @@
         {
           "left": "食事で起こさないで",
           "ng": "Don't wake up me.",
-          "right": "Please don't wake me for meals.",
-          "right_sub": "プリーズ ドウント ウェイク ミー フォー ミールズ",
+          "right": "Don't wake me for meals.",
+          "right_sub": "ドウント ウェイク ミー フォー ミールズ",
           "icon": "a sleeping passenger with an eye mask and a small sign"
         },
         {
@@ -67,8 +67,8 @@
         {
           "left": "足元に置いていい？",
           "ng": "Can I put under?",
-          "right": "Can I keep this under the seat?",
-          "right_sub": "キャナイ キープ ディス アンダー ザ スィート",
+          "right": "Can this go under the seat?",
+          "right_sub": "キャン ディス ゴウ アンダー ザ スィート",
           "icon": "a small bag under an airplane seat"
         },
         {
