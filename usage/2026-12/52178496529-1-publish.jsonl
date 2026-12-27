@@ -1,0 +1,2 @@
+{"ts": "2026-12-27T22:09:37+0000", "model": "gemini-3.1-flash-lite-image", "endpoint": "interactions", "status": 200, "images": 1, "size": "1K", "tokens": {"in": 71, "out": 1611, "think": 0, "img": 1120}, "workflow": "Instagramに投稿", "ref": "main"}
+{"ts": "2026-12-27T22:11:59+0000", "model": "gemini-3.1-flash-lite-image", "endpoint": "interactions", "status": 200, "images": 1, "size": "1K", "tokens": {"in": 228, "out": 1566, "think": 0, "img": 1120}, "workflow": "Instagramに投稿", "ref": "main"}
