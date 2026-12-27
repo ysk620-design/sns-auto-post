@@ -3,7 +3,7 @@
   "name": "スナックかぶ子｜株のなんで？",
   "ig_user_id": "17841469717717449",
   "token_secret": "IG_TOKEN_KABU_KO225",
-  "enabled": false,
+  "enabled": true,
   "post_hour_jst": 21,
   "post_window_hours": 3,
   "series": "スナックかぶ子",
