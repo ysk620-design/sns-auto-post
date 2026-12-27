@@ -138,6 +138,20 @@ def compose_reel_caption(data: dict, account_cfg: dict) -> str:
     return f"{caption}\n\n{suffix}" if suffix else caption
 
 
+def with_bgm_credit(caption: str, folder: Path) -> str:
+    """リールで使った曲の表記（CC BY など、表記が必要な曲だけ）をキャプションの最後に足す。"""
+    from . import music
+
+    line = music.credit(folder)
+    return f"{caption}\n\n{line}" if line else caption
+
+
+def same_caption(posted: str | None, caption: str) -> bool:
+    """Instagram にある投稿のキャプションが、この投稿のものか（最後の曲の表記はあってもなくてもよい）。"""
+    posted, caption = (posted or "").strip(), caption.strip()
+    return posted == caption or posted.startswith(caption + "\n\n♪ BGM: ")
+
+
 def list_queue(account: str, root: Path = config.ROOT) -> list[Post]:
     folder = config.queue_dir(root) / account
     if not folder.is_dir():

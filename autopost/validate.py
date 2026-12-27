@@ -52,6 +52,7 @@ SCENE_FIELDS = {"title", "mood", "say", "nar", "prop", "clerk", "police", "kid",
 NG_WORDS = ["ストーリーズ"]
 MAX_HASHTAGS = 5
 MAX_CAPTION = 2200
+BGM_CREDIT_ROOM = 200  # リールの最後に自動で入る曲名の表記の分
 
 
 def _check_slide(i: int, s, errors: list[str]) -> None:
@@ -544,8 +545,8 @@ def validate_post(data, accounts: dict, folder: Path | None = None) -> list[str]
         errors.append("reel_questions は reel_style が quiz のときだけ書けます")
     if "reel_title" in data and (not isinstance(data["reel_title"], str) or len(data["reel_title"]) > 30):
         errors.append("reel_title（リール上部のタイトル）は30文字以内にしてください")
-    if isinstance(caption, str) and len(posts.compose_caption(data)) > MAX_CAPTION:
-        errors.append(f"キャプションが長すぎます（ハッシュタグ込みで{MAX_CAPTION}文字まで）")
+    if isinstance(caption, str) and len(posts.compose_caption(data)) > MAX_CAPTION - BGM_CREDIT_ROOM:
+        errors.append(f"キャプションが長すぎます（ハッシュタグ込みで{MAX_CAPTION - BGM_CREDIT_ROOM}文字まで。残りはリールの曲名の表記に使う）")
     return errors
 
 

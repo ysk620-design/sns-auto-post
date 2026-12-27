@@ -388,7 +388,7 @@ def make_reel(folder: Path, data: dict, cfg: dict, final_png: Path, page_png: Pa
     k = int(0.12 * SR)
     smooth = np.convolve(active, np.ones(k) / k, mode="same")
     gain = 0.30 - 0.20 * np.clip(smooth * 1.5, 0, 1)  # 声の間は BGM を小さく
-    bgm = music.bgm_array(folder.name, total, 0.6, mood="quiz")
+    bgm = music.bgm_array(folder, total, 0.6)
     if bgm is None:
         bgm = make_bgm(total + 0.5) * 0.5
     bgm = np.asarray(bgm)[:n]
@@ -469,7 +469,7 @@ def _mix_audio(folder: Path, voices: list, starts: list, total: float, sfx_at: f
     k = int(0.12 * SR)
     smooth = np.convolve(active, np.ones(k) / k, mode="same")
     gain = 0.30 - 0.20 * np.clip(smooth * 1.5, 0, 1)
-    bgm = music.bgm_array(folder.name, total, 0.6, mood="quiz")
+    bgm = music.bgm_array(folder, total, 0.6)
     if bgm is None:
         bgm = make_bgm(total + 0.5) * 0.5
     bgm = np.asarray(bgm)[:n]

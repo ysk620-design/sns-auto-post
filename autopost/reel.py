@@ -130,7 +130,7 @@ def hook_frame(data: dict, title: str, theme: dict, font_path: str, out: Path) -
     img.save(out)
 
 
-def _bgm(total: float, out: Path, volume: float = 0.5, key: str = "") -> bool:
+def _bgm(total: float, out: Path, volume: float = 0.5, folder: Path | None = None) -> bool:
     """BGMを書き出す。フリー音源（music.py）があればそれを、無ければ自作のBGMを使う。numpy などが無ければ無音にする。"""
     try:
         import numpy as np
@@ -142,7 +142,7 @@ def _bgm(total: float, out: Path, volume: float = 0.5, key: str = "") -> bool:
     from . import music
 
     # フリー音源は音量をそろえてある（-16 LUFS）ので、自作のBGMより少し大きめにする
-    mix = music.bgm_array(key, total, min(1.0, volume * 1.8), mood="bright") if key else None
+    mix = music.bgm_array(folder, total, min(1.0, volume * 1.8)) if folder else None
     if mix is None:
         mix = make_bgm(total)[: int(SR * total)] * volume
     mix = mix[: int(SR * total)]
@@ -194,7 +194,7 @@ def make_reel(folder: Path, title: str, subtitle: str, theme: dict, out_path: Pa
         args = [ffmpeg_exe(), "-y", "-loglevel", "error"]
         for frame, dur in zip(frames, durs):
             args += ["-loop", "1", "-t", str(dur), "-i", str(frame)]
-        if _bgm(total + 0.5, music, key=Path(folder).name):
+        if _bgm(total + 0.5, music, folder=Path(folder)):
             args += ["-i", str(music)]
         else:
             args += ["-f", "lavfi", "-t", "120", "-i", "anullsrc=r=44100:cl=stereo"]
@@ -342,7 +342,7 @@ def make_still_reel(image: Path, out_path: Path, seconds: float = STILL_SECONDS,
         seconds += FOLLOW_SECONDS  # 表を読む時間を削らないように、保存の帯の分だけ長くする
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        bgm = music.bgm_array(Path(image).parent.name, seconds, 1.0, mood="bright")
+        bgm = music.bgm_array(Path(image).parent, seconds, 1.0)
         if bgm is None:
             bgm = make_bgm(seconds + 0.5)[: int(SR * seconds)] * 0.45
         bgm = bgm[: int(SR * seconds)]
