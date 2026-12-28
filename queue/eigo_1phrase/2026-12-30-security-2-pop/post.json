@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：帰りの保安検査で通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜帰りの空港の保安検査",
+      "bubble": "ジャムも\n液体です",
+      "title": "おみやげのジャムは<span class=\"hl\">液体</span>扱い<br>帰りの保安検査の英語9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "おみやげのジャム",
+          "ng": "This is souvenir, OK?",
+          "right": "Is this jam OK to carry on?",
+          "right_sub": "イズ ディス ジャム オウケイ トゥ キャリー オン",
+          "icon": "a small jar of jam in a clear plastic bag"
+        },
+        {
+          "left": "ベルトも外す？",
+          "ng": "Belt also?",
+          "right": "Should I take off my belt?",
+          "right_sub": "シュダイ テイク オフ マイ ベルト",
+          "icon": "a belt in an airport security tray"
+        },
+        {
+          "left": "ポケットは空です",
+          "ng": "Pocket is nothing.",
+          "right": "My pockets are empty.",
+          "right_sub": "マイ ポケッツ アー エンプティ",
+          "icon": "empty trouser pockets turned out"
+        },
+        {
+          "left": "免税のお酒です",
+          "ng": "This is duty free.",
+          "right": "It's a sealed duty-free bag.",
+          "right_sub": "イッツ ア シールド デューティフリー バッグ",
+          "icon": "a sealed duty-free shopping bag with a bottle"
+        },
+        {
+          "left": "もう1回通る？",
+          "ng": "Again pass?",
+          "right": "Should I walk through again?",
+          "right_sub": "シュダイ ウォーク スルー アゲイン",
+          "icon": "a walk-through metal detector gate"
+        },
+        {
+          "left": "なんで鳴ったの？",
+          "ng": "Why beep?",
+          "right": "What set it off?",
+          "right_sub": "ワット セット イット オフ",
+          "icon": "a security gate with a red warning light"
+        },
+        {
+          "left": "荷物を開ける？",
+          "ng": "Open my bag?",
+          "right": "Do you need to check my bag?",
+          "right_sub": "ドゥ ユー ニード トゥ チェック マイ バッグ",
+          "icon": "an open suitcase on a security table"
+        },
+        {
+          "left": "捨てなきゃだめ？",
+          "ng": "Must I throw?",
+          "right": "Do I have to toss this?",
+          "right_sub": "ドゥ アイ ハフ トゥ トス ディス",
+          "icon": "a water bottle next to a trash bin at an airport"
+        },
+        {
+          "left": "赤ちゃんのミルク",
+          "ng": "Baby milk is OK?",
+          "right": "Is baby formula OK?",
+          "right_sub": "イズ ベイビー フォーミュラ オウケイ",
+          "icon": "a baby bottle and formula in a tray"
+        }
+      ],
+      "note": "※読みは目安です。持ち込みのきまりは空港・国によって違います",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "没収されたことある？",
+      "bg": "A bright airport security checkpoint with trays and big windows"
+    }
+  ],
+  "caption": "帰りの空港で、おみやげのジャムを没収された…は本当によくある話。ジャムやはちみつ、チーズのペーストは、手荷物では液体と同じ扱いです。\n帰りの保安検査で、つい直訳しがちな英語をまとめました。9つのうち、いくつ言えた？\n\n✕ This is souvenir, OK? → ○ Is this jam OK to carry on?（このジャム、持ち込める？）\n✕ Why beep? → ○ What set it off?（なんで鳴ったの？）\n✕ Must I throw? → ○ Do I have to toss this?（捨てなきゃだめ？）\n\n液体は1つ100ml以下で、透明の袋に入れるのが基本。迷ったら、預ける荷物に入れておくのがいちばん安全です。\n\n💬 没収されたことある？コメントで\n📤 年末年始に海外から帰る友だちに送ってあげて\n📌 保存して帰りの空港で使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#空港英語",
+    "#旅行英語",
+    "#海外旅行",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【早期警告の打ち手】英語の12月末の見込みが3日続けて目標を下回ったので、当たった型の1つ（12/20「空港の保安検査で通じない英語」）の第2弾を、帰国の多い12/30の7時に。もとの12/30 7時（セール）は1/6 7時へ移動。第1弾（液体・PC・靴・モバイルバッテリー・ボディチェック・金属・持ち込み・トレー・搭乗）と重ならない場面だけ。ジャムなどのペースト状のものは国際線の手荷物では液体扱い（100ml以下の容器・透明の袋）が一般的。国や空港で細かい決まりが違うので、画像の注に一言入れた。免税のお酒は封をした袋（STEBs）なら持ち込める空港が多いが、乗り継ぎで止められることもある。数字・制度の話は100mlの一般的な決まりだけ"
+}
