@@ -23,6 +23,13 @@
           "icon": "a cute character crossing legs and sweating"
         },
         {
+          "left": "入ってます！",
+          "ng": "I'm in!",
+          "right": "Someone's in here!",
+          "right_sub": "サムワンズ イン ヒア",
+          "icon": "a hand knocking on a closed door"
+        },
+        {
           "left": "トイレ貸して",
           "ng": "Can I borrow your toilet?",
           "right": "Can I use your bathroom?",
@@ -35,13 +42,6 @@
           "right": "Where's the restroom?",
           "right_sub": "ウェアズ ザ レストルーム",
           "icon": "a restroom door with a simple figure"
-        },
-        {
-          "left": "入ってます！",
-          "ng": "I'm in!",
-          "right": "Someone's in here!",
-          "right_sub": "サムワンズ イン ヒア",
-          "icon": "a hand knocking on a closed door"
         },
         {
           "left": "紙がない",

@@ -14,56 +14,47 @@
       "tiles": [
         {
           "label": "（電話）話し中",
-          "a": "米 busy",
-          "b": "英 engaged",
+          "b": "米 busy<br>英 engaged",
           "icon": "an office phone off the hook"
         },
         {
           "label": "クビになる",
-          "a": "米 get fired",
-          "b": "英 get sacked",
+          "b": "米 get fired<br>英 get sacked",
           "icon": "a person carrying a cardboard box from an office"
         },
         {
           "label": "履歴書",
-          "a": "米 résumé",
-          "b": "英 CV",
+          "b": "米 résumé<br>英 CV",
           "icon": "a paper with a photo placeholder and lines"
         },
         {
           "label": "手帳",
-          "a": "米 planner",
-          "b": "英 diary",
+          "b": "米 planner<br>英 diary",
           "icon": "a leather pocket planner with a pen"
         },
         {
           "label": "昇給",
-          "a": "米 a raise",
-          "b": "英 a pay rise",
+          "b": "米 a raise<br>英 a pay rise",
           "icon": "a stack of coins going up"
         },
         {
           "label": "有給休暇",
-          "a": "米 PTO",
-          "b": "英 annual leave",
+          "b": "米 PTO<br>英 annual leave",
           "icon": "a beach chair next to a laptop"
         },
         {
           "label": "2週間",
-          "a": "米 two weeks",
-          "b": "英 a fortnight",
+          "b": "米 two weeks<br>英 a fortnight",
           "icon": "a calendar with two rows highlighted"
         },
         {
           "label": "郵便番号",
-          "a": "米 ZIP code",
-          "b": "英 postcode",
+          "b": "米 ZIP code<br>英 postcode",
           "icon": "an envelope with a stamp"
         },
         {
           "label": "ピリオド（.）",
-          "a": "米 period",
-          "b": "英 full stop",
+          "b": "米 period<br>英 full stop",
           "icon": "a pencil drawing one black dot"
         }
       ],

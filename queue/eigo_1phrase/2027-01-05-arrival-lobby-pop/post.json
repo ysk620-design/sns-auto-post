@@ -37,11 +37,11 @@
           "icon": "a blue suitcase on a conveyor belt"
         },
         {
-          "left": "カートはどこ？",
-          "ng": "Where is baggage car?",
-          "right": "Where are the carts?",
-          "right_sub": "ウェア アー ザ カーツ",
-          "icon": "an airport luggage cart"
+          "left": "荷物が壊れてる！",
+          "ng": "My bag is break!",
+          "right": "My suitcase is damaged.",
+          "right_sub": "マイ スーツケイス イズ ダミッジド",
+          "icon": "a suitcase with a big crack"
         },
         {
           "left": "今着いたよ（電話で）",
@@ -72,7 +72,7 @@
           "icon": "a taxi and a bus outside an airport"
         },
         {
-          "left": "いちばん安い行き方は？",
+          "left": "一番安い行き方は？",
           "ng": "Cheap way please.",
           "right": "What's the cheapest way?",
           "right_sub": "ワッツ ザ チーペスト ウェイ",

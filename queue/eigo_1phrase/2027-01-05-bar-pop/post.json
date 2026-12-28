@@ -72,7 +72,7 @@
           "icon": "a credit card on a bar counter"
         },
         {
-          "left": "ラストオーダーですか？",
+          "left": "ラストオーダー？",
           "ng": "Is it last order?",
           "right": "Is it last call?",
           "right_sub": "イズィット ラスト コール",

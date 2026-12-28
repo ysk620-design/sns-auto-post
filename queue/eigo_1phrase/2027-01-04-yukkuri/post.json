@@ -7,7 +7,7 @@
   "slides": [
     {
       "layout": "cover",
-      "top": "「お正月はゆっくりした」を",
+      "top": "「お正月は<br>ゆっくりした」を",
       "ng": "I was slow.",
       "bottom": "って言ってない？",
       "sub": "I was slow. は<b>「私はのろまでした」</b>。<br>「ゆっくり」の英語は<span class=\"hl\">場面で6つ</span>"
@@ -47,7 +47,8 @@
           "Make yourself at home.",
           "（家で）ゆっくりしていってね"
         ]
-      ]
+      ],
+      "note": "仕事始めの同僚には Take it easy!（無理しないでね）も使えます。"
     },
     {
       "layout": "cards",
@@ -73,19 +74,19 @@
           "I took it easy."
         ],
         [
-          "休みはゆっくりできた",
+          "休めた",
           "I had a relaxing break."
         ],
         [
-          "ゆっくり休んでね",
+          "休んでね",
           "Get some rest."
         ],
         [
-          "ゆっくりしていってね",
+          "くつろいでね",
           "Make yourself at home."
         ],
         [
-          "ゆっくりでいいよ",
+          "急がないで",
           "Take your time."
         ],
         [
