@@ -9,7 +9,7 @@
       "layout": "tiles",
       "kicker": "保存版｜米と英 お金・買い物編",
       "bubble": "会計で\n迷わない",
-      "title": "「お会計」が違う？<br><span class=\"hl\">米と英</span>で違う英語 お金編",
+      "title": "「お会計」が違う？<br><span class=\"hl\">米と英</span>で違うお金の英語9選",
       "cols": 3,
       "tiles": [
         {
@@ -20,27 +20,27 @@
         {
           "label": "お札",
           "b": "米 bill<br>英 note",
-          "icon": "a few paper bills"
+          "icon": "a few green paper banknotes fanned out"
         },
         {
           "label": "ATM",
           "b": "米 ATM<br>英 cashpoint",
-          "icon": "a cash machine in a wall"
+          "icon": "a gray cash machine with a screen and a card slot"
         },
         {
           "label": "小切手",
           "b": "米 check<br>英 cheque",
-          "icon": "a blank cheque and a pen"
+          "icon": "a blank bank check with a fountain pen"
         },
         {
           "label": "ショッピングカート",
           "b": "米 cart<br>英 trolley",
-          "icon": "a shopping cart"
+          "icon": "an empty metal shopping cart"
         },
         {
           "label": "行列に並ぶ",
           "b": "米 line<br>英 queue",
-          "icon": "people standing in a line"
+          "icon": "four cute people standing in a queue"
         },
         {
           "label": "レジ",
@@ -72,5 +72,5 @@
     "#アメリカ英語",
     "#旅行英語"
   ],
-  "review_notes": "【リールだけ・12/30 18時・tiles・米と英の違い お金・買い物編】12/15 米と英で違う英語（1階など）、12/21 食べ物、12/23 旅、12/25 日常と単語が重ならないか validate で確認。12/15 お会計の言いかえ（pop）に check が出ていた可能性あり。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。 12/28：画像でアメリカ英語に✕が付いて間違いに見えたので、米と英を並べて書く形に直した。"
+  "review_notes": "【リールだけ・12/30 18時・tiles・米と英の違い お金・買い物編】12/15 米と英で違う英語（1階など）、12/21 食べ物、12/23 旅、12/25 日常と単語が重ならないか validate で確認。12/15 お会計の言いかえ（pop）に check が出ていた可能性あり。【検証】plans/2026-12-27.md：7時は旅の帰り道の場面（入国審査は作らない）、12時台の4本目も旅の場面の pop、18時は和製英語・米英の tiles、21時は旅で困る場面の pop。題の形は先週と同じ「それ、〇〇<br>〇〇の言いかえ9選」でつかみを回した。 12/28：画像でアメリカ英語に✕が付いて間違いに見えたので、米と英を並べて書く形に直した。 絵と言葉がずれていたマス（お札・ATM・小切手・カート・行列）の絵も作り直した。"
 }
