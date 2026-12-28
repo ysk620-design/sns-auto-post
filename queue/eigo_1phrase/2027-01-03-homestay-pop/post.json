@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "1枚まとめ：ホームステイで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜ホームステイ・お泊まり",
+      "bubble": "直訳すると\n「私の面倒みて」",
+      "title": "「お世話になります」は<span class=\"hl\">英語にない</span><br>お泊まりの英語9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "お世話になります",
+          "ng": "Please take care of me.",
+          "right": "Thanks for letting me stay!",
+          "right_sub": "サンクス フォー レティン ミー ステイ",
+          "icon": "a happy guest with a suitcase at a front door"
+        },
+        {
+          "left": "靴は脱ぎますか？",
+          "ng": "Do I take off shoes?",
+          "right": "Shoes on or off?",
+          "right_sub": "シューズ オン オア オフ",
+          "icon": "a pair of sneakers on a doormat"
+        },
+        {
+          "left": "シャワー使っていい？",
+          "ng": "Can I borrow a shower?",
+          "right": "OK if I take a shower?",
+          "right_sub": "オウケイ イファイ テイカ シャワー",
+          "icon": "a shower head with water drops"
+        },
+        {
+          "left": "お腹いっぱい",
+          "ng": "I'm full stomach.",
+          "right": "I'm stuffed!",
+          "right_sub": "アイム スタッフト",
+          "icon": "a happy cute character patting a round belly"
+        },
+        {
+          "left": "手伝おうか？",
+          "ng": "I help you?",
+          "right": "Can I give you a hand?",
+          "right_sub": "キャナイ ギヴュー ア ハンド",
+          "icon": "two hands washing dishes together"
+        },
+        {
+          "left": "冷蔵庫、開けていい？",
+          "ng": "Open refrigerator OK?",
+          "right": "Mind if I open the fridge?",
+          "right_sub": "マインド イファイ オウプン ザ フリッジ",
+          "icon": "an open refrigerator with food"
+        },
+        {
+          "left": "洗濯してもいい？",
+          "ng": "Can I wash machine?",
+          "right": "Can I do some laundry?",
+          "right_sub": "キャナイ ドゥ サム ローンドリー",
+          "icon": "a washing machine with clothes"
+        },
+        {
+          "left": "帰りが遅くなります",
+          "ng": "I will late.",
+          "right": "I'll be home late.",
+          "right_sub": "アイル ビー ホウム レイト",
+          "icon": "a house at night with one lit window"
+        },
+        {
+          "left": "先に寝るね",
+          "ng": "I sleep first.",
+          "right": "I'm heading to bed.",
+          "right_sub": "アイム ヘディン トゥ ベッド",
+          "icon": "a cute character in pajamas holding a pillow"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "お泊まりで困ったことは？",
+      "bg": "A cozy family living room in America with a sofa and warm light"
+    }
+  ],
+  "caption": "ホームステイの初日、「お世話になります」を Please take care of me. と言うと「私の面倒をみてください」に。介護をお願いする人みたいに聞こえることも。\nお泊まりで使う英語をまとめました。9つのうち、いくつ言えた？\n\n✕ Please take care of me. → ○ Thanks for letting me stay!\n✕ I'm full stomach. → ○ I'm stuffed!（お腹いっぱい）\n✕ I sleep first. → ○ I'm heading to bed.（先に寝るね）\n\n英語に「お世話になります」とぴったり同じ言い方はありません。お礼に言いかえるのがコツ。Thanks for having me! も定番です。\n\n💬 いくつ言えたかコメントで\n📤 春休みに留学・ホームステイする人に送ってあげて\n📌 保存してお泊まりの前に見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行",
+    "#ホームステイ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・1/3 12時・pop・ホームステイ】12時の4本目（1/3まで続ける本人の決定）の最終回。12時は弱い枠なので、題は場面名より「お世話になります は英語にない」の驚きを先に出した。take care of me は「私の面倒をみて」の意味。12/6の回の Thanks for having me! と重ねず letting me stay に。数字・制度なし。"
+}

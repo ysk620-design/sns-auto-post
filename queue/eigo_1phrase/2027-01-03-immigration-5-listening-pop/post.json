@@ -1,0 +1,98 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：入国審査で聞かれる英語 聞き取り編",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜入国審査 聞かれる側",
+      "bubble": "⑨は\n勘違い注意！",
+      "title": "聞かれて<span class=\"hl\">固まる</span><br>入国審査の英語9選",
+      "head": [
+        "意味と答え方",
+        "聞かれる英語"
+      ],
+      "arrow": false,
+      "items": [
+        {
+          "left": "目的は？（定番）",
+          "left_sub": "答え→ I'm on vacation.",
+          "right": "Purpose of your visit?",
+          "right_sub": "パーパス オヴ ユア ヴィズィット",
+          "icon": "a world map with a magnifying glass"
+        },
+        {
+          "left": "何日いる？",
+          "left_sub": "答え→ Five days.",
+          "right": "How long are you staying?",
+          "right_sub": "ハウ ロング アーユー ステイイング",
+          "icon": "a calendar with several days circled"
+        },
+        {
+          "left": "どこに泊まる？",
+          "left_sub": "答え→ At the 〇〇 Hotel.",
+          "right": "Where will you be staying?",
+          "right_sub": "ウェア ウィル ユー ビー ステイイング",
+          "icon": "a hotel building with a bed icon"
+        },
+        {
+          "left": "お仕事は？",
+          "left_sub": "答え→ I'm a nurse.",
+          "right": "What do you do?",
+          "right_sub": "ワッ ドゥー ユー ドゥー",
+          "icon": "a cute character wearing a work uniform"
+        },
+        {
+          "left": "前にも来た？",
+          "left_sub": "答え→ No, first time.",
+          "right": "Have you been here before?",
+          "right_sub": "ハヴ ユー ビン ヒア ビフォー",
+          "icon": "a passport with colorful stamps"
+        },
+        {
+          "left": "一人で旅行？",
+          "left_sub": "答え→ With my family.",
+          "right": "Are you traveling alone?",
+          "right_sub": "アーユー トラヴェリング アロウン",
+          "icon": "a single traveler with a backpack"
+        },
+        {
+          "left": "食べ物ある？",
+          "left_sub": "答え→ Just some cookies.",
+          "right": "Any food in your bags?",
+          "right_sub": "エニー フード イン ユア バッグズ",
+          "icon": "an open suitcase with plain cookies and apples"
+        },
+        {
+          "left": "帰りはいつ？",
+          "left_sub": "答え→ On the tenth.",
+          "right": "When do you fly home?",
+          "right_sub": "ウェン ドゥー ユー フライ ホウム",
+          "icon": "an airplane flying toward a small house"
+        },
+        {
+          "left": "旅の目的は？",
+          "left_sub": "答え→ Sightseeing.",
+          "right": "What brings you here?",
+          "right_sub": "ワッ ブリングズ ユー ヒア",
+          "icon": "a friendly immigration officer at a counter"
+        }
+      ],
+      "note": "※読みは目安です。食べ物は税関で聞かれることも。質問は国や人で変わります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "何問わかった？",
+      "bg": "A bright airport immigration hall with counters and big windows"
+    }
+  ],
+  "caption": "入国審査で What brings you here? と聞かれて「え、何を持ってきたか？」と固まる人へ。\nこれは「旅の目的は？」。答えは Sightseeing. の一言で大丈夫です。\n\n入国審査・税関で聞かれやすい英語を、答え方とセットでまとめました。9つのうち、いくつ意味がわかった？\n\n・How long are you staying?（何日いる？）→ Five days.\n・What do you do?（お仕事は？）→ I'm a nurse.\n・Any food in your bags?（食べ物ある？）→ Just some cookies.\n\n答えは例です。自分の旅に合わせて、本当のことを短く答えればOK。食べ物の持ち込みは国ごとに決まりがあるので、行き先の公式情報で確認を。\n\n💬 9問中、何問わかった？数字だけでもコメントで\n📤 これから海外へ行く家族や友だちに送ってあげて\n📌 保存して次の旅行で使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#入国審査",
+    "#旅行英語",
+    "#海外旅行",
+    "#英語リスニング"
+  ],
+  "review_notes": "【当たり狙い】【試作】いつもの「自分が言う英語（✕直訳→自然）」を逆にして、「相手に言われる英語（聞き取り）→意味と答え方」の表にした。予想：入国審査は聞かれる側の不安がいちばん大きいので、同じ週の21時の pop より最初の3秒で離れる人が少なく、コメント（何問わかったか）が増えるはず。Geminiの指摘で、題を日本語にし、いちばん面白い What brings you here? を⑨に回した。外れたら、✕の直訳がある形に戻す。plans/2026-12-27.md の「1月の帰国の時期に、7時以外の枠で広い題材の⑤を1本」に沿う。①〜④は自分が言う英語で、今回は質問の側なので中身が違う。画像に「⑤」は出さない。質問の例は https://www.boundless.com/blog/common-questions-to-expect-when-entering-or-reentering-the-us （2026-12-28確認。目的・滞在日数・泊まる所・一人か・食べ物・職業・前に来たか・帰りの便）。言い回しは会話でよく使う短い形にした。"
+}

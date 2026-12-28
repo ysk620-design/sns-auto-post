@@ -1,0 +1,76 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：米と英で違う英語 仕事編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜米と英 仕事編",
+      "bubble": "仕事始めの日に\n知りたい",
+      "title": "イギリスの電話は<span class=\"hl\">婚約中</span>!?<br>米と英で違う仕事の英語9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "（電話）話し中",
+          "b": "米 busy<br>英 engaged",
+          "icon": "an office phone off the hook"
+        },
+        {
+          "label": "クビになる",
+          "b": "米 get fired<br>英 get sacked",
+          "icon": "a person carrying a cardboard box from an office"
+        },
+        {
+          "label": "履歴書",
+          "b": "米 résumé<br>英 CV",
+          "icon": "a paper with a photo placeholder and lines"
+        },
+        {
+          "label": "手帳",
+          "b": "米 planner<br>英 diary",
+          "icon": "a leather pocket planner with a pen"
+        },
+        {
+          "label": "昇給",
+          "b": "米 a raise<br>英 a pay rise",
+          "icon": "a stack of coins going up"
+        },
+        {
+          "label": "有給休暇",
+          "b": "米 PTO<br>英 annual leave",
+          "icon": "a beach chair next to a laptop"
+        },
+        {
+          "label": "2週間",
+          "b": "米 two weeks<br>英 a fortnight",
+          "icon": "a calendar with two rows highlighted"
+        },
+        {
+          "label": "郵便番号",
+          "b": "米 ZIP code<br>英 postcode",
+          "icon": "an envelope with a stamp"
+        },
+        {
+          "label": "ピリオド（.）",
+          "b": "米 period<br>英 full stop",
+          "icon": "a pencil drawing one black dot"
+        }
+      ],
+      "note": "※地域や人によって違います。通じる場面もあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A modern London office with big windows and city view"
+    }
+  ],
+  "caption": "イギリスで電話が「話し中」は engaged。「婚約中」と同じ単語です。アメリカなら busy。\n仕事の英語は、アメリカとイギリスでこんなに違います。9つのうち、いくつ知ってた？\n\nクビになるは米 get fired、英 get sacked。\n有給は米 PTO（paid time off の略）、英 annual leave。\n手帳は米 planner、英 diary。英語の diary は「日記」だけではありません。\n\nイギリスの公衆トイレのドアに engaged とあったら「使用中」。婚約中ではないので、ノックしないで大丈夫です。\n\n💬 いくつ知ってたかコメントで\n📤 今日から仕事始めの人に送ってあげて\n📌 保存して仕事の休けい中に見返そう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#米英の違い",
+    "#イギリス英語",
+    "#ビジネス英語",
+    "#英単語"
+  ],
+  "review_notes": "【リールだけ・1/4 18時・tiles・米と英の違い 仕事編】仕事始めの日に合わせた。engaged の「話し中」「（トイレが）使用中」はイギリス英語：https://www.oxfordlearnersdictionaries.com/definition/english/engaged （2026-12-28確認）。イギリスでも get fired は通じる。"
+}
