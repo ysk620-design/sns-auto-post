@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-05",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：和製英語 人の呼び方編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜和製英語 人の呼び方編",
+      "bubble": "あの人のこと\n英語で言える？",
+      "title": "「彼はベテランです」が<br><span class=\"hl\">元軍人です</span>!? 和製英語9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "ベテラン",
+          "a": "veteran＝元軍人",
+          "b": "◯ a seasoned pro",
+          "icon": "a confident craftsman with folded arms"
+        },
+        {
+          "label": "ムードメーカー",
+          "a": "英語には無い言葉",
+          "b": "◯ the life of the party",
+          "icon": "a cheerful character making friends laugh"
+        },
+        {
+          "label": "マザコン",
+          "a": "con＝詐欺",
+          "b": "◯ a mama's boy",
+          "icon": "a grown man hugging his mother"
+        },
+        {
+          "label": "クレーマー",
+          "a": "claim＝主張する",
+          "b": "◯ a difficult customer",
+          "icon": "an angry customer at a counter"
+        },
+        {
+          "label": "ワンマン社長",
+          "a": "one man＝男1人",
+          "b": "◯ a controlling boss",
+          "icon": "a bossy boss pointing with a finger"
+        },
+        {
+          "label": "カメラマン",
+          "a": "動画を撮る人",
+          "b": "◯ a photographer",
+          "icon": "a photographer holding a camera"
+        },
+        {
+          "label": "フリーター",
+          "a": "日本の造語",
+          "b": "◯ a part-timer",
+          "icon": "a young worker wearing an apron"
+        },
+        {
+          "label": "タレント",
+          "a": "talent＝才能",
+          "b": "◯ a TV personality",
+          "icon": "a smiling person on a TV screen"
+        },
+        {
+          "label": "ガードマン",
+          "a": "man は付けない",
+          "b": "◯ a security guard",
+          "icon": "a security guard in uniform"
+        }
+      ],
+      "note": "※地域や人によって違います。通じる場面もあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A lively office with colleagues chatting in warm light"
+    }
+  ],
+  "caption": "「彼はベテランです」を He's a veteran. と言うと、アメリカではまず「元軍人」だと思われます。\n経験豊富な人は a seasoned pro や He's very experienced. が安全（a veteran teacher のように、仕事を付ければ「経験豊富な」になります）。\n\n人の呼び方にも、和製英語がたくさん。9つのうち、いくつ知ってた？\n\nムードメーカーは the life of the party（場を盛り上げる人）。\nマザコンは a mama's boy。\nカメラマンは、写真を撮る人なら a photographer。cameraman は映画やテレビの撮影の人です。\n\n💬 まわりにいるムードメーカー、どんな人？コメントで\n📤 いつも場を明るくしてくれる「the life of the party」な人に送ってあげて\n📌 保存して職場で使ってみよう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#英単語",
+    "#職場",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【リールだけ・1/5 18時・tiles・和製英語 人の呼び方編】「あの人のことだ」と送りたくなる題材。veteran は a veteran teacher のように職業を付ければ「経験豊富な」の意味でも使うので、キャプションは「アメリカではまず」と書いた。過去の「OL」「マイペース」「ペーパードライバー」とは重ねていない。"
+}

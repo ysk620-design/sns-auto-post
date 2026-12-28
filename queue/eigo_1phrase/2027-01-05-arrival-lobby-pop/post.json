@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-05",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：空港の到着で通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜空港に着いたら",
+      "bubble": "強く言うと\n気まずい！",
+      "title": "「私のバッグ！」が<span class=\"hl\">泥棒扱い</span>!?<br>空港到着の英語9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "それ、私のバッグかも",
+          "ng": "It's my bag!",
+          "right": "I think that's my bag.",
+          "right_sub": "アイ スィンク ザッツ マイ バッグ",
+          "icon": "two identical suitcases side by side"
+        },
+        {
+          "left": "何番の台ですか？",
+          "ng": "What number lane?",
+          "right": "Which carousel is it?",
+          "right_sub": "ウィッチ キャラセル イズィット",
+          "icon": "an airport baggage carousel with suitcases"
+        },
+        {
+          "left": "あの青いの取って",
+          "ng": "Take that blue.",
+          "right": "Can you grab the blue one?",
+          "right_sub": "キャニュー グラブ ザ ブルー ワン",
+          "icon": "a blue suitcase on a conveyor belt"
+        },
+        {
+          "left": "カートはどこ？",
+          "ng": "Where is baggage car?",
+          "right": "Where are the carts?",
+          "right_sub": "ウェア アー ザ カーツ",
+          "icon": "an airport luggage cart"
+        },
+        {
+          "left": "今着いたよ（電話で）",
+          "ng": "I arrived now.",
+          "right": "I just landed!",
+          "right_sub": "アイ ジャスト ランディド",
+          "icon": "a happy character calling with a phone at an airport"
+        },
+        {
+          "left": "（名札を見て）私です",
+          "ng": "I'm that name.",
+          "right": "That's me!",
+          "right_sub": "ザッツ ミー",
+          "icon": "a driver holding a blank name board"
+        },
+        {
+          "left": "迎えが来てない",
+          "ng": "My pick up no come.",
+          "right": "My ride isn't here yet.",
+          "right_sub": "マイ ライド イズント ヒア イェット",
+          "icon": "a traveler waiting alone on a suitcase"
+        },
+        {
+          "left": "街までいくら？",
+          "ng": "City how much?",
+          "right": "How much is it to downtown?",
+          "right_sub": "ハウ マッチ イズィット トゥ ダウンタウン",
+          "icon": "a taxi and a bus outside an airport"
+        },
+        {
+          "left": "いちばん安い行き方は？",
+          "ng": "Cheap way please.",
+          "right": "What's the cheapest way?",
+          "right_sub": "ワッツ ザ チーペスト ウェイ",
+          "icon": "a piggy bank next to a small train"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "荷物、間違えたことある？",
+      "bg": "A bright airport baggage claim hall with carousels and big windows"
+    }
+  ],
+  "caption": "空港で自分とそっくりのスーツケースを持っていく人が…！\nIt's my bag! と強く言うと、相手を泥棒扱いしているように聞こえることも。\nI think that's my bag.（それ、私のかもしれません）なら角が立ちません。\n\n飛行機を降りてから街に出るまでの英語をまとめました。9つのうち、いくつ言えた？\n\n✕ What number lane? → ○ Which carousel is it?（何番の台ですか？）\n✕ I arrived now. → ○ I just landed!（今着いたよ）\n\n目印になるベルトやステッカーを付けておくと、取り違えも防げます。\n\n💬 荷物を間違えたこと・間違えられたこと、ある？コメントで\n📤 次に海外へ行く友だちに送ってあげて\n📌 保存して次の旅行で使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行",
+    "#空港英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・1/5 7時・pop・空港に着いてから街まで】7時は空港の場面が届くので、まだ扱っていない「到着ロビー」。ロストバゲージ（12/13）・タクシー（12/14）・バス（12/28）とは、取り違え・台の番号・迎え・行き方の比べ方で分けた。It's my bag! は文法的には正しい（言い方が強い）ので、キャプションに「強く言うと」と書いた。"
+}

@@ -1,0 +1,85 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：和製英語 遊園地編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "保存版｜和製英語 遊園地編",
+      "bubble": "冬休み最後の\nおでかけに",
+      "title": "「フリーパス」が<span class=\"hl\">タダ券</span>!?<br>遊園地の英語9選",
+      "cols": 3,
+      "tiles": [
+        {
+          "label": "フリーパス",
+          "a": "free pass＝タダ券",
+          "b": "◯ an all-day pass",
+          "icon": "a wristband ticket"
+        },
+        {
+          "label": "ジェットコースター",
+          "a": "jet＝ジェット機",
+          "b": "◯ a roller coaster",
+          "icon": "a roller coaster with a big loop"
+        },
+        {
+          "label": "観覧車",
+          "a": "直訳しても？",
+          "b": "◯ a Ferris wheel",
+          "icon": "a colorful ferris wheel"
+        },
+        {
+          "label": "お化け屋敷",
+          "a": "ghost house＝？",
+          "b": "◯ a haunted house",
+          "icon": "a spooky haunted house"
+        },
+        {
+          "label": "コーヒーカップ",
+          "a": "coffee cup＝食器",
+          "b": "◯ the teacups",
+          "icon": "a spinning teacup ride"
+        },
+        {
+          "label": "絶叫マシン",
+          "a": "scream＝叫び",
+          "b": "◯ a thrill ride",
+          "icon": "a tall drop tower ride"
+        },
+        {
+          "label": "バイキング",
+          "a": "Viking＝北欧の海賊",
+          "b": "◯ a pirate ship ride",
+          "icon": "a swinging pirate ship ride"
+        },
+        {
+          "label": "年パス",
+          "a": "year pass＝？",
+          "b": "◯ an annual pass",
+          "icon": "a plastic pass card on a neck strap"
+        },
+        {
+          "label": "メリーゴーランド",
+          "a": "ランド→ラウンド",
+          "b": "◯ a merry-go-round",
+          "icon": "a merry-go-round with horses"
+        }
+      ],
+      "note": "※地域や人によって違います。通じる場面もあります",
+      "ask": "いくつ知ってた？",
+      "follow": "フォローで、そのまま通じる英語を毎日1枚",
+      "bg": "A bright amusement park with a ferris wheel under a blue sky"
+    }
+  ],
+  "caption": "遊園地で「フリーパスください」を A free pass, please. と言うと「タダ券ください」に聞こえることが。\n一日乗り放題は an all-day pass です。\n遊園地には、そのまま言うと通じにくい言葉がたくさん。9つのうち、いくつ知ってた？\n\nジェットコースターは a roller coaster。\nメリーゴーランドは a merry-go-round。「ランド」ではなく「ラウンド」です（a carousel とも言います）。\n\n「絶叫系、好き？」は Do you like thrill rides?\n\n💬 絶叫系は好き？苦手？コメントで\n📤 一緒に遊園地へ行きたい人に送ってあげて\n📌 保存して遊園地で使ってみよう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#和製英語",
+    "#遊園地",
+    "#英単語",
+    "#ネイティブ英語"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・1/3 18時・tiles・和製英語 遊園地編】冬休み最後の日曜。家族・友だちに送りやすい広い題材。特定のテーマパーク名は出さない。バイキング（食べ放題）は11/20の buffet と別の意味（乗り物）。"
+}

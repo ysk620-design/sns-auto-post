@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：エレベーターで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜ホテルのエレベーター",
+      "bubble": "無言で\n気まずい人へ",
+      "title": "「降ります」が<span class=\"hl\">踊ります</span>!?<br>エレベーターの英語9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "降ります！",
+          "ng": "I get down!",
+          "right": "This is my floor!",
+          "right_sub": "ディス イズ マイ フロア",
+          "icon": "a cute character stepping out of an elevator"
+        },
+        {
+          "left": "上に行きますか？",
+          "ng": "Is this up?",
+          "right": "Going up?",
+          "right_sub": "ゴウイング アップ",
+          "icon": "an elevator button with an up arrow"
+        },
+        {
+          "left": "何階ですか？",
+          "ng": "What number?",
+          "right": "Which floor?",
+          "right_sub": "ウィッチ フロア",
+          "icon": "a finger pointing at elevator buttons"
+        },
+        {
+          "left": "5階お願いします",
+          "ng": "Push five.",
+          "right": "Five, please.",
+          "right_sub": "ファイヴ プリーズ",
+          "icon": "a glowing round elevator button"
+        },
+        {
+          "left": "待って、乗ります！",
+          "ng": "Wait! I ride!",
+          "right": "Hold the door, please!",
+          "right_sub": "ホウルド ザ ドア プリーズ",
+          "icon": "a hand holding an elevator door open"
+        },
+        {
+          "left": "お先にどうぞ",
+          "ng": "You go.",
+          "right": "After you.",
+          "right_sub": "アフター ユー",
+          "icon": "a polite character gesturing toward an elevator"
+        },
+        {
+          "left": "まだ乗れますか？",
+          "ng": "Can I ride?",
+          "right": "Room for one more?",
+          "right_sub": "ルーム フォー ワン モア",
+          "icon": "a crowded elevator with several cute characters"
+        },
+        {
+          "left": "次のに乗ります",
+          "ng": "I ride next.",
+          "right": "I'll get the next one.",
+          "right_sub": "アイル ゲッ ザ ネクスト ワン",
+          "icon": "a character waving at closing elevator doors"
+        },
+        {
+          "left": "カードキーがいる？",
+          "ng": "Key is need?",
+          "right": "Do I need my key card?",
+          "right_sub": "ドゥー アイ ニード マイ キー カード",
+          "icon": "a hotel key card near a sensor"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "無言派？話しかける派？",
+      "bg": "A luxury hotel elevator hall with golden doors"
+    }
+  ],
+  "caption": "海外のエレベーターで「降ります！」を I get down! と言っていませんか？\nget down は、くだけた会話だと「ノリノリで踊る・はしゃぐ」。急に踊り出す人だと思われるかも。\n\n正解は This is my floor!（ここ、私の階です）。前に Excuse me, を付けると道をあけてもらえます。\n\nホテルのエレベーターで使うひと言をまとめました。9つのうち、いくつ言えた？\n\n✕ You go. → ○ After you.（お先にどうぞ）\n✕ Wait! I ride! → ○ Hold the door, please!（待って、乗ります！）\n\nどれも短いので、そのまま覚えればすぐ使えます。\n\n💬 エレベーター、無言派？話しかける派？コメントで\n📤 海外出張や旅行に行く人に送ってあげて\n📌 保存して次の旅行で使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行",
+    "#ホテル英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・1/4 21時・pop・ホテルのエレベーター】ホテルの場面だが、過去の4回（トラブル・チェックイン・チェックアウト・忘れ物）とは別の場所。get down の「はしゃいで楽しむ・特に踊る」はくだけた意味として辞書にある：https://www.dictionary.com/browse/get-down （2026-12-28確認）。ふつうの意味は「降りる・かがむ」なので、キャプションは「思われるかも」とした。"
+}

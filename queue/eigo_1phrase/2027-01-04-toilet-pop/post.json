@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "1枚まとめ：トイレで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜海外のトイレ",
+      "bubble": "知らないと\nピンチ",
+      "title": "「漏れそう！」が<span class=\"hl\">水漏れ</span>!?<br>トイレの英語9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "漏れそう！",
+          "ng": "It's leaking!",
+          "right": "I really need the bathroom!",
+          "right_sub": "アイ リアリー ニード ザ バスルーム",
+          "icon": "a cute character crossing legs and sweating"
+        },
+        {
+          "left": "トイレ貸して",
+          "ng": "Can I borrow your toilet?",
+          "right": "Can I use your bathroom?",
+          "right_sub": "キャナイ ユーズ ユア バスルーム",
+          "icon": "a white toilet"
+        },
+        {
+          "left": "トイレどこ？（お店）",
+          "ng": "Where is toilet?",
+          "right": "Where's the restroom?",
+          "right_sub": "ウェアズ ザ レストルーム",
+          "icon": "a restroom door with a simple figure"
+        },
+        {
+          "left": "入ってます！",
+          "ng": "I'm in!",
+          "right": "Someone's in here!",
+          "right_sub": "サムワンズ イン ヒア",
+          "icon": "a hand knocking on a closed door"
+        },
+        {
+          "left": "紙がない",
+          "ng": "Paper is nothing.",
+          "right": "There's no toilet paper.",
+          "right_sub": "ゼアズ ノウ トイレッ ペイパー",
+          "icon": "an empty toilet paper roll"
+        },
+        {
+          "left": "鍵が閉まらない",
+          "ng": "Key can't close.",
+          "right": "The door won't lock.",
+          "right_sub": "ザ ドア ウォウント ロック",
+          "icon": "a broken door lock"
+        },
+        {
+          "left": "詰まっちゃった",
+          "ng": "Toilet is stopped.",
+          "right": "The toilet's clogged.",
+          "right_sub": "ザ トイレッツ クログド",
+          "icon": "a plunger next to a toilet"
+        },
+        {
+          "left": "使うのにお金いる？",
+          "ng": "Is toilet money?",
+          "right": "Do I have to pay?",
+          "right_sub": "ドゥー アイ ハフ トゥ ペイ",
+          "icon": "a few coins on an open palm"
+        },
+        {
+          "left": "お客さんだけ？",
+          "ng": "Only guest?",
+          "right": "Is it for customers only?",
+          "right_sub": "イズィット フォー カスタマーズ オウンリー",
+          "icon": "a cafe counter with a small key on a tag"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "海外のトイレで困った話は？",
+      "bg": "A bright clean public restroom hallway in a European city"
+    }
+  ],
+  "caption": "海外で「漏れそう！」を It's leaking! と言うと、水漏れの報告に聞こえます。\n言うなら I really need the bathroom!。\n\n海外のトイレで困る場面の英語をまとめました。9つのうち、いくつ言えた？\n\n✕ Can I borrow your toilet? → ○ Can I use your bathroom?（borrow は「借りて持っていく」感じ）\n✕ I'm in! → ○ Someone's in here!（「入ってます！」のつもりが、I'm in! だと「私も参加します！」）\n✕ Toilet is stopped. → ○ The toilet's clogged.（詰まっちゃった）\n\n海外では、有料のトイレや、お客さんしか使えないトイレも多いです。\n呼び方はアメリカで bathroom / restroom、イギリスで toilet / loo が自然です。\n\n💬 海外のトイレで困った話、コメントで教えて\n📤 トイレが近い友だちに送ってあげて。海外で本当に助かります\n📌 保存して次の旅行で使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行",
+    "#トイレ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・1/4 7時・pop・海外のトイレ】だれでも困る広い場面×笑える直訳。12/8のホテル（トイレが流れない）とは場面が違う（街のトイレ）。It's leaking. は「（水などが）漏れている」。borrow は持ち運べる物に使うのが基本で、toilet に使っても意味は伝わることが多いので、画像でもキャプションでも「通じない」とは言い切っていない。制度・金額なし。"
+}

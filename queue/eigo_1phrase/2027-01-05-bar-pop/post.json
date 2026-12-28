@@ -1,0 +1,97 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-05",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "1枚まとめ：バーで通じない英語",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜海外のバー",
+      "bubble": "ホテルのバーで\n固まる前に",
+      "title": "「ロックで」が<span class=\"hl\">石ください</span>!?<br>バーの英語9選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "ロックで",
+          "ng": "Rock, please.",
+          "right": "On the rocks, please.",
+          "right_sub": "オン ザ ロックス プリーズ",
+          "icon": "a glass of whisky with big ice cubes"
+        },
+        {
+          "left": "ストレートで",
+          "right": "Neat, please.",
+          "right_sub": "ニート プリーズ",
+          "icon": "a small glass of whisky without ice",
+          "left_sub": "straightで通じる店も"
+        },
+        {
+          "left": "水割りで",
+          "ng": "Water break, please.",
+          "right": "Whiskey and water, please.",
+          "right_sub": "ウィスキー アン ウォーター プリーズ",
+          "icon": "a glass of whisky and a water jug"
+        },
+        {
+          "left": "甘いのがいい",
+          "ng": "Sweet drink OK?",
+          "right": "Something sweet, please.",
+          "right_sub": "サムスィング スウィート プリーズ",
+          "icon": "a pink cocktail with a cherry"
+        },
+        {
+          "left": "弱めにして",
+          "ng": "Weak one.",
+          "right": "Not too strong, please.",
+          "right_sub": "ナッ トゥー ストロング プリーズ",
+          "icon": "a light colorful cocktail with a straw"
+        },
+        {
+          "left": "同じのをもう1杯",
+          "ng": "Same one more.",
+          "right": "Another one, please.",
+          "right_sub": "アナザー ワン プリーズ",
+          "icon": "two identical cocktail glasses"
+        },
+        {
+          "left": "おつまみある？",
+          "ng": "Do you have otsumami?",
+          "right": "Got any snacks?",
+          "right_sub": "ガッ エニー スナックス",
+          "icon": "a bowl of nuts on a bar counter"
+        },
+        {
+          "left": "会計は最後にまとめて",
+          "ng": "Pay last together.",
+          "right": "Can I start a tab?",
+          "right_sub": "キャナイ スタータ タブ",
+          "icon": "a credit card on a bar counter"
+        },
+        {
+          "left": "ラストオーダーですか？",
+          "ng": "Is it last order?",
+          "right": "Is it last call?",
+          "right_sub": "イズィット ラスト コール",
+          "icon": "a wall clock above a bar"
+        }
+      ],
+      "note": "※読みは目安です。お店や国によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "バーで最初の1杯は？",
+      "bg": "A stylish dimly lit hotel bar with bottles on shelves"
+    }
+  ],
+  "caption": "海外のバーで「ロックで」を Rock, please. と言うと、直訳は「石ください」。\n氷入りは On the rocks. と言います。the と s がポイントです。\n\n海外のバーで使うひと言をまとめました。9つのうち、いくつ言えた？\n\n水割りを Water break. と言うと「給水休憩」に。\nストレートは Neat.（氷も水もなし）。straight で通じる店も多いですが、straight up と言うと「氷で冷やして、氷なしで出すカクテル」の意味になることがあります。\n会計を最後にまとめたいときは Can I start a tab?。カードを預ける店もあります。\nラストオーダーは、アメリカで last call、イギリスでは last orders。\n\nお酒は20歳から。海外は国や州で年齢が違い、身分証を見せることも多いです。\n\n💬 バーで最初の1杯は何を頼む？コメントで\n📤 お酒好きの友だちに送ってあげて\n📌 保存して次の旅行で使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#旅行英語",
+    "#海外旅行",
+    "#お酒好き",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【リールだけ・1/5 21時・pop・海外のバー】夜の時間に合う場面。12/5の飲み会（乾杯・飲み放題・二次会など）と12/15のお会計とは言い方を重ねていない。Straight でもウイスキーなら通じる店は多いので✕は付けず、キャプションで straight up との違いとして説明。"
+}
