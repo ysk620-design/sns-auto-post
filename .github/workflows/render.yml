@@ -96,7 +96,7 @@ jobs:
             python -m autopost.render examples --all
           elif [ "$TARGET" = "reel-test" ]; then
             mkdir -p out
-            for d in examples/*/; do python -m autopost.reel "$d" "out/$(basename "$d").mp4"; done
+            for d in examples/*/; do [ -e "$d/slide01.jpg" ] || continue; python -m autopost.reel "$d" "out/$(basename "$d").mp4"; done
           else
             python -m autopost.render queue $CHANGED
           fi

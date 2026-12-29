@@ -1,148 +1,283 @@
 {
-  "note": "リールのBGMに使うフリー音源の一覧。音楽ファイルはリポジトリに置かず、GitHub Actions が配布元からダウンロードしてキャッシュにだけ保存する（再配布の禁止を守るため）。曲を足すときは、配布元の利用規約（商用OK・クレジット不要・動画OK）を確認し、checked に確認日を書く。moods: bright（明るい・1枚まとめやカルーセルのリール）/ calm（落ち着いた・読み上げの後ろ）/ quiz（ワクワク・クイズ）。start（秒）を書かないと、曲の中で一番盛り上がる所を自動で選ぶ",
+  "note": "リールのBGMに使うフリー音源の一覧。音楽ファイルはリポジトリに置かず、GitHub Actions が配布元からダウンロードしてキャッシュにだけ保存する。曲を足すときは配布元の利用規約（商用OK・動画OK）を確認し、checked に確認日を書く。style: 曲の系統（styles の説明）。credit: 表記が必要な曲の1行。使ったリールのキャプションの最後に自動で入る。start: 使い始める秒。moods の calm は読み上げの後ろに優先して使う。accounts: アカウントごとに使う系統（書いていないアカウントは全曲から選ぶ）",
+  "styles": {
+    "jazz": "大人のジャズ（サックス・ビブラフォン）",
+    "lofi": "レコード風・深夜のラジオ",
+    "lounge": "ラウンジ",
+    "bossa": "ボサノバ",
+    "synth": "80年代シンセ",
+    "club": "夜のクラブ"
+  },
+  "accounts": {
+    "eigo_1phrase": [
+      "bossa",
+      "synth",
+      "lounge"
+    ],
+    "gensen_otoku": [
+      "lofi",
+      "lounge",
+      "bossa"
+    ],
+    "shigoto_no_sa": [
+      "jazz",
+      "lofi",
+      "synth"
+    ],
+    "guratto_test": [
+      "club",
+      "jazz"
+    ],
+    "iikae_ikuji": [
+      "bossa",
+      "lofi",
+      "lounge"
+    ],
+    "kaigai_hokkori": [
+      "lofi",
+      "lounge",
+      "jazz"
+    ],
+    "kabu_ko225": [
+      "jazz",
+      "lounge",
+      "club"
+    ]
+  },
   "sources": [
     {
-      "name": "甘茶の音楽工房",
-      "url": "https://amachamusic.chagasi.com/",
-      "terms": "https://amachamusic.chagasi.com/terms.html",
-      "checked": "2026-11-24",
-      "summary": "商用・個人利用OK、著作権表示（クレジット）は必須ではない、動画での利用OK、加工（フェード・テンポ変更など）OK。音源の販売・二次配布は禁止、直リンクでの使用は禁止（ダウンロードして使う）、使った作品のContent ID・JASRAC等への登録は禁止"
+      "name": "incompetech（Kevin MacLeod）",
+      "url": "https://incompetech.com/",
+      "terms": "https://incompetech.com/music/royalty-free/licenses/",
+      "checked": "2026-12-27",
+      "summary": "クリエイティブ・コモンズ 表示 4.0（CC BY 4.0）。商用・動画・加工OK。曲名・作者名・ライセンスの表記が必須（credit をキャプションに入れる）"
     }
   ],
   "tracks": [
     {
-      "id": "happytime",
-      "title": "ハッピータイム",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_happytime.html",
-      "url": "https://amachamusic.chagasi.com/mp3/happytime.mp3",
-      "moods": [
-        "bright"
-      ],
-      "genre": "ポップ（明るい）"
+      "id": "km-night-in-venice",
+      "title": "Night in Venice",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20in%20Venice.mp3",
+      "style": "jazz",
+      "start": 142.0,
+      "credit": "♪ BGM: “Night in Venice” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
     },
     {
-      "id": "lovelyflower",
-      "title": "ラブリーフラワー",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_lovelyflower.html",
-      "url": "https://amachamusic.chagasi.com/mp3/lovelyflower.mp3",
-      "moods": [
-        "bright"
-      ],
-      "genre": "ポップ（明るい）"
+      "id": "km-on-hold-for-you",
+      "title": "On Hold for You",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20Hold%20for%20You.mp3",
+      "style": "jazz",
+      "start": 166.0,
+      "credit": "♪ BGM: “On Hold for You” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
     },
     {
-      "id": "natsuironocampus",
-      "title": "夏色のキャンパス",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_natsuironocampus.html",
-      "url": "https://amachamusic.chagasi.com/mp3/natsuironocampus.mp3",
-      "moods": [
-        "bright"
-      ],
-      "genre": "ポップ（おしゃれ）"
+      "id": "km-spy-glass",
+      "title": "Spy Glass",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spy%20Glass.mp3",
+      "style": "jazz",
+      "start": 177.5,
+      "credit": "♪ BGM: “Spy Glass” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
     },
     {
-      "id": "wintercarnival",
-      "title": "ウィンター・カーニバル",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_wintercarnival.html",
-      "url": "https://amachamusic.chagasi.com/mp3/wintercarnival.mp3",
-      "moods": [
-        "bright"
-      ],
-      "genre": "イージーリスニング（明るい）"
-    },
-    {
-      "id": "picopicodisco",
-      "title": "ピコピコディスコ",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_picopicodisco.html",
-      "url": "https://amachamusic.chagasi.com/mp3/picopicodisco.mp3",
-      "moods": [
-        "bright",
-        "quiz"
-      ],
-      "genre": "テクノ・エレクトロ（明るい）"
-    },
-    {
-      "id": "fruitsparfait",
-      "title": "フルーツパフェ",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_fruitsparfait.html",
-      "url": "https://amachamusic.chagasi.com/mp3/fruitsparfait.mp3",
-      "moods": [
-        "bright",
-        "quiz"
-      ],
-      "genre": "テクノ・エレクトロ（コミカル）"
-    },
-    {
-      "id": "sanjinooyatsu",
-      "title": "3時のおやつ",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_sanjinooyatsu.html",
-      "url": "https://amachamusic.chagasi.com/mp3/sanjinooyatsu.mp3",
-      "moods": [
-        "quiz"
-      ],
-      "genre": "テクノ・エレクトロ（コミカル）"
-    },
-    {
-      "id": "retroparty",
-      "title": "レトロパーティー",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_retroparty.html",
-      "url": "https://amachamusic.chagasi.com/mp3/retroparty.mp3",
-      "moods": [
-        "quiz"
-      ],
-      "genre": "テクノ・エレクトロ（コミカル）"
-    },
-    {
-      "id": "ukiukilalala",
-      "title": "ウキウキららら",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_ukiukilalala.html",
-      "url": "https://amachamusic.chagasi.com/mp3/ukiukilalala.mp3",
-      "moods": [
-        "quiz"
-      ],
-      "genre": "イージーリスニング（コミカル）"
-    },
-    {
-      "id": "houkagonoyuzora",
-      "title": "放課後の夕空",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_houkagonoyuzora.html",
-      "url": "https://amachamusic.chagasi.com/mp3/houkagonoyuzora.mp3",
+      "id": "km-cool-vibes",
+      "title": "Cool Vibes",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cool%20Vibes.mp3",
+      "style": "jazz",
+      "start": 89.5,
+      "credit": "♪ BGM: “Cool Vibes” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）",
       "moods": [
         "calm"
-      ],
-      "genre": "ポップ（ほのぼの）"
+      ]
     },
     {
-      "id": "yuruyakanaasayake",
-      "title": "ゆるやかな朝焼け",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_yuruyakanaasayake.html",
-      "url": "https://amachamusic.chagasi.com/mp3/yuruyakanaasayake.mp3",
-      "moods": [
-        "calm"
-      ],
-      "genre": "イージーリスニング（ほのぼの）"
+      "id": "km-george-street-shuffle",
+      "title": "George Street Shuffle",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/George%20Street%20Shuffle.mp3",
+      "style": "jazz",
+      "start": 239.0,
+      "credit": "♪ BGM: “George Street Shuffle” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
     },
     {
-      "id": "houkagonoumibe",
-      "title": "放課後の海辺",
-      "artist": "甘茶の音楽工房",
-      "page": "https://amachamusic.chagasi.com/music_houkagonoumibe.html",
-      "url": "https://amachamusic.chagasi.com/mp3/houkagonoumibe.mp3",
+      "id": "km-study-and-relax",
+      "title": "Study And Relax",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Study%20And%20Relax.mp3",
+      "style": "lofi",
+      "start": 173.5,
+      "credit": "♪ BGM: “Study And Relax” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）",
       "moods": [
         "calm"
-      ],
-      "genre": "イージーリスニング（ほのぼの）"
+      ]
+    },
+    {
+      "id": "km-late-night-radio",
+      "title": "Late Night Radio",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Late%20Night%20Radio.mp3",
+      "style": "lofi",
+      "start": 104.0,
+      "credit": "♪ BGM: “Late Night Radio” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）",
+      "moods": [
+        "calm"
+      ]
+    },
+    {
+      "id": "km-past-sadness",
+      "title": "Past Sadness",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Past%20Sadness.mp3",
+      "style": "lofi",
+      "start": 120.0,
+      "credit": "♪ BGM: “Past Sadness” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）",
+      "moods": [
+        "calm"
+      ]
+    },
+    {
+      "id": "km-slow-jam",
+      "title": "Slow Jam",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Slow%20Jam.mp3",
+      "style": "lofi",
+      "start": 75.0,
+      "credit": "♪ BGM: “Slow Jam” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-smooth-lovin",
+      "title": "Smooth Lovin",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Smooth%20Lovin.mp3",
+      "style": "lofi",
+      "start": 220.5,
+      "credit": "♪ BGM: “Smooth Lovin” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-vibing-over-venus",
+      "title": "Vibing Over Venus",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Vibing%20Over%20Venus.mp3",
+      "style": "lounge",
+      "start": 290.5,
+      "credit": "♪ BGM: “Vibing Over Venus” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）",
+      "moods": [
+        "calm"
+      ]
+    },
+    {
+      "id": "km-ultralounge",
+      "title": "Ultralounge",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ultralounge.mp3",
+      "style": "lounge",
+      "start": 302.0,
+      "credit": "♪ BGM: “Ultralounge” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-eternity",
+      "title": "Eternity",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternity.mp3",
+      "style": "lounge",
+      "start": 5.0,
+      "credit": "♪ BGM: “Eternity” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）",
+      "moods": [
+        "calm"
+      ]
+    },
+    {
+      "id": "km-thief-in-the-night",
+      "title": "Thief in the Night",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thief%20in%20the%20Night.mp3",
+      "style": "lounge",
+      "start": 55.5,
+      "credit": "♪ BGM: “Thief in the Night” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-bossa-antigua",
+      "title": "Bossa Antigua",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bossa%20Antigua.mp3",
+      "style": "bossa",
+      "start": 43.0,
+      "credit": "♪ BGM: “Bossa Antigua” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-bossabossa",
+      "title": "BossaBossa",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/BossaBossa.mp3",
+      "style": "bossa",
+      "start": 49.0,
+      "credit": "♪ BGM: “BossaBossa” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-newer-wave",
+      "title": "Newer Wave",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Newer%20Wave.mp3",
+      "style": "synth",
+      "start": 134.0,
+      "credit": "♪ BGM: “Newer Wave” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-laser-groove",
+      "title": "Laser Groove",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Laser%20Groove.mp3",
+      "style": "synth",
+      "start": 53.5,
+      "credit": "♪ BGM: “Laser Groove” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-aerosol-of-my-love",
+      "title": "Aerosol of my Love",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aerosol%20of%20my%20Love.mp3",
+      "style": "synth",
+      "start": 114.0,
+      "credit": "♪ BGM: “Aerosol of my Love” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-limit-70",
+      "title": "Limit 70",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Limit%2070.mp3",
+      "style": "synth",
+      "start": 93.5,
+      "credit": "♪ BGM: “Limit 70” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-ethernight-club",
+      "title": "Ethernight Club",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ethernight%20Club.mp3",
+      "style": "club",
+      "start": 44.5,
+      "credit": "♪ BGM: “Ethernight Club” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-andreas-theme",
+      "title": "Andreas Theme",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Andreas%20Theme.mp3",
+      "style": "club",
+      "start": 102.5,
+      "credit": "♪ BGM: “Andreas Theme” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
+    },
+    {
+      "id": "km-on-the-ground",
+      "title": "On the Ground",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20the%20Ground.mp3",
+      "style": "club",
+      "start": 129.5,
+      "credit": "♪ BGM: “On the Ground” Kevin MacLeod (incompetech.com) / CC BY 4.0 creativecommons.org/licenses/by/4.0（抜粋）"
     }
   ]
 }

@@ -186,7 +186,8 @@ def publish_reel_only(cfg: dict, post: posts.Post, now, dry_run: bool = False) -
 
     client = Client(config.get_token(cfg), cfg["ig_user_id"])
     existing = next((m for m in client.recent_media() if m.get("media_type") in {"VIDEO", "REELS"}
-                     and (m.get("caption") or "").strip() == caption.strip()), None)
+                     and posts.same_caption(m.get("caption"), caption)), None)
+    caption = posts.with_bgm_credit(caption, post.folder)
     if existing:
         print(f"・{handle}: 同じリールがすでにInstagramにあるので、記録だけ更新します")
         reel_id = existing["id"]
@@ -379,7 +380,7 @@ def publish_one(cfg: dict, post: posts.Post, now, dry_run: bool = False) -> dict
     def already_posted(media_types: set[str], text: str = caption) -> dict | None:
         # 前回の実行で投稿だけ成功していた場合に、二重投稿しないための確認
         return next((m for m in recent if m.get("media_type") in media_types
-                     and (m.get("caption") or "").strip() == text.strip()), None)
+                     and posts.same_caption(m.get("caption"), text)), None)
 
     existing = already_posted({"CAROUSEL_ALBUM", "IMAGE"})
     if existing:
@@ -478,6 +479,7 @@ def publish_reel(client: Client, cfg: dict, post: posts.Post, caption: str, exis
         video = Path(tempfile.mkdtemp()) / "reel.mp4"
         reel.make_reel(post.folder, title, reel_cfg.get("subtitle", ""), cfg["theme"], video, post.data)
     share = bool(reel_cfg.get("share_to_feed", False))
+    caption = posts.with_bgm_credit(caption, post.folder)
     try:
         reel_id = client.publish_reel(video, caption, share)
     except InstagramError as e:
@@ -513,7 +515,7 @@ def publish_pending_reel(cfg: dict, folder: Path, now, dry_run: bool = False) ->
 
     client = Client(config.get_token(cfg), cfg["ig_user_id"])
     existing = next((m for m in client.recent_media() if m.get("media_type") in {"VIDEO", "REELS"}
-                     and (m.get("caption") or "").strip() == caption.strip()), None)
+                     and posts.same_caption(m.get("caption"), caption)), None)
     error = None
     try:
         info.update(publish_reel(client, cfg, post, caption, existing))

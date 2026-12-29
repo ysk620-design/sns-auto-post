@@ -3,7 +3,9 @@
 - 使う曲の一覧は music/tracks.json（曲名・配布ページ・ダウンロードURL・雰囲気・規約の確認日）。
   公開リポジトリなので、**音楽ファイルそのものは置かない**（多くのフリー音源は再配布が禁止のため）。
   GitHub Actions が配布元からダウンロードして、Actions のキャッシュ（~/.cache/music）にだけ保存する
-- 投稿ごとに曲を変える（投稿のフォルダ名から決まるので、作り直しても同じ曲になる）
+- アカウントごとに使う系統（style）を分け（tracks.json の accounts）、投稿ごとに曲を変える。
+  同じアカウントで直前に使った曲は避ける。同じ状態で作り直せば同じ曲になる
+- 使った曲は投稿フォルダの bgm.json に記録する。表記が必要な曲（credit）は、リールのキャプションの最後に自動で入る
 - 曲が無いとき（一覧が空・ダウンロードに失敗）は、これまでの自作のBGM（story/bgm.py）を使う
 
 曲を用意する:  python -m autopost.music download   （scripts/setup_music.sh から呼ばれる）
@@ -47,9 +49,34 @@ def available(mood: str | None = None) -> list[dict]:
     return out
 
 
-def pick(key: str, mood: str | None = None) -> dict | None:
-    """key（投稿のフォルダ名など）から曲を1つ選ぶ。同じ key なら同じ曲。"""
-    cands = available(mood)
+RECENT = 4  # 同じアカウントで、直前の何本と同じ曲を避けるか
+USED_FILE = "bgm.json"
+
+
+def styles_for(account: str) -> list[str]:
+    if not TRACKS_FILE.exists():
+        return []
+    return (json.loads(TRACKS_FILE.read_text(encoding="utf-8")).get("accounts") or {}).get(account) or []
+
+
+def recent_ids(account: str) -> set[str]:
+    """そのアカウントで最近投稿したリールの曲。"""
+    base = config.posted_dir(config.ROOT) / account
+    if not account or not base.is_dir():
+        return set()
+    files = sorted(base.glob(f"*/{USED_FILE}"), key=lambda p: p.parent.name)[-RECENT:]
+    return {json.loads(p.read_text(encoding="utf-8")).get("id") for p in files}
+
+
+def pick(key: str, mood: str | None = None, account: str = "") -> dict | None:
+    """key（投稿のフォルダ名など）から曲を1つ選ぶ。アカウントの系統の中から、最近使った曲を避けて選ぶ。"""
+    cands = available()
+    styles = styles_for(account)
+    cands = [t for t in cands if t.get("style") in styles] or cands
+    if mood:
+        cands = [t for t in cands if mood in (t.get("moods") or [])] or cands
+    used = recent_ids(account)
+    cands = [t for t in cands if t["id"] not in used] or cands
     if not cands:
         return None
     idx = int(hashlib.sha1(key.encode("utf-8")).hexdigest(), 16) % len(cands)
@@ -106,10 +133,22 @@ def render_wav(t: dict, seconds: float, out_wav: Path, volume: float = 0.5) -> P
     return out_wav
 
 
-def bgm_array(key: str, seconds: float, volume: float = 0.5, mood: str | None = None):
-    """BGM を numpy の配列（44100Hz・ステレオ・-1〜1）で返す。曲が無ければ None。"""
-    t = pick(key, mood)
+def credit(folder: Path) -> str:
+    """そのリールで使った曲の表記（いらない曲・記録なしは空）。"""
+    path = Path(folder) / USED_FILE
+    if not path.exists():
+        return ""
+    return str(json.loads(path.read_text(encoding="utf-8")).get("credit") or "")
+
+
+def bgm_array(folder: Path, seconds: float, volume: float = 0.5, mood: str | None = None):
+    """投稿フォルダのリールに使う BGM を numpy の配列（44100Hz・ステレオ・-1〜1）で返す。曲が無ければ None。
+    使った曲を、フォルダの bgm.json に記録する。"""
+    folder = Path(folder)
+    t = pick(folder.name, mood, account=folder.parent.name)
+    used = folder / USED_FILE
     if t is None:
+        used.unlink(missing_ok=True)
         return None
     import tempfile
 
@@ -122,6 +161,8 @@ def bgm_array(key: str, seconds: float, volume: float = 0.5, mood: str | None = 
     arr = data.astype(np.float32) / 32768.0
     if arr.ndim == 1:
         arr = np.stack([arr, arr], 1)
+    used.write_text(json.dumps({k: t[k] for k in ("id", "title", "artist", "credit") if k in t},
+                               ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"🎵 BGM: {t.get('title', t['id'])}")
     return arr * volume
 
@@ -137,7 +178,7 @@ def download(log=print) -> int:
             continue
         for attempt in range(3):
             try:
-                req = urllib.request.Request(t["url"], headers={"User-Agent": "Mozilla/5.0 (sns-auto-post BGM cache)"})
+                req = urllib.request.Request(t["url"], headers={"User-Agent": "Mozilla/5.0 (BGM cache)"})
                 with urllib.request.urlopen(req, timeout=60) as r:
                     body = r.read()
                 if len(body) < 50_000:

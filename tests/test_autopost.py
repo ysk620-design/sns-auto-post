@@ -582,6 +582,19 @@ class MusicTest(unittest.TestCase):
                 first = music.pick("2026-11-29-x")["id"]
                 self.assertEqual(music.pick("2026-11-29-x")["id"], first)
                 self.assertEqual(music.pick("x", mood="calm")["id"], "b")
+                # アカウントの系統から選ぶ。使った曲の表記は、リールのキャプションの最後に入る
+                music.TRACKS_FILE.write_text(json.dumps({"accounts": {"acc": ["jazz"]}, "tracks": [
+                    {"id": "a", "url": "https://example.com/a.mp3", "style": "synth"},
+                    {"id": "b", "url": "https://example.com/b.mp3", "style": "jazz"}]}), encoding="utf-8")
+                self.assertEqual({music.pick(str(i), account="acc")["id"] for i in range(9)}, {"b"})
+                folder = Path(tmp) / "acc" / "2026-12-28-x"
+                folder.mkdir(parents=True)
+                self.assertEqual(posts.with_bgm_credit("本文", folder), "本文")
+                (folder / music.USED_FILE).write_text(json.dumps({"id": "b", "credit": "♪ BGM: b"}), encoding="utf-8")
+                full = posts.with_bgm_credit("本文", folder)
+                self.assertEqual(full, "本文\n\n♪ BGM: b")
+                self.assertTrue(posts.same_caption(full, "本文"))
+                self.assertFalse(posts.same_caption("本文のつづき", "本文"))
             finally:
                 music.TRACKS_FILE = old_file
                 if old_env is None:
