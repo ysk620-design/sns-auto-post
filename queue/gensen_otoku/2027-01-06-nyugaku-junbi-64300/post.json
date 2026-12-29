@@ -1,0 +1,73 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-06",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "4月に入学する子の家、1月中の申請で6.4万円（就学援助の入学準備金）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "申請しないと0円 第23弾｜4月に入学する子",
+      "bubble": "1月で\n締切の市も",
+      "title": "入学準備の6.4万円<br><span class=\"hl\">申請しないと0円</span>",
+      "big_label": "4月に小学校へ入る子1人に（福岡市・京都市の例）",
+      "big": "64,300<small>円</small>",
+      "head": [
+        "4月に入学する子",
+        "もらえるお金・締切"
+      ],
+      "items": [
+        {
+          "left": "中学校に入る子",
+          "right": "81,000円",
+          "left_sub": "福岡市の例",
+          "icon": "a junior high school student in uniform"
+        },
+        {
+          "left": "小学校に入る子",
+          "right": "64,300円",
+          "left_sub": "福岡市・京都市の例",
+          "icon": "an elementary school child with a red school backpack"
+        },
+        {
+          "left": "対象になる家",
+          "right": "所得の基準あり",
+          "left_sub": "共働きでも入ることがある",
+          "icon": "a working mom with a laptop and a toddler"
+        },
+        {
+          "left": "1月が締切の市",
+          "right": "福岡市1/29・名古屋市1/31",
+          "left_sub": "名古屋市は小学校に入る子",
+          "icon": "a calendar with a red deadline mark"
+        },
+        {
+          "left": "お金が届くのは",
+          "right": "3月中",
+          "left_sub": "福岡市の例",
+          "icon": "a payslip envelope with coins"
+        },
+        {
+          "left": "今すぐ調べる言葉",
+          "right": "市の名前＋就学援助",
+          "left_sub": "締切後は、入学後の制度を",
+          "icon": "a smartphone showing a map with a pin"
+        }
+      ],
+      "note": "※就学援助の「入学前支給」。金額・締切・所得の基準は市区町村で違う（2026年12月時点）",
+      "bg": "a bright school classroom with colorful drawings on the wall",
+      "ask": "年長さん・小6いる？",
+      "follow": "申請しないと0円のお金を毎日1枚",
+      "arrow": false
+    }
+  ],
+  "caption": "4月に入学する子がいる家へ。ランドセルや制服の準備に使えるお金が、申請しないと0円のままです。\n「就学援助」の入学前支給といって、福岡市・京都市の例では小学校に入る子1人に64,300円、福岡市の中学校に入る子は81,000円。\n\n✅ 福岡市：1月4日〜1月29日（振込は3月中）\n✅ 名古屋市（小学校）：1月31日まで\n✅ 京都市：11月で締切。過ぎた市でも、入学後の就学援助を確認\n✅ 所得の基準は市区町村と家族の人数で変わる。「うちは無理」と決める前に一度見てみて\n\nやることは1つだけ。「（住んでいる市区町村の名前） 就学援助 入学前」で検索。\n\n⚠️ 金額・締切・対象は市区町村で違います（2026年12月時点の案内）。\n\n💬 今年入学する子いる？コメントで教えてね\n年長さん・小6の子がいる友だちにも送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#入学準備",
+    "#就学援助",
+    "#新一年生",
+    "#ランドセル",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "【当たり狙い】【比べる試し】1月第1週は8時と22時の題材を入れかえる（plans/2026-12-27.md）。8時に『申請しないと0円 第23弾』。【確認してほしい点】就学援助は11/26のまとめの1行だけで、入学前支給の金額・締切は初めてなので、マージ前に本人に確認。【根拠】福岡市 小64,300・中81,000・2027/1/4〜1/29 https://www.city.fukuoka.lg.jp/kyoiku-iinkai/gakkoshien/ed/syuugakuenzyo-nyuugakumaesikyuu.html ／京都市 64,300円・2026/11/17締切 https://www.city.kyoto.lg.jp/kyoiku/cmsfiles/contents/0000344/344327/R9osirase_nyuugakumae.pdf ／名古屋市 2027/1/31 23:59まで https://www.city.nagoya.jp/kodomo/schools/1034352/1016772/1051954.html （金額はページに記載なし）。確認日 2026-12-29。"
+}
