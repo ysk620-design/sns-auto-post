@@ -1,0 +1,50 @@
+{
+  "account": "guratto_test",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "冬休み最後の日、どの誘いに乗る？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "冬休み最後の日<br><span class=\"hl\">どの誘いに乗る？</span>",
+      "tag": "明日から仕事編",
+      "ask": "予定を全部消すのは何番？",
+      "items": [
+        {
+          "label": "「海、見に行こ」",
+          "art": "the man leaning on a parked car by a winter sea in the morning, wearing a coat, city clothes"
+        },
+        {
+          "label": "「映画だけ、うちで」",
+          "art": "a cozy living room with a warm lamp, a sofa with a blanket, popcorn bowl and a glowing screen, the woman in a sweater waving"
+        },
+        {
+          "label": "「明日、休めば？」",
+          "art": "the woman in a scarf tilting her head with a teasing smile at a cafe table"
+        },
+        {
+          "label": "「もう下にいる」",
+          "art": "seen from an apartment window, the man in a coat standing on the street below waving, morning light"
+        },
+        {
+          "label": "「朝ごはん作った」",
+          "art": "the man in a sweater and apron holding a plate of Japanese breakfast in a bright kitchen"
+        },
+        {
+          "label": "「宿題みせて」",
+          "art": "the man in a suit sitting desperately at a desk piled with blank paper and a laptop, comic expression"
+        }
+      ]
+    }
+  ],
+  "caption": "明日から仕事の人も多いはず。冬休み最後の日、好きな人からこの誘いが来たら？\n\n①を選んだ人：遠くへ連れ出されたい「逃避行」タイプ\n②を選んだ人：「だけ」を信じたことにする「確信犯」タイプ\n③を選んだ人：悪い誘いほど響く「共犯者」タイプ\n④を選んだ人：断るすき間がないと弱い「押しに負ける」タイプ\n⑤を選んだ人：胃袋から落ちる「いちばん幸せになれる」タイプ\n⑥を選んだ人：大人になっても頼られると断れない「面倒見がいい」タイプ\n\n今日、本当に誘いたい人へこの投稿を送ってみて。番号が返ってきたら、もう約束です。\n\n理性を試すテストを毎日3問（7時・19時・22時）出しています。次は19時「恋人の寝言」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#冬休み",
+    "#デート",
+    "#仕事始め"
+  ],
+  "review_notes": "診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}

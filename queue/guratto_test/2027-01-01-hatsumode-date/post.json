@@ -1,0 +1,50 @@
+{
+  "account": "guratto_test",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 19,
+  "title": "初詣デート、一番落ちるのは？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "初詣デート<br><span class=\"hl\">一番落ちるのは？</span>",
+      "tag": "元日の夜編",
+      "ask": "好きになるのは何番？",
+      "items": [
+        {
+          "label": "人混みで袖をつかむ",
+          "art": "close-up of a hand holding the sleeve of a winter coat in a crowded shrine approach with lanterns"
+        },
+        {
+          "label": "「願いごと、秘密」",
+          "art": "the woman in a scarf holding a finger to her lips with a playful smile in front of warm shrine lanterns"
+        },
+        {
+          "label": "凶を引いて<br>本気でへこむ",
+          "art": "the man in a coat holding a small blank paper fortune, looking comically crushed, shrine lanterns behind"
+        },
+        {
+          "label": "寒いねって<br>半歩近づく",
+          "art": "the man and the woman in winter coats standing close side by side, white breath in cold night air, lanterns"
+        },
+        {
+          "label": "お賽銭が全部5円玉",
+          "art": "close-up of an open hand full of brass coins with holes in front of a wooden shrine offering box"
+        },
+        {
+          "label": "願いごとが長い",
+          "art": "the woman praying with eyes tightly shut and hands together, the man beside her waiting with a puzzled smile"
+        }
+      ]
+    }
+  ],
+  "caption": "初詣デートの帰り道。いちばん好きになってしまうのは何番？\n\n①を選んだ人：守ってあげたくなる「頼られたい」タイプ\n②を選んだ人：気になって一日中考える「秘密に弱い」タイプ\n③を選んだ人：弱いところに落ちる「ギャップ」タイプ\n④を選んだ人：言葉より距離でわかる「半歩で十分」タイプ\n⑤を選んだ人：25円で「二重にご縁」まで気づいてくれる「細かさが好き」タイプ\n⑥を選んだ人：何を願ったのか自分だと信じている「幸せもの」タイプ\n\n初詣に一緒に行きたい人へ送ってみて。返ってきた番号を、当日さりげなくやれば勝ちです。\n\n理性を試すテストを毎日3問（7時・19時・22時）出しています。次は22時「23時のLINE」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#初詣",
+    "#初詣デート",
+    "#胸キュン"
+  ],
+  "review_notes": "診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}

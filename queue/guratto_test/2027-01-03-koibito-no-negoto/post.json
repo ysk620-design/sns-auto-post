@@ -1,0 +1,50 @@
+{
+  "account": "guratto_test",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 19,
+  "title": "恋人の寝言、一番こわいのは？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "恋人の寝言<br><span class=\"hl\">一番こわいのは？</span>",
+      "tag": "聞かなかったことに",
+      "ask": "朝まで眠れないのは何番？",
+      "items": [
+        {
+          "label": "「次、いつ会える？」",
+          "art": "the man asleep sitting on a sofa in a thick sweater, the woman beside him staring at him with wide eyes"
+        },
+        {
+          "label": "「まだバレてない」",
+          "art": "the woman asleep on her arms at a kotatsu table, the man across the table frozen while holding a mandarin orange"
+        },
+        {
+          "label": "「そっちも好き」",
+          "art": "close-up of the man asleep in a train seat with a faint smile, wearing a coat"
+        },
+        {
+          "label": "「もう言っていい？」",
+          "art": "the woman asleep leaning on a train window at night in a scarf, the man next to her looking worried"
+        },
+        {
+          "label": "「3万でいい？」",
+          "art": "the man asleep in an armchair holding a wallet, the woman looking at him suspiciously with crossed arms"
+        },
+        {
+          "label": "「替え玉、バリカタ」",
+          "art": "the man asleep at a table smiling happily, a steaming bowl of ramen floating in a dream cloud above him"
+        }
+      ]
+    }
+  ],
+  "caption": "うたた寝中の恋人が、はっきり言った。一番こわいのは何番？\n\n①を選んだ人：その日から予定を全部確認する「カレンダー監視」タイプ\n②を選んだ人：心当たりを数えはじめる「事情聴取」タイプ\n③を選んだ人：「も」の一文字を聞き逃さない「国語が得意」タイプ\n④を選んだ人：続きが気になって起こせない「連続ドラマ」タイプ\n⑤を選んだ人：何の値段か知りたくない「耳をふさぐ」タイプ\n⑥を選んだ人：隣にいるだけで幸せな「平和な恋」タイプ\n\n本当に聞いたことのある寝言があれば、コメントで教えて。いちばんこわいのは、たぶん実話です。\n\n理性を試すテストを毎日3問（7時・19時・22時）出しています。次は22時「究極の2択」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#恋愛あるある",
+    "#カップル",
+    "#同棲"
+  ],
+  "review_notes": "診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}

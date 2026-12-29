@@ -1,0 +1,50 @@
+{
+  "account": "guratto_test",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "年越しの瞬間、隣にいたら一番危ないのは？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "年越しの瞬間<br><span class=\"hl\">隣が誰だと危ない？</span>",
+      "tag": "大晦日編",
+      "ask": "カウントダウンで目が合うのは？",
+      "items": [
+        {
+          "label": "会社の先輩",
+          "art": "the man in a dark coat smiling at a countdown party on a city terrace at night, soft bokeh lights"
+        },
+        {
+          "label": "元恋人",
+          "art": "the woman in a scarf turning around in surprise in a night crowd, city lights behind"
+        },
+        {
+          "label": "10年来の友だち",
+          "art": "the man and the woman laughing side by side in winter coats, holding paper cups of hot cocoa under night lights"
+        },
+        {
+          "label": "友だちの恋人",
+          "art": "the woman in a coat glancing sideways with a mysterious smile at a night street, another man blurred in the background"
+        },
+        {
+          "label": "名前も知らない人",
+          "art": "a stranger seen from behind in a long coat, half turned, among glowing city lights at night"
+        },
+        {
+          "label": "もう寝てる",
+          "art": "the man asleep sitting at a kotatsu table with mandarin oranges, wearing a thick knit sweater, cheek on his arm"
+        }
+      ]
+    }
+  ],
+  "caption": "今夜、カウントダウンが始まった瞬間。隣にいたら一番危ないのは何番？\n\n①を選んだ人：年上の余裕に弱い「憧れから恋」タイプ\n②を選んだ人：去年に置いてきたはずの「未練、延長戦」タイプ\n③を選んだ人：気づいたら好きだった「長期熟成」タイプ\n④を選んだ人：ダメと言われるほど気になる「禁断に弱い」タイプ\n⑤を選んだ人：その場の空気に全部持っていかれる「一夜の魔法」タイプ\n⑥を選んだ人：恋より睡眠をとる「理性の優勝」タイプ\n\n今夜、本当に隣にいる人は何番に近い？コメントで教えて。\n\n理性を試すテストを毎日3問（7時・19時・22時）出しています。次は19時「恋人のスマホ」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#大晦日",
+    "#年越し",
+    "#心理テスト"
+  ],
+  "review_notes": "【当たり狙い】診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}

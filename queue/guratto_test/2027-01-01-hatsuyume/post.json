@@ -1,0 +1,50 @@
+{
+  "account": "guratto_test",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "初夢、一番ヤバいのは？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "初夢の内容<br><span class=\"hl\">一番ヤバいのは？</span>",
+      "tag": "元日編",
+      "ask": "起きて気まずいのは何番？",
+      "items": [
+        {
+          "label": "元恋人と復縁",
+          "art": "the man and the woman facing each other in winter coats on a dreamy bridge with soft glowing clouds"
+        },
+        {
+          "label": "親友の恋人に<br>告白される",
+          "art": "the woman in a coat with hand on her chest speaking earnestly toward the viewer, dreamy glowing clouds around her"
+        },
+        {
+          "label": "上司と手をつなぐ",
+          "art": "close-up of two hands in suit sleeves holding each other, dreamy sparkles and clouds"
+        },
+        {
+          "label": "知らない人と<br>結婚式",
+          "art": "a groom in a tuxedo seen from behind at a dreamy chapel with flowers, face not visible"
+        },
+        {
+          "label": "恋人が他の人と<br>笑ってる",
+          "art": "seen from behind, the man watches a couple in coats laughing together far away in dreamy mist"
+        },
+        {
+          "label": "富士山と付き合う",
+          "art": "the man in a suit offering a bouquet of red roses to a majestic snowy Mount Fuji at sunrise"
+        }
+      ]
+    }
+  ],
+  "caption": "あけましておめでとうございます。\nもし初夢がこれだったら。起きて一番気まずいのは何番？\n\n①を選んだ人：終わったと言いながら終わっていない「再放送」タイプ\n②を選んだ人：次に会ったとき目を見られない「顔に出る」タイプ\n③を選んだ人：仕事始めが急に楽しみになる「職場恋愛予備軍」タイプ\n④を選んだ人：運命という言葉に弱い「ロマンチスト」タイプ\n⑤を選んだ人：夢なのに朝から怒っている「八つ当たり」タイプ\n⑥を選んだ人：縁起が良すぎて全部許す「今年いちばんの勝ち組」タイプ\n\n本当に見た初夢もコメントで教えて。夢に出た人へ報告するかどうかは、自己責任で。\n\n理性を試すテストを毎日3問（7時・19時・22時）出しています。次は19時「初詣デート」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#初夢",
+    "#お正月",
+    "#心理テスト"
+  ],
+  "review_notes": "診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}
