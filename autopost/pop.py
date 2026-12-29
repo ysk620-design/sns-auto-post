@@ -102,6 +102,11 @@ def _frame(b, s: dict, kind: str, inner: str) -> str:
             f'<div class="ppwrap">{inner}</div></section>')
 
 
+def _emoji(v) -> bool:
+    """icon が英語の説明ではなく絵文字（ASCII以外で始まる短い文字）なら True。絵を作らずにそのまま出す"""
+    return isinstance(v, str) and 0 < len(v) <= 4 and not v[0].isascii()
+
+
 def pop(b, i: int, s: dict) -> str:
     esc = b.esc
     head = s.get("head")
@@ -109,12 +114,15 @@ def pop(b, i: int, s: dict) -> str:
             if isinstance(head, list) and len(head) == 2 else "")
     arrow = '<span class="ppa">→</span>' if s.get("arrow", True) else ""
     # 絵を使う投稿では、絵がまだ無い行も同じ幅をあけて、文字の位置をそろえる
-    any_icon = any(art.icon_uri(it.get("icon"), b.cfg) for it in s["items"])
+    any_icon = any(_emoji(it.get("icon")) or art.icon_uri(it.get("icon"), b.cfg) for it in s["items"])
     rows = ""
     for k, it in enumerate(s["items"], 1):
         top = f" top m{k}" if s.get("rank") and k <= 3 else ""
-        icon = art.icon_uri(it.get("icon"), b.cfg)
-        pic = f'<span class="ppi">{_img(icon)}</span>' if icon else ('<span class="ppi empty"></span>' if any_icon else "")
+        if _emoji(it.get("icon")):
+            pic = f'<span class="ppi ppemo">{esc(it["icon"])}</span>'
+        else:
+            icon = art.icon_uri(it.get("icon"), b.cfg)
+            pic = f'<span class="ppi">{_img(icon)}</span>' if icon else ('<span class="ppi empty"></span>' if any_icon else "")
         sub_l = ""
         if it.get("ng"):
             sub_l = f'<small class="ng"><i>✕</i>{esc(it["ng"])}</small>'

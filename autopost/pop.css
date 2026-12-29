@@ -34,6 +34,7 @@
 .ppn{flex:0 0 auto;width:calc(56px*var(--k));height:calc(56px*var(--k));border-radius:50%;background:var(--ink);color:#fff;font-weight:900;font-size:calc(32px*var(--k));display:flex;align-items:center;justify-content:center}
 .ppi{flex:0 0 auto;width:calc(82px*var(--k));height:calc(82px*var(--k));border-radius:16px;overflow:hidden;background:#fff}
 .ppi.empty{background:transparent}
+.ppi.ppemo{display:flex;align-items:center;justify-content:center;background:transparent;font-size:calc(58px*var(--k));line-height:1}
 .ppi img{width:100%;height:100%;object-fit:cover;display:block}
 .ppl{flex:var(--lg,.42) 1 0;min-width:0;display:flex;flex-direction:column}
 .ppl b{font-size:calc(40px*var(--k)*var(--s,1));font-weight:900;color:var(--ink);line-height:1.18;letter-spacing:-.01em;text-wrap:balance;word-break:auto-phrase}

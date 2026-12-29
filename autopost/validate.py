@@ -172,6 +172,9 @@ def _check_art_text(value, where: str, errors: list[str]) -> None:
     """icon / bg は Gemini に渡す英語の説明。"""
     if value is None:
         return
+    # 絵文字1つ（4文字まで）なら絵を作らず、そのまま出す
+    if isinstance(value, str) and 0 < len(value.strip()) <= 4 and not value.strip()[0].isascii():
+        return
     if not isinstance(value, str) or not value.strip() or not value.isascii() or len(value) > 160:
         errors.append(f"{where} は英語の短い説明（160文字まで）にしてください。例 \"an empty wallet with a moth flying out\"")
 

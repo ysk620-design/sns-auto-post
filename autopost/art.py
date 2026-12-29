@@ -48,6 +48,9 @@ def bg_path(desc: str, root: Path | None = None) -> Path:
 def _clean(values) -> list[str]:
     out = []
     for v in values:
+        # 絵文字（ASCII以外で始まる短い文字）は絵を作らず、そのまま文字で出す
+        if isinstance(v, str) and 0 < len(v.strip()) <= 4 and not v.strip()[0].isascii():
+            continue
         if isinstance(v, str) and v.strip() and v.strip() not in out:
             out.append(v.strip())
     return out
