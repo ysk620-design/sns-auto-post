@@ -1,0 +1,50 @@
+{
+  "account": "guratto_test",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 19,
+  "title": "恋人のスマホ、一番見たくないのは？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "恋人のスマホ<br><span class=\"hl\">一番見たくないのは？</span>",
+      "tag": "のぞき見は自己責任",
+      "ask": "心臓が止まるのは何番？",
+      "items": [
+        {
+          "label": "消されたトーク",
+          "art": "close-up of a hand holding a phone showing an empty dark chat screen without any text"
+        },
+        {
+          "label": "「昨日は楽しかった♡」",
+          "art": "a phone lying on a wooden table lighting up in the dark, the woman in a sweater looking down at it, frozen"
+        },
+        {
+          "label": "検索履歴「別れ方」",
+          "art": "the man in a hoodie staring at a phone in a dim living room, face lit blue, shocked"
+        },
+        {
+          "label": "鍵付きのアルバム",
+          "art": "close-up of a phone screen with one simple golden padlock symbol, no text, dark background"
+        },
+        {
+          "label": "自分だけ通知オフ",
+          "art": "the woman sitting alone at a cafe table at night, looking at a silent phone with a sad expression"
+        },
+        {
+          "label": "ゲーム課金12万円",
+          "art": "the man on a sofa in a sweater happily playing a phone game with both hands, colorful light on his face"
+        }
+      ]
+    }
+  ],
+  "caption": "たまたま画面が見えてしまった。一番見たくなかったのは何番？\n\n①を選んだ人：何が消えたのか一生考える「名探偵」タイプ\n②を選んだ人：ハート1個で全部を悟る「直感が鋭い」タイプ\n③を選んだ人：言われる前に傷つく「先回り」タイプ\n④を選んだ人：隠されると気になって眠れない「秘密に弱い」タイプ\n⑤を選んだ人：浮気よりも扱いの軽さがこたえる「大事にされたい」タイプ\n⑥を選んだ人：恋より先に家計を心配する「もう夫婦」タイプ\n\n友だちに送って「何番がいちばん鳥肌立つ？」と聞いてみて。恋人に送るかどうかは、自己責任で。\n\n理性を試すテストを毎日3問（7時・19時・22時）出しています。次は22時「女を落とす服装」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#恋愛あるある",
+    "#浮気",
+    "#カップル"
+  ],
+  "review_notes": "診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}

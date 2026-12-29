@@ -1,0 +1,50 @@
+{
+  "account": "guratto_test",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "地元で再会した同級生、どれが危ない？",
+  "slides": [
+    {
+      "layout": "pick",
+      "title": "地元で同級生と再会<br><span class=\"hl\">どれが一番危ない？</span>",
+      "tag": "帰省編",
+      "ask": "グラつくのは何番？",
+      "items": [
+        {
+          "label": "「変わってないね」",
+          "art": "the man in a coat smiling warmly on a small-town station street in the evening"
+        },
+        {
+          "label": "別人みたいに<br>垢抜けてる",
+          "art": "the woman with elegant styling in a long coat and turtleneck, turning around in golden light on a quiet street"
+        },
+        {
+          "label": "「家まで送るよ」",
+          "art": "the man in a jacket leaning over from the driver's seat of a small car at night, friendly smile"
+        },
+        {
+          "label": "「あの頃、好きだった」",
+          "art": "the woman in a scarf looking down shyly by an old school gate in the evening light"
+        },
+        {
+          "label": "「まだ独り？」",
+          "art": "the man and the woman sitting across a small izakaya table in sweaters, she looks at him curiously"
+        },
+        {
+          "label": "「いい話があって」",
+          "art": "the man in a shiny suit grinning too confidently in a cafe, sliding a blank folder across the table"
+        }
+      ]
+    }
+  ],
+  "caption": "帰省中にばったり再会した同級生。一番危ないのは何番？\n\n①を選んだ人：一言であの頃に戻る「タイムスリップ」タイプ\n②を選んだ人：逃した魚の大きさに震える「後悔先に立たず」タイプ\n③を選んだ人：密室の会話に弱い「助手席で落ちる」タイプ\n④を選んだ人：過去形なのに今の話だと思う「前向き」タイプ\n⑤を選んだ人：質問の理由を深読みする「期待しすぎ」タイプ\n⑥を選んだ人：別の意味で一番危ない「すぐ帰ろう」タイプ\n\n地元の友だちに送って、誰の顔が浮かんだか聞いてみて。名前はコメントに書かないで、番号だけで。\n\n理性を試すテストを毎日3問（7時・19時・22時）出しています。次は19時「新年会で酔った人の一言」。逃げずに受けたい人はフォローして待ってて。\n\n※遊びの診断です",
+  "hashtags": [
+    "#恋愛",
+    "#恋愛診断",
+    "#帰省",
+    "#同級生",
+    "#恋愛あるある"
+  ],
+  "review_notes": "【当たり狙い】診断は遊び。ここに実体験を一言入れるなら、番号ごとの診断のあと。"
+}
