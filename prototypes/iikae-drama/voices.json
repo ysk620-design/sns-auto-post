@@ -254,6 +254,56 @@
    "w",
    "…23万9千円？",
    "stunned, quiet, blank"
+  ],
+  "t1": [
+   "c",
+   "ほいくえん、いかなーい！",
+   "crying, stubborn, clinging"
+  ],
+  "t2": [
+   "p",
+   "もう、遅刻しちゃうよ！",
+   "rushed, irritated, scolding"
+  ],
+  "t3": [
+   "p",
+   "まだ、おうちにいたかったね。",
+   "very gentle, understanding, unhurried"
+  ],
+  "t4": [
+   "c",
+   "…うん。",
+   "small, teary, calming down"
+  ],
+  "t5": [
+   "p",
+   "くつ、どっちで行く？",
+   "bright, inviting"
+  ],
+  "t6": [
+   "c",
+   "あかいの！",
+   "suddenly cheerful"
+  ],
+  "t7": [
+   "p",
+   "帰ったら、いっしょに、おやつ食べよっか。",
+   "warm, looking forward to it"
+  ],
+  "t8": [
+   "c",
+   "ぜったいだよ！",
+   "happy, insisting"
+  ],
+  "t9": [
+   "c",
+   "いってきまーす！",
+   "cheerful, calling out"
+  ],
+  "t10": [
+   "p",
+   "いってらっしゃい。",
+   "tender, a little moved"
   ]
  }
 }
