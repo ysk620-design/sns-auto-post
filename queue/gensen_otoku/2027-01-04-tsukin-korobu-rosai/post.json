@@ -1,0 +1,73 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "通勤で転んだら、保険証を出さないで（通勤災害）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "申請しないと0円 第21弾｜仕事始めの朝",
+      "bubble": "パートも\nバイトもOK",
+      "title": "通勤で転んだら<br><span class=\"hl\">保険証を出さないで</span>",
+      "big_label": "労災なら、病院の窓口で払うお金は3割ではなく",
+      "big": "0<small>円</small>",
+      "head": [
+        "通勤でケガしたら",
+        "労災なら"
+      ],
+      "items": [
+        {
+          "left": "病院代",
+          "right": "0円",
+          "left_sub": "労災が使える病院で",
+          "icon": "a hospital receipt and a calculator"
+        },
+        {
+          "left": "月給30万円で20日休んだ",
+          "right": "約13.6万円",
+          "left_sub": "4日目から給料の約8割（17日分）",
+          "icon": "a calendar with days off marked"
+        },
+        {
+          "left": "駅の階段・凍った道で転んだ",
+          "right": "対象",
+          "left_sub": "ふだんの通勤の道なら",
+          "icon": "a person slipping on an icy sidewalk"
+        },
+        {
+          "left": "スーパーに寄って帰った",
+          "right": "道に戻れば対象",
+          "left_sub": "店の中でのケガは対象外",
+          "icon": "a convenience store bag with snacks and a coffee"
+        },
+        {
+          "left": "飲み会のあとに転んだ",
+          "right": "対象外のことが多い",
+          "left_sub": "通勤と関係ない寄り道",
+          "icon": "a beer mug with a small calendar"
+        },
+        {
+          "left": "保険証で払ってしまった",
+          "right": "労災に切りかえOK",
+          "left_sub": "まず病院と会社に連絡",
+          "icon": "a worried person holding a phone and a bill"
+        }
+      ],
+      "note": "※休業の給付の初回だけ200円引かれる。1日1万円（月給30万円÷30日）で計算",
+      "bg": "a snowy Japanese residential street in the early morning with commuters",
+      "ask": "転んだことある？",
+      "follow": "申請しないと0円のお金を毎日1枚",
+      "arrow": false
+    }
+  ],
+  "caption": "通勤中に転んで病院へ。そこで保険証（マイナ保険証）を出すのは、ちょっと待って。\n通勤中のケガは健康保険ではなく労災。労災が使える病院なら、窓口で払うお金は0円です。\n\n✅ 受付で「通勤中のケガです」と言うだけで話が早い\n✅ 休んだら、4日目から給料の約8割（月給30万円の人が20日続けて休むと約13.6万円）\n✅ パート・アルバイトも対象\n✅ 帰りにスーパーへ寄っても、いつもの道に戻ったあとなら対象\n✅ 保険証で払ってしまっても、労災への切りかえを相談できる\n\n申請しないと、3割負担のまま。休んだ分も0円です。\n\n⚠️ 通勤と認められるかは労働基準監督署が決めます。休業の給付は初回だけ200円引かれます。\n\n💬 通勤で転んだことある？コメントで教えてね\n雪の日も出勤する家族に送ってあげて\n\n📌 保存して、申請を忘れずに\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#労災",
+    "#通勤災害",
+    "#仕事始め",
+    "#会社員",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "【当たり狙い】【比べる試し】1月第1週は8時と22時の題材を入れかえる（plans/2026-12-27.md）。8時に『申請しないと0円 第21弾』。仕事始めの朝。【確認してほしい点】労災は1/1の比べっこで数行だけ扱ったが、通勤災害を主役にするのは初めてなので、マージ前に本人に確認。【根拠】通勤中のケガは労災で健康保険は使えない・日用品の買い物などの寄り道は道に戻れば通勤 https://www.check-roudou.mhlw.go.jp/qa/roudousya/sonota/q10.html ／治療は無償、休業4日目から80%（60%＋特別支給金20%）、初回200円 https://www.mhlw.go.jp/content/11200000/001628619.pdf 。【計算】(20日−3日)×1万円×80%＝13.6万円。確認日 2026-12-29。ここに実体験を一言（通勤でヒヤッとした話）"
+}

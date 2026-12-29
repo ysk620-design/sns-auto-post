@@ -1,0 +1,73 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "2025年の年末ジャンボ、1月7日で当たりが0円になる",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "1月で消えるお金｜年末ジャンボ2025",
+      "bubble": "財布の奥、\n見てみて",
+      "title": "2025年の年末ジャンボ<br><span class=\"hl\">1/7を過ぎたら0円</span>",
+      "big_label": "1等は22組 146504。受け取れるのは2027年1月7日まで",
+      "big": "7<small>億円</small>",
+      "head": [
+        "当たりの番号",
+        "もらえるお金"
+      ],
+      "items": [
+        {
+          "left": "22組 146504",
+          "right": "7億円",
+          "left_sub": "1等（前後の番号も1.5億円）",
+          "icon": "a fan of lottery tickets"
+        },
+        {
+          "left": "43組 127948",
+          "right": "1億円",
+          "left_sub": "2等",
+          "icon": "a fan of lottery tickets"
+        },
+        {
+          "left": "組の末尾7・114925番",
+          "right": "100万円",
+          "left_sub": "4等（組の末尾2・182568番も）",
+          "icon": "a thick envelope with money"
+        },
+        {
+          "left": "下3ケタ 345・819・350",
+          "right": "1万円",
+          "left_sub": "5等",
+          "icon": "a white gift envelope with crisp banknotes"
+        },
+        {
+          "left": "下2ケタ 02",
+          "right": "3,000円",
+          "left_sub": "6等",
+          "icon": "a lottery ticket with a small coin"
+        },
+        {
+          "left": "下1ケタ 0",
+          "right": "300円",
+          "left_sub": "7等・10枚セットなら必ず1枚",
+          "icon": "a lottery ticket with a small coin"
+        }
+      ],
+      "note": "※第1082回（2025/12/31抽せん）。3等はキャプションに。2026年の年末ジャンボとは別の番号",
+      "bg": "A warm wooden kitchen table with a piggy bank and notebooks in soft morning light",
+      "ask": "財布に入ってた？",
+      "follow": "申請しないと0円のお金を毎日1枚",
+      "arrow": false
+    }
+  ],
+  "caption": "1年前の宝くじ、財布や引き出しに入ったままになっていませんか？\n2025年の年末ジャンボを受け取れるのは2027年1月7日まで。過ぎると、7億円でも0円です。\n\n1億円以上の当たりが、全国で13本まだ受け取られていないと12月に報道されました。\n\n🔢 第1082回（2025年12月31日抽せん）\n・1等 7億円：22組 146504\n・前後賞 1.5億円：22組 146503、146505\n・組違い賞 10万円：22組以外の146504\n・2等 1億円：43組 127948\n・3等 1,000万円：117組 172316、12組 102159、116組 148147、171組 174097\n・4等 100万円：組の下1ケタ7の114925、組の下1ケタ2の182568\n・5等 1万円：下3ケタ 345、819、350\n・6等 3,000円：下2ケタ 02\n・7等 300円：下1ケタ 0\n\nバラでも連番でも、10枚セットなら300円は必ず1枚入っています。\n受け取る前に、宝くじ公式サイトの番号でもう一度確かめてね。\n\n💬 財布に入ってた？コメントで教えてね\n去年いっしょに買った家族や同僚にも送ってあげて\n\n📌 保存して、あとで見返してね\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#年末ジャンボ",
+    "#宝くじ",
+    "#当選番号",
+    "#期限切れ",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "18時『1月で消えるお金』。【確認してほしい点】宝くじの当せん番号・期限はこれまで扱っていない数字なので、マージ前に本人に確認。【根拠】番号と支払期間（2026/1/8〜2027/1/7）は3つのサイトで一致 https://kuji-data.com/jumbo/nenmatsu/ https://ataru-takarakuji.com/nenmatsujanbo-tousenbangou-2025/ https://loto6-mania.lolipop.jp/jumbo/result/jumbo_1082.htm 。みずほ銀行の番号案内のページは中身を読み込めず、公式での確認はできていない。未換金13本は福井新聞などの見出し https://www.fukuishimbun.co.jp/articles/-/2765759 と北海道テレビの見出し https://www.htb.co.jp/news/archives_40905.html （本文は開けなかった。報道の後に受け取られた可能性がある）。確認日 2026-12-29。"
+}
