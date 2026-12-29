@@ -8,7 +8,7 @@
     {
       "layout": "pop",
       "kicker": "スナックかぶ子｜アメリカ編",
-      "title": "赤い数字は<br><span class=\"hl\">日本は↑ 米国は↓</span><br>株のここが逆",
+      "title": "赤い数字は<br><span class=\"hl\">日本は↑ 米国は↓</span><br>日米でここが違う",
       "bubble": "旅行先で\n見まちがえる",
       "head": [
         "日本",
@@ -20,7 +20,7 @@
           "left": "赤＝上がった",
           "right": "赤＝下がった",
           "right_sub": "上がったら緑",
-          "icon": "a red arrow and a green arrow"
+          "icon": "a red traffic light"
         },
         {
           "left": "100株から買う",
@@ -32,19 +32,19 @@
           "left": "昼休みがある",
           "right": "昼休みがない",
           "right_sub": "日本は11:30〜12:30",
-          "icon": "a cup of coffee and a sandwich"
+          "icon": "a cup of coffee with a small clock"
         },
         {
           "left": "1日の上限・下限あり",
           "right": "上限・下限なし",
           "right_sub": "日本の「ストップ高・安」",
-          "icon": "a stop sign"
+          "icon": "a small red stop sign"
         },
         {
           "left": "朝9:00〜15:30",
           "right": "夜23:30〜朝6:00",
           "right_sub": "冬の日本時間",
-          "icon": "a crescent moon with a night cap"
+          "icon": "a crescent moon with tiny stars"
         },
         {
           "left": "配当は年1〜2回",

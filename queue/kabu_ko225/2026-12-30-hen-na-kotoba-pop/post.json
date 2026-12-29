@@ -16,52 +16,44 @@
       ],
       "items": [
         {
-          "left": "死んだ猫が跳ねる",
+          "left": "🐈 死んだ猫が跳ねる",
           "right": "暴落中の一瞬の反発",
-          "right_sub": "上がったと思ったら、また下がる",
-          "icon": "a cute cartoon cat bouncing on a trampoline"
+          "right_sub": "上がったと思ったら、また下がる"
         },
         {
-          "left": "イナゴ",
+          "left": "🦗 イナゴ",
           "right": "話題の株に群がる人",
-          "right_sub": "次の話題へすぐ飛んでいく",
-          "icon": "a cute green grasshopper"
+          "right_sub": "次の話題へすぐ飛んでいく"
         },
         {
-          "left": "塩漬け",
+          "left": "🥒 塩漬け",
           "right": "損したまま売れない株",
-          "right_sub": "何年も寝かせてしまう",
-          "icon": "a jar of pickled vegetables"
+          "right_sub": "何年も寝かせてしまう"
         },
         {
-          "left": "ナンピン",
+          "left": "🪙 ナンピン",
           "right": "下がった株を買い足す",
-          "right_sub": "漢字は「難平」",
-          "icon": "a hand stacking coins"
+          "right_sub": "漢字は「難平」"
         },
         {
-          "left": "提灯をつける",
+          "left": "🏮 提灯をつける",
           "right": "大口の買いに乗っかる",
-          "right_sub": "目立つ人のあとを追う",
-          "icon": "a red Japanese paper lantern"
+          "right_sub": "目立つ人のあとを追う"
         },
         {
-          "left": "往って来い",
+          "left": "🔄 往って来い",
           "right": "上がって、元に戻る",
-          "right_sub": "「いってこい」と読む",
-          "icon": "a boomerang"
+          "right_sub": "「いってこい」と読む"
         },
         {
-          "left": "狼狽売り",
+          "left": "😱 狼狽売り",
           "right": "あわてて売る",
-          "right_sub": "「ろうばい」と読む",
-          "icon": "a character running in panic with sweat drops"
+          "right_sub": "「ろうばい」と読む"
         },
         {
-          "left": "靴磨きの少年",
+          "left": "👞 靴磨きの少年",
           "right": "みんなが株を語ったら注意",
-          "right_sub": "天井が近いという昔話",
-          "icon": "a shoe shine brush and leather shoes"
+          "right_sub": "天井が近いという昔話"
         }
       ],
       "bg": "A cozy modern cafe with a laptop and coffee on a wooden table near the window",

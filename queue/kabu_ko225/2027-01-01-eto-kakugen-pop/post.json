@@ -16,64 +16,54 @@
       ],
       "items": [
         {
-          "left": "未（ひつじ）2027年",
+          "left": "🐑 未 ひつじ（2027年）",
           "right": "辛抱",
-          "right_sub": "がまんの年",
-          "icon": "a cute fluffy sheep"
+          "right_sub": "がまんの年"
         },
         {
-          "left": "申・酉（さる・とり）",
+          "left": "🐵🐔 申・酉",
           "right": "騒ぐ",
-          "right_sub": "値動きがはげしい",
-          "icon": "a cute monkey and a cute rooster"
+          "right_sub": "値動きがはげしい"
         },
         {
-          "left": "戌（いぬ）",
+          "left": "🐶 戌 いぬ",
           "right": "笑う",
-          "right_sub": "良い年",
-          "icon": "a cute smiling shiba dog"
+          "right_sub": "良い年"
         },
         {
-          "left": "亥（い）",
+          "left": "🐗 亥 いのしし",
           "right": "固まる",
-          "right_sub": "落ち着く",
-          "icon": "a cute wild boar"
+          "right_sub": "落ち着く"
         },
         {
-          "left": "子（ね）",
+          "left": "🐭 子 ねずみ",
           "right": "繁栄",
-          "right_sub": "上がりやすい",
-          "icon": "a cute mouse"
+          "right_sub": "上がりやすい"
         },
         {
-          "left": "丑（うし）",
+          "left": "🐮 丑 うし",
           "right": "つまずく",
-          "right_sub": "ひと休み",
-          "icon": "a cute cow"
+          "right_sub": "ひと休み"
         },
         {
-          "left": "寅（とら）",
+          "left": "🐯 寅 とら",
           "right": "千里を走る",
-          "right_sub": "荒れやすい",
-          "icon": "a cute tiger"
+          "right_sub": "荒れやすい"
         },
         {
-          "left": "卯（う）",
+          "left": "🐰 卯 うさぎ",
           "right": "跳ねる",
-          "right_sub": "上がりはじめる",
-          "icon": "a cute white rabbit jumping"
+          "right_sub": "上がりはじめる"
         },
         {
-          "left": "辰・巳（たつ・み）",
+          "left": "🐲🐍 辰・巳",
           "right": "天井",
-          "right_sub": "いちばん高くなる",
-          "icon": "a cute green dragon and a cute snake"
+          "right_sub": "いちばん高くなる"
         },
         {
-          "left": "午（うま）2026年",
+          "left": "🐴 午 うま（2026年）",
           "right": "尻下がり",
-          "right_sub": "後半が弱い",
-          "icon": "a cute brown horse"
+          "right_sub": "後半が弱い"
         }
       ],
       "note": "※昔からの言い伝えです。株価の予想ではありません",
