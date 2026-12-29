@@ -24,7 +24,7 @@
         },
         {
           "left": "上司に",
-          "ng": "夜中に「辞めます」LINE",
+          "ng": "夜中に退職のLINE",
           "right": "休み明けに面談をお願いする",
           "right_sub": "勢いの連絡は戻せない",
           "icon": "a calendar with a sunrise"
@@ -59,7 +59,7 @@
         },
         {
           "left": "お金",
-          "ng": "辞める日を適当に決める",
+          "ng": "日付を適当に決める",
           "right": "ボーナスの支給日を確かめる",
           "right_sub": "就業規則に書いてある",
           "icon": "a bonus envelope with a ribbon"
