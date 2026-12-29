@@ -20,35 +20,29 @@
         {
           "left": "10年もらうと",
           "right": "約67万円",
-          "left_sub": "老齢・基準額",
-          "icon": "a stack of yen bills growing taller"
+          "left_sub": "老齢・基準額"
         },
         {
           "left": "障害年金1級の人",
-          "right": "7,025円",
-          "icon": "a person in a wheelchair smiling"
+          "right": "7,025円"
         },
         {
           "left": "老齢年金の人（基準額）",
           "right": "5,620円",
-          "left_sub": "所得などの条件あり",
-          "icon": "an elderly woman holding a pension book"
+          "left_sub": "所得などの条件あり"
         },
         {
           "left": "障害年金2級の人",
-          "right": "5,620円",
-          "icon": "a person with a cane smiling"
+          "right": "5,620円"
         },
         {
           "left": "遺族年金の人",
-          "right": "5,620円",
-          "icon": "an elderly woman with a family photo"
+          "right": "5,620円"
         },
         {
           "left": "請求した月",
           "right": "翌月分から",
-          "left_sub": "原則さかのぼれない",
-          "icon": "a calendar with an arrow to next month"
+          "left_sub": "原則さかのぼれない"
         }
       ],
       "arrow": false,

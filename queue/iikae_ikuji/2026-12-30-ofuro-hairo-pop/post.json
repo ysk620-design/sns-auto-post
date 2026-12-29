@@ -19,57 +19,49 @@
           "left": "お風呂入りなさい！",
           "right": "お風呂で、このおもちゃ使ってみる？",
           "left_sub": "→「あとで！」",
-          "right_sub": "→「つかう！」",
-          "icon": "a rubber duck floating in a bath"
+          "right_sub": "→「つかう！」"
         },
         {
           "left": "早くして！",
           "right": "タイマーが鳴ったら、お風呂に出発！",
           "left_sub": "→「やだー」",
-          "right_sub": "→「しゅっぱつ！」",
-          "icon": "a small kitchen timer"
+          "right_sub": "→「しゅっぱつ！」"
         },
         {
           "left": "寒いから早く！",
           "right": "お風呂、もうあったかいよ。手だけ入れてみて",
           "left_sub": "→「さむいからやだ」",
-          "right_sub": "→「あったかい！」",
-          "icon": "warm steam rising from a bath"
+          "right_sub": "→「あったかい！」"
         },
         {
           "left": "いつまで遊んでるの！",
           "right": "このブロック、お風呂のあとに続きしよう",
           "left_sub": "→「まだ！」",
-          "right_sub": "→「とっとく！」",
-          "icon": "a half built block tower"
+          "right_sub": "→「とっとく！」"
         },
         {
           "left": "服脱いで！",
           "right": "上と下、どっちから脱ぐ？",
           "left_sub": "→「できない」",
-          "right_sub": "→「うえ！」",
-          "icon": "small clothes folded on a basket"
+          "right_sub": "→「うえ！」"
         },
         {
           "left": "もう入らなくていい！",
           "right": "今日はシャワーだけにする？",
           "left_sub": "→「…」（泣く）",
-          "right_sub": "→「シャワーにする」",
-          "icon": "a hand shower with water drops"
+          "right_sub": "→「シャワーにする」"
         },
         {
           "left": "頭洗うよ！",
           "right": "上を向いて、天井のお星さま見てて",
           "left_sub": "→「いやー！」",
-          "right_sub": "→「みてる！」",
-          "icon": "star stickers on a bathroom ceiling"
+          "right_sub": "→「みてる！」"
         },
         {
           "left": "早く出なさい",
           "right": "10数えたら出ようね。一緒に数えよう",
           "left_sub": "→「まだあそぶ」",
-          "right_sub": "→「いーち、にー」",
-          "icon": "a towel wrapped child smiling"
+          "right_sub": "→「いーち、にー」"
         }
       ],
       "note": "なぜ効く？ 「入りなさい」より、お風呂でする楽しいことを先に言うと、切りかえやすいと言われています",

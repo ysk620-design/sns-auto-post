@@ -20,44 +20,37 @@
         {
           "left": "大人・夜22時〜朝6時",
           "right": "+1,440円",
-          "left_sub": "初診の深夜加算480点",
-          "icon": "a dark night clinic with a single light on"
+          "left_sub": "初診の深夜加算480点"
         },
         {
           "left": "6歳未満・深夜",
           "right": "+1,390円",
-          "left_sub": "初診の深夜加算695点（2割）",
-          "icon": "a sleepy toddler with a parent at night"
+          "left_sub": "初診の深夜加算695点（2割）"
         },
         {
           "left": "大人・初めての受診",
           "right": "+750円",
-          "left_sub": "初診の休日加算250点",
-          "icon": "a hospital reception counter"
+          "left_sub": "初診の休日加算250点"
         },
         {
           "left": "6歳未満・初めて",
           "right": "+730円",
-          "left_sub": "初診の休日加算365点（2割）",
-          "icon": "a small child holding a parent's hand at a clinic"
+          "left_sub": "初診の休日加算365点（2割）"
         },
         {
           "left": "大人・2回目から",
           "right": "+570円",
-          "left_sub": "再診の休日加算190点",
-          "icon": "a doctor with a stethoscope smiling"
+          "left_sub": "再診の休日加算190点"
         },
         {
           "left": "休日になる日",
           "right": "12/29〜1/3 全部",
-          "left_sub": "日曜・祝日も同じ",
-          "icon": "a calendar with new year days highlighted"
+          "left_sub": "日曜・祝日も同じ"
         },
         {
           "left": "子どもの医療費助成",
           "right": "0円のことも",
-          "left_sub": "住む市区町村による",
-          "icon": "a happy child with a band-aid"
+          "left_sub": "住む市区町村による"
         }
       ],
       "arrow": false,

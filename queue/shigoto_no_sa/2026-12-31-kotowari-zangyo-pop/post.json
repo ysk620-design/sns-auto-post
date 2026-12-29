@@ -19,57 +19,49 @@
           "left": "手がいっぱい",
           "right": "今〇〇を進めていて、明日の午後なら入れます",
           "ng": "無理です",
-          "right_sub": "できる時を言う",
-          "icon": "a full inbox tray"
+          "right_sub": "できる時を言う"
         },
         {
           "left": "優先がわからない",
           "right": "〇〇と△△、どちらを先にしましょうか",
           "ng": "どっちが先ですか…",
-          "right_sub": "上司に選んでもらう",
-          "icon": "a balance scale"
+          "right_sub": "上司に選んでもらう"
         },
         {
           "left": "定時直前に",
           "right": "今日は〇時までなので、そこまでやって残りは明日でもいいですか",
           "ng": "今日はもう帰ります",
-          "right_sub": "時間を区切る",
-          "icon": "a clock showing six pm"
+          "right_sub": "時間を区切る"
         },
         {
           "left": "自分の担当外",
           "right": "〇〇さんの方が詳しいと思うので、つなぎましょうか",
           "ng": "それ、私の仕事じゃないです",
-          "right_sub": "人につなぐ",
-          "icon": "a hand passing a folder"
+          "right_sub": "人につなぐ"
         },
         {
           "left": "一部ならできる",
           "right": "この部分だけなら今日中にできます",
           "ng": "全部は無理です",
-          "right_sub": "できる部分を言う",
-          "icon": "a puzzle piece"
+          "right_sub": "できる部分を言う"
         },
         {
           "left": "飲み会のあとに仕事",
           "right": "今日は難しいので、明日の朝一で対応します",
           "ng": "（しぶしぶ受ける）",
-          "right_sub": "代わりの時間を出す",
-          "icon": "a sunrise and a coffee"
+          "right_sub": "代わりの時間を出す"
         },
         {
           "left": "何度も頼まれる",
           "right": "最近〇〇の依頼が多いので、分け方を相談させてください",
           "ng": "またですか",
-          "right_sub": "くり返しは相談にする",
-          "icon": "a stack of papers"
+          "right_sub": "くり返しは相談にする"
         },
         {
           "left": "断ったあと",
           "right": "お役に立てずすみません。次は早めに言っていただければ",
           "ng": "（そのまま）",
-          "right_sub": "次につなげる一言",
-          "icon": "a small heart"
+          "right_sub": "次につなげる一言"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

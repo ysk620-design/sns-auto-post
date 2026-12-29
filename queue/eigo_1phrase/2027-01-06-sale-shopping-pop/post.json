@@ -19,64 +19,55 @@
           "left": "これ、セール品？",
           "right": "Is this on sale?",
           "ng": "This is bargain?",
-          "right_sub": "イズ ディス オン セイル",
-          "icon": "a red sale price tag"
+          "right_sub": "イズ ディス オン セイル"
         },
         {
           "left": "割引後はいくら？",
           "right": "What's the sale price?",
           "ng": "After discount how much?",
-          "right_sub": "ワッツ ザ セイル プライス",
-          "icon": "a price tag with a crossed out number"
+          "right_sub": "ワッツ ザ セイル プライス"
         },
         {
           "left": "1つ買うと1つ無料",
           "right": "Buy one, get one free",
           "ng": "One buy one free",
-          "right_sub": "バイ ワン ゲット ワン フリー",
-          "icon": "two identical gift boxes side by side"
+          "right_sub": "バイ ワン ゲット ワン フリー"
         },
         {
           "left": "返品できない品？",
           "right": "Is this final sale?",
           "ng": "Can't return goods?",
-          "right_sub": "イズ ディス ファイナル セイル",
-          "icon": "a shopping bag with a lock"
+          "right_sub": "イズ ディス ファイナル セイル"
         },
         {
           "left": "ほかの色はある？",
           "right": "Any other colors?",
           "ng": "Other color is?",
-          "right_sub": "エニ アザー カラーズ",
-          "icon": "a rack of sweaters in many colors"
+          "right_sub": "エニ アザー カラーズ"
         },
         {
           "left": "在庫ありますか？",
           "right": "Do you have more in the back?",
           "ng": "Stock is there?",
-          "right_sub": "ドゥ ユー ハヴ モア イン ザ バック",
-          "icon": "stacked boxes in a store stockroom"
+          "right_sub": "ドゥ ユー ハヴ モア イン ザ バック"
         },
         {
           "left": "取り置きできる？",
           "right": "Can you hold this for me?",
           "ng": "Can you keep it?",
-          "right_sub": "キャニュー ホウルド ディス フォー ミー",
-          "icon": "a shopping bag behind a counter"
+          "right_sub": "キャニュー ホウルド ディス フォー ミー"
         },
         {
           "left": "並んでますか？",
           "right": "Are you in line?",
           "ng": "Are you standing?",
-          "right_sub": "アー ユー イン ライン",
-          "icon": "people waiting in line at a store entrance"
+          "right_sub": "アー ユー イン ライン"
         },
         {
           "left": "見てるだけです",
           "right": "I'm just browsing.",
           "ng": "I'm only see.",
-          "right_sub": "アイム ジャスト ブラウズィング",
-          "icon": "a cute character looking at a store window"
+          "right_sub": "アイム ジャスト ブラウズィング"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

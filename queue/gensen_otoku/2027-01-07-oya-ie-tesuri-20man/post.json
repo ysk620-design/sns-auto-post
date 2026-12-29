@@ -20,36 +20,30 @@
         {
           "left": "手すり・段差の工事 20万円",
           "right": "2万円",
-          "left_sub": "住宅改修（上限20万円）",
-          "icon": "a handrail in a Japanese hallway"
+          "left_sub": "住宅改修（上限20万円）"
         },
         {
           "left": "同じ工事（2割負担の人）",
-          "right": "4万円",
-          "icon": "a handrail in a Japanese hallway"
+          "right": "4万円"
         },
         {
           "left": "同じ工事（3割負担の人）",
-          "right": "6万円",
-          "icon": "a handrail in a Japanese hallway"
+          "right": "6万円"
         },
         {
           "left": "入浴用のいす・手すり",
           "right": "1年10万円まで",
-          "left_sub": "福祉用具の購入（1割で1万円）",
-          "icon": "a shower chair in a bathroom"
+          "left_sub": "福祉用具の購入（1割で1万円）"
         },
         {
           "left": "工事の前に申請しないと",
           "right": "0円",
-          "left_sub": "あとからは戻らない",
-          "icon": "a form with a red exclamation mark"
+          "left_sub": "あとからは戻らない"
         },
         {
           "left": "自分で全額払うと",
           "right": "20万円",
-          "left_sub": "介護保険を使わない場合",
-          "icon": "a stack of yen bills"
+          "left_sub": "介護保険を使わない場合"
         }
       ],
       "arrow": false,

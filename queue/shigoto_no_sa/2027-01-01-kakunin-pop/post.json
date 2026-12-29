@@ -19,57 +19,49 @@
           "left": "指示を受けた",
           "right": "〇〇を△日までに、ですね",
           "ng": "わかりました",
-          "right_sub": "期限と中身を言い直す",
-          "icon": "a notebook with a pen"
+          "right_sub": "期限と中身を言い直す"
         },
         {
           "left": "あいまいな指示",
           "right": "どれくらいの量をイメージされていますか",
           "ng": "いい感じにやっておきます",
-          "right_sub": "量を確かめる",
-          "icon": "a measuring tape"
+          "right_sub": "量を確かめる"
         },
         {
           "left": "目的がわからない",
           "right": "何に使う資料か、聞いてもいいですか",
           "ng": "とりあえずやります",
-          "right_sub": "目的がわかると速い",
-          "icon": "a target with an arrow"
+          "right_sub": "目的がわかると速い"
         },
         {
           "left": "途中で迷った",
           "right": "〇〇とAとB、どちらの方向がいいですか",
           "ng": "（自分で決めて進める）",
-          "right_sub": "途中で1回確認",
-          "icon": "a fork in a road"
+          "right_sub": "途中で1回確認"
         },
         {
           "left": "優先がわからない",
           "right": "今日中に必要なのはどれですか",
           "ng": "全部急ぎですか…",
-          "right_sub": "今日の分を聞く",
-          "icon": "three folders on a desk"
+          "right_sub": "今日の分を聞く"
         },
         {
           "left": "形がわからない",
           "right": "前に作った見本があれば見せてください",
           "ng": "どんな感じですか",
-          "right_sub": "見本をもらう",
-          "icon": "a sample document"
+          "right_sub": "見本をもらう"
         },
         {
           "left": "完成前に",
           "right": "7割できたので、方向だけ見てください",
           "ng": "（いきなり完成品）",
-          "right_sub": "早めに見せる",
-          "icon": "a progress bar seventy percent full"
+          "right_sub": "早めに見せる"
         },
         {
           "left": "最後に",
           "right": "ほかに気をつけることはありますか",
           "ng": "以上で大丈夫です",
-          "right_sub": "聞き忘れを防ぐ",
-          "icon": "a speech bubble with a question mark"
+          "right_sub": "聞き忘れを防ぐ"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

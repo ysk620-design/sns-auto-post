@@ -19,64 +19,55 @@
           "left": "機内に持ち込める？",
           "right": "Can I take this on the plane?",
           "ng": "Can I bring in airplane?",
-          "right_sub": "キャナイ テイク ディス オン ザ プレイン",
-          "icon": "a bottle of liquid with an airplane icon"
+          "right_sub": "キャナイ テイク ディス オン ザ プレイン"
         },
         {
           "left": "袋を密封して",
           "right": "Can you seal the bag?",
           "ng": "Close the bag strongly.",
-          "right_sub": "キャニュー スィール ザ バッグ",
-          "icon": "a sealed clear shopping bag"
+          "right_sub": "キャニュー スィール ザ バッグ"
         },
         {
           "left": "搭乗券いりますか？",
           "right": "Do you need my boarding pass?",
           "ng": "Do you need ticket?",
-          "right_sub": "ドゥ ユー ニード マイ ボーディング パス",
-          "icon": "a boarding pass on a store counter"
+          "right_sub": "ドゥ ユー ニード マイ ボーディング パス"
         },
         {
           "left": "プレゼント用に包んで",
           "right": "Could you gift-wrap it?",
           "ng": "Wrap for present.",
-          "right_sub": "クッジュー ギフト ラップ イット",
-          "icon": "a gift box with a ribbon"
+          "right_sub": "クッジュー ギフト ラップ イット"
         },
         {
           "left": "別々の袋に入れて",
           "right": "Can I get separate bags?",
           "ng": "Bag, separate please.",
-          "right_sub": "キャナイ ゲット セパレット バッグズ",
-          "icon": "three small shopping bags"
+          "right_sub": "キャナイ ゲット セパレット バッグズ"
         },
         {
           "left": "賞味期限はいつ？",
           "right": "What's the expiration date?",
           "ng": "When is taste limit?",
-          "right_sub": "ワッツ ズィ エクスピレイション デイト",
-          "icon": "a box of chocolates with a small calendar"
+          "right_sub": "ワッツ ズィ エクスピレイション デイト"
         },
         {
           "left": "日本円で払える？",
           "right": "Do you take Japanese yen?",
           "ng": "Japan yen OK?",
-          "right_sub": "ドゥ ユー テイク ジャパニーズ イェン",
-          "icon": "a few yen coins on a counter"
+          "right_sub": "ドゥ ユー テイク ジャパニーズ イェン"
         },
         {
           "left": "小銭を使いきりたい",
           "right": "Can I use up my coins?",
           "ng": "I want to use all coin.",
-          "right_sub": "キャナイ ユーズ アップ マイ コインズ",
-          "icon": "a pile of mixed foreign coins"
+          "right_sub": "キャナイ ユーズ アップ マイ コインズ"
         },
         {
           "left": "残りはカードで",
           "right": "I'll put the rest on my card.",
           "ng": "Remain is card.",
-          "right_sub": "アイル プット ザ レスト オン マイ カード",
-          "icon": "a credit card and a few coins"
+          "right_sub": "アイル プット ザ レスト オン マイ カード"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

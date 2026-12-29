@@ -19,36 +19,31 @@
           "left": "スタバのラテ",
           "right": "約820円",
           "left_sub": "トール｜515円〜",
-          "right_sub": "3.95ポンド",
-          "icon": "a cup of caffe latte with foam art"
+          "right_sub": "3.95ポンド"
         },
         {
           "left": "地下鉄",
           "right": "約640円",
           "left_sub": "東京メトロ初乗り178円",
-          "right_sub": "1区間3.10ポンド",
-          "icon": "a london style underground train at a platform"
+          "right_sub": "1区間3.10ポンド"
         },
         {
           "left": "ヒートテック",
           "right": "約3,080円",
           "left_sub": "セール中990円",
-          "right_sub": "14.90ポンド",
-          "icon": "a folded thermal long sleeve shirt"
+          "right_sub": "14.90ポンド"
         },
         {
           "left": "映画館",
           "right": "約1,660円",
           "left_sub": "TOHOシネマズ 2,000円〜",
-          "right_sub": "イギリス平均8.01ポンド",
-          "icon": "a cinema screen with red seats"
+          "right_sub": "イギリス平均8.01ポンド"
         },
         {
           "left": "ビール1杯",
           "right": "約1,360円",
           "left_sub": "鳥貴族 410円",
-          "right_sub": "パブの平均6.55ポンド",
-          "icon": "a pint of beer on a pub table"
+          "right_sub": "パブの平均6.55ポンド"
         }
       ],
       "note": "※1ポンド＝約207円で計算。映画はロンドンではなくイギリス全体の平均",

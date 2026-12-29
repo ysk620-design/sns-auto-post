@@ -20,35 +20,29 @@
         {
           "left": "年収600万円",
           "right": "436万→約131万円",
-          "left_sub": "給与所得を3割で計算",
-          "icon": "a stack of yen bills"
+          "left_sub": "給与所得を3割で計算"
         },
         {
           "left": "年収500万円",
-          "right": "356万→約107万円",
-          "icon": "a stack of yen bills"
+          "right": "356万→約107万円"
         },
         {
           "left": "年収400万円",
-          "right": "276万→約83万円",
-          "icon": "a stack of yen coins"
+          "right": "276万→約83万円"
         },
         {
           "left": "年収300万円",
-          "right": "202万→約61万円",
-          "icon": "a stack of yen coins"
+          "right": "202万→約61万円"
         },
         {
           "left": "対象",
           "right": "倒産・解雇・雇止めなど",
-          "left_sub": "65歳未満・雇用保険の離職理由で決まる",
-          "icon": "a closed office door with a sign without letters"
+          "left_sub": "65歳未満・雇用保険の離職理由で決まる"
         },
         {
           "left": "軽くなる期間",
           "right": "最長で約2年",
-          "left_sub": "辞めた翌月〜翌年度末",
-          "icon": "a two year calendar"
+          "left_sub": "辞めた翌月〜翌年度末"
         }
       ],
       "arrow": false,

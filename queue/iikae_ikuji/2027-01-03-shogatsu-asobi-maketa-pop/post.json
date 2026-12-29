@@ -18,50 +18,42 @@
         {
           "left": "たかがゲームでしょ",
           "right": "勝ちたかったんだね",
-          "right_sub": "気持ちを受けとめる",
-          "icon": "a child crying with a parent kneeling beside"
+          "right_sub": "気持ちを受けとめる"
         },
         {
           "left": "もうやらないよ！",
           "right": "落ち着いたら、もう1回やる？",
-          "right_sub": "次のチャンスを残す",
-          "icon": "a board game box on a table"
+          "right_sub": "次のチャンスを残す"
         },
         {
           "left": "大人げないなあ<br>（親が勝つ）",
           "right": "今の、どこが楽しかった？",
-          "right_sub": "勝ち負け以外を聞く",
-          "icon": "a parent and child playing with a toy together on the floor"
+          "right_sub": "勝ち負け以外を聞く"
         },
         {
           "left": "ずるしないの",
           "right": "ルール、一緒に読もうか",
-          "right_sub": "決まりを一緒に確かめる",
-          "icon": "an open rule book"
+          "right_sub": "決まりを一緒に確かめる"
         },
         {
           "left": "負けを認めなさい",
           "right": "〇〇が取った札、すごかったね",
-          "right_sub": "できたところを言う",
-          "icon": "traditional Japanese playing cards spread on a tatami floor"
+          "right_sub": "できたところを言う"
         },
         {
           "left": "泣くならおしまい",
           "right": "くやしいのは本気だった証拠",
-          "right_sub": "泣くことを悪くしない",
-          "icon": "a trophy with a ribbon"
+          "right_sub": "泣くことを悪くしない"
         },
         {
           "left": "みんな見てるよ",
           "right": "あっちで少し休もう",
-          "right_sub": "人の目から離す",
-          "icon": "a character napping with a small pillow"
+          "right_sub": "人の目から離す"
         },
         {
           "left": "お兄ちゃんを見習って",
           "right": "次は〇〇チームでやろう",
-          "right_sub": "チーム戦にする",
-          "icon": "a team high five"
+          "right_sub": "チーム戦にする"
         }
       ],
       "note": "※言いかえは一例です。合う言い方は子どもによって違います",

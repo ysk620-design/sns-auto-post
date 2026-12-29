@@ -19,57 +19,49 @@
           "left": "取引先からの年賀メール",
           "right": "ご丁寧に年始のごあいさつをいただき、ありがとうございます",
           "ng": "あけおめです！",
-          "right_sub": "まずお礼から",
-          "icon": "an envelope with a sunrise"
+          "right_sub": "まずお礼から"
         },
         {
           "left": "年賀状が届いた（出してない）",
           "right": "寒中見舞いで、1月7日以降にお返しする",
           "ng": "（何もしない）",
-          "right_sub": "松の内を過ぎたら寒中見舞い",
-          "icon": "a winter postcard with a snowflake"
+          "right_sub": "松の内を過ぎたら寒中見舞い"
         },
         {
           "left": "上司からのLINE",
           "right": "おめでとうございます。本年もご指導ください",
           "ng": "スタンプだけ",
-          "right_sub": "スタンプは文のあとに",
-          "icon": "a smartphone with a sunrise sticker"
+          "right_sub": "スタンプは文のあとに"
         },
         {
           "left": "喪中の相手に",
           "right": "（「おめでとう」は使わず）本年もよろしくお願いします",
           "ng": "あけましておめでとう",
-          "right_sub": "おめでたい言葉は外す",
-          "icon": "a white flower"
+          "right_sub": "おめでたい言葉は外す"
         },
         {
           "left": "「去年」と書きそう",
           "right": "旧年中は大変お世話になりました",
           "ng": "去年はお世話になりました",
-          "right_sub": "年始は「旧年中」",
-          "icon": "a calendar from last year"
+          "right_sub": "年始は「旧年中」"
         },
         {
           "left": "同じ文を一斉送信",
           "right": "〇〇の件では本当に助かりました",
           "ng": "（全員に同じ文）",
-          "right_sub": "1行だけ相手に合わせる",
-          "icon": "a pen writing a short note"
+          "right_sub": "1行だけ相手に合わせる"
         },
         {
           "left": "返信が遅れた",
           "right": "ごあいさつが遅くなり失礼しました",
           "ng": "遅くなりました",
-          "right_sub": "遅れたことを一言",
-          "icon": "a clock with a sunrise"
+          "right_sub": "遅れたことを一言"
         },
         {
           "left": "締めの1行",
           "right": "皆さまのご健康とご活躍をお祈りしております",
           "ng": "今年もよろしく",
-          "right_sub": "相手の1年を願って締める",
-          "icon": "a sunrise over the sea"
+          "right_sub": "相手の1年を願って締める"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

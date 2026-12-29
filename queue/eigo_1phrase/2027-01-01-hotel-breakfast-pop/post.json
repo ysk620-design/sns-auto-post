@@ -19,64 +19,55 @@
           "left": "目玉焼き（片面）",
           "right": "Sunny side up, please.",
           "ng": "Medama yaki.",
-          "right_sub": "サニー サイド アップ プリーズ",
-          "icon": "a sunny side up fried egg"
+          "right_sub": "サニー サイド アップ プリーズ"
         },
         {
           "left": "両面焼きで半熟",
           "right": "Over easy, please.",
           "ng": "Both side, soft.",
-          "right_sub": "オウヴァー イーズィ プリーズ",
-          "icon": "a fried egg flipped in a pan"
+          "right_sub": "オウヴァー イーズィ プリーズ"
         },
         {
           "left": "スクランブルエッグで",
           "right": "Scrambled, please.",
           "ng": "Mix egg.",
-          "right_sub": "スクランブルド プリーズ",
-          "icon": "fluffy scrambled eggs on a plate"
+          "right_sub": "スクランブルド プリーズ"
         },
         {
           "left": "部屋番号は305です",
           "right": "Room 305.",
           "ng": "My room 305.",
-          "right_sub": "ルーム スリーオウファイヴ",
-          "icon": "a hotel key card"
+          "right_sub": "ルーム スリーオウファイヴ"
         },
         {
           "left": "2人です",
           "right": "Table for two, please.",
           "ng": "We are two.",
-          "right_sub": "テイブル フォー トゥー プリーズ",
-          "icon": "a breakfast table for two by a window"
+          "right_sub": "テイブル フォー トゥー プリーズ"
         },
         {
           "left": "この席は空いてる？",
           "right": "Is this seat taken?",
           "ng": "This seat is free?",
-          "right_sub": "イズ ディス スィート テイクン",
-          "icon": "an empty breakfast table with coffee cups"
+          "right_sub": "イズ ディス スィート テイクン"
         },
         {
           "left": "コーヒーのおかわり",
           "right": "Could I get a refill?",
           "ng": "Coffee one more.",
-          "right_sub": "クダイ ゲッタ リーフィル",
-          "icon": "a coffee pot pouring into a cup"
+          "right_sub": "クダイ ゲッタ リーフィル"
         },
         {
           "left": "何時までやってる？",
           "right": "What time does breakfast end?",
           "ng": "Until what time open?",
-          "right_sub": "ワット タイム ダズ ブレックファスト エンド",
-          "icon": "a breakfast buffet with a clock"
+          "right_sub": "ワット タイム ダズ ブレックファスト エンド"
         },
         {
           "left": "持ち帰ってもいい？",
           "right": "Can I take this to go?",
           "ng": "Can I take home?",
-          "right_sub": "キャナイ テイク ディス トゥ ゴウ",
-          "icon": "a croissant in a paper napkin"
+          "right_sub": "キャナイ テイク ディス トゥ ゴウ"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

@@ -19,64 +19,55 @@
           "left": "降ります！",
           "ng": "I get down!",
           "right": "This is my floor!",
-          "right_sub": "ディス イズ マイ フロア",
-          "icon": "a cute character stepping out of an elevator"
+          "right_sub": "ディス イズ マイ フロア"
         },
         {
           "left": "上に行きますか？",
           "ng": "Is this up?",
           "right": "Going up?",
-          "right_sub": "ゴウイング アップ",
-          "icon": "an elevator button with an up arrow"
+          "right_sub": "ゴウイング アップ"
         },
         {
           "left": "何階ですか？",
           "ng": "What number?",
           "right": "Which floor?",
-          "right_sub": "ウィッチ フロア",
-          "icon": "a finger pointing at elevator buttons"
+          "right_sub": "ウィッチ フロア"
         },
         {
           "left": "5階お願いします",
           "ng": "Push five.",
           "right": "Five, please.",
-          "right_sub": "ファイヴ プリーズ",
-          "icon": "a glowing round elevator button"
+          "right_sub": "ファイヴ プリーズ"
         },
         {
           "left": "待って、乗ります！",
           "ng": "Wait! I ride!",
           "right": "Hold the door, please!",
-          "right_sub": "ホウルド ザ ドア プリーズ",
-          "icon": "a hand holding an elevator door open"
+          "right_sub": "ホウルド ザ ドア プリーズ"
         },
         {
           "left": "お先にどうぞ",
           "ng": "You go.",
           "right": "After you.",
-          "right_sub": "アフター ユー",
-          "icon": "a polite character gesturing toward an elevator"
+          "right_sub": "アフター ユー"
         },
         {
           "left": "まだ乗れますか？",
           "ng": "Can I ride?",
           "right": "Room for one more?",
-          "right_sub": "ルーム フォー ワン モア",
-          "icon": "a crowded elevator with several cute characters"
+          "right_sub": "ルーム フォー ワン モア"
         },
         {
           "left": "次のに乗ります",
           "ng": "I ride next.",
           "right": "I'll get the next one.",
-          "right_sub": "アイル ゲッ ザ ネクスト ワン",
-          "icon": "a character waving at closing elevator doors"
+          "right_sub": "アイル ゲッ ザ ネクスト ワン"
         },
         {
           "left": "カードキーがいる？",
           "ng": "Key is need?",
           "right": "Do I need my key card?",
-          "right_sub": "ドゥー アイ ニード マイ キー カード",
-          "icon": "a hotel key card near a sensor"
+          "right_sub": "ドゥー アイ ニード マイ キー カード"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

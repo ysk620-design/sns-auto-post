@@ -19,64 +19,55 @@
           "left": "今着きました",
           "right": "I just got here.",
           "ng": "I arrived now.",
-          "right_sub": "アイ ジャスト ガット ヒア",
-          "icon": "a traveler with a suitcase at an apartment door"
+          "right_sub": "アイ ジャスト ガット ヒア"
         },
         {
           "left": "鍵の番号を教えて",
           "right": "What's the door code?",
           "ng": "Key number teach.",
-          "right_sub": "ワッツ ザ ドア コウド",
-          "icon": "a keypad door lock"
+          "right_sub": "ワッツ ザ ドア コウド"
         },
         {
           "left": "Wi-Fiのパスワードは？",
           "right": "What's the Wi-Fi password?",
           "ng": "Wi-Fi password is what?",
-          "right_sub": "ワッツ ザ ワイファイ パスワード",
-          "icon": "a wifi router on a shelf"
+          "right_sub": "ワッツ ザ ワイファイ パスワード"
         },
         {
           "left": "お湯が出ません",
           "right": "There's no hot water.",
           "ng": "Hot water doesn't come.",
-          "right_sub": "ゼアズ ノウ ホット ウォーター",
-          "icon": "a shower head with a cold blue drop"
+          "right_sub": "ゼアズ ノウ ホット ウォーター"
         },
         {
           "left": "ゴミはどこに出す？",
           "right": "Where do I put the trash?",
           "ng": "Where is gomi?",
-          "right_sub": "ウェア ドゥ アイ プット ザ トラッシュ",
-          "icon": "trash bins outside an apartment"
+          "right_sub": "ウェア ドゥ アイ プット ザ トラッシュ"
         },
         {
           "left": "早めに入れますか？",
           "right": "Can I check in early?",
           "ng": "Early in OK?",
-          "right_sub": "キャナイ チェック イン アーリー",
-          "icon": "a clock and an apartment key"
+          "right_sub": "キャナイ チェック イン アーリー"
         },
         {
           "left": "荷物を置いていい？",
           "right": "Can I drop off my bags early?",
           "ng": "Can I put baggage?",
-          "right_sub": "キャナイ ドロップ オフ マイ バッグズ アーリー",
-          "icon": "suitcases by an apartment door"
+          "right_sub": "キャナイ ドロップ オフ マイ バッグズ アーリー"
         },
         {
           "left": "鍵はどこに置けば？",
           "right": "Where should I leave the key?",
           "ng": "Key, where put?",
-          "right_sub": "ウェア シュダイ リーヴ ザ キー",
-          "icon": "a key on a small table by the door"
+          "right_sub": "ウェア シュダイ リーヴ ザ キー"
         },
         {
           "left": "すてきな部屋でした",
           "right": "We loved your place!",
           "ng": "Your room was nice desu.",
-          "right_sub": "ウィー ラヴド ユア プレイス",
-          "icon": "a cozy apartment living room with plants"
+          "right_sub": "ウィー ラヴド ユア プレイス"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

@@ -19,57 +19,49 @@
           "left": "意見がちがう",
           "right": "たしかに〇〇ですね。そのうえで1つ気になる点が",
           "ng": "でも、それは",
-          "right_sub": "いったん受けてから",
-          "icon": "two speech bubbles meeting in the middle"
+          "right_sub": "いったん受けてから"
         },
         {
           "left": "反対したい",
           "right": "△△の点が心配なので、別の案も出していいですか",
           "ng": "いや、無理です",
-          "right_sub": "心配の中身を言う",
-          "icon": "a small warning sign shape without letters"
+          "right_sub": "心配の中身を言う"
         },
         {
           "left": "上司の案に",
           "right": "目的は〇〇で合っていますか？",
           "ng": "それ、意味あります？",
-          "right_sub": "目的を確かめる質問に",
-          "icon": "a target with an arrow"
+          "right_sub": "目的を確かめる質問に"
         },
         {
           "left": "まちがいを指摘",
           "right": "念のため確認なのですが、〇〇でしょうか",
           "ng": "違いますよ",
-          "right_sub": "確認の形にする",
-          "icon": "a magnifying glass"
+          "right_sub": "確認の形にする"
         },
         {
           "left": "代わりの案",
           "right": "〇〇という方法もありそうです",
           "ng": "普通は〇〇です",
-          "right_sub": "「普通は」を使わない",
-          "icon": "a light bulb"
+          "right_sub": "「普通は」を使わない"
         },
         {
           "left": "会議で",
           "right": "メリットは〇〇、気になるのは△△です",
           "ng": "それはちょっと…",
-          "right_sub": "両方を並べる",
-          "icon": "a balance scale"
+          "right_sub": "両方を並べる"
         },
         {
           "left": "強く言われた",
           "right": "少し考えて、明日までに意見をまとめます",
           "ng": "（黙る）",
-          "right_sub": "その場で言えなくてもいい",
-          "icon": "a notebook and a moon"
+          "right_sub": "その場で言えなくてもいい"
         },
         {
           "left": "話がまとまった",
           "right": "では〇〇で進めましょう",
           "ng": "まあ、いいですけど",
-          "right_sub": "最後は前向きに",
-          "icon": "two hands shaking"
+          "right_sub": "最後は前向きに"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

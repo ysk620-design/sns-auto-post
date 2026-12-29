@@ -19,64 +19,55 @@
           "left": "おみやげのジャム",
           "ng": "This is souvenir, OK?",
           "right": "Is this jam OK to carry on?",
-          "right_sub": "イズ ディス ジャム オウケイ トゥ キャリー オン",
-          "icon": "a small jar of jam in a clear plastic bag"
+          "right_sub": "イズ ディス ジャム オウケイ トゥ キャリー オン"
         },
         {
           "left": "ベルトも外す？",
           "ng": "Belt also?",
           "right": "Should I take off my belt?",
-          "right_sub": "シュダイ テイク オフ マイ ベルト",
-          "icon": "a belt in an airport security tray"
+          "right_sub": "シュダイ テイク オフ マイ ベルト"
         },
         {
           "left": "ポケットは空です",
           "ng": "Pocket is nothing.",
           "right": "My pockets are empty.",
-          "right_sub": "マイ ポケッツ アー エンプティ",
-          "icon": "empty trouser pockets turned out"
+          "right_sub": "マイ ポケッツ アー エンプティ"
         },
         {
           "left": "免税のお酒です",
           "ng": "This is duty free.",
           "right": "It's a sealed duty-free bag.",
-          "right_sub": "イッツ ア シールド デューティフリー バッグ",
-          "icon": "a sealed duty-free shopping bag with a bottle"
+          "right_sub": "イッツ ア シールド デューティフリー バッグ"
         },
         {
           "left": "もう1回通る？",
           "ng": "Again pass?",
           "right": "Should I walk through again?",
-          "right_sub": "シュダイ ウォーク スルー アゲイン",
-          "icon": "a walk-through metal detector gate"
+          "right_sub": "シュダイ ウォーク スルー アゲイン"
         },
         {
           "left": "なんで鳴ったの？",
           "ng": "Why beep?",
           "right": "What set it off?",
-          "right_sub": "ワット セット イット オフ",
-          "icon": "a security gate with a red warning light"
+          "right_sub": "ワット セット イット オフ"
         },
         {
           "left": "荷物を開ける？",
           "ng": "Open my bag?",
           "right": "Do you need to check my bag?",
-          "right_sub": "ドゥ ユー ニード トゥ チェック マイ バッグ",
-          "icon": "an open suitcase on a security table"
+          "right_sub": "ドゥ ユー ニード トゥ チェック マイ バッグ"
         },
         {
           "left": "捨てなきゃだめ？",
           "ng": "Must I throw?",
           "right": "Do I have to toss this?",
-          "right_sub": "ドゥ アイ ハフ トゥ トス ディス",
-          "icon": "a water bottle next to a trash bin at an airport"
+          "right_sub": "ドゥ アイ ハフ トゥ トス ディス"
         },
         {
           "left": "赤ちゃんのミルク",
           "ng": "Baby milk is OK?",
           "right": "Is baby formula OK?",
-          "right_sub": "イズ ベイビー フォーミュラ オウケイ",
-          "icon": "a baby bottle and formula in a tray"
+          "right_sub": "イズ ベイビー フォーミュラ オウケイ"
         }
       ],
       "note": "※読みは目安です。持ち込みのきまりは空港・国によって違います",

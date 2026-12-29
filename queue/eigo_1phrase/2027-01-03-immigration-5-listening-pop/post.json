@@ -20,64 +20,55 @@
           "left": "目的は？（定番）",
           "left_sub": "答え→ I'm on vacation.",
           "right": "Purpose of your visit?",
-          "right_sub": "パーパス オヴ ユア ヴィズィット",
-          "icon": "a world map with a magnifying glass"
+          "right_sub": "パーパス オヴ ユア ヴィズィット"
         },
         {
           "left": "何日いる？",
           "left_sub": "答え→ Five days.",
           "right": "How long are you staying?",
-          "right_sub": "ハウ ロング アーユー ステイイング",
-          "icon": "a calendar with several days circled"
+          "right_sub": "ハウ ロング アーユー ステイイング"
         },
         {
           "left": "どこに泊まる？",
           "left_sub": "答え→ At the 〇〇 Hotel.",
           "right": "Where will you be staying?",
-          "right_sub": "ウェア ウィル ユー ビー ステイイング",
-          "icon": "a hotel building with a bed icon"
+          "right_sub": "ウェア ウィル ユー ビー ステイイング"
         },
         {
           "left": "お仕事は？",
           "left_sub": "答え→ I'm a nurse.",
           "right": "What do you do?",
-          "right_sub": "ワッ ドゥー ユー ドゥー",
-          "icon": "a cute character wearing a work uniform"
+          "right_sub": "ワッ ドゥー ユー ドゥー"
         },
         {
           "left": "前にも来た？",
           "left_sub": "答え→ No, first time.",
           "right": "Have you been here before?",
-          "right_sub": "ハヴ ユー ビン ヒア ビフォー",
-          "icon": "a passport with colorful stamps"
+          "right_sub": "ハヴ ユー ビン ヒア ビフォー"
         },
         {
           "left": "一人で旅行？",
           "left_sub": "答え→ With my family.",
           "right": "Are you traveling alone?",
-          "right_sub": "アーユー トラヴェリング アロウン",
-          "icon": "a single traveler with a backpack"
+          "right_sub": "アーユー トラヴェリング アロウン"
         },
         {
           "left": "食べ物ある？",
           "left_sub": "答え→ Just some cookies.",
           "right": "Any food in your bags?",
-          "right_sub": "エニー フード イン ユア バッグズ",
-          "icon": "an open suitcase with plain cookies and apples"
+          "right_sub": "エニー フード イン ユア バッグズ"
         },
         {
           "left": "帰りはいつ？",
           "left_sub": "答え→ On the tenth.",
           "right": "When do you fly home?",
-          "right_sub": "ウェン ドゥー ユー フライ ホウム",
-          "icon": "an airplane flying toward a small house"
+          "right_sub": "ウェン ドゥー ユー フライ ホウム"
         },
         {
           "left": "旅の目的は？",
           "left_sub": "答え→ Sightseeing.",
           "right": "What brings you here?",
-          "right_sub": "ワッ ブリングズ ユー ヒア",
-          "icon": "a friendly immigration officer at a counter"
+          "right_sub": "ワッ ブリングズ ユー ヒア"
         }
       ],
       "note": "※読みは目安です。食べ物は税関で聞かれることも。質問は国や人で変わります",

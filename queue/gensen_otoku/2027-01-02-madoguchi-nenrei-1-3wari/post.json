@@ -20,32 +20,27 @@
         {
           "left": "6歳〜69歳",
           "right": "3,000円",
-          "left_sub": "3割",
-          "icon": "an office worker at a clinic counter"
+          "left_sub": "3割"
         },
         {
           "left": "小学校に入る前",
           "right": "2,000円",
-          "left_sub": "2割（助成で0円の所も）",
-          "icon": "a small child holding a parent's hand at a clinic"
+          "left_sub": "2割（助成で0円の所も）"
         },
         {
           "left": "70〜74歳",
           "right": "2,000円",
-          "left_sub": "2割（現役並みは3割）",
-          "icon": "a grandfather walking with a cane"
+          "left_sub": "2割（現役並みは3割）"
         },
         {
           "left": "75歳以上 一定以上の所得",
           "right": "2,000円",
-          "left_sub": "2割",
-          "icon": "an elderly couple at a hospital reception"
+          "left_sub": "2割"
         },
         {
           "left": "75歳以上",
           "right": "1,000円",
-          "left_sub": "1割（現役並みは3割）",
-          "icon": "an elderly woman smiling with a doctor"
+          "left_sub": "1割（現役並みは3割）"
         }
       ],
       "arrow": false,

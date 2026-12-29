@@ -20,44 +20,37 @@
         {
           "left": "月5万円",
           "right": "+約10.2万円",
-          "left_sub": "標準報酬 28万→34万",
-          "icon": "a tired office worker at a desk late at night"
+          "left_sub": "標準報酬 28万→34万"
         },
         {
           "left": "月4万円",
           "right": "+約6.8万円",
-          "left_sub": "標準報酬 28万→32万",
-          "icon": "an office clock showing late evening"
+          "left_sub": "標準報酬 28万→32万"
         },
         {
           "left": "月3万円",
           "right": "+約6.8万円",
-          "left_sub": "標準報酬 28万→32万",
-          "icon": "an office clock showing late evening"
+          "left_sub": "標準報酬 28万→32万"
         },
         {
           "left": "月2万円",
           "right": "+約3.4万円",
-          "left_sub": "標準報酬 28万→30万",
-          "icon": "a laptop on a desk at dusk"
+          "left_sub": "標準報酬 28万→30万"
         },
         {
           "left": "月1万円",
           "right": "+約3.4万円",
-          "left_sub": "標準報酬 28万→30万",
-          "icon": "a laptop on a desk at dusk"
+          "left_sub": "標準報酬 28万→30万"
         },
         {
           "left": "決まる月",
           "right": "4〜6月の平均",
-          "left_sub": "7月以外の月の残業は入らない",
-          "icon": "a calendar with April May June circled"
+          "left_sub": "7月以外の月の残業は入らない"
         },
         {
           "left": "使われる期間",
           "right": "9月〜翌年8月",
-          "left_sub": "この1年ずっと同じ額",
-          "icon": "a long calendar with a highlighted year"
+          "left_sub": "この1年ずっと同じ額"
         }
       ],
       "arrow": false,

@@ -20,38 +20,32 @@
         {
           "left": "2025年1月の入院・手術",
           "right": "約21万円",
-          "left_sub": "医療費100万円の月・未請求の人",
-          "icon": "a hospital bed with an IV drip"
+          "left_sub": "医療費100万円の月・未請求の人"
         },
         {
           "left": "2025年1月に病気で休んだ",
           "right": "1か月 約20万円",
-          "left_sub": "傷病手当金・1日ずつ消えていく",
-          "icon": "a sick office worker resting in bed with a thermometer"
+          "left_sub": "傷病手当金・1日ずつ消えていく"
         },
         {
           "left": "2024年12月の年金の未納",
           "right": "一生で 約4.4万円",
-          "left_sub": "1か月分の払い忘れ・65〜90歳の合計",
-          "icon": "a pension booklet with a warning mark"
+          "left_sub": "1か月分の払い忘れ・65〜90歳の合計"
         },
         {
           "left": "2024年1月に出るはずの残業代",
           "right": "約2.3万円",
-          "left_sub": "月10時間・給料日から3年",
-          "icon": "an office clock showing late evening"
+          "left_sub": "月10時間・給料日から3年"
         },
         {
           "left": "ふるさと納税のワンストップ",
           "right": "申告しないと5.8万円損",
-          "left_sub": "1/10必着・6万円寄附した人",
-          "icon": "a gift box of Japanese local food"
+          "left_sub": "1/10必着・6万円寄附した人"
         },
         {
           "left": "年末調整の書き忘れ",
           "right": "申告しないと約7.1万円損",
-          "left_sub": "配偶者の欄・会社は1/31まで",
-          "icon": "a tax form with a pen and a red mark"
+          "left_sub": "配偶者の欄・会社は1/31まで"
         }
       ],
       "note": "※月給30万円、年収約370〜770万円の人の目安。1/31は日曜",

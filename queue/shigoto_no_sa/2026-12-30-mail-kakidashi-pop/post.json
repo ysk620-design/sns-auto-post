@@ -19,57 +19,49 @@
           "left": "いつもの相手に",
           "right": "お世話になっております。〇〇の件でご連絡です",
           "ng": "お世話になっております（だけ）",
-          "right_sub": "2行目で用件を言う",
-          "icon": "an envelope with a lightning bolt"
+          "right_sub": "2行目で用件を言う"
         },
         {
           "left": "返信するとき",
           "right": "早速のご返信ありがとうございます。2点お答えします",
           "ng": "ご連絡ありがとうございます",
-          "right_sub": "何を書くかを先に",
-          "icon": "a reply arrow on an envelope"
+          "right_sub": "何を書くかを先に"
         },
         {
           "left": "久しぶりの相手",
           "right": "ご無沙汰しております。〇月の△△ではお世話になりました",
           "ng": "ご無沙汰しております（だけ）",
-          "right_sub": "前に会った場面を書く",
-          "icon": "a calendar with a heart"
+          "right_sub": "前に会った場面を書く"
         },
         {
           "left": "社内の人に",
           "right": "お疲れさまです。〇〇の締切の件、1つ相談です",
           "ng": "お疲れさまです。〇〇です。",
-          "right_sub": "件名と1行目をそろえる",
-          "icon": "a laptop with an email open"
+          "right_sub": "件名と1行目をそろえる"
         },
         {
           "left": "初めての相手",
           "right": "〇〇さんからご紹介いただき、ご連絡しました",
           "ng": "突然のご連絡失礼します（だけ）",
-          "right_sub": "なぜ連絡したかを先に",
-          "icon": "a handshake"
+          "right_sub": "なぜ連絡したかを先に"
         },
         {
           "left": "お願いのメール",
           "right": "〇日までに〇〇をお願いしたく、ご連絡しました",
           "ng": "お忙しいところ恐縮ですが",
-          "right_sub": "期限をはじめに",
-          "icon": "a clock with a date"
+          "right_sub": "期限をはじめに"
         },
         {
           "left": "おわびのメール",
           "right": "〇〇の件で、ご迷惑をおかけしました",
           "ng": "大変申し訳ございません（くり返す）",
-          "right_sub": "何についてかを最初に",
-          "icon": "a polite bow"
+          "right_sub": "何についてかを最初に"
         },
         {
           "left": "年明け最初のメール",
           "right": "謹んで新年のお喜びを申し上げます",
           "ng": "あけおめです",
-          "right_sub": "年始は最初に1行",
-          "icon": "a sunrise over the sea"
+          "right_sub": "年始は最初に1行"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

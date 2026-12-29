@@ -19,57 +19,49 @@
           "left": "「仕事どう？」",
           "right": "今は〇〇を任されてて楽しいです",
           "ng": "「まあ、ぼちぼち…」",
-          "right_sub": "ひとつ具体的に",
-          "icon": "a young office worker smiling at a family table"
+          "right_sub": "ひとつ具体的に"
         },
         {
           "left": "「給料いいの？」",
           "right": "おかげさまで、なんとかやれてます",
           "ng": "「手取り〇万です」",
-          "right_sub": "金額は言わない",
-          "icon": "a closed wallet"
+          "right_sub": "金額は言わない"
         },
         {
           "left": "「転職しないの？」",
           "right": "いろいろ考えてるところです",
           "ng": "「実は今、面接中で…」",
-          "right_sub": "決まるまで話さない",
-          "icon": "a door slightly open"
+          "right_sub": "決まるまで話さない"
         },
         {
           "left": "「大きい会社なの？」",
           "right": "〇〇を作ってる会社です",
           "ng": "「たぶん知らないと思います」",
-          "right_sub": "名前より中身",
-          "icon": "a small factory building"
+          "right_sub": "名前より中身"
         },
         {
           "left": "「忙しいの？」",
           "right": "年末は忙しかったけど、今はゆっくりです",
           "ng": "「毎日終電で…」",
-          "right_sub": "愚痴で終わらない",
-          "icon": "a cup of green tea"
+          "right_sub": "愚痴で終わらない"
         },
         {
           "left": "「〇〇くんは公務員だって」",
           "right": "すごいですね。どんな仕事なんですか",
           "ng": "「へえ…」（落ちこむ）",
-          "right_sub": "比べられたら相手にふる",
-          "icon": "two speech bubbles"
+          "right_sub": "比べられたら相手にふる"
         },
         {
           "left": "「どんな仕事なの？」",
           "right": "ひとことで言うと〇〇する仕事です",
           "ng": "「説明むずかしいんで」",
-          "right_sub": "一言で言えるように",
-          "icon": "a light bulb"
+          "right_sub": "一言で言えるように"
         },
         {
           "left": "「休みいつまで？」",
           "right": "4日からです。今年もがんばります",
           "ng": "「4日からまた地獄です」",
-          "right_sub": "前向きに締める",
-          "icon": "a calendar with January 4 circled"
+          "right_sub": "前向きに締める"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

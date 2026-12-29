@@ -120,9 +120,9 @@
 
 pop で作るときの書き方（項目は autopost/pop.py の説明）：
 - `"layout": "pop"`、`kicker`・`title`（2行。「〇選」の数字は自動で大きくなる）・`big`・`big_label`・`sub`・`head` は matome と同じ考え方
-- `items` は `{"left": 状況, "left_sub": 制度名や条件, "right": 金額, "icon": 絵の英語の説明}`。`"arrow": false`（金額の表なので → は出さない）
+- `items` は `{"left": 状況, "left_sub": 制度名や条件, "right": 金額}`。`"arrow": false`（金額の表なので → は出さない）
 - `bubble` は角のふきだし（12文字くらい・2行まで。例「差額は\nもらえます！」）
-- `icon` は「a white Japanese bullet train」のような英語の短い説明。絵は GitHub Actions が Gemini で作る（同じ説明なら前の絵を使い回すので、よく使うものは説明をそろえる）。文字の入る絵（看板・ロゴ）や実在のキャラクターは頼まない
+- **表（pop）の各行に `icon` は書かない**（2026-12-29 本人が選択。小さい絵は効果が薄く費用がかかるので、アイコンなしで文字を大きく見せる）。tiles・tier・bars・vs の絵はこれまでどおり
 - `note` は80文字まで。長い注意書きはキャプションへ
 
 ### 2026-12-31までは毎日2本（1枚まとめに集中する期間）

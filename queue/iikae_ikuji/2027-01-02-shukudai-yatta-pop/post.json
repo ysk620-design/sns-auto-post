@@ -19,57 +19,49 @@
           "left": "宿題やったの？",
           "right": "今日の宿題、どれからやる？",
           "left_sub": "→「あとで！」",
-          "right_sub": "→「かんじから」",
-          "icon": "a child's notebook and pencil"
+          "right_sub": "→「かんじから」"
         },
         {
           "left": "まだやってないの！",
           "right": "何時から始める？自分で決めていいよ",
           "left_sub": "→「いまやろうと…」",
-          "right_sub": "→「3じから！」",
-          "icon": "a wall clock pointing to three"
+          "right_sub": "→「3じから！」"
         },
         {
           "left": "早くやりなさい！",
           "right": "ママも隣で本読むね。一緒にやろう",
           "left_sub": "→「やだー」",
-          "right_sub": "→「いっしょなら」",
-          "icon": "a parent reading next to a child doing homework"
+          "right_sub": "→「いっしょなら」"
         },
         {
           "left": "全部終わらないよ！",
           "right": "残り、何枚あるか数えてみよう",
           "left_sub": "→「むり…」",
-          "right_sub": "→「あと5まい」",
-          "icon": "a small stack of worksheets"
+          "right_sub": "→「あと5まい」"
         },
         {
           "left": "ちゃんと書きなさい",
           "right": "この字、すごくていねい！",
           "left_sub": "→「かいてるもん」",
-          "right_sub": "→「ほんと？」",
-          "icon": "a neat handwritten character with a star"
+          "right_sub": "→「ほんと？」"
         },
         {
           "left": "ゲームの前に宿題！",
           "right": "1枚終わったら、ゲーム10分ね",
           "left_sub": "→「えー」",
-          "right_sub": "→「やる！」",
-          "icon": "a game controller and a worksheet"
+          "right_sub": "→「やる！」"
         },
         {
           "left": "毎年ギリギリ！",
           "right": "今年は、どうやったら間に合いそう？",
           "left_sub": "→「…」",
-          "right_sub": "→「まいにち1まい」",
-          "icon": "a calendar with small check marks"
+          "right_sub": "→「まいにち1まい」"
         },
         {
           "left": "できないなら手伝わない",
           "right": "どこまでわかった？そこから一緒に",
           "left_sub": "→「わかんない…」",
-          "right_sub": "→「ここまで」",
-          "icon": "a pencil pointing at a math problem"
+          "right_sub": "→「ここまで」"
         }
       ],
       "note": "なぜ効く？ 「やったの？」は責められている感じがしやすい。順番や時間を子どもに選ばせると、始めやすいと言われています",

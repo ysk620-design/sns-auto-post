@@ -19,64 +19,55 @@
           "left": "予約したいです",
           "right": "I'd like to book a massage.",
           "ng": "Reserve, please.",
-          "right_sub": "アイド ライク トゥ ブック ア マサージ",
-          "icon": "a calm spa reception with orchids"
+          "right_sub": "アイド ライク トゥ ブック ア マサージ"
         },
         {
           "left": "60分のコースで",
           "right": "The 60-minute one, please.",
           "ng": "60 minutes course.",
-          "right_sub": "ザ スィクスティ ミニット ワン プリーズ",
-          "icon": "a clock and a rolled towel"
+          "right_sub": "ザ スィクスティ ミニット ワン プリーズ"
         },
         {
           "left": "もう少し弱く",
           "right": "A little softer, please.",
           "ng": "More weak.",
-          "right_sub": "ア リトゥル ソフター プリーズ",
-          "icon": "gentle hands on a shoulder"
+          "right_sub": "ア リトゥル ソフター プリーズ"
         },
         {
           "left": "もっと強く",
           "right": "A bit harder, please.",
           "ng": "More strong.",
-          "right_sub": "ア ビット ハーダー プリーズ",
-          "icon": "strong hands pressing a back"
+          "right_sub": "ア ビット ハーダー プリーズ"
         },
         {
           "left": "そこ、痛いです",
           "right": "That hurts a little.",
           "ng": "There is pain.",
-          "right_sub": "ザット ハーツ ア リトゥル",
-          "icon": "a cute character wincing on a massage bed"
+          "right_sub": "ザット ハーツ ア リトゥル"
         },
         {
           "left": "肩がこっています",
           "right": "My shoulders are stiff.",
           "ng": "My shoulder is cool.",
-          "right_sub": "マイ ショウルダーズ アー スティフ",
-          "icon": "a cute character rubbing stiff shoulders"
+          "right_sub": "マイ ショウルダーズ アー スティフ"
         },
         {
           "left": "ちょうどいいです",
           "right": "That's perfect.",
           "ng": "Just good.",
-          "right_sub": "ザッツ パーフェクト",
-          "icon": "a relaxed character smiling with eyes closed"
+          "right_sub": "ザッツ パーフェクト"
         },
         {
           "left": "寒いです",
           "right": "Could I get another blanket?",
           "ng": "I'm cold, so.",
-          "right_sub": "クダイ ゲット アナザー ブランケット",
-          "icon": "a folded soft blanket"
+          "right_sub": "クダイ ゲット アナザー ブランケット"
         },
         {
           "left": "チップは含まれてる？",
           "right": "Is the tip included?",
           "ng": "Tip in?",
-          "right_sub": "イズ ザ ティップ インクルーデッド",
-          "icon": "a few dollar bills on a tray"
+          "right_sub": "イズ ザ ティップ インクルーデッド"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

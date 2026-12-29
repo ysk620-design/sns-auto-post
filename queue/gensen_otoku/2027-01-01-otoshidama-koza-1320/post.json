@@ -19,38 +19,32 @@
         {
           "left": "引かれる手数料",
           "left_sub": "三菱UFJ・りそな など",
-          "right": "年1,320円",
-          "icon": "a piggy bank with a crack"
+          "right": "年1,320円"
         },
         {
           "left": "引かれる口座",
           "left_sub": "最後の入金・引き出しから",
-          "right": "2年以上 動きなし",
-          "icon": "a bank passbook with a cash card"
+          "right": "2年以上 動きなし"
         },
         {
           "left": "対象になる口座",
           "left_sub": "三菱UFJは2021年7月以降",
-          "right": "新しく作った口座",
-          "icon": "a bank card next to a small piggy bank"
+          "right": "新しく作った口座"
         },
         {
           "left": "残高が1,320円未満",
           "left_sub": "三菱UFJの場合",
-          "right": "全額引かれて解約",
-          "icon": "an empty wallet with a moth flying out"
+          "right": "全額引かれて解約"
         },
         {
           "left": "10年ほったらかすと",
           "left_sub": "3年目から毎年",
-          "right": "約1万円",
-          "icon": "a calendar with pages flying away"
+          "right": "約1万円"
         },
         {
           "left": "止める方法",
           "left_sub": "りそなは残高1万円以上なら対象外",
-          "right": "年1回 入金する",
-          "icon": "a coin returning into an open hand"
+          "right": "年1回 入金する"
         }
       ],
       "note": "※金額・条件は銀行ごとに違います。子どもの口座も対象。くわしくは口座のある銀行で",

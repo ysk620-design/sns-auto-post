@@ -19,57 +19,49 @@
           "left": "SNSで",
           "ng": "「辞めたい」と投稿",
           "right": "スマホのメモに書くだけ",
-          "right_sub": "会社の人も見ている",
-          "icon": "a phone on a sofa with a sleeping icon"
+          "right_sub": "会社の人も見ている"
         },
         {
           "left": "上司に",
           "ng": "夜中に退職のLINE",
           "right": "休み明けに面談をお願いする",
-          "right_sub": "勢いの連絡は戻せない",
-          "icon": "a calendar with a sunrise"
+          "right_sub": "勢いの連絡は戻せない"
         },
         {
           "left": "求人サイトで",
           "ng": "1日中ながめる",
           "right": "嫌なことを3つ書き出す",
-          "right_sub": "理由がはっきりする",
-          "icon": "a sheet of paper with three lines"
+          "right_sub": "理由がはっきりする"
         },
         {
           "left": "転職サイトに",
           "ng": "一気に5社登録",
           "right": "まず1〜2社で話を聞く",
-          "right_sub": "連絡に追われない",
-          "icon": "a business card"
+          "right_sub": "連絡に追われない"
         },
         {
           "left": "親戚に",
           "ng": "相談して流される",
           "right": "決めてから報告する",
-          "right_sub": "人の意見で決めない",
-          "icon": "a young office worker smiling at a family table"
+          "right_sub": "人の意見で決めない"
         },
         {
           "left": "理由を聞かれて",
           "ng": "「今の会社が嫌」だけ",
           "right": "次で何をしたいか1行で",
-          "right_sub": "面接でも聞かれる",
-          "icon": "a light bulb"
+          "right_sub": "面接でも聞かれる"
         },
         {
           "left": "お金",
           "ng": "日付を適当に決める",
           "right": "ボーナスの支給日を確かめる",
-          "right_sub": "就業規則に書いてある",
-          "icon": "a bonus envelope with a ribbon"
+          "right_sub": "就業規則に書いてある"
         },
         {
           "left": "休み",
           "ng": "有給を残して辞める",
           "right": "残りの有給日数を確かめる",
-          "right_sub": "使わないと消える",
-          "icon": "a beach umbrella"
+          "right_sub": "使わないと消える"
         }
       ],
       "note": "※条件は会社によって違います。迷ったら就業規則を確かめてね",

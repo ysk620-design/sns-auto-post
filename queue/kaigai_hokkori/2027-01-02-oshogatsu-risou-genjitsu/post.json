@@ -18,44 +18,37 @@
         {
           "left": "着物で初詣",
           "right": "パジャマで駅伝を見る",
-          "right_sub": "気づいたら昼",
-          "icon": "a person in pajamas watching tv under a kotatsu"
+          "right_sub": "気づいたら昼"
         },
         {
           "left": "手作りのおせち",
           "right": "デパートで予約した",
-          "right_sub": "2日目でカレーに",
-          "icon": "a pot of curry next to an empty osechi box"
+          "right_sub": "2日目でカレーに"
         },
         {
           "left": "家族で凧あげ",
           "right": "スマホで福袋を予約",
-          "right_sub": "寝ながら初売り",
-          "icon": "a smartphone glowing in bed at night"
+          "right_sub": "寝ながら初売り"
         },
         {
           "left": "静かに書き初め",
           "right": "年賀状の返事を急いで書く",
-          "right_sub": "届いてから気づく",
-          "icon": "a pile of new year postcards and a pen"
+          "right_sub": "届いてから気づく"
         },
         {
           "left": "初日の出を拝む",
           "right": "起きたら10時",
-          "right_sub": "初日の出はテレビで",
-          "icon": "an alarm clock showing ten with sunlight"
+          "right_sub": "初日の出はテレビで"
         },
         {
           "left": "お年玉をあげる",
           "right": "財布が軽くなる",
-          "right_sub": "親戚の子が増えた",
-          "icon": "an empty wallet with a moth flying out"
+          "right_sub": "親戚の子が増えた"
         },
         {
           "left": "新年の抱負",
           "right": "3日目で忘れる",
-          "right_sub": "来年も同じ抱負",
-          "icon": "a crumpled paper with a goal written on it, no letters"
+          "right_sub": "来年も同じ抱負"
         }
       ],
       "ask": "何個あてはまった？",

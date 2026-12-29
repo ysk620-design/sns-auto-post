@@ -19,64 +19,55 @@
           "left": "パラソルを借りたい",
           "right": "Can I rent an umbrella?",
           "ng": "Parasol rental?",
-          "right_sub": "キャナイ レント アン アンブレラ",
-          "icon": "a beach umbrella and two chairs on sand"
+          "right_sub": "キャナイ レント アン アンブレラ"
         },
         {
           "left": "タオルはどこ？",
           "right": "Where can I get a towel?",
           "ng": "Where towel?",
-          "right_sub": "ウェア キャナイ ゲッタ タウエル",
-          "icon": "a stack of striped beach towels"
+          "right_sub": "ウェア キャナイ ゲッタ タウエル"
         },
         {
           "left": "この席空いてる？",
           "right": "Is this chair taken?",
           "ng": "This chair free?",
-          "right_sub": "イズ ディス チェア テイクン",
-          "icon": "an empty lounge chair by a pool"
+          "right_sub": "イズ ディス チェア テイクン"
         },
         {
           "left": "ここ泳げる？",
           "right": "Is it safe to swim here?",
           "ng": "Can swim here?",
-          "right_sub": "イズ イット セイフ トゥ スウィム ヒア",
-          "icon": "a calm turquoise sea with a lifeguard tower"
+          "right_sub": "イズ イット セイフ トゥ スウィム ヒア"
         },
         {
           "left": "足がつった",
           "right": "I have a cramp!",
           "ng": "My leg is cramp.",
-          "right_sub": "アイ ハヴ ア クランプ",
-          "icon": "a cute character holding its leg in the water"
+          "right_sub": "アイ ハヴ ア クランプ"
         },
         {
           "left": "日焼けした",
           "right": "I got sunburned.",
           "ng": "I'm sunburn.",
-          "right_sub": "アイ ガット サンバーンド",
-          "icon": "a cute character with red sunburned cheeks"
+          "right_sub": "アイ ガット サンバーンド"
         },
         {
           "left": "荷物を見ていて",
           "right": "Could you watch my stuff?",
           "ng": "Watch my luggage.",
-          "right_sub": "クッジュー ウォッチ マイ スタッフ",
-          "icon": "a beach bag and sandals on a towel"
+          "right_sub": "クッジュー ウォッチ マイ スタッフ"
         },
         {
           "left": "浮き輪を借りたい",
           "right": "Can I rent a float?",
           "ng": "Ukiwa rental?",
-          "right_sub": "キャナイ レント ア フロウト",
-          "icon": "a colorful swim ring"
+          "right_sub": "キャナイ レント ア フロウト"
         },
         {
           "left": "シャワーはどこ？",
           "right": "Where are the showers?",
           "ng": "Where is shower room?",
-          "right_sub": "ウェア アー ザ シャウアーズ",
-          "icon": "an outdoor beach shower"
+          "right_sub": "ウェア アー ザ シャウアーズ"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

@@ -20,38 +20,32 @@
         {
           "left": "1年の保険料",
           "right": "約21.5万円",
-          "left_sub": "月17,920円（2026年度）",
-          "icon": "a stack of yen bills"
+          "left_sub": "月17,920円（2026年度）"
         },
         {
           "left": "申請して全額免除",
           "right": "0円",
-          "left_sub": "本人の所得はないものとして審査",
-          "icon": "a stamp approving a form"
+          "left_sub": "本人の所得はないものとして審査"
         },
         {
           "left": "免除でも将来の年金",
           "right": "1年で約1.06万円/年",
-          "left_sub": "満額の半分がつく",
-          "icon": "a pension book with a heart"
+          "left_sub": "満額の半分がつく"
         },
         {
           "left": "申請せず払わないと",
           "right": "未納",
-          "left_sub": "障害年金が出ないことも",
-          "icon": "a red warning sign over a form"
+          "left_sub": "障害年金が出ないことも"
         },
         {
           "left": "あとから払うと",
           "right": "満額に戻せる",
-          "left_sub": "10年以内なら追納できる",
-          "icon": "a calendar with ten years marked"
+          "left_sub": "10年以内なら追納できる"
         },
         {
           "left": "申請に必要なもの",
           "right": "離職票など",
-          "left_sub": "市区町村か年金事務所で",
-          "icon": "a folder with documents"
+          "left_sub": "市区町村か年金事務所で"
         }
       ],
       "arrow": false,

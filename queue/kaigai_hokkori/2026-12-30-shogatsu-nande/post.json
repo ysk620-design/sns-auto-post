@@ -20,57 +20,49 @@
           "left": "おせち",
           "left_sub": "「なぜ全部冷たいの？」",
           "right": "台所を休ませるため",
-          "right_sub": "かまどの神様も三が日は休み",
-          "icon": "a colorful Japanese New Year food box osechi"
+          "right_sub": "かまどの神様も三が日は休み"
         },
         {
           "left": "お年玉",
           "left_sub": "「なぜお金を配るの？」",
           "right": "もとは「おもち」だった",
-          "right_sub": "神様に供えた餅を分けていた",
-          "icon": "small decorated envelopes with coins"
+          "right_sub": "神様に供えた餅を分けていた"
         },
         {
           "left": "ポチ袋",
           "left_sub": "「ポチって犬の名前？」",
           "right": "「これっぽっち」のポチ",
-          "right_sub": "関西の言葉で「ほんの少し」",
-          "icon": "a single small colorful Japanese gift envelope with a cute pattern"
+          "right_sub": "関西の言葉で「ほんの少し」"
         },
         {
           "left": "お雑煮",
           "left_sub": "「餅の形が違うのは？」",
           "right": "東は四角、西は丸",
-          "right_sub": "江戸は切るほうが早かったという",
-          "icon": "a bowl of Japanese ozoni soup with a grilled square rice cake"
+          "right_sub": "江戸は切るほうが早かったという"
         },
         {
           "left": "鏡もち",
           "left_sub": "「どこが鏡なの？」",
           "right": "昔の丸い鏡に似ている",
-          "right_sub": "神様が宿る場所とされる",
-          "icon": "a kagami mochi with a small orange on top"
+          "right_sub": "神様が宿る場所とされる"
         },
         {
           "left": "門松",
           "left_sub": "「なぜ玄関に松？」",
           "right": "神様が来る目印",
-          "right_sub": "年神様を家に迎えるため",
-          "icon": "a pair of New Year bamboo decorations at a shop entrance"
+          "right_sub": "年神様を家に迎えるため"
         },
         {
           "left": "初詣",
           "left_sub": "「みんな電車で行く？」",
           "right": "広めたのは鉄道",
-          "right_sub": "明治、電車で行く参拝が人気に",
-          "icon": "a long line of people at a Shinto shrine on New Year's Day"
+          "right_sub": "明治、電車で行く参拝が人気に"
         },
         {
           "left": "福袋",
           "left_sub": "「なぜ中身が秘密？」",
           "right": "始まりは布の切れ端",
-          "right_sub": "江戸の呉服屋が袋で安売り",
-          "icon": "lucky bags lined up at a store entrance"
+          "right_sub": "江戸の呉服屋が袋で安売り"
         }
       ],
       "note": "※由来には諸説あります",

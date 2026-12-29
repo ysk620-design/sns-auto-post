@@ -19,57 +19,49 @@
           "left": "話のきっかけ",
           "right": "帰省されたんですか？",
           "ng": "休み、何してました？",
-          "right_sub": "答えやすい「はい・いいえ」から",
-          "icon": "two coffee cups on a desk"
+          "right_sub": "答えやすい「はい・いいえ」から"
         },
         {
           "left": "相手の答えに",
           "right": "〇〇、いいですね。混んでました？",
           "ng": "へえー",
-          "right_sub": "1つ質問を足す",
-          "icon": "a speech bubble with a question mark"
+          "right_sub": "1つ質問を足す"
         },
         {
           "left": "自分の話",
           "right": "ずっと家で〇〇を見ていました",
           "ng": "特に何も",
-          "right_sub": "小さなことでも1つ",
-          "icon": "a sofa and a tv"
+          "right_sub": "小さなことでも1つ"
         },
         {
           "left": "話を広げる",
           "right": "おすすめあったら教えてください",
           "ng": "いいですね",
-          "right_sub": "教えてもらう形に",
-          "icon": "a light bulb"
+          "right_sub": "教えてもらう形に"
         },
         {
           "left": "おみやげを配る",
           "right": "〇〇に行ってきたので、よかったら",
           "ng": "どうぞ",
-          "right_sub": "どこに行ったかを一言",
-          "icon": "a box of japanese sweets"
+          "right_sub": "どこに行ったかを一言"
         },
         {
           "left": "疲れている人に",
           "right": "休み明けって、ペースつかむの大変ですよね",
           "ng": "大丈夫ですか？",
-          "right_sub": "共感から",
-          "icon": "a cup of tea with steam"
+          "right_sub": "共感から"
         },
         {
           "left": "上司に",
           "right": "今年もよろしくお願いします。休みはゆっくりできましたか",
           "ng": "明けましておめでとうございます（だけ）",
-          "right_sub": "あいさつ＋ひと言",
-          "icon": "a manager smiling with a coffee"
+          "right_sub": "あいさつ＋ひと言"
         },
         {
           "left": "話の終わり",
           "right": "今年もいろいろ教えてください",
           "ng": "じゃ、仕事します",
-          "right_sub": "前向きに締める",
-          "icon": "a sunrise over the sea"
+          "right_sub": "前向きに締める"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

@@ -19,64 +19,55 @@
           "left": "搭乗口はどこ？",
           "right": "Where's gate 25?",
           "ng": "Where is boarding mouth?",
-          "right_sub": "ウェアズ ゲイト トゥエンティファイヴ",
-          "icon": "an airport gate area with big windows and a plane"
+          "right_sub": "ウェアズ ゲイト トゥエンティファイヴ"
         },
         {
           "left": "搭乗口が変わった？",
           "right": "Has the gate changed?",
           "ng": "Gate is changing?",
-          "right_sub": "ハズ ザ ゲイト チェインジド",
-          "icon": "an airport departure board with arrows without letters"
+          "right_sub": "ハズ ザ ゲイト チェインジド"
         },
         {
           "left": "もう乗れる？",
           "right": "Are we boarding yet?",
           "ng": "Can I ride now?",
-          "right_sub": "アー ウィー ボーディング イェット",
-          "icon": "passengers lining up at an airport gate"
+          "right_sub": "アー ウィー ボーディング イェット"
         },
         {
           "left": "私の番？",
           "right": "Is my group boarding?",
           "ng": "My turn?",
-          "right_sub": "イズ マイ グループ ボーディング",
-          "icon": "a boarding pass held in a hand"
+          "right_sub": "イズ マイ グループ ボーディング"
         },
         {
           "left": "この便、遅れてる？",
           "right": "Is this flight delayed?",
           "ng": "This flight is late?",
-          "right_sub": "イズ ディス フライト ディレイド",
-          "icon": "a clock and an airplane at a window"
+          "right_sub": "イズ ディス フライト ディレイド"
         },
         {
           "left": "最終案内ですか？",
           "right": "Is this the final call?",
           "ng": "Last guide?",
-          "right_sub": "イズ ディス ザ ファイナル コール",
-          "icon": "a loudspeaker on an airport ceiling"
+          "right_sub": "イズ ディス ザ ファイナル コール"
         },
         {
           "left": "席を替えてほしい",
           "right": "Could I change my seat?",
           "ng": "Change my seat, please.",
-          "right_sub": "クダイ チェインジ マイ スィート",
-          "icon": "rows of airplane seats"
+          "right_sub": "クダイ チェインジ マイ スィート"
         },
         {
           "left": "荷物が入らない",
           "right": "My bag won't fit.",
           "ng": "My bag doesn't enter.",
-          "right_sub": "マイ バッグ ウォウント フィット",
-          "icon": "a small suitcase stuck in an overhead bin"
+          "right_sub": "マイ バッグ ウォウント フィット"
         },
         {
           "left": "トイレに行ってもいい？",
           "right": "Can I use the restroom?",
           "ng": "Can I go to toilet?",
-          "right_sub": "キャナイ ユーズ ザ レストルーム",
-          "icon": "a restroom sign shaped icon without letters next to an airport gate"
+          "right_sub": "キャナイ ユーズ ザ レストルーム"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

@@ -19,57 +19,49 @@
           "left": "好き嫌いしないの！",
           "right": "ひと口だけ、においをかいでみる？",
           "left_sub": "→「やだ！」",
-          "right_sub": "→「くんくん」",
-          "icon": "a small bowl of sweet black beans"
+          "right_sub": "→「くんくん」"
         },
         {
           "left": "せっかく作ったのに！",
           "right": "どれが一番おいしそう？",
           "left_sub": "→「…」",
-          "right_sub": "→「たまご！」",
-          "icon": "a colorful osechi box"
+          "right_sub": "→「たまご！」"
         },
         {
           "left": "全部食べなさい！",
           "right": "食べられる分だけ、自分でとってみて",
           "left_sub": "→「むり」",
-          "right_sub": "→「これだけ」",
-          "icon": "a child serving food onto a small plate"
+          "right_sub": "→「これだけ」"
         },
         {
           "left": "お兄ちゃんは食べてるよ",
           "right": "これ、どんな味がすると思う？",
           "left_sub": "→「ぼくはぼく！」",
-          "right_sub": "→「あまい？」",
-          "icon": "a curious child looking at food"
+          "right_sub": "→「あまい？」"
         },
         {
           "left": "もったいないでしょ",
           "right": "今日はママが食べるね。また今度ね",
           "left_sub": "→「いらない」",
-          "right_sub": "→「こんどね」",
-          "icon": "a parent smiling at the dinner table"
+          "right_sub": "→「こんどね」"
         },
         {
           "left": "いい加減にして",
           "right": "伊達巻、何の形に見える？",
           "left_sub": "→「わーん」",
-          "right_sub": "→「うずまき！」",
-          "icon": "a sliced datemaki roll"
+          "right_sub": "→「うずまき！」"
         },
         {
           "left": "お正月だから食べて",
           "right": "黒豆は、元気に過ごせますようにって意味だよ",
           "left_sub": "→「なんで？」",
-          "right_sub": "→「げんきになる！」",
-          "icon": "a lucky black bean with sparkles"
+          "right_sub": "→「げんきになる！」"
         },
         {
           "left": "食べないならおしまい",
           "right": "1こ食べられたら、すごいね",
           "left_sub": "→「…」",
-          "right_sub": "→「たべた！」",
-          "icon": "a child holding a fork with a small bite"
+          "right_sub": "→「たべた！」"
         }
       ],
       "note": "なぜ効く？ 無理に食べさせるより、においや形に興味をもつところから始めると、受け入れやすいと言われています",

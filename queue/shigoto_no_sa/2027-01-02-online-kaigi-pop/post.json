@@ -19,57 +19,49 @@
           "left": "始まりに",
           "right": "音声だけ先に確認させてください",
           "ng": "聞こえてますか？（何度も）",
-          "right_sub": "1回で終わらせる",
-          "icon": "a laptop with a headset"
+          "right_sub": "1回で終わらせる"
         },
         {
           "left": "話し始め",
           "right": "〇〇から1つだけいいですか",
           "ng": "あ、すみません、どうぞどうぞ",
-          "right_sub": "名前と数を先に",
-          "icon": "two speech bubbles overlapping"
+          "right_sub": "名前と数を先に"
         },
         {
           "left": "意見を求められた",
           "right": "〇〇に賛成です。理由は△△です",
           "ng": "特にないです",
-          "right_sub": "賛成の理由を言う",
-          "icon": "a raised hand icon"
+          "right_sub": "賛成の理由を言う"
         },
         {
           "left": "回線が悪い",
           "right": "回線が不安定なので、チャットでも送ります",
           "ng": "（固まったまま）",
-          "right_sub": "チャットで残す",
-          "icon": "a wifi symbol with a cloud"
+          "right_sub": "チャットで残す"
         },
         {
           "left": "画面共有",
           "right": "今、〇〇の資料の2ページ目です",
           "ng": "見えてますか？",
-          "right_sub": "どこを見るか言う",
-          "icon": "a laptop sharing a slide"
+          "right_sub": "どこを見るか言う"
         },
         {
           "left": "聞き逃した",
           "right": "今の〇〇の部分だけ、もう一度お願いします",
           "ng": "もう一度いいですか",
-          "right_sub": "どこを聞き逃したか",
-          "icon": "a cute character with a hand to its ear"
+          "right_sub": "どこを聞き逃したか"
         },
         {
           "left": "カメラオフで",
           "right": "（リアクションや「了解です」をチャットで）",
           "ng": "（ずっと無言）",
-          "right_sub": "オフでも反応を見せる",
-          "icon": "a thumbs up reaction"
+          "right_sub": "オフでも反応を見せる"
         },
         {
           "left": "会議の最後",
           "right": "〇〇を明日までにやります。失礼します",
           "ng": "じゃ、落ちます",
-          "right_sub": "自分の宿題を言って退出",
-          "icon": "a door closing softly"
+          "right_sub": "自分の宿題を言って退出"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

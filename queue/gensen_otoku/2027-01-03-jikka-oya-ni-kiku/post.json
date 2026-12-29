@@ -20,38 +20,32 @@
         {
           "left": "「加給年金、もらってる？」",
           "right": "年 約42万円",
-          "left_sub": "年下の妻や夫がいる人（条件あり）",
-          "icon": "an elderly husband and younger wife walking together"
+          "left_sub": "年下の妻や夫がいる人（条件あり）"
         },
         {
           "left": "「介護の自己負担、月6万円？」",
           "right": "年 約18.7万円戻る",
-          "left_sub": "高額介護サービス費（一般の世帯）",
-          "icon": "an elderly person resting in a cozy bed"
+          "left_sub": "高額介護サービス費（一般の世帯）"
         },
         {
           "left": "「お風呂やトイレ、手すりある？」",
           "right": "最大18万円出る",
-          "left_sub": "工事の前に申請（要支援・要介護）",
-          "icon": "an elderly woman with a walking cane"
+          "left_sub": "工事の前に申請（要支援・要介護）"
         },
         {
           "left": "「仕送り中の親、扶養に入れた？」",
           "right": "税金 年 約8.6万円減",
-          "left_sub": "70歳以上・別居・年金が少ない親",
-          "icon": "a parcel and money envelope being sent to parents"
+          "left_sub": "70歳以上・別居・年金が少ない親"
         },
         {
           "left": "「緑の封筒、来てない？」",
           "right": "年 約6.7万円",
-          "left_sub": "年金生活者支援給付金",
-          "icon": "a green envelope on a wooden table"
+          "left_sub": "年金生活者支援給付金"
         },
         {
           "left": "「要介護の認定、受けてる？」",
           "right": "税金 年 約5.3万円減〜",
-          "left_sub": "扶養に入れていて市区町村が認めたら",
-          "icon": "an elderly woman in a wheelchair with a caregiver"
+          "left_sub": "扶養に入れていて市区町村が認めたら"
         }
       ],
       "note": "※どれも所得・年齢などの条件あり。税金は税率10%＋住民税10%の目安",

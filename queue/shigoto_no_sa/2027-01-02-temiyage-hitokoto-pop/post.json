@@ -19,57 +19,49 @@
           "left": "渡すとき",
           "right": "〇〇で人気のお菓子です。皆さんでどうぞ",
           "ng": "「つまらない物で」",
-          "right_sub": "選んだ理由を添える",
-          "icon": "a wrapped Japanese sweets box"
+          "right_sub": "選んだ理由を添える"
         },
         {
           "left": "紙袋のまま",
           "right": "どうぞお納めください",
           "ng": "袋ごと渡す",
-          "right_sub": "袋から出して渡す",
-          "icon": "a paper shopping bag"
+          "right_sub": "袋から出して渡す"
         },
         {
           "left": "地元のもの",
           "right": "地元で昔からある店のものなんです",
           "ng": "「田舎のもので…」",
-          "right_sub": "下げずに話題にする",
-          "icon": "a small old Japanese shop front"
+          "right_sub": "下げずに話題にする"
         },
         {
           "left": "日持ちしない",
           "right": "日持ちしないので、お早めにどうぞ",
           "ng": "何も言わない",
-          "right_sub": "一言で気づかい",
-          "icon": "a calendar page"
+          "right_sub": "一言で気づかい"
         },
         {
           "left": "相手が大人数",
           "right": "個包装なので、分けやすいと思います",
           "ng": "「少ないですが…」",
-          "right_sub": "配りやすさを言う",
-          "icon": "individually wrapped cookies"
+          "right_sub": "配りやすさを言う"
         },
         {
           "left": "受付で渡す",
           "right": "〇〇様にお渡しいただけますか",
           "ng": "「置いときます」",
-          "right_sub": "だれ宛てか言う",
-          "icon": "an office reception desk"
+          "right_sub": "だれ宛てか言う"
         },
         {
           "left": "訪ねた第一声",
           "right": "新年のごあいさつに伺いました",
           "ng": "「あ、どうも」",
-          "right_sub": "目的から言う",
-          "icon": "a bowing businessperson"
+          "right_sub": "目的から言う"
         },
         {
           "left": "帰りぎわ",
           "right": "本年もよろしくお願いいたします",
           "ng": "「じゃ、失礼します」",
-          "right_sub": "最後にもう一度",
-          "icon": "an office door with a New Year decoration"
+          "right_sub": "最後にもう一度"
         }
       ],
       "note": "※受け取り方は相手によって違います。言いかえは一例です",
