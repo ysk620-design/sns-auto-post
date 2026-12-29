@@ -1,0 +1,71 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-01",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "お年玉の口座、2年さわらないと毎年1,320円引かれる",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "知らないと取られるお金｜お年玉",
+      "bubble": "残高が少ないと\n口座ごと消える",
+      "title": "お年玉の口座<br>2年さわらないと<br><span class=\"hl\">毎年1,320円</span>引かれる",
+      "head": [
+        "お年玉の口座",
+        "どうなる？"
+      ],
+      "arrow": false,
+      "items": [
+        {
+          "left": "引かれる手数料",
+          "left_sub": "三菱UFJ・りそな など",
+          "right": "年1,320円",
+          "icon": "a piggy bank with a crack"
+        },
+        {
+          "left": "引かれる口座",
+          "left_sub": "最後の入金・引き出しから",
+          "right": "2年以上 動きなし",
+          "icon": "a bank passbook with a cash card"
+        },
+        {
+          "left": "対象になる口座",
+          "left_sub": "三菱UFJは2021年7月以降",
+          "right": "新しく作った口座",
+          "icon": "a bank card next to a small piggy bank"
+        },
+        {
+          "left": "残高が1,320円未満",
+          "left_sub": "三菱UFJの場合",
+          "right": "全額引かれて解約",
+          "icon": "an empty wallet with a moth flying out"
+        },
+        {
+          "left": "10年ほったらかすと",
+          "left_sub": "3年目から毎年",
+          "right": "約1万円",
+          "icon": "a calendar with pages flying away"
+        },
+        {
+          "left": "止める方法",
+          "left_sub": "りそなは残高1万円以上でも対象外",
+          "right": "年1回 入金する",
+          "icon": "a coin returning into an open hand"
+        }
+      ],
+      "note": "※金額・条件は銀行ごとに違います。子どもの口座も対象。くわしくは口座のある銀行で",
+      "bg": "A Japanese New Year living room with kagami mochi and small pochibukuro envelopes on a low table",
+      "ask": "最後に入金したのいつ？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "お年玉を入れる子どもの口座、2年さわらないでいると毎年1,320円引かれることがあります。\n\n✅ 三菱UFJ銀行・りそな銀行などは「未利用口座管理手数料」が年1,320円\n✅ 最後の入金・引き出しから2年以上、動きがない口座が対象\n✅ 三菱UFJは2021年7月以降に作った口座が対象。残高が1,320円より少ないと、全額引かれて口座は解約\n✅ 10年ほったらかすと、約1万円\n\n止め方はかんたん。年に1回、お年玉を入れるときに入金するだけ。りそな銀行は残高1万円以上なら対象外です。\n\n⚠️ 銀行ごとに金額・条件・対象外になる条件が違います。手数料の前に、郵便やメールでお知らせが来ます。\n\n💬 子どもの口座、最後に入金したのいつ？コメントで教えてね\nお年玉を預かっているパパ・ママに送ってあげて\n\n📌 保存して、お年玉を入れるときに見返してね\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#お年玉",
+    "#子ども口座",
+    "#貯金",
+    "#銀行",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "【休み中の追加・新しい金額・本人確認】お年玉の場面の12時の追加（本人と決めた年末年始の4本目。いつもの8・18・22時は動かさない）。【根拠】三菱UFJ 年1,320円・2021年7月1日以降の開設・2年以上入出金なし・3か月後に引き落とし・残高不足なら全額で解約・定期など他の預かり資産1円以上や借入があれば対象外 https://www.bk.mufg.jp/kouza/futsu/miriyo/index.html ／りそな 年1,320円・2004年4月以降の開設・2年以上・残高1万円以上などは対象外 https://www.resonabank.co.jp/kojin/hiraku/hutsu/miriyou.html 。どちらも年齢による対象外の記載なし（子どもの口座も対象）。確認日 2026-12-29。【計算】未利用になるのは2年後、その3か月後から毎年→10年で8回×1,320＝10,560円（約1万円）。銀行の名前を出すのは事実の紹介で、悪く言ってはいない。ここに実体験を一言。"
+}
