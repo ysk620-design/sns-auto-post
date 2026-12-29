@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from . import art, config, pick, story
+from . import art, bamen, config, pick, story
 
 PACKAGE_DIR = Path(__file__).resolve().parent
 
@@ -113,6 +113,8 @@ def render_hash(data: dict, account_cfg: dict) -> str:
         payload["art"] = art.state(data, account_cfg)
     if pick.is_pick(data):
         payload["pick"] = pick.state(data, account_cfg)
+    if bamen.is_bamen(data):
+        payload["bamen"] = bamen.state(data)
     if data.get("reel_style") == "quiz":
         payload["quiz_reel"] = {"style": "quiz", "questions": data.get("reel_questions"), "title": data.get("reel_title"),
                                 "on": quiz_reel_wanted(data, account_cfg), "code": quiz_fingerprint()}

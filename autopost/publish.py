@@ -25,7 +25,7 @@ import urllib.request
 from datetime import timedelta
 from pathlib import Path
 
-from . import config, pick, posts, story, story_share
+from . import bamen, config, pick, posts, story, story_share
 from .instagram import Client, InstagramError
 
 ROOT = config.ROOT
@@ -299,6 +299,7 @@ def ensure_rendered(cfg: dict, post: posts.Post) -> posts.Post:
 
     art.ensure([(post.data, cfg)])  # 1枚まとめの絵がまだ無ければ作る（作れなければ絵なし）
     pick.ensure([(post.data, cfg)])
+    bamen.ensure([(post.data, cfg)])
     if post.needs_render(cfg):
         from . import render
 
@@ -556,7 +557,7 @@ def main(argv=None) -> int:
 
         # 絵（1枚まとめの絵・漫画）が足りない投稿は、投稿の前に絵を作って作り直すかもしれない
         stale = {id(post) for cfg, post in due + due_only if post.needs_render(cfg) or art.missing_any(post.data, cfg)
-                 or pick.missing(post.data, cfg)}
+                 or pick.missing(post.data, cfg) or bamen.missing(post.data)}
         needs_render = bool(stale) and not args.dry_run
         from . import zukan
 
