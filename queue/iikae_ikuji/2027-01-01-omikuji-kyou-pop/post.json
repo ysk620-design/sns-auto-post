@@ -18,50 +18,42 @@
         {
           "left": "ただの紙でしょ",
           "right": "びっくりしたね",
-          "right_sub": "まず気持ちを受けとめる",
-          "icon": "a small child holding a paper fortune slip looking shocked"
+          "right_sub": "まず気持ちを受けとめる"
         },
         {
           "left": "泣かないの",
           "right": "悲しかったんだね",
-          "right_sub": "気持ちに名前をつける",
-          "icon": "a child wiping tears next to a shrine gate"
+          "right_sub": "気持ちに名前をつける"
         },
         {
           "left": "だから<br>引かなきゃよかった",
           "right": "引いてみて、えらかったね",
-          "right_sub": "やってみたことをほめる",
-          "icon": "a small hand drawing a fortune slip from a wooden box"
+          "right_sub": "やってみたことをほめる"
         },
         {
           "left": "気にしすぎ",
           "right": "なんて書いてあった？",
-          "right_sub": "中身を一緒に読む",
-          "icon": "a parent and child reading a fortune slip together"
+          "right_sub": "中身を一緒に読む"
         },
         {
           "left": "お兄ちゃんは<br>大吉だよ",
           "right": "〇〇の凶、どこに結ぶ？",
-          "right_sub": "きょうだいと比べない",
-          "icon": "fortune slips tied on a rope at a shrine"
+          "right_sub": "きょうだいと比べない"
         },
         {
           "left": "もう1回<br>引けばいいでしょ",
           "right": "ここから上がるだけだね",
-          "right_sub": "前向きな見方を足す",
-          "icon": "a simple arrow going up from the bottom"
+          "right_sub": "前向きな見方を足す"
         },
         {
           "left": "早く行くよ！",
           "right": "結んで、置いていこうか",
-          "right_sub": "区切りの動作を一緒に",
-          "icon": "a child tying a paper slip on a rack with a parent"
+          "right_sub": "区切りの動作を一緒に"
         },
         {
           "left": "そんなの迷信",
           "right": "今年がんばりたいことは？",
-          "right_sub": "話を未来に向ける",
-          "icon": "a child drawing a big star on paper"
+          "right_sub": "話を未来に向ける"
         }
       ],
       "note": "※言いかえは一例です。合う言い方は子どもによって違います",

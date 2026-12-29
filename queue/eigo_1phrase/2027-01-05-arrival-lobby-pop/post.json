@@ -19,64 +19,55 @@
           "left": "それ、私のバッグかも",
           "ng": "It's my bag!",
           "right": "I think that's my bag.",
-          "right_sub": "アイ スィンク ザッツ マイ バッグ",
-          "icon": "two identical suitcases side by side"
+          "right_sub": "アイ スィンク ザッツ マイ バッグ"
         },
         {
           "left": "何番の台ですか？",
           "ng": "What number lane?",
           "right": "Which carousel is it?",
-          "right_sub": "ウィッチ キャラセル イズィット",
-          "icon": "an airport baggage carousel with suitcases"
+          "right_sub": "ウィッチ キャラセル イズィット"
         },
         {
           "left": "あの青いの取って",
           "ng": "Take that blue.",
           "right": "Can you grab the blue one?",
-          "right_sub": "キャニュー グラブ ザ ブルー ワン",
-          "icon": "a blue suitcase on a conveyor belt"
+          "right_sub": "キャニュー グラブ ザ ブルー ワン"
         },
         {
           "left": "荷物が壊れてる！",
           "ng": "My bag is break!",
           "right": "My suitcase is damaged.",
-          "right_sub": "マイ スーツケイス イズ ダミッジド",
-          "icon": "a suitcase with a big crack"
+          "right_sub": "マイ スーツケイス イズ ダミッジド"
         },
         {
           "left": "今着いたよ（電話で）",
           "ng": "I arrived now.",
           "right": "I just landed!",
-          "right_sub": "アイ ジャスト ランディド",
-          "icon": "a happy character calling with a phone at an airport"
+          "right_sub": "アイ ジャスト ランディド"
         },
         {
           "left": "（名札を見て）私です",
           "ng": "I'm that name.",
           "right": "That's me!",
-          "right_sub": "ザッツ ミー",
-          "icon": "a driver holding a blank name board"
+          "right_sub": "ザッツ ミー"
         },
         {
           "left": "迎えが来てない",
           "ng": "My pick up no come.",
           "right": "My ride isn't here yet.",
-          "right_sub": "マイ ライド イズント ヒア イェット",
-          "icon": "a traveler waiting alone on a suitcase"
+          "right_sub": "マイ ライド イズント ヒア イェット"
         },
         {
           "left": "街までいくら？",
           "ng": "City how much?",
           "right": "How much is it to downtown?",
-          "right_sub": "ハウ マッチ イズィット トゥ ダウンタウン",
-          "icon": "a taxi and a bus outside an airport"
+          "right_sub": "ハウ マッチ イズィット トゥ ダウンタウン"
         },
         {
           "left": "一番安い行き方は？",
           "ng": "Cheap way please.",
           "right": "What's the cheapest way?",
-          "right_sub": "ワッツ ザ チーペスト ウェイ",
-          "icon": "a piggy bank next to a small train"
+          "right_sub": "ワッツ ザ チーペスト ウェイ"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

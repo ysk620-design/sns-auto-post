@@ -19,44 +19,37 @@
       "items": [
         {
           "left": "月給40万円・7日",
-          "right": "約3.6万円",
-          "icon": "a person resting in bed with a thermometer"
+          "right": "約3.6万円"
         },
         {
           "left": "月給30万円・7日",
           "right": "約2.7万円",
-          "left_sub": "4日目から4日分",
-          "icon": "a person resting in bed with a thermometer"
+          "left_sub": "4日目から4日分"
         },
         {
           "left": "月給30万円・平日5日だけ",
           "right": "約1.3万円",
-          "left_sub": "4日目から2日分",
-          "icon": "a calendar with days off marked"
+          "left_sub": "4日目から2日分"
         },
         {
           "left": "最初の3日",
           "right": "0円",
-          "left_sub": "続けて3日休む（土日も数える）",
-          "icon": "a calendar with a red circle"
+          "left_sub": "続けて3日休む（土日も数える）"
         },
         {
           "left": "有給を使った日",
           "right": "対象外",
-          "left_sub": "最初の3日に有給はOK",
-          "icon": "a calendar with a sunrise"
+          "left_sub": "最初の3日に有給はOK"
         },
         {
           "left": "子どもの看病で休んだ",
           "right": "対象外",
-          "left_sub": "自分の病気だけ",
-          "icon": "a parent sitting close to a child on a sofa"
+          "left_sub": "自分の病気だけ"
         },
         {
           "left": "家族の扶養に入っている人",
           "right": "対象外",
-          "left_sub": "自分で会社の健保に入る人だけ",
-          "icon": "a part-time worker apron with a calendar"
+          "left_sub": "自分で会社の健保に入る人だけ"
         }
       ],
       "note": "※傷病手当金。1日あたり月給の30分の1×3分の2の目安。医師の証明が必要",

@@ -19,57 +19,49 @@
           "left": "資料をほめる",
           "right": "この表、ひと目でわかりますね",
           "ng": "すごいですね",
-          "right_sub": "どこがよいかを言う",
-          "icon": "a clear chart on a document"
+          "right_sub": "どこがよいかを言う"
         },
         {
           "left": "後輩の仕事",
           "right": "〇〇まで調べたんだ、助かった",
           "ng": "いいじゃん",
-          "right_sub": "調べた・考えたことをほめる",
-          "icon": "a junior worker smiling with a folder"
+          "right_sub": "調べた・考えたことをほめる"
         },
         {
           "left": "上司に",
           "right": "〇〇の進め方、まねさせてください",
           "ng": "さすがですね",
-          "right_sub": "目上には「学びたい」で",
-          "icon": "a manager giving a presentation"
+          "right_sub": "目上には「学びたい」で"
         },
         {
           "left": "発表のあと",
           "right": "最後の〇〇の話がいちばん響きました",
           "ng": "よかったです",
-          "right_sub": "印象に残った所を1つ",
-          "icon": "a microphone on a stand"
+          "right_sub": "印象に残った所を1つ"
         },
         {
           "left": "助けてもらった",
           "right": "〇〇さんのおかげで間に合いました",
           "ng": "ありがとう、神",
-          "right_sub": "結果を伝える",
-          "icon": "a clock with a check mark"
+          "right_sub": "結果を伝える"
         },
         {
           "left": "チームに",
           "right": "〇〇さんの段取りで早く終わりました",
           "ng": "みんなお疲れ",
-          "right_sub": "名前を出してほめる",
-          "icon": "a team high five"
+          "right_sub": "名前を出してほめる"
         },
         {
           "left": "服や見た目",
           "right": "そのペン使いやすそうですね",
           "ng": "（見た目だけほめる）",
-          "right_sub": "職場では持ち物・仕事寄りに",
-          "icon": "a nice pen on a desk"
+          "right_sub": "職場では持ち物・仕事寄りに"
         },
         {
           "left": "ほめ返し",
           "right": "ありがとうございます、〇〇さんのおかげです",
           "ng": "いえいえ私なんて",
-          "right_sub": "受け取って返す",
-          "icon": "a gold star badge"
+          "right_sub": "受け取って返す"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

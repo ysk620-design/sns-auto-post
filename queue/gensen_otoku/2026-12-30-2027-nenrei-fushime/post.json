@@ -18,38 +18,32 @@
         {
           "left": "16歳になる子",
           "right": "親の控除 38万円",
-          "left_sub": "扶養控除が始まる",
-          "icon": "a high school student with a backpack"
+          "left_sub": "扶養控除が始まる"
         },
         {
           "left": "19歳になる子",
           "right": "親の控除 63万円",
-          "left_sub": "特定扶養控除（19〜22歳）",
-          "icon": "a university student with books"
+          "left_sub": "特定扶養控除（19〜22歳）"
         },
         {
           "left": "40歳になる人",
           "right": "月2,430円 引かれ始める",
-          "left_sub": "介護保険料（月給30万円）",
-          "icon": "an office worker turning forty with a cake"
+          "left_sub": "介護保険料（月給30万円）"
         },
         {
           "left": "65歳になる人",
           "right": "月70,608円",
-          "left_sub": "国民年金の満額（2026年度）",
-          "icon": "a smiling elderly man holding a pension book"
+          "left_sub": "国民年金の満額（2026年度）"
         },
         {
           "left": "70歳になる人",
           "right": "窓口 3割→2割",
-          "left_sub": "現役並みの所得なら3割",
-          "icon": "a hospital reception counter"
+          "left_sub": "現役並みの所得なら3割"
         },
         {
           "left": "75歳になる人",
           "right": "平均 月7,989円",
-          "left_sub": "後期高齢者医療の保険料",
-          "icon": "an elderly Japanese couple smiling at home"
+          "left_sub": "後期高齢者医療の保険料"
         }
       ],
       "arrow": false,

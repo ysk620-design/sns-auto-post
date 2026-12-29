@@ -19,64 +19,55 @@
           "left": "部屋に忘れ物をした",
           "right": "I left something in my room.",
           "ng": "I forgot in room.",
-          "right_sub": "アイ レフト サムスィング イン マイ ルーム",
-          "icon": "a phone charger left on a hotel bed"
+          "right_sub": "アイ レフト サムスィング イン マイ ルーム"
         },
         {
           "left": "305号室に泊まりました",
           "right": "I stayed in room 305.",
           "ng": "I was 305.",
-          "right_sub": "アイ ステイド イン ルーム スリーオウファイヴ",
-          "icon": "a hotel room door with a number plate without letters"
+          "right_sub": "アイ ステイド イン ルーム スリーオウファイヴ"
         },
         {
           "left": "充電器を見なかった？",
           "right": "Did anyone find a charger?",
           "ng": "Did you see charger?",
-          "right_sub": "ディド エニワン ファインド ア チャージャー",
-          "icon": "a phone charger cable"
+          "right_sub": "ディド エニワン ファインド ア チャージャー"
         },
         {
           "left": "落とし物の担当は？",
           "right": "Can I talk to lost and found?",
           "ng": "Who is lost thing?",
-          "right_sub": "キャナイ トーク トゥ ロスト アンド ファウンド",
-          "icon": "a box of lost items on a shelf"
+          "right_sub": "キャナイ トーク トゥ ロスト アンド ファウンド"
         },
         {
           "left": "黒いポーチです",
           "right": "It's a small black pouch.",
           "ng": "It's black pouch.",
-          "right_sub": "イッツ ア スモール ブラック パウチ",
-          "icon": "a small black zipper pouch"
+          "right_sub": "イッツ ア スモール ブラック パウチ"
         },
         {
           "left": "日本に送ってほしい",
           "right": "Could you ship it to Japan?",
           "ng": "Please send Japan.",
-          "right_sub": "クッジュー シップ イット トゥ ジャパン",
-          "icon": "a parcel with an airplane sticker"
+          "right_sub": "クッジュー シップ イット トゥ ジャパン"
         },
         {
           "left": "送料は払います",
           "right": "I'll cover the shipping.",
           "ng": "I pay the send money.",
-          "right_sub": "アイル カヴァー ザ シッピング",
-          "icon": "a credit card next to a parcel"
+          "right_sub": "アイル カヴァー ザ シッピング"
         },
         {
           "left": "メールで連絡して",
           "right": "Please email me.",
           "ng": "Contact me mail.",
-          "right_sub": "プリーズ イーメイル ミー",
-          "icon": "an envelope flying out of a laptop"
+          "right_sub": "プリーズ イーメイル ミー"
         },
         {
           "left": "取りに行きます",
           "right": "I'll come pick it up.",
           "ng": "I go to take.",
-          "right_sub": "アイル カム ピック イット アップ",
-          "icon": "a traveler walking back to a hotel"
+          "right_sub": "アイル カム ピック イット アップ"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

@@ -19,57 +19,49 @@
           "left": "名前を言ったあと",
           "right": "〇〇部で△△の担当をしている、〇〇です",
           "ng": "よろしくお願いします",
-          "right_sub": "何をしている人か",
-          "icon": "a cute character with a name badge"
+          "right_sub": "何をしている人か"
         },
         {
           "left": "仕事を説明",
           "right": "主に〇〇の数字をまとめています",
           "ng": "いろいろやってます",
-          "right_sub": "1つにしぼる",
-          "icon": "a chart on a laptop"
+          "right_sub": "1つにしぼる"
         },
         {
           "left": "相手との関係",
           "right": "〇〇の件で、今後ご一緒することが多いと思います",
           "ng": "以上です",
-          "right_sub": "相手との接点を言う",
-          "icon": "two people shaking hands"
+          "right_sub": "相手との接点を言う"
         },
         {
           "left": "ひと言そえる",
           "right": "出身は〇〇で、休みの日は△△をしています",
           "ng": "特にないです",
-          "right_sub": "話のきっかけを1つ",
-          "icon": "a small mountain and a coffee"
+          "right_sub": "話のきっかけを1つ"
         },
         {
           "left": "異動してきた",
           "right": "前の部署の〇〇の経験を生かしたいです",
           "ng": "前は〇〇部でした",
-          "right_sub": "前の経験をつなげる",
-          "icon": "an arrow from one box to another"
+          "right_sub": "前の経験をつなげる"
         },
         {
           "left": "オンラインで",
           "right": "カメラをオンにして、ゆっくり名前を言う",
           "ng": "（顔が暗いまま話す）",
-          "right_sub": "画面ではゆっくり",
-          "icon": "a laptop with a video call"
+          "right_sub": "画面ではゆっくり"
         },
         {
           "left": "最後の締め",
           "right": "気軽に声をかけてください",
           "ng": "よろしくお願いします（小声）",
-          "right_sub": "話しかけやすくする",
-          "icon": "a speech bubble with a smile"
+          "right_sub": "話しかけやすくする"
         },
         {
           "left": "名刺交換のとき",
           "right": "〇〇と申します。△△の件でうかがいました",
           "ng": "（名刺を出すだけ）",
-          "right_sub": "名刺＋用件",
-          "icon": "a business card held out with both hands"
+          "right_sub": "名刺＋用件"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

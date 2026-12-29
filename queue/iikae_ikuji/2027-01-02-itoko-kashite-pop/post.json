@@ -18,50 +18,42 @@
         {
           "left": "貸してあげなさい！",
           "right": "今、使いたかったんだね",
-          "right_sub": "先に気持ちを受けとめる",
-          "icon": "one toy on a mat"
+          "right_sub": "先に気持ちを受けとめる"
         },
         {
           "left": "お姉ちゃんでしょ",
           "right": "〇〇くんも使いたいみたい",
-          "right_sub": "相手の気持ちを伝える",
-          "icon": "a red toy car on a window sill"
+          "right_sub": "相手の気持ちを伝える"
         },
         {
           "left": "ケチしないの",
           "right": "あと何回やったら交代する？",
-          "right_sub": "終わりを自分で決めさせる",
-          "icon": "a little boy holding up five fingers"
+          "right_sub": "終わりを自分で決めさせる"
         },
         {
           "left": "取ったらダメ！",
           "right": "「かして」って言ってみよう",
-          "right_sub": "言葉を教える",
-          "icon": "a small heart shaped speech bubble"
+          "right_sub": "言葉を教える"
         },
         {
           "left": "もう帰るよ！",
           "right": "タイマーが鳴ったら交代ね",
-          "right_sub": "時計に決めてもらう",
-          "icon": "a small kitchen timer"
+          "right_sub": "時計に決めてもらう"
         },
         {
           "left": "泣いたら終わり",
           "right": "くやしかったね",
-          "right_sub": "泣いた理由に名前をつける",
-          "icon": "a parent hugging a child"
+          "right_sub": "泣いた理由に名前をつける"
         },
         {
           "left": "みんなで仲良く",
           "right": "一緒に使える遊び、ある？",
-          "right_sub": "別の遊びを出す",
-          "icon": "two kids building blocks together"
+          "right_sub": "別の遊びを出す"
         },
         {
           "left": "（あとで）<br>恥ずかしかった",
           "right": "ちゃんと交代できたね",
-          "right_sub": "できたことをほめる",
-          "icon": "two kids high fiving"
+          "right_sub": "できたことをほめる"
         }
       ],
       "note": "※言いかえは一例です。合う言い方は子どもによって違います",

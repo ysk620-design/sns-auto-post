@@ -20,38 +20,32 @@
         {
           "left": "中学校に入る子",
           "right": "81,000円",
-          "left_sub": "福岡市の例",
-          "icon": "a junior high school student in uniform"
+          "left_sub": "福岡市の例"
         },
         {
           "left": "小学校に入る子",
           "right": "64,300円",
-          "left_sub": "福岡市・京都市の例",
-          "icon": "an elementary school child with a red school backpack"
+          "left_sub": "福岡市・京都市の例"
         },
         {
           "left": "対象になる家",
           "right": "所得の基準あり",
-          "left_sub": "共働きでも入ることがある",
-          "icon": "a working mom with a laptop and a toddler"
+          "left_sub": "共働きでも入ることがある"
         },
         {
           "left": "1月が締切の市",
           "right": "福岡市1/29・名古屋市1/31",
-          "left_sub": "名古屋市は小学校に入る子",
-          "icon": "a calendar with a red deadline mark"
+          "left_sub": "名古屋市は小学校に入る子"
         },
         {
           "left": "お金が届くのは",
           "right": "3月中",
-          "left_sub": "福岡市の例",
-          "icon": "a payslip envelope with coins"
+          "left_sub": "福岡市の例"
         },
         {
           "left": "今すぐ調べる言葉",
           "right": "市の名前＋就学援助",
-          "left_sub": "締切後は、入学後の制度を",
-          "icon": "a smartphone showing a map with a pin"
+          "left_sub": "締切後は、入学後の制度を"
         }
       ],
       "note": "※就学援助の「入学前支給」。金額・締切・所得の基準は市区町村で違う（2026年12月時点）",

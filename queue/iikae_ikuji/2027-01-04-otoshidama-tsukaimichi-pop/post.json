@@ -18,50 +18,42 @@
         {
           "left": "無駄づかいしないの！",
           "right": "何に使いたいか、教えて",
-          "right_sub": "まず本人の考えを聞く",
-          "icon": "a small child holding a red new year envelope"
+          "right_sub": "まず本人の考えを聞く"
         },
         {
           "left": "全部ママが預かる",
           "right": "使う分と、とっておく分に分けよう",
-          "right_sub": "分け方を一緒に決める",
-          "icon": "a small piggy bank and a notebook"
+          "right_sub": "分け方を一緒に決める"
         },
         {
           "left": "そんなのすぐ飽きるよ",
           "right": "1週間たっても欲しかったら買おう",
-          "right_sub": "待つ時間をつくる",
-          "icon": "a calendar with a week highlighted"
+          "right_sub": "待つ時間をつくる"
         },
         {
           "left": "また同じおもちゃ？",
           "right": "前のと、どこが違うの？",
-          "right_sub": "選んだ理由を言わせる",
-          "icon": "a toy box with small cars"
+          "right_sub": "選んだ理由を言わせる"
         },
         {
           "left": "高すぎる！",
           "right": "あといくらで買えるかな",
-          "right_sub": "足し算で考えさせる",
-          "icon": "a toy with a small price tag"
+          "right_sub": "足し算で考えさせる"
         },
         {
           "left": "勝手に使わないで",
           "right": "買う前に一言教えてね",
-          "right_sub": "約束を1つにしぼる",
-          "icon": "two hands making a pinky promise with little fingers hooked together"
+          "right_sub": "約束を1つにしぼる"
         },
         {
           "left": "ほら、すぐ壊れた",
           "right": "次はどれにする？",
-          "right_sub": "失敗も経験にする",
-          "icon": "a broken toy with a bandage"
+          "right_sub": "失敗も経験にする"
         },
         {
           "left": "貯金しなさい",
           "right": "目標を決めて貯めてみる？",
-          "right_sub": "貯める理由をつくる",
-          "icon": "a gold star sticker"
+          "right_sub": "貯める理由をつくる"
         }
       ],
       "note": "※言いかえは一例です。合う言い方は子どもによって違います",

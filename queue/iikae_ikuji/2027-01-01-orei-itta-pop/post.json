@@ -19,57 +19,49 @@
           "left": "ちゃんとお礼言った？",
           "right": "おじさんのところに、一緒に言いに行こう",
           "left_sub": "→「…いった」（小声）",
-          "right_sub": "→「ありがとう！」",
-          "icon": "a child bowing to an uncle"
+          "right_sub": "→「ありがとう！」"
         },
         {
           "left": "ありがとうは？",
           "right": "ママが先に言うね。そのあと一緒に",
           "left_sub": "→「…」（もじもじ）",
-          "right_sub": "→「いっしょに！」",
-          "icon": "a parent and child bowing together"
+          "right_sub": "→「いっしょに！」"
         },
         {
           "left": "声が小さい！",
           "right": "目を見て、にこっとできたら100点",
           "left_sub": "→「…」",
-          "right_sub": "→「にこっ」",
-          "icon": "a child smiling with sparkles"
+          "right_sub": "→「にこっ」"
         },
         {
           "left": "中身見ないの！",
           "right": "おうちに帰ってから、一緒にあけようね",
           "left_sub": "→「みたい！」",
-          "right_sub": "→「たのしみ！」",
-          "icon": "a red pochibukuro envelope"
+          "right_sub": "→「たのしみ！」"
         },
         {
           "left": "失礼でしょ！",
           "right": "もらったら、まず「ありがとう」だけでOK",
           "left_sub": "→「なんで？」",
-          "right_sub": "→「ありがとう」",
-          "icon": "a small heart shaped speech bubble"
+          "right_sub": "→「ありがとう」"
         },
         {
           "left": "おばあちゃんに電話しなさい",
           "right": "おばあちゃんに、何に使うか教えてあげよう",
           "left_sub": "→「やだー」",
-          "right_sub": "→「えほんかう！」",
-          "icon": "a child talking on a phone happily"
+          "right_sub": "→「えほんかう！」"
         },
         {
           "left": "ちゃんとしなさい",
           "right": "さっきのお辞儀、とってもかっこよかった",
           "left_sub": "→「してるもん」",
-          "right_sub": "→「えへへ」",
-          "icon": "a gold star sticker"
+          "right_sub": "→「えへへ」"
         },
         {
           "left": "お礼の手紙書いて",
           "right": "絵でいいよ。何を描く？",
           "left_sub": "→「かけない」",
-          "right_sub": "→「おじさんのかお！」",
-          "icon": "a child's crayon drawing on paper"
+          "right_sub": "→「おじさんのかお！」"
         }
       ],
       "note": "なぜ効く？ 叱るより、親が先にやって見せる方が、お礼の言い方は身につきやすいと言われています",

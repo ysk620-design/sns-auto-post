@@ -19,64 +19,55 @@
           "left": "あなたもね！",
           "right": "You too!",
           "ng": "Me too!",
-          "right_sub": "ユー トゥー",
-          "icon": "two cute characters cheering with party hats"
+          "right_sub": "ユー トゥー"
         },
         {
           "left": "よいお年を（31日）",
           "right": "Have a great New Year!",
           "ng": "Good year, please.",
-          "right_sub": "ハヴ ア グレイト ニュー イヤー",
-          "icon": "a calendar page showing December 31"
+          "right_sub": "ハヴ ア グレイト ニュー イヤー"
         },
         {
           "left": "カウントダウンしよう",
           "right": "Let's do the countdown!",
           "ng": "Let's count down do.",
-          "right_sub": "レッツ ドゥ ザ カウントダウン",
-          "icon": "a big clock near midnight with confetti"
+          "right_sub": "レッツ ドゥ ザ カウントダウン"
         },
         {
           "left": "あと10秒！",
           "right": "Ten seconds to go!",
           "ng": "10 seconds after!",
-          "right_sub": "テン セカンズ トゥ ゴウ",
-          "icon": "a large digital clock showing ten seconds"
+          "right_sub": "テン セカンズ トゥ ゴウ"
         },
         {
           "left": "あけましておめでとう！",
           "right": "Happy New Year!",
           "ng": "Congratulations new year!",
-          "right_sub": "ハッピー ニュー イヤー",
-          "icon": "fireworks over a city skyline"
+          "right_sub": "ハッピー ニュー イヤー"
         },
         {
           "left": "今年もよろしく",
           "right": "Here's to a great year!",
           "ng": "Please regard me.",
-          "right_sub": "ヒアズ トゥ ア グレイト イヤー",
-          "icon": "two glasses clinking with sparkles"
+          "right_sub": "ヒアズ トゥ ア グレイト イヤー"
         },
         {
           "left": "今年の抱負は？",
           "right": "Any New Year's resolutions?",
           "ng": "What is your hope?",
-          "right_sub": "エニ ニュー イヤーズ レゾリューションズ",
-          "icon": "a notebook with a pen and stars"
+          "right_sub": "エニ ニュー イヤーズ レゾリューションズ"
         },
         {
           "left": "一緒に過ごせてうれしい",
           "right": "So glad to spend it with you.",
           "ng": "I'm happy with you time.",
-          "right_sub": "ソウ グラッド トゥ スペンド イット ウィズ ユー",
-          "icon": "friends hugging under fireworks"
+          "right_sub": "ソウ グラッド トゥ スペンド イット ウィズ ユー"
         },
         {
           "left": "去年はありがとう",
           "right": "Thanks for this year.",
           "ng": "Thank you last year.",
-          "right_sub": "サンクス フォー ディス イヤー",
-          "icon": "a cute character bowing with a gift"
+          "right_sub": "サンクス フォー ディス イヤー"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

@@ -19,42 +19,35 @@
         {
           "left": "始まる日",
           "left_sub": "申込は2026年10月から",
-          "right": "2027年1月",
-          "icon": "a calendar with january circled"
+          "right": "2027年1月"
         },
         {
           "left": "入れられる子",
-          "right": "0〜17歳",
-          "icon": "a happy family with two small children"
+          "right": "0〜17歳"
         },
         {
           "left": "1年に入れられる額",
           "left_sub": "月5万円まで",
-          "right": "60万円",
-          "icon": "small decorated envelopes with coins"
+          "right": "60万円"
         },
         {
           "left": "増えた分の税金",
           "left_sub": "ふつうは約20%引かれる",
-          "right": "0円（期限なし）",
-          "icon": "a small plant growing from coins"
+          "right": "0円（期限なし）"
         },
         {
           "left": "引き出せるのは",
           "left_sub": "子どものため・本人の同意が条件",
-          "right": "原則12歳から",
-          "icon": "a small piggy bank and a notebook"
+          "right": "原則12歳から"
         },
         {
           "left": "買えるもの",
           "left_sub": "株は買えない",
-          "right": "投資信託だけ",
-          "icon": "a rising arrow on a small chart"
+          "right": "投資信託だけ"
         },
         {
           "left": "18歳になると",
-          "right": "大人のNISAへ自動で",
-          "icon": "a graduation cap on a stack of books"
+          "right": "大人のNISAへ自動で"
         }
       ],
       "note": "※投資なので元本割れすることがあります。合計の上限は600万円。くわしくは各証券会社で",

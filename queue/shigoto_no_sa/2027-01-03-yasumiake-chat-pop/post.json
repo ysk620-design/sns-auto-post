@@ -19,57 +19,49 @@
           "left": "未読がたまってる",
           "right": "本日から戻りました。順に確認します",
           "ng": "1件ずつ「遅れてすみません」",
-          "right_sub": "まとめて一言",
-          "icon": "a laptop with many unread notifications"
+          "right_sub": "まとめて一言"
         },
         {
           "left": "休み中の質問",
           "right": "確認が遅くなりました。〇〇は△△です",
           "ng": "「今見ました！」",
-          "right_sub": "すぐ答えを書く",
-          "icon": "a speech bubble with a check mark"
+          "right_sub": "すぐ答えを書く"
         },
         {
           "left": "もう解決してた",
           "right": "対応ありがとうございました",
           "ng": "何も書かない",
-          "right_sub": "動いた人にお礼",
-          "icon": "two hands giving a high five"
+          "right_sub": "動いた人にお礼"
         },
         {
           "left": "何の話かわからない",
           "right": "〇〇の件、今の状況を教えてください",
           "ng": "「これ何の件ですか？」",
-          "right_sub": "件名を出して聞く",
-          "icon": "a folder with a question mark"
+          "right_sub": "件名を出して聞く"
         },
         {
           "left": "新年のあいさつ投稿",
           "right": "今年もよろしくお願いします！",
           "ng": "スタンプだけ",
-          "right_sub": "一言そえる",
-          "icon": "a small red daruma"
+          "right_sub": "一言そえる"
         },
         {
           "left": "「急ぎ」とある",
           "right": "急ぎの〇〇から対応します",
           "ng": "ほかを先に片づける",
-          "right_sub": "順番を宣言する",
-          "icon": "a red flag"
+          "right_sub": "順番を宣言する"
         },
         {
           "left": "自分の休みで止まった",
           "right": "お待たせしました。今日中に進めます",
           "ng": "「休んでたので…」",
-          "right_sub": "理由より次の動き",
-          "icon": "a forward arrow"
+          "right_sub": "理由より次の動き"
         },
         {
           "left": "全部は読めない",
           "right": "自分あての連絡から返します",
           "ng": "全部読もうとして夕方",
-          "right_sub": "自分あてから",
-          "icon": "an at sign symbol"
+          "right_sub": "自分あてから"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

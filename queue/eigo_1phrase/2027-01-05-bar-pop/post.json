@@ -19,64 +19,55 @@
           "left": "ロックで",
           "ng": "Rock, please.",
           "right": "On the rocks, please.",
-          "right_sub": "オン ザ ロックス プリーズ",
-          "icon": "a glass of whisky with big ice cubes"
+          "right_sub": "オン ザ ロックス プリーズ"
         },
         {
           "left": "ストレートで",
           "right": "Neat, please.",
           "right_sub": "ニート プリーズ",
-          "icon": "a small glass of whisky without ice",
           "left_sub": "straightで通じる店も"
         },
         {
           "left": "水割りで",
           "ng": "Water break, please.",
           "right": "Whiskey and water, please.",
-          "right_sub": "ウィスキー アン ウォーター プリーズ",
-          "icon": "a glass of whisky and a water jug"
+          "right_sub": "ウィスキー アン ウォーター プリーズ"
         },
         {
           "left": "甘いのがいい",
           "ng": "Sweet drink OK?",
           "right": "Something sweet, please.",
-          "right_sub": "サムスィング スウィート プリーズ",
-          "icon": "a pink cocktail with a cherry"
+          "right_sub": "サムスィング スウィート プリーズ"
         },
         {
           "left": "弱めにして",
           "ng": "Weak one.",
           "right": "Not too strong, please.",
-          "right_sub": "ナッ トゥー ストロング プリーズ",
-          "icon": "a light colorful cocktail with a straw"
+          "right_sub": "ナッ トゥー ストロング プリーズ"
         },
         {
           "left": "同じのをもう1杯",
           "ng": "Same one more.",
           "right": "Another one, please.",
-          "right_sub": "アナザー ワン プリーズ",
-          "icon": "two identical cocktail glasses"
+          "right_sub": "アナザー ワン プリーズ"
         },
         {
           "left": "おつまみある？",
           "ng": "Do you have otsumami?",
           "right": "Got any snacks?",
-          "right_sub": "ガッ エニー スナックス",
-          "icon": "a bowl of nuts on a bar counter"
+          "right_sub": "ガッ エニー スナックス"
         },
         {
           "left": "会計は最後にまとめて",
           "ng": "Pay last together.",
           "right": "Can I start a tab?",
-          "right_sub": "キャナイ スタータ タブ",
-          "icon": "a credit card on a bar counter"
+          "right_sub": "キャナイ スタータ タブ"
         },
         {
           "left": "ラストオーダー？",
           "ng": "Is it last order?",
           "right": "Is it last call?",
-          "right_sub": "イズィット ラスト コール",
-          "icon": "a wall clock above a bar"
+          "right_sub": "イズィット ラスト コール"
         }
       ],
       "note": "※読みは目安です。お店や国によって、ほかの言い方もあります",

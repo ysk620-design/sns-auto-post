@@ -18,36 +18,30 @@
         {
           "left": "家の不用品を売った",
           "right": "税金0円",
-          "left_sub": "服や家具など、生活で使った物",
-          "icon": "a smartphone with a shopping bag icon"
+          "left_sub": "服や家具など、生活で使った物"
         },
         {
           "left": "所得税の確定申告",
           "right": "20万円以下はいらない",
-          "left_sub": "会社員で、副業が合計20万円以下",
-          "icon": "a tax return form on a desk"
+          "left_sub": "会社員で、副業が合計20万円以下"
         },
         {
           "left": "住民税の申告",
           "right": "1円からいる",
-          "left_sub": "住んでいる市区町村へ",
-          "icon": "a tax form with a pen"
+          "left_sub": "住んでいる市区町村へ"
         },
         {
           "left": "年20万円もうけた",
-          "right": "住民税 約2万円",
-          "icon": "a laptop with coins popping out"
+          "right": "住民税 約2万円"
         },
         {
           "left": "年10万円もうけた",
-          "right": "住民税 約1万円",
-          "icon": "a laptop with coins popping out"
+          "right": "住民税 約1万円"
         },
         {
           "left": "会社の給料から引かれたくない",
           "right": "「自分で納付」を選ぶ",
-          "left_sub": "申告書で選べる（給料の副業はのぞく）",
-          "icon": "a pay slip with a red minus mark"
+          "left_sub": "申告書で選べる（給料の副業はのぞく）"
         }
       ],
       "note": "※住民税は約10%の目安。スキマバイトの給料は、働いた先が市へ報告していれば申告不要",

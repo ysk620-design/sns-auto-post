@@ -20,32 +20,27 @@
         {
           "left": "育休6か月",
           "right": "約121万円｜0円",
-          "left_sub": "育児休業給付（67%）",
-          "icon": "a father and mother with a baby in a carrier"
+          "left_sub": "育児休業給付（67%）"
         },
         {
           "left": "産休（98日）",
           "right": "約65万円｜0円",
-          "left_sub": "出産手当金（約3分の2）",
-          "icon": "a pregnant woman relaxing on a sofa"
+          "left_sub": "出産手当金（約3分の2）"
         },
         {
           "left": "病気で1か月休む",
           "right": "約20万円｜0円",
-          "left_sub": "傷病手当金（約3分の2）",
-          "icon": "a person resting in bed with a thermometer"
+          "left_sub": "傷病手当金（約3分の2）"
         },
         {
           "left": "仕事中のケガの治療",
           "right": "0円｜3割",
-          "left_sub": "労災（自営業は特別加入で対象）",
-          "icon": "a construction worker with a bandaged arm"
+          "left_sub": "労災（自営業は特別加入で対象）"
         },
         {
           "left": "仕事中のケガで休む",
           "right": "給料の約8割｜0円",
-          "left_sub": "労災の休業補償（4日目から）",
-          "icon": "a calendar with days off marked"
+          "left_sub": "労災の休業補償（4日目から）"
         }
       ],
       "arrow": false,

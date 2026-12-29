@@ -19,57 +19,49 @@
           "left": "お兄ちゃんでしょ！",
           "right": "先に使ってたんだね。くやしかったね",
           "left_sub": "→「ずるい！」",
-          "right_sub": "→「うん…」",
-          "icon": "a frustrated older brother with arms crossed"
+          "right_sub": "→「うん…」"
         },
         {
           "left": "貸してあげなさい！",
           "right": "あと何分で貸せそう？",
           "left_sub": "→「やだ！」",
-          "right_sub": "→「5ふん！」",
-          "icon": "a small kitchen timer next to a toy"
+          "right_sub": "→「5ふん！」"
         },
         {
           "left": "けんかしないの！",
           "right": "1人ずつお話きくね。まずお兄ちゃんから",
           "left_sub": "→「だって！」",
-          "right_sub": "→「あのね…」",
-          "icon": "a parent listening to two children"
+          "right_sub": "→「あのね…」"
         },
         {
           "left": "どっちが悪いの！",
           "right": "どうしたら2人とも遊べるかな",
           "left_sub": "→「あっちが！」",
-          "right_sub": "→「じゅんばん！」",
-          "icon": "two kids sharing a toy car"
+          "right_sub": "→「じゅんばん！」"
         },
         {
           "left": "たたいちゃダメ！",
           "right": "たたきたくなるくらい、いやだったんだね",
           "left_sub": "→「わーん！」",
-          "right_sub": "→「…いやだった」",
-          "icon": "a small hand with a soft heart"
+          "right_sub": "→「…いやだった」"
         },
         {
           "left": "我慢しなさい",
           "right": "いつもゆずってくれてありがとう",
           "left_sub": "→「いつもぼく！」",
-          "right_sub": "→「…えへへ」",
-          "icon": "an older sibling hugging a younger one"
+          "right_sub": "→「…えへへ」"
         },
         {
           "left": "もう知らない！",
           "right": "2人でできたら、ママに見せて",
           "left_sub": "→「…」",
-          "right_sub": "→「みせる！」",
-          "icon": "two kids building blocks together"
+          "right_sub": "→「みせる！」"
         },
         {
           "left": "ごめんねは？",
           "right": "どうしたら仲直りできそう？",
           "left_sub": "→「…ごめん」（小声）",
-          "right_sub": "→「いっしょにあそぶ」",
-          "icon": "two kids high fiving"
+          "right_sub": "→「いっしょにあそぶ」"
         }
       ],
       "note": "なぜ効く？ どちらかを悪者にせず、気持ちを先に言葉にすると、落ち着きやすいと言われています",

@@ -19,64 +19,55 @@
           "left": "お世話になります",
           "ng": "Please take care of me.",
           "right": "Thanks for letting me stay!",
-          "right_sub": "サンクス フォー レティン ミー ステイ",
-          "icon": "a happy guest with a suitcase at a front door"
+          "right_sub": "サンクス フォー レティン ミー ステイ"
         },
         {
           "left": "靴は脱ぎますか？",
           "ng": "Do I take off shoes?",
           "right": "Shoes on or off?",
-          "right_sub": "シューズ オン オア オフ",
-          "icon": "a pair of sneakers on a doormat"
+          "right_sub": "シューズ オン オア オフ"
         },
         {
           "left": "シャワー使っていい？",
           "ng": "Can I borrow a shower?",
           "right": "OK if I take a shower?",
-          "right_sub": "オウケイ イファイ テイカ シャワー",
-          "icon": "a shower head with water drops"
+          "right_sub": "オウケイ イファイ テイカ シャワー"
         },
         {
           "left": "お腹いっぱい",
           "ng": "I'm full stomach.",
           "right": "I'm stuffed!",
-          "right_sub": "アイム スタッフト",
-          "icon": "a happy cute character patting a round belly"
+          "right_sub": "アイム スタッフト"
         },
         {
           "left": "手伝おうか？",
           "ng": "I help you?",
           "right": "Can I give you a hand?",
-          "right_sub": "キャナイ ギヴュー ア ハンド",
-          "icon": "two hands washing dishes together"
+          "right_sub": "キャナイ ギヴュー ア ハンド"
         },
         {
           "left": "冷蔵庫、開けていい？",
           "ng": "Open refrigerator OK?",
           "right": "Mind if I open the fridge?",
-          "right_sub": "マインド イファイ オウプン ザ フリッジ",
-          "icon": "an open refrigerator with food"
+          "right_sub": "マインド イファイ オウプン ザ フリッジ"
         },
         {
           "left": "洗濯してもいい？",
           "ng": "Can I wash machine?",
           "right": "Can I do some laundry?",
-          "right_sub": "キャナイ ドゥ サム ローンドリー",
-          "icon": "a washing machine with clothes"
+          "right_sub": "キャナイ ドゥ サム ローンドリー"
         },
         {
           "left": "帰りが遅くなります",
           "ng": "I will late.",
           "right": "I'll be home late.",
-          "right_sub": "アイル ビー ホウム レイト",
-          "icon": "a house at night with one lit window"
+          "right_sub": "アイル ビー ホウム レイト"
         },
         {
           "left": "先に寝るね",
           "ng": "I sleep first.",
           "right": "I'm heading to bed.",
-          "right_sub": "アイム ヘディン トゥ ベッド",
-          "icon": "a cute character in pajamas holding a pillow"
+          "right_sub": "アイム ヘディン トゥ ベッド"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

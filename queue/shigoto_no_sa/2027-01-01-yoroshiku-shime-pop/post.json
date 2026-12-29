@@ -19,57 +19,49 @@
           "left": "期限がある",
           "right": "〇日の正午までにご返信いただけると助かります",
           "ng": "よろしくお願いします",
-          "right_sub": "期限を最後に書く",
-          "icon": "a clock with a date"
+          "right_sub": "期限を最後に書く"
         },
         {
           "left": "確認してほしい",
           "right": "〇ページの数字だけご確認ください",
           "ng": "ご確認よろしくお願いします",
-          "right_sub": "見る場所をしぼる",
-          "icon": "a magnifying glass on a page"
+          "right_sub": "見る場所をしぼる"
         },
         {
           "left": "返事がほしい",
           "right": "AかBでお返事いただければ大丈夫です",
           "ng": "お返事お待ちしています",
-          "right_sub": "答え方を決めておく",
-          "icon": "two buttons labeled with shapes"
+          "right_sub": "答え方を決めておく"
         },
         {
           "left": "急ぎじゃない",
           "right": "今週中にご確認いただければ十分です",
           "ng": "お手すきの際に",
-          "right_sub": "いつまでかを書く",
-          "icon": "a calendar with a week highlighted"
+          "right_sub": "いつまでかを書く"
         },
         {
           "left": "相手が目上",
           "right": "お手数をおかけしますが、何卒よろしくお願いいたします",
           "ng": "よろしくお願いします（連発）",
-          "right_sub": "最後に1回だけ",
-          "icon": "a polite bow"
+          "right_sub": "最後に1回だけ"
         },
         {
           "left": "お礼で締める",
           "right": "いつもありがとうございます",
           "ng": "以上です",
-          "right_sub": "感謝で終わる",
-          "icon": "a small heart"
+          "right_sub": "感謝で終わる"
         },
         {
           "left": "次の予定を伝える",
           "right": "明日の打ち合わせで続きをご相談させてください",
           "ng": "失礼します",
-          "right_sub": "次の約束を書く",
-          "icon": "a meeting room with chairs"
+          "right_sub": "次の約束を書く"
         },
         {
           "left": "チャットで",
           "right": "〇〇お願いします！ 15時までだと助かります",
           "ng": "よろです",
-          "right_sub": "くだけても期限は書く",
-          "icon": "a chat bubble with a clock"
+          "right_sub": "くだけても期限は書く"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

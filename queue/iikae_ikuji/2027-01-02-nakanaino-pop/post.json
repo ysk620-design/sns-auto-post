@@ -19,57 +19,49 @@
           "left": "泣かないの！",
           "right": "くやしかったね。泣いてもいいよ",
           "left_sub": "→「わーん！」（もっと泣く）",
-          "right_sub": "→「…ひっく」",
-          "icon": "a child crying with a parent kneeling beside"
+          "right_sub": "→「…ひっく」"
         },
         {
           "left": "いつまで泣いてるの",
           "right": "泣きおわったら、ぎゅーしよう",
           "left_sub": "→「わーん！」",
-          "right_sub": "→「…ぎゅー」",
-          "icon": "a parent and child hugging"
+          "right_sub": "→「…ぎゅー」"
         },
         {
           "left": "そんなことで泣かない",
           "right": "それ、すごく大事だったんだね",
           "left_sub": "→「だって！」",
-          "right_sub": "→「うん…」",
-          "icon": "a broken toy with a bandage"
+          "right_sub": "→「うん…」"
         },
         {
           "left": "泣いてもダメ！",
           "right": "ダメなのは変わらないけど、悲しいのはわかるよ",
           "left_sub": "→「やだー！」",
-          "right_sub": "→「…かなしい」",
-          "icon": "a soft heart with a raindrop"
+          "right_sub": "→「…かなしい」"
         },
         {
           "left": "男の子でしょ！",
           "right": "泣くのは、がんばった証拠だよ",
           "left_sub": "→「…」",
-          "right_sub": "→「がんばった」",
-          "icon": "a small superhero cape"
+          "right_sub": "→「がんばった」"
         },
         {
           "left": "うるさい！",
           "right": "深呼吸、一緒にしよう。すーはー",
           "left_sub": "→「わーん！」",
-          "right_sub": "→「すーはー」",
-          "icon": "a child breathing with a soft breeze"
+          "right_sub": "→「すーはー」"
         },
         {
           "left": "何で泣いてるの！",
           "right": "言えるようになったら、教えてね",
           "left_sub": "→「わかんない」",
-          "right_sub": "→「…あのね」",
-          "icon": "a parent waiting quietly with tea"
+          "right_sub": "→「…あのね」"
         },
         {
           "left": "もう知らない！",
           "right": "ここにいるよ。落ち着くまで待ってるね",
           "left_sub": "→「いかないで！」",
-          "right_sub": "→「…うん」",
-          "icon": "a parent sitting close to a child on a sofa"
+          "right_sub": "→「…うん」"
         }
       ],
       "note": "なぜ効く？ 泣き止ませるより、気持ちに名前をつけてあげると、落ち着くのが早いと言われています",

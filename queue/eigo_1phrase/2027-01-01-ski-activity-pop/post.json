@@ -19,64 +19,55 @@
           "left": "スキーを借りたい",
           "right": "I'd like to rent skis.",
           "ng": "Ski rental, please do.",
-          "right_sub": "アイド ライク トゥ レント スキーズ",
-          "icon": "a pair of skis and poles"
+          "right_sub": "アイド ライク トゥ レント スキーズ"
         },
         {
           "left": "足のサイズは25です",
           "right": "I'm a size 7.",
           "ng": "My foot is 25.",
-          "right_sub": "アイム ア サイズ セヴン",
-          "icon": "a ski boot with a ruler"
+          "right_sub": "アイム ア サイズ セヴン"
         },
         {
           "left": "初心者です",
           "right": "I'm a beginner.",
           "ng": "I'm beginner man.",
-          "right_sub": "アイム ア ビギナー",
-          "icon": "a cute character wobbling on skis"
+          "right_sub": "アイム ア ビギナー"
         },
         {
           "left": "リフト券1日分",
           "right": "A day pass, please.",
           "ng": "Lift ticket one day.",
-          "right_sub": "ア デイ パス プリーズ",
-          "icon": "a ski lift going up a snowy mountain"
+          "right_sub": "ア デイ パス プリーズ"
         },
         {
           "left": "初心者コースはどこ？",
           "right": "Where are the easy runs?",
           "ng": "Where beginner course?",
-          "right_sub": "ウェア アー ズィ イーズィ ランズ",
-          "icon": "a gentle snowy slope with a green marker"
+          "right_sub": "ウェア アー ズィ イーズィ ランズ"
         },
         {
           "left": "レッスンを受けたい",
           "right": "Can I book a lesson?",
           "ng": "I want lesson.",
-          "right_sub": "キャナイ ブック ア レッスン",
-          "icon": "a ski instructor teaching a child"
+          "right_sub": "キャナイ ブック ア レッスン"
         },
         {
           "left": "ブーツがきつい",
           "right": "These boots are too tight.",
           "ng": "Boots are tight feeling.",
-          "right_sub": "ズィーズ ブーツ アー トゥー タイト",
-          "icon": "a ski boot with pressure lines"
+          "right_sub": "ズィーズ ブーツ アー トゥー タイト"
         },
         {
           "left": "ロッカーある？",
           "right": "Is there a locker?",
           "ng": "Locker is?",
-          "right_sub": "イズ ゼア ア ロッカー",
-          "icon": "a row of lockers in a ski lodge"
+          "right_sub": "イズ ゼア ア ロッカー"
         },
         {
           "left": "ちょっと休みたい",
           "right": "I need a quick break.",
           "ng": "I want break little.",
-          "right_sub": "アイ ニード ア クウィック ブレイク",
-          "icon": "a cup of hot cocoa in a ski lodge"
+          "right_sub": "アイ ニード ア クウィック ブレイク"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

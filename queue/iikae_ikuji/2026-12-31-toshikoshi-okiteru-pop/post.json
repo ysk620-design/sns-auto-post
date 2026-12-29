@@ -18,50 +18,42 @@
         {
           "left": "早く寝なさい！",
           "right": "何時まで起きてたい？",
-          "right_sub": "自分で決めさせる",
-          "icon": "a child looking at a wall clock at night"
+          "right_sub": "自分で決めさせる"
         },
         {
           "left": "子どもは寝る時間",
           "right": "年越しの瞬間、起こしてほしい？",
-          "right_sub": "別の方法を出す",
-          "icon": "a parent gently waking a sleeping child"
+          "right_sub": "別の方法を出す"
         },
         {
           "left": "もう眠いでしょ",
           "right": "目がしょぼしょぼしてきたね",
-          "right_sub": "見えたことを言う",
-          "icon": "a sleepy child rubbing eyes"
+          "right_sub": "見えたことを言う"
         },
         {
           "left": "まだテレビ見るの？",
           "right": "この歌が終わったら歯みがきね",
-          "right_sub": "区切りを先に決める",
-          "icon": "a TV showing a singing show"
+          "right_sub": "区切りを先に決める"
         },
         {
           "left": "明日起きられないよ",
           "right": "朝起きたら初詣だね、楽しみ",
-          "right_sub": "明日の楽しみに向ける",
-          "icon": "a shrine gate in the morning sun"
+          "right_sub": "明日の楽しみに向ける"
         },
         {
           "left": "いいかげんにしなさい",
           "right": "お布団でカウントダウンしよう",
-          "right_sub": "寝る場所で楽しむ",
-          "icon": "a child in a futon holding up fingers to count"
+          "right_sub": "寝る場所で楽しむ"
         },
         {
           "left": "お兄ちゃんはいいの",
           "right": "来年は一緒に起きてようね",
-          "right_sub": "来年の約束にする",
-          "icon": "two siblings holding pinky fingers"
+          "right_sub": "来年の約束にする"
         },
         {
           "left": "ダメって言ったでしょ",
           "right": "今年楽しかったこと、教えて",
-          "right_sub": "寝る前に話す",
-          "icon": "a parent and child whispering in bed"
+          "right_sub": "寝る前に話す"
         }
       ],
       "note": "※言いかえは一例です。合う言い方は子どもによって違います",

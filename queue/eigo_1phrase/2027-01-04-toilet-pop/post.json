@@ -19,64 +19,55 @@
           "left": "漏れそう！",
           "ng": "It's leaking!",
           "right": "I really need the bathroom!",
-          "right_sub": "アイ リアリー ニード ザ バスルーム",
-          "icon": "a cute character crossing legs and sweating"
+          "right_sub": "アイ リアリー ニード ザ バスルーム"
         },
         {
           "left": "入ってます！",
           "ng": "I'm in!",
           "right": "Someone's in here!",
-          "right_sub": "サムワンズ イン ヒア",
-          "icon": "a hand knocking on a closed door"
+          "right_sub": "サムワンズ イン ヒア"
         },
         {
           "left": "トイレ貸して",
           "ng": "Can I borrow your toilet?",
           "right": "Can I use your bathroom?",
-          "right_sub": "キャナイ ユーズ ユア バスルーム",
-          "icon": "a white toilet"
+          "right_sub": "キャナイ ユーズ ユア バスルーム"
         },
         {
           "left": "トイレどこ？（お店）",
           "ng": "Where is toilet?",
           "right": "Where's the restroom?",
-          "right_sub": "ウェアズ ザ レストルーム",
-          "icon": "a restroom door with a simple figure"
+          "right_sub": "ウェアズ ザ レストルーム"
         },
         {
           "left": "紙がない",
           "ng": "Paper is nothing.",
           "right": "There's no toilet paper.",
-          "right_sub": "ゼアズ ノウ トイレッ ペイパー",
-          "icon": "an empty toilet paper roll"
+          "right_sub": "ゼアズ ノウ トイレッ ペイパー"
         },
         {
           "left": "鍵が閉まらない",
           "ng": "Key can't close.",
           "right": "The door won't lock.",
-          "right_sub": "ザ ドア ウォウント ロック",
-          "icon": "a broken door lock"
+          "right_sub": "ザ ドア ウォウント ロック"
         },
         {
           "left": "詰まっちゃった",
           "ng": "Toilet is stopped.",
           "right": "The toilet's clogged.",
-          "right_sub": "ザ トイレッツ クログド",
-          "icon": "a plunger next to a toilet"
+          "right_sub": "ザ トイレッツ クログド"
         },
         {
           "left": "使うのにお金いる？",
           "ng": "Is toilet money?",
           "right": "Do I have to pay?",
-          "right_sub": "ドゥー アイ ハフ トゥ ペイ",
-          "icon": "a few coins on an open palm"
+          "right_sub": "ドゥー アイ ハフ トゥ ペイ"
         },
         {
           "left": "お客さんだけ？",
           "ng": "Only guest?",
           "right": "Is it for customers only?",
-          "right_sub": "イズィット フォー カスタマーズ オウンリー",
-          "icon": "a cafe counter with a small key on a tag"
+          "right_sub": "イズィット フォー カスタマーズ オウンリー"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

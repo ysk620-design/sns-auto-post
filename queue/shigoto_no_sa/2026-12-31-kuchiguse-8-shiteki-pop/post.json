@@ -19,57 +19,49 @@
           "left": "ミスを指摘された",
           "right": "ご指摘ありがとうございます。すぐ直します",
           "ng": "でも、〇〇だったので",
-          "right_sub": "言いわけより先にお礼",
-          "icon": "a cute character bowing with a notebook"
+          "right_sub": "言いわけより先にお礼"
         },
         {
           "left": "やり方を直された",
           "right": "今後はこのやり方にそろえます",
           "ng": "前はこれでよかったので",
-          "right_sub": "前のやり方を持ち出さない",
-          "icon": "two arrows merging into one"
+          "right_sub": "前のやり方を持ち出さない"
         },
         {
           "left": "強めに言われた",
           "right": "どこを直せばいいか、もう一度教えてください",
           "ng": "すみません、すみません",
-          "right_sub": "あやまり続けない",
-          "icon": "a magnifying glass"
+          "right_sub": "あやまり続けない"
         },
         {
           "left": "納得いかない",
           "right": "1つだけ確認させてください。〇〇の理由は？",
           "ng": "はい…（不満げ）",
-          "right_sub": "理由を聞くのはOK",
-          "icon": "a speech bubble with a question mark"
+          "right_sub": "理由を聞くのはOK"
         },
         {
           "left": "同じ指摘2回目",
           "right": "メモを見ながら作るようにします",
           "ng": "気をつけます",
-          "right_sub": "「気をつける」より仕組み",
-          "icon": "a sticky note on a monitor"
+          "right_sub": "「気をつける」より仕組み"
         },
         {
           "left": "ほかの人のせい",
           "right": "私の確認不足でした。次は〇〇に確かめます",
           "ng": "〇〇さんが言ってたので",
-          "right_sub": "人のせいにしない",
-          "icon": "a team of three paper figures"
+          "right_sub": "人のせいにしない"
         },
         {
           "left": "指摘のあと",
           "right": "直したので、見ていただけますか",
           "ng": "（落ち込んで無言）",
-          "right_sub": "直したらすぐ見せる",
-          "icon": "a document with a check mark"
+          "right_sub": "直したらすぐ見せる"
         },
         {
           "left": "最後に",
           "right": "教えてもらえて助かりました",
           "ng": "わかりました",
-          "right_sub": "次も言ってもらえる一言",
-          "icon": "a small heart"
+          "right_sub": "次も言ってもらえる一言"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

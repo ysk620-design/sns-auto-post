@@ -19,40 +19,33 @@
         {
           "left": "すぐ家族の扶養に入る人",
           "right": "30日のほうが得",
-          "left_sub": "1月分の保険料が0円に",
-          "icon": "a married couple holding hands"
+          "left_sub": "1月分の保険料が0円に"
         },
         {
           "left": "自分で国保・国民年金の人",
           "right": "得とは限らない",
-          "left_sub": "1月分を自分で払うことになる",
-          "icon": "a pension book with a calculator"
+          "left_sub": "1月分を自分で払うことになる"
         },
         {
           "left": "2/1に次の会社へ入る人",
           "right": "31日が無難",
-          "left_sub": "30日だと1月分を自分で払うことに",
-          "icon": "a new employee in a suit"
+          "left_sub": "30日だと1月分を自分で払うことに"
         },
         {
           "left": "月給50万円",
-          "right": "約7.1万円",
-          "icon": "a resignation letter in a white envelope"
+          "right": "約7.1万円"
         },
         {
           "left": "月給40万円",
-          "right": "約5.8万円",
-          "icon": "a resignation letter in a white envelope"
+          "right": "約5.8万円"
         },
         {
           "left": "月給30万円",
-          "right": "約4.3万円",
-          "icon": "a resignation letter in a white envelope"
+          "right": "約4.3万円"
         },
         {
           "left": "月給20万円",
-          "right": "約2.8万円",
-          "icon": "a resignation letter in a white envelope"
+          "right": "約2.8万円"
         }
       ],
       "note": "※40歳未満。健康保険と厚生年金の本人負担1か月分の目安（協会けんぽ平均）",

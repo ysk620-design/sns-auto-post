@@ -20,41 +20,34 @@
         {
           "left": "1か月（30日）",
           "right": "49,500円",
-          "left_sub": "1食550円×3食",
-          "icon": "a hospital meal tray with rice soup and fish"
+          "left_sub": "1食550円×3食"
         },
         {
           "left": "2週間",
-          "right": "23,100円",
-          "icon": "a hospital meal tray with rice soup and fish"
+          "right": "23,100円"
         },
         {
           "left": "1週間",
-          "right": "11,550円",
-          "icon": "a hospital bed with a small meal table"
+          "right": "11,550円"
         },
         {
           "left": "1日（3食）",
-          "right": "1,650円",
-          "icon": "a bowl of rice and miso soup on a tray"
+          "right": "1,650円"
         },
         {
           "left": "2025年3月まで",
           "right": "30日で44,100円",
-          "left_sub": "1食490円",
-          "icon": "a calendar from last year"
+          "left_sub": "1食490円"
         },
         {
           "left": "高額療養費",
           "right": "対象外",
-          "left_sub": "上限をこえても戻らない",
-          "icon": "a receipt with a red cross mark"
+          "left_sub": "上限をこえても戻らない"
         },
         {
           "left": "差額ベッド代",
           "right": "全額自己負担",
-          "left_sub": "個室などを希望したとき",
-          "icon": "a private hospital room"
+          "left_sub": "個室などを希望したとき"
         }
       ],
       "arrow": false,

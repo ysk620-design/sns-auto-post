@@ -20,38 +20,32 @@
         {
           "left": "病院代",
           "right": "0円",
-          "left_sub": "労災が使える病院で",
-          "icon": "a hospital receipt and a calculator"
+          "left_sub": "労災が使える病院で"
         },
         {
           "left": "月給30万円で20日休んだ",
           "right": "約13.6万円",
-          "left_sub": "4日目から給料の約8割（17日分）",
-          "icon": "a calendar with days off marked"
+          "left_sub": "4日目から給料の約8割（17日分）"
         },
         {
           "left": "駅の階段・凍った道で転んだ",
           "right": "対象",
-          "left_sub": "ふだんの通勤の道なら",
-          "icon": "a person slipping on an icy sidewalk"
+          "left_sub": "ふだんの通勤の道なら"
         },
         {
           "left": "スーパーに寄って帰った",
           "right": "道に戻れば対象",
-          "left_sub": "店の中でのケガは対象外",
-          "icon": "a convenience store bag with snacks and a coffee"
+          "left_sub": "店の中でのケガは対象外"
         },
         {
           "left": "飲み会のあとに転んだ",
           "right": "対象外のことが多い",
-          "left_sub": "通勤と関係ない寄り道",
-          "icon": "a beer mug with a small calendar"
+          "left_sub": "通勤と関係ない寄り道"
         },
         {
           "left": "保険証で払ってしまった",
           "right": "労災に切りかえOK",
-          "left_sub": "まず病院と会社に連絡",
-          "icon": "a worried person holding a phone and a bill"
+          "left_sub": "まず病院と会社に連絡"
         }
       ],
       "note": "※休業の給付の初回だけ200円引かれる。1日1万円（月給30万円÷30日）で計算",

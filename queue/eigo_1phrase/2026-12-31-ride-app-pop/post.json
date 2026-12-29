@@ -19,64 +19,55 @@
           "left": "私の車ですか？",
           "right": "Are you my driver?",
           "ng": "You are my car?",
-          "right_sub": "アー ユー マイ ドライヴァー",
-          "icon": "a car pulling up at a hotel entrance with a smiling driver"
+          "right_sub": "アー ユー マイ ドライヴァー"
         },
         {
           "left": "名前は〇〇です",
           "right": "It's for Sato.",
           "ng": "My name is Sato desu.",
-          "right_sub": "イッツ フォー サトウ",
-          "icon": "a smartphone showing a car on a map"
+          "right_sub": "イッツ フォー サトウ"
         },
         {
           "left": "今どこにいますか？",
           "right": "Where are you right now?",
           "ng": "Where are you now place?",
-          "right_sub": "ウェア アー ユー ライト ナウ",
-          "icon": "a smartphone map with a moving pin"
+          "right_sub": "ウェア アー ユー ライト ナウ"
         },
         {
           "left": "正面入口にいます",
           "right": "I'm at the main entrance.",
           "ng": "I am in front door.",
-          "right_sub": "アイム アット ザ メイン エントランス",
-          "icon": "the main entrance of a hotel"
+          "right_sub": "アイム アット ザ メイン エントランス"
         },
         {
           "left": "トランク開けて",
           "right": "Could you pop the trunk?",
           "ng": "Open the trunk, please do.",
-          "right_sub": "クッジュー ポップ ザ トランク",
-          "icon": "a car with its trunk open and a suitcase"
+          "right_sub": "クッジュー ポップ ザ トランク"
         },
         {
           "left": "空港の第2ターミナル",
           "right": "Terminal 2, please.",
           "ng": "Airport second terminal",
-          "right_sub": "ターミナル トゥー プリーズ",
-          "icon": "an airport terminal building from outside"
+          "right_sub": "ターミナル トゥー プリーズ"
         },
         {
           "left": "急いでいます",
           "right": "I'm in a hurry.",
           "ng": "I am hurry.",
-          "right_sub": "アイム イン ア ハリー",
-          "icon": "a cute character running with a suitcase"
+          "right_sub": "アイム イン ア ハリー"
         },
         {
           "left": "ここで止めて",
           "right": "You can drop me off here.",
           "ng": "Stop here, OK?",
-          "right_sub": "ユー キャン ドロップ ミー オフ ヒア",
-          "icon": "a car stopped at a curb"
+          "right_sub": "ユー キャン ドロップ ミー オフ ヒア"
         },
         {
           "left": "キャンセルしたい",
           "right": "I need to cancel the ride.",
           "ng": "I want cancel.",
-          "right_sub": "アイ ニード トゥ キャンセル ザ ライド",
-          "icon": "a smartphone with a cancel button shape without letters"
+          "right_sub": "アイ ニード トゥ キャンセル ザ ライド"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

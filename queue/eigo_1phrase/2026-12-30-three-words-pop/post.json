@@ -19,64 +19,55 @@
           "left": "聞き取れなかった",
           "right": "Sorry?",
           "ng": "Please one more.",
-          "right_sub": "ソーリー？（語尾を上げる）",
-          "icon": "a cute character with a hand cupped to its ear"
+          "right_sub": "ソーリー？（語尾を上げる）"
         },
         {
           "left": "ぶつかっちゃった",
           "right": "Sorry!",
           "ng": "Excuse me, I'm bad.",
-          "right_sub": "ソーリー",
-          "icon": "two people bumping shoulders on a street"
+          "right_sub": "ソーリー"
         },
         {
           "left": "早口でわからない",
           "right": "Sorry, say that again?",
           "ng": "Speak slow.",
-          "right_sub": "ソーリー セイ ザット アゲン",
-          "icon": "a fast talking clerk with speech lines"
+          "right_sub": "ソーリー セイ ザット アゲン"
         },
         {
           "left": "見てるだけです",
           "right": "Just looking.",
           "ng": "I see only.",
-          "right_sub": "ジャスト ルッキング",
-          "icon": "a cute character looking at a store window"
+          "right_sub": "ジャスト ルッキング"
         },
         {
           "left": "水だけでいい",
           "right": "Just water, please.",
           "ng": "Water is enough.",
-          "right_sub": "ジャスト ウォーター プリーズ",
-          "icon": "a glass of water"
+          "right_sub": "ジャスト ウォーター プリーズ"
         },
         {
           "left": "1人です",
           "right": "Just one.",
           "ng": "I am one.",
-          "right_sub": "ジャスト ワン",
-          "icon": "a single traveler at a restaurant entrance"
+          "right_sub": "ジャスト ワン"
         },
         {
           "left": "やっぱり、いいです",
           "right": "Actually, I'm good.",
           "ng": "After all, no.",
-          "right_sub": "アクチュアリー アイム グッド",
-          "icon": "a cute character waving a hand politely"
+          "right_sub": "アクチュアリー アイム グッド"
         },
         {
           "left": "やっぱり店内で",
           "right": "Actually, it's for here.",
           "ng": "After all, eat here.",
-          "right_sub": "アクチュアリー イッツ フォー ヒア",
-          "icon": "a tray of food on a cafe table"
+          "right_sub": "アクチュアリー イッツ フォー ヒア"
         },
         {
           "left": "注文を変えたい",
           "right": "Actually, can I change it?",
           "ng": "Order change.",
-          "right_sub": "アクチュアリー キャナイ チェインジ イット",
-          "icon": "a menu with a pen"
+          "right_sub": "アクチュアリー キャナイ チェインジ イット"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

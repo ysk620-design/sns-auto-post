@@ -19,57 +19,49 @@
           "left": "もうちょっと待って！",
           "right": "あの赤い門をくぐったら、もうすぐだよ",
           "left_sub": "→「まだー？」",
-          "right_sub": "→「あかいもん！」",
-          "icon": "a red shrine gate in winter"
+          "right_sub": "→「あかいもん！」"
         },
         {
           "left": "静かにして！",
           "right": "前の人の帽子、何色か当てっこしよう",
           "left_sub": "→「つまんない！」",
-          "right_sub": "→「あお！」",
-          "icon": "a crowd of people with colorful hats"
+          "right_sub": "→「あお！」"
         },
         {
           "left": "じっとしてて！",
           "right": "10歩ずつ進むよ。一緒に数えて",
           "left_sub": "→「あるけない」",
-          "right_sub": "→「いーち、にー」",
-          "icon": "small footsteps on a stone path"
+          "right_sub": "→「いーち、にー」"
         },
         {
           "left": "抱っこは無理！",
           "right": "あの木まで歩けたら、ちょっと抱っこね",
           "left_sub": "→「だっこー！」",
-          "right_sub": "→「あのきまで！」",
-          "icon": "a big old tree at a shrine"
+          "right_sub": "→「あのきまで！」"
         },
         {
           "left": "寒いのは我慢！",
           "right": "手をポケットで、ぎゅっぎゅってしよう",
           "left_sub": "→「さむいー」",
-          "right_sub": "→「ぎゅっぎゅっ」",
-          "icon": "a child squeezing hands in pockets"
+          "right_sub": "→「ぎゅっぎゅっ」"
         },
         {
           "left": "お願いごと考えて",
           "right": "今年できるようになりたいこと、1つある？",
           "left_sub": "→「わかんない」",
-          "right_sub": "→「じてんしゃ！」",
-          "icon": "a child riding a bicycle with a smile"
+          "right_sub": "→「じてんしゃ！」"
         },
         {
           "left": "走らないで！",
           "right": "神社では、ゆっくり歩くのがルールだよ",
           "left_sub": "→「はやくいきたい」",
-          "right_sub": "→「そろーり」",
-          "icon": "a child tiptoeing on gravel"
+          "right_sub": "→「そろーり」"
         },
         {
           "left": "もう帰るよ！",
           "right": "お参りのあと、甘酒かお団子どっちにする？",
           "left_sub": "→「やだー」",
-          "right_sub": "→「おだんご！」",
-          "icon": "a skewer of sweet dango"
+          "right_sub": "→「おだんご！」"
         }
       ],
       "note": "なぜ効く？ 待つ時間に「見る・数える」などの小さな遊びを入れると、子どもは待ちやすいと言われています",

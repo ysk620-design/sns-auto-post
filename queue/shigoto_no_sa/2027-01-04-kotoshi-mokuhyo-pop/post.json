@@ -19,57 +19,49 @@
           "left": "朝礼で一言",
           "right": "〇〇を1人でできるようにします",
           "ng": "「特にないです」",
-          "right_sub": "できることを1つ",
-          "icon": "a young office worker speaking at a morning meeting"
+          "right_sub": "できることを1つ"
         },
         {
           "left": "上司に年始のあいさつ",
           "ng": "「まだ考え中です」",
-          "right": "今年は〇〇で1人立ちします",
-          "right_sub": "何ができるようになるか",
-          "icon": "a young Japanese office worker with short black hair and a navy suit, bowing politely to a colleague next to a tidy desk, smiling"
+          "right": "3月までに〇〇を任せてもらいます",
+          "right_sub": "期限をつける"
         },
         {
           "left": "同期との雑談",
           "right": "今年は〇〇の資格に挑戦する",
           "ng": "「今年こそ転職かな」",
-          "right_sub": "社内で言わないこと",
-          "icon": "a certificate with a ribbon"
+          "right_sub": "社内で言わないこと"
         },
         {
           "left": "抱負を書く紙",
           "right": "毎朝10分、〇〇を勉強する",
           "ng": "「何事にも全力で」",
-          "right_sub": "毎日の行動にする",
-          "icon": "an open notebook and a pen"
+          "right_sub": "毎日の行動にする"
         },
         {
           "left": "去年は失敗した",
           "right": "去年の〇〇を、今年は△△で取り返す",
           "ng": "「去年ダメで…」",
-          "right_sub": "反省を次につなぐ",
-          "icon": "an upward arrow"
+          "right_sub": "反省を次につなぐ"
         },
         {
           "left": "先輩に聞かれた",
           "right": "先輩の〇〇のやり方を覚えたいです",
           "ng": "「先輩みたいに…」",
-          "right_sub": "具体的に教わる",
-          "icon": "two coworkers looking at a laptop"
+          "right_sub": "具体的に教わる"
         },
         {
           "left": "大きな目標",
           "right": "〇〇を任される人になる",
           "ng": "「年収を上げたい」",
-          "right_sub": "評価につながる形で",
-          "icon": "a badge with a star"
+          "right_sub": "評価につながる形で"
         },
         {
           "left": "聞かれたあと",
           "right": "〇〇さんの目標、参考に聞きたいです",
           "ng": "「〇〇さんは？」だけ",
-          "right_sub": "相手にも話をふる",
-          "icon": "two speech bubbles"
+          "right_sub": "相手にも話をふる"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

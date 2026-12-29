@@ -19,64 +19,55 @@
           "left": "時差ぼけです",
           "right": "I'm jet-lagged.",
           "ng": "I'm time difference.",
-          "right_sub": "アイム ジェット ラッグド",
-          "icon": "a sleepy character with a clock and a plane"
+          "right_sub": "アイム ジェット ラッグド"
         },
         {
           "left": "くたくたです",
           "right": "I'm wiped out.",
           "ng": "I'm tired very much.",
-          "right_sub": "アイム ワイプト アウト",
-          "icon": "a cute character melting on a sofa"
+          "right_sub": "アイム ワイプト アウト"
         },
         {
           "left": "全然眠れなかった",
           "right": "I didn't sleep a wink.",
           "ng": "I couldn't sleep all time.",
-          "right_sub": "アイ ディドゥント スリープ ア ウィンク",
-          "icon": "a character wide awake in bed at night"
+          "right_sub": "アイ ディドゥント スリープ ア ウィンク"
         },
         {
           "left": "昼夜逆転してる",
           "right": "My sleep is all messed up.",
           "ng": "Day and night reverse.",
-          "right_sub": "マイ スリープ イズ オール メスト アップ",
-          "icon": "a moon and sun swapping places"
+          "right_sub": "マイ スリープ イズ オール メスト アップ"
         },
         {
           "left": "頭がぼーっとする",
           "right": "I'm a bit out of it.",
           "ng": "My head is boo.",
-          "right_sub": "アイム ア ビット アウト オヴ イット",
-          "icon": "a character with a foggy cloud over its head"
+          "right_sub": "アイム ア ビット アウト オヴ イット"
         },
         {
           "left": "ちょっと昼寝する",
           "right": "I'm gonna take a nap.",
           "ng": "I do short sleep.",
-          "right_sub": "アイム ガナ テイク ア ナップ",
-          "icon": "a character napping with a small pillow"
+          "right_sub": "アイム ガナ テイク ア ナップ"
         },
         {
           "left": "まだ体が向こうの時間",
           "right": "I'm still on Hawaii time.",
           "ng": "My body is still there.",
-          "right_sub": "アイム スティル オン ハワイ タイム",
-          "icon": "a clock with palm tree hands"
+          "right_sub": "アイム スティル オン ハワイ タイム"
         },
         {
           "left": "早く寝なきゃ",
           "right": "I should turn in early.",
           "ng": "I must sleep early.",
-          "right_sub": "アイ シュッド ターン イン アーリー",
-          "icon": "a bed with a warm lamp"
+          "right_sub": "アイ シュッド ターン イン アーリー"
         },
         {
           "left": "旅行、最高だった",
           "right": "The trip was amazing!",
           "ng": "Travel was best.",
-          "right_sub": "ザ トリップ ワズ アメイズィング",
-          "icon": "a suitcase covered with travel stickers"
+          "right_sub": "ザ トリップ ワズ アメイズィング"
         }
       ],
       "note": "※読みは目安です。場面によって、ほかの言い方もあります",

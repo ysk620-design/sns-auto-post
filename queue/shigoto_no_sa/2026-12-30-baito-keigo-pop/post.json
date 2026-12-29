@@ -9,7 +9,7 @@
       "layout": "pop",
       "kicker": "電話・接客・メールの確認",
       "bubble": "バイト敬語\n卒業",
-      "title": "<span class=\"hl\">「よろしかったでしょうか」</span>は損<br>確認の言いかえ8選",
+      "title": "<span class=\"hl\">「よろしかったでしょうか」</span><br>は損！確認の言いかえ8選",
       "head": [
         "場面とNG",
         "こう言いかえ"
@@ -19,57 +19,49 @@
           "left": "内容を確認",
           "right": "〇〇でよろしいでしょうか",
           "ng": "〇〇でよろしかったでしょうか",
-          "right_sub": "今のことは現在形で",
-          "icon": "a checklist with a pen"
+          "right_sub": "今のことは現在形で"
         },
         {
           "left": "名前を聞く",
           "right": "お名前をうかがってもよろしいですか",
           "ng": "お名前を頂戴できますか",
-          "right_sub": "名前は「頂戴」しない",
-          "icon": "a business card"
+          "right_sub": "名前は「頂戴」しない"
         },
         {
           "left": "書類を渡す",
           "right": "こちらが資料です",
           "ng": "こちら資料になります",
-          "right_sub": "「なります」はいらない",
-          "icon": "a document folder"
+          "right_sub": "「なります」はいらない"
         },
         {
           "left": "金額を伝える",
           "right": "1万円お預かりします",
           "ng": "1万円からお預かりします",
-          "right_sub": "「から」はいらない",
-          "icon": "a few yen bills"
+          "right_sub": "「から」はいらない"
         },
         {
           "left": "できないとき",
           "right": "いたしかねます",
           "ng": "できかねません",
-          "right_sub": "二重の否定に注意",
-          "icon": "a polite bow"
+          "right_sub": "二重の否定に注意"
         },
         {
           "left": "相手に頼む",
           "right": "ご確認ください",
           "ng": "ご確認してください",
-          "right_sub": "「して」を抜く",
-          "icon": "a magnifying glass on a paper"
+          "right_sub": "「して」を抜く"
         },
         {
           "left": "待ってもらう",
           "right": "少々お待ちください",
           "ng": "少々お待ちしてください",
-          "right_sub": "「お待ちして」は自分がする方",
-          "icon": "an hourglass"
+          "right_sub": "「お待ちして」は自分がする方"
         },
         {
           "left": "受け取った",
           "right": "確かに受け取りました",
           "ng": "大丈夫です",
-          "right_sub": "「大丈夫」はあいまい",
-          "icon": "a parcel with a check mark"
+          "right_sub": "「大丈夫」はあいまい"
         }
       ],
       "note": "※受け取り方は職場によって違います。言いかえは一例です",

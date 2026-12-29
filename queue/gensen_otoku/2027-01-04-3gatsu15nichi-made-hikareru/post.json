@@ -20,50 +20,42 @@
         {
           "left": "月給20万円",
           "right": "3/11から",
-          "left_sub": "引かれる 月3.8万円・約69日分",
-          "icon": "a tired young office worker on a commuter train"
+          "left_sub": "引かれる 月3.8万円・約69日分"
         },
         {
           "left": "月給25万円",
           "right": "3/16から",
-          "left_sub": "引かれる 月5.1万円・約74日分",
-          "icon": "an office worker walking to work with a briefcase"
+          "left_sub": "引かれる 月5.1万円・約74日分"
         },
         {
           "left": "月給30万円",
           "right": "3/16から",
-          "left_sub": "引かれる 月6.1万円・約74日分",
-          "icon": "a tired office worker at a desk late at night"
+          "left_sub": "引かれる 月6.1万円・約74日分"
         },
         {
           "left": "月給30万円・40歳以上",
           "right": "3/19から",
-          "left_sub": "介護保険も足される・約77日分",
-          "icon": "a middle-aged office worker looking at a payslip"
+          "left_sub": "介護保険も足される・約77日分"
         },
         {
           "left": "月給40万円",
           "right": "3/22から",
-          "left_sub": "引かれる 月8.8万円・約80日分",
-          "icon": "a manager in a suit holding documents"
+          "left_sub": "引かれる 月8.8万円・約80日分"
         },
         {
           "left": "月給50万円",
           "right": "3/26から",
-          "left_sub": "引かれる 月11.5万円・約84日分",
-          "icon": "a businessman in front of a city skyline"
+          "left_sub": "引かれる 月11.5万円・約84日分"
         },
         {
           "left": "1日8時間のうち",
           "right": "約1時間38分",
-          "left_sub": "月給30万円の人が引かれる分",
-          "icon": "an office clock showing late evening"
+          "left_sub": "月給30万円の人が引かれる分"
         },
         {
           "left": "iDeCoを月2.3万円",
           "right": "約4日早まる",
-          "left_sub": "月給30万円・税金が年約4.1万円減",
-          "icon": "a coin jar labeled for retirement savings"
+          "left_sub": "月給30万円・税金が年約4.1万円減"
         }
       ],
       "note": "※1年の給料を1/1から順に数えた場合。独身・ボーナスなし・協会けんぽ平均の目安",

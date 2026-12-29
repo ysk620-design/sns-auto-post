@@ -18,38 +18,32 @@
         {
           "left": "払う厚生年金",
           "right": "月 約9,500円",
-          "left_sub": "月10.4万円の人（自分の分）",
-          "icon": "a coin purse with a few coins"
+          "left_sub": "月10.4万円の人（自分の分）"
         },
         {
           "left": "10年で払う合計",
           "right": "約114万円",
-          "left_sub": "120か月分",
-          "icon": "a stack of yen coins"
+          "left_sub": "120か月分"
         },
         {
           "left": "増える年金",
           "right": "毎年 約6.8万円",
-          "left_sub": "65歳から一生",
-          "icon": "a smiling elderly woman holding a pension book"
+          "left_sub": "65歳から一生"
         },
         {
           "left": "会社の負担",
           "right": "同じ額を会社も払う",
-          "left_sub": "自分が払うのは半分だけ",
-          "icon": "an office building with a coin"
+          "left_sub": "自分が払うのは半分だけ"
         },
         {
           "left": "87歳まで受け取ると",
           "right": "約+36万円",
-          "left_sub": "22年で約150万円もらう",
-          "icon": "a happy elderly couple with a piggy bank"
+          "left_sub": "22年で約150万円もらう"
         },
         {
           "left": "元が取れる年齢",
           "right": "82歳（65歳から約17年）",
-          "left_sub": "給料が多くても少なくても同じ",
-          "icon": "a birthday cake with candles"
+          "left_sub": "給料が多くても少なくても同じ"
         }
       ],
       "arrow": false,
