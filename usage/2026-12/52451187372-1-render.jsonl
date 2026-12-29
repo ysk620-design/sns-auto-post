@@ -1,0 +1,3 @@
+{"ts": "2026-12-29T04:47:36+0000", "model": "gemini-3.1-flash-lite-image", "endpoint": "interactions", "status": 200, "images": 1, "size": "1K", "tokens": {"in": 248, "out": 1594, "think": 0, "img": 1120}, "workflow": "スライド画像を作る", "ref": "main"}
+{"ts": "2026-12-29T04:47:42+0000", "model": "gemini-3.1-flash-lite-image", "endpoint": "interactions", "status": 200, "images": 1, "size": "1K", "tokens": {"in": 254, "out": 1628, "think": 0, "img": 1120}, "workflow": "スライド画像を作る", "ref": "main"}
+{"ts": "2026-12-29T04:47:46+0000", "model": "gemini-3.1-flash-lite-image", "endpoint": "interactions", "status": 200, "images": 1, "size": "1K", "tokens": {"in": 214, "out": 1551, "think": 0, "img": 1120}, "workflow": "スライド画像を作る", "ref": "main"}
