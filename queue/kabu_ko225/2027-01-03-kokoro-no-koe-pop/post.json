@@ -1,0 +1,74 @@
+{
+  "account": "kabu_ko225",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "「戻ったら売ろう」が危ない 株で負けるときの心の声7選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "スナックかぶ子｜あるある編",
+      "title": "<span class=\"hl\">「戻ったら売ろう」</span><br>が危ない<br>負ける心の声7選",
+      "bubble": "全部\n言いそう",
+      "head": [
+        "心の声",
+        "そのあと"
+      ],
+      "items": [
+        {
+          "left": "「戻ったら売ろう」",
+          "right": "塩漬けのはじまり",
+          "right_sub": "戻らないまま何年もたつ",
+          "icon": "a character shrugging under a rain cloud"
+        },
+        {
+          "left": "「みんな買ってる」",
+          "right": "高いところで買う",
+          "right_sub": "気づいたときは上がったあと",
+          "icon": "a character raising its hand honestly"
+        },
+        {
+          "left": "「ここが底でしょ」",
+          "right": "もう一段下がる",
+          "right_sub": "底は、あとからしかわからない",
+          "icon": "a bar chart with a downward arrow"
+        },
+        {
+          "left": "「もう利益でた、売ろう」",
+          "right": "売ったあとに上がる",
+          "right_sub": "利益は小さく、損は大きく",
+          "icon": "a small wallet with a coin"
+        },
+        {
+          "left": "「取り返さなきゃ」",
+          "right": "金額が大きくなる",
+          "right_sub": "いちばん冷静じゃないとき",
+          "icon": "a character sweating with a speech bubble"
+        },
+        {
+          "left": "「今回だけは特別」",
+          "right": "いつもと同じ結果",
+          "right_sub": "自分の決まりを破る合図",
+          "icon": "a gold star badge"
+        },
+        {
+          "left": "「全部入れちゃえ」",
+          "right": "下がった日に動けない",
+          "right_sub": "残しておくお金も大事",
+          "icon": "an empty wallet with a moth flying out"
+        }
+      ],
+      "bg": "A cozy modern cafe with a laptop and coffee on a wooden table near the window",
+      "ask": "言ったことがあるのは何番？"
+    }
+  ],
+  "caption": "「戻ったら売ろう」。株で損が出たとき、多くの人の頭にうかぶ言葉です。\n\n✅ 「戻ったら売ろう」→ 戻らず、そのまま塩漬けに\n✅ 「みんな買ってる」→ 気づいたときには、もう上がったあと\n✅ 「取り返さなきゃ」→ 金額が大きくなり、損も大きくなる\n\n株のむずかしさの半分は、自分の気持ちかもしれません。必ずこうなるわけではなく、よくある形を集めました。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 言ったことがあるのは何番？\n📌 保存して、売り買いの前に見直してね\n🍸 株の「なんで？」は、スナックかぶ子で → @kabu_ko225（架空のママ・声と絵はAI）",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "よくある心の動きの「あるある」で、数字や調査は使っていない。ここに実体験を一言。 確認日 2026-12-29"
+}

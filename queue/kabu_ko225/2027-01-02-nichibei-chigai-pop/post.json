@@ -1,0 +1,75 @@
+{
+  "account": "kabu_ko225",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "赤い数字、アメリカでは「下がった」 日本とアメリカの株の違い",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "スナックかぶ子｜アメリカ編",
+      "title": "赤い数字は<br><span class=\"hl\">日本は↑ 米国は↓</span><br>日米でここが違う",
+      "bubble": "旅行先で\n見まちがえる",
+      "head": [
+        "日本",
+        "アメリカ"
+      ],
+      "arrow": false,
+      "items": [
+        {
+          "left": "赤＝上がった",
+          "right": "赤＝下がった",
+          "right_sub": "上がったら緑",
+          "icon": "a red traffic light"
+        },
+        {
+          "left": "100株から買う",
+          "right": "1株から買える",
+          "right_sub": "日本も1株から買える所はある",
+          "icon": "a full shopping cart at a supermarket"
+        },
+        {
+          "left": "昼休みがある",
+          "right": "昼休みがない",
+          "right_sub": "日本は11:30〜12:30",
+          "icon": "a cup of coffee with a small clock"
+        },
+        {
+          "left": "1日の上限・下限あり",
+          "right": "上限・下限なし",
+          "right_sub": "日本の「ストップ高・安」",
+          "icon": "a small red stop sign"
+        },
+        {
+          "left": "朝9:00〜15:30",
+          "right": "夜23:30〜朝6:00",
+          "right_sub": "冬の日本時間",
+          "icon": "a crescent moon with tiny stars"
+        },
+        {
+          "left": "配当は年1〜2回",
+          "right": "年4回が多い",
+          "right_sub": "会社によって違う",
+          "icon": "an envelope with a yen sign"
+        },
+        {
+          "left": "会社は4けたの番号",
+          "right": "英語の短い記号",
+          "right_sub": "日本は英字入りの番号も",
+          "icon": "a blank price tag label on a string"
+        }
+      ],
+      "bg": "A clean Tokyo business district street with glass buildings at golden hour",
+      "ask": "どれがいちばん意外だった？"
+    }
+  ],
+  "caption": "ニュースでアメリカの株価が真っ赤。日本の感覚だと「上がった！」ですが、アメリカでは「下がった」の色です。\n\n✅ 日本＝上がると赤／アメリカ＝上がると緑、下がると赤\n✅ 東京の市場には昼休みがある。アメリカにはない\n✅ 日本は1日に動ける幅が決まっている。アメリカにはその決まりがない（急に動いたときに、取引を短く止めるしくみはある）\n\nアプリによっては、色を日本式に変えられます。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 どれがいちばん意外だった？\n📌 保存して、次の海外ニュースで使ってね\n🍸 株の「なんで？」は、スナックかぶ子で → @kabu_ko225（架空のママ・声と絵はAI）",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "松井証券 https://www.matsui.co.jp/us-stock/study/article/difference/ （単位・値幅制限・配当・時間）。米国の色：上昇が緑・下落が赤 https://www.ebc.com/jp/forex/278731.html 。時間は冬時間の通常取引。 確認日 2026-12-29"
+}

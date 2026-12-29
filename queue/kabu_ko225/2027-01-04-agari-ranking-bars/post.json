@@ -1,0 +1,80 @@
+{
+  "account": "kabu_ko225",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "100万円が1日で114万円に 日経平均 上げた日ベスト7",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "スナックかぶ子｜歴史編",
+      "title": "100万円が<br><span class=\"hl\">1日で114万円</span>に<br>日経平均ベスト7",
+      "bubble": "大暴落の\n翌日が2つ",
+      "big_label": "過去いちばん上げた日",
+      "big": "+14.15<small>%</small>",
+      "items": [
+        {
+          "name": "2008年10月",
+          "value": "+14.15%",
+          "num": 14.15,
+          "note": "14日・リーマンショックの最中",
+          "icon": "a big city skyline with tall buildings"
+        },
+        {
+          "name": "1990年10月",
+          "value": "+13.24%",
+          "num": 13.24,
+          "note": "2日・バブル崩壊の途中",
+          "icon": "a bar chart with an upward arrow"
+        },
+        {
+          "name": "1949年12月",
+          "value": "+11.29%",
+          "num": 11.29,
+          "note": "15日・戦後まもないころ",
+          "icon": "a folded newspaper"
+        },
+        {
+          "name": "2024年8月",
+          "value": "+10.23%",
+          "num": 10.23,
+          "note": "6日・歴代2位の下げの翌日",
+          "icon": "a sunrise over the sea"
+        },
+        {
+          "name": "2008年10月",
+          "value": "+9.96%",
+          "num": 9.96,
+          "note": "30日・リーマンショックの最中",
+          "icon": "a big city skyline with tall buildings"
+        },
+        {
+          "name": "1987年10月",
+          "value": "+9.30%",
+          "num": 9.3,
+          "note": "21日・歴代1位の下げの翌日",
+          "icon": "a character climbing stairs with a flag"
+        },
+        {
+          "name": "2025年4月",
+          "value": "+9.13%",
+          "num": 9.13,
+          "note": "10日・関税ショックの直後",
+          "icon": "a cargo ship with containers"
+        }
+      ],
+      "note": "※終値の上昇率。日本経済新聞社「日経平均プロフィル」（2026年12月29日時点）",
+      "bg": "A clean Tokyo business district street with glass buildings at golden hour",
+      "ask": "覚えている日はある？"
+    }
+  ],
+  "caption": "日経平均が1日でいちばん上げたのは、2008年10月14日の+14.15%。100万円分持っていたら、1日で約14万円増えた計算です。\n\n✅ 4位 2024年8月6日 → 歴代2位の下げの翌日\n✅ 6位 1987年10月21日 → 歴代1位の下げの翌日\n✅ 大きく上げた日は、大きく下げた時期のすぐそばにある\n\nつまり「大きく上がった」は、「よく荒れている」のサインでもあります。下がった分を全部取り返したとは限りません。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 覚えている日はある？\n📌 保存して、次のニュースで使ってね\n🍸 株の「なんで？」は、スナックかぶ子で → @kabu_ko225（架空のママ・声と絵はAI）",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "数字は https://indexes.nikkei.co.jp/nkave/archives/record?select=1 （2026-12-29更新の表）。下げの順位は同サイト select=4。1/2 21時の「ワースト7」と対になる回。 確認日 2026-12-29"
+}
