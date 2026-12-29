@@ -10,7 +10,7 @@
       "kicker": "申請しないと0円 第23弾｜4月に入学する子",
       "bubble": "1月で\n締切の市も",
       "title": "入学準備の6.4万円<br><span class=\"hl\">申請しないと0円</span>",
-      "big_label": "4月に小学校へ入る子の、入学準備のお金（福岡市・京都市の例）",
+      "big_label": "4月に小学校へ入る子1人に（福岡市・京都市の例）",
       "big": "64,300<small>円</small>",
       "head": [
         "4月に入学する子",
@@ -36,26 +36,27 @@
           "icon": "a working mom with a laptop and a toddler"
         },
         {
-          "left": "福岡市の締切",
-          "right": "1/29まで",
-          "left_sub": "受付は1/4から",
+          "left": "1月が締切の市",
+          "right": "福岡市1/29・名古屋市1/31",
+          "left_sub": "名古屋市は小学校に入る子",
           "icon": "a calendar with a red deadline mark"
         },
         {
-          "left": "名古屋市の締切",
-          "right": "1/31まで",
-          "left_sub": "小学校に入る子",
-          "icon": "a calendar with a red deadline mark"
+          "left": "お金が届くのは",
+          "right": "3月中",
+          "left_sub": "福岡市の例",
+          "icon": "a payslip envelope with coins"
         },
         {
-          "left": "もう締め切った市",
-          "right": "入学後の制度を確認",
-          "icon": "a school backpack ready by a door"
+          "left": "今すぐ調べる言葉",
+          "right": "市の名前＋就学援助",
+          "left_sub": "もう締切なら入学後の制度を確認",
+          "icon": "a smartphone showing a map with a pin"
         }
       ],
       "note": "※就学援助の「入学前支給」。金額・締切・所得の基準は市区町村で違う（2026年12月時点）",
       "bg": "a bright school classroom with colorful drawings on the wall",
-      "ask": "今年入学する子いる？",
+      "ask": "年長さん・小6いる？",
       "follow": "申請しないと0円のお金を毎日1枚",
       "arrow": false
     }
