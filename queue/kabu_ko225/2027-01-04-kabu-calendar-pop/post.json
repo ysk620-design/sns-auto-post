@@ -1,0 +1,87 @@
+{
+  "account": "kabu_ko225",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "株にも給料日がある 2027年 株の1年カレンダー",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "スナックかぶ子｜2027年版",
+      "title": "株にも<br><span class=\"hl\">給料日</span>がある？<br>2027年カレンダー",
+      "bubble": "6月が\nもらえる月",
+      "head": [
+        "いつ",
+        "何がある？"
+      ],
+      "items": [
+        {
+          "left": "1月4日",
+          "right": "今年最初の取引",
+          "right_sub": "「大発会」",
+          "icon": "a sunrise over the sea"
+        },
+        {
+          "left": "2月",
+          "right": "成績発表",
+          "right_sub": "4〜12月の分",
+          "icon": "a bar chart with an upward arrow"
+        },
+        {
+          "left": "3月末",
+          "right": "配当の名簿を作る日",
+          "right_sub": "この時点の株主がもらえる",
+          "icon": "a calendar page with a red circle"
+        },
+        {
+          "left": "5月",
+          "right": "1年の成績発表",
+          "right_sub": "ニュースがいちばん増える",
+          "icon": "a folded newspaper"
+        },
+        {
+          "left": "6月",
+          "right": "株主総会・配当",
+          "right_sub": "ここが「給料日」",
+          "icon": "an envelope with a yen sign"
+        },
+        {
+          "left": "8月",
+          "right": "成績発表",
+          "right_sub": "4〜6月の分",
+          "icon": "a bright yellow sun"
+        },
+        {
+          "left": "9月末",
+          "right": "中間配当の名簿",
+          "right_sub": "出す会社だけ",
+          "icon": "a calendar with a red pin"
+        },
+        {
+          "left": "11月",
+          "right": "成績発表",
+          "right_sub": "4〜9月の分",
+          "icon": "a magnifying glass over a document"
+        },
+        {
+          "left": "12月30日",
+          "right": "今年最後の取引",
+          "right_sub": "「大納会」",
+          "icon": "a Japanese kotatsu table with a blanket"
+        }
+      ],
+      "note": "※日本に多い「3月しめ」の会社の例です",
+      "bg": "A bright modern Japanese office with large windows in the morning",
+      "ask": "配当の月、知ってた？"
+    }
+  ],
+  "caption": "今日1月4日は、2027年最初の株の取引の日。株の1年には、毎年だいたい同じ予定があります。\n\n✅ 3月末 → 配当をもらえる株主が決まる\n✅ 5月 → 1年の成績発表が集中\n✅ 6月 → 株主総会と配当の支払い。株の「給料日」のような月\n\n日本に多い「3月しめ」の会社の例です。会社によって月は違い、配当を出さない会社もあります。3月の配当は、月末の2営業日前までに買っている必要があります。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 配当の月、知ってた？\n📌 保存して、2027年のカレンダーに入れてね\n🍸 株の「なんで？」は、スナックかぶ子で → @kabu_ko225（架空のママ・声と絵はAI）",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "3月決算の流れ：https://media.monex.co.jp/articles/-/16725 。取引の休み：https://www.jpx.co.jp/corporate/about-jpx/calendar/ （12/31〜1/3休み）。2027年の大納会は12/31が休みのため12/30（木）。 確認日 2026-12-29"
+}

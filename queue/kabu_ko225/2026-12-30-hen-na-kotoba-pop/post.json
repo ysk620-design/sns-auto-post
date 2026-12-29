@@ -1,0 +1,80 @@
+{
+  "account": "kabu_ko225",
+  "date": "2026-12-30",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "死んだ猫にイナゴ 株の変な言葉8選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "スナックかぶ子｜言葉編",
+      "title": "<span class=\"hl\">「死んだ猫」</span>に<br>「イナゴ」<br>株の変な言葉8選",
+      "bubble": "全部\n本当にある",
+      "head": [
+        "株の言葉",
+        "どういう意味？"
+      ],
+      "items": [
+        {
+          "left": "死んだ猫が跳ねる",
+          "right": "暴落中の一瞬の反発",
+          "right_sub": "上がったと思ったら、また下がる",
+          "icon": "a cute cartoon cat bouncing on a trampoline"
+        },
+        {
+          "left": "イナゴ",
+          "right": "話題の株に群がる人",
+          "right_sub": "次の話題へすぐ飛んでいく",
+          "icon": "a cute green grasshopper"
+        },
+        {
+          "left": "塩漬け",
+          "right": "損したまま売れない株",
+          "right_sub": "何年も寝かせてしまう",
+          "icon": "a jar of pickled vegetables"
+        },
+        {
+          "left": "ナンピン",
+          "right": "下がった株を買い足す",
+          "right_sub": "漢字は「難平」",
+          "icon": "a hand stacking coins"
+        },
+        {
+          "left": "提灯をつける",
+          "right": "大口の買いに乗っかる",
+          "right_sub": "目立つ人のあとを追う",
+          "icon": "a red Japanese paper lantern"
+        },
+        {
+          "left": "往って来い",
+          "right": "上がって、元に戻る",
+          "right_sub": "「いってこい」と読む",
+          "icon": "a boomerang"
+        },
+        {
+          "left": "狼狽売り",
+          "right": "あわてて売る",
+          "right_sub": "「ろうばい」と読む",
+          "icon": "a character running in panic with sweat drops"
+        },
+        {
+          "left": "靴磨きの少年",
+          "right": "みんなが株を語ったら注意",
+          "right_sub": "天井が近いという昔話",
+          "icon": "a shoe shine brush and leather shoes"
+        }
+      ],
+      "bg": "A cozy modern cafe with a laptop and coffee on a wooden table near the window",
+      "ask": "いちばん変だと思ったのは何番？"
+    }
+  ],
+  "caption": "死んだ猫、イナゴ、塩漬け。全部、株の世界で本当に使われている言葉です。\n\n✅ 死んだ猫が跳ねる＝急落の途中で、少しだけ戻ること。英語の「デッド・キャット・バウンス」から\n✅ イナゴ＝話題の株に一気に群がって、次へ飛んでいく人たち\n✅ 塩漬け＝損をしたまま売れず、長く持ち続けている株\n\n「靴磨きの少年」は、靴磨きの少年まで株の話をしていたので、もう上がりきったと考えて株を売った、というアメリカの言い伝えから。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 いちばん変だと思ったのは何番？\n📌 保存して、SNSで見かけたときの辞書にしてね\n🍸 株の「なんで？」は、スナックかぶ子で → @kabu_ko225（架空のママ・声と絵はAI）",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "出典：大和証券 金融・証券用語解説（デッド・キャット・バウンス https://www.daiwa.jp/glossary/YST2920.html 、イナゴ投資家 https://www.daiwa.jp/glossary/YST3160.html 、塩漬け https://www.daiwa.jp/glossary/YST0662.html ）。靴磨きの少年は有名な言い伝えとして紹介。 確認日 2026-12-29"
+}

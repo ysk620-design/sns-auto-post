@@ -1,0 +1,74 @@
+{
+  "account": "kabu_ko225",
+  "date": "2026-12-31",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "株をやると借金になる？ 株の思い込み7選",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "スナックかぶ子｜はじめて編",
+      "title": "株をやると<br><span class=\"hl\">借金になる？</span><br>株の思い込み7選",
+      "bubble": "親に言われた\n人も多い",
+      "head": [
+        "思い込み",
+        "じつは"
+      ],
+      "items": [
+        {
+          "left": "株で借金をかかえる",
+          "right": "損は入れたお金まで",
+          "right_sub": "借りて買う「信用取引」は別",
+          "icon": "an empty wallet with a moth flying out"
+        },
+        {
+          "left": "100万円ないと無理",
+          "right": "1株から買える所もある",
+          "right_sub": "証券会社による",
+          "icon": "a stack of yen coins"
+        },
+        {
+          "left": "一日中、画面を見る",
+          "right": "見なくても持てる",
+          "right_sub": "売り買いしない日があっていい",
+          "icon": "a tired office worker at a desk late at night"
+        },
+        {
+          "left": "銀行の預金と似てる",
+          "right": "元のお金は減ることもある",
+          "right_sub": "預金のような保証はない",
+          "icon": "a classic stone bank building"
+        },
+        {
+          "left": "日経平均＝全部の会社",
+          "right": "選ばれた225社だけ",
+          "right_sub": "上がらない会社もある",
+          "icon": "a big city skyline with tall buildings"
+        },
+        {
+          "left": "配当は必ずもらえる",
+          "right": "出さない会社もある",
+          "right_sub": "途中でゼロになることも",
+          "icon": "an envelope with a yen sign"
+        },
+        {
+          "left": "会社がつぶれても残る",
+          "right": "価値はほぼゼロになる",
+          "right_sub": "だから1社に全部は危ない",
+          "icon": "a gray rain cloud with a lightning bolt"
+        }
+      ],
+      "bg": "A bright modern Japanese office with large windows in the morning",
+      "ask": "いくつ信じてた？"
+    }
+  ],
+  "caption": "「株なんてやったら借金になるよ」と言われたことはありませんか？\n\n✅ 自分のお金でふつうに買うなら、損は入れたお金まで。株価はゼロより下にはならない\n✅ お金や株を借りて売り買いする「信用取引」は別。入れた以上に損をすることがある\n✅ 会社がつぶれると、株の価値はほぼゼロになる\n\n怖がりすぎも、甘く見すぎも、どちらも思い込みかもしれません。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 いくつ信じてた？\n📌 保存して、帰省先で株の話になったら見せてね\n🍸 株の「なんで？」は、スナックかぶ子で → @kabu_ko225（架空のママ・声と絵はAI）",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "株主の責任は出資した額まで（会社法104条）。信用取引は別と画像・キャプションに明記。単元株・1株から：https://www.matsui.co.jp/stock/study/article/stockholder/ 。 確認日 2026-12-29"
+}
