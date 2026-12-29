@@ -70,6 +70,48 @@ class PickTest(unittest.TestCase):
             posts.render_hash(data, cfg)
 
 
+class BamenTest(unittest.TestCase):
+    """場面の表（言いかえ育児）"""
+
+    def setUp(self):
+        self.cfg = config.load_accounts()["iikae_ikuji"]
+        part = {"kid": "まだ、あそぶ！", "say": "あと1回だけ、<br>なにする？", "why": "動きやすい", "art": "the CHILD smiles"}
+        self.slide = {"layout": "bamen", "title": "題の1行目<br>題の2行目", "place": "a park", "ng": dict(part),
+                      "ok": [dict(part) for _ in range(3)]}
+
+    def errors(self):
+        from autopost import bamen
+
+        out = []
+        bamen.check("1枚目", self.slide, out)
+        return " ".join(out)
+
+    def test_good_slide_passes(self):
+        self.assertEqual(self.errors(), "")
+
+    def test_catches_mistakes(self):
+        self.slide["ng"]["say"] = "長すぎてはみ出してしまう返し方"
+        self.slide["ok"][0]["art"] = "日本語の説明"
+        self.slide["ok"][1]["kid"] = "「かっこ付き」"
+        self.slide["ok"].pop()
+        errors = self.errors()
+        for word in ("say は1行9文字", "英語で", "「」は自動", "3つに"):
+            self.assertIn(word, errors)
+
+    def test_html_escapes_and_has_all_parts(self):
+        from autopost import bamen
+
+        self.slide["ok"][2]["why"] = "<script>"
+        html = bamen.build_html({"slides": [self.slide]}, self.cfg)
+        self.assertNotIn("<script>", html)
+        self.assertEqual(html.count("子「"), 4)
+        self.assertIn(self.cfg["matome_follow"], html)
+
+    def test_other_layouts_keep_their_hash(self):
+        with unittest.mock.patch("autopost.bamen.state", side_effect=AssertionError):
+            posts.render_hash({"slides": [{"layout": "pop"}]}, self.cfg)
+
+
 class TemplateTest(unittest.TestCase):
     def test_escape_keeps_only_allowed_tags(self):
         out = templates.esc('<script>x</script>A<br>B<span class="hl">C</span>\nD')

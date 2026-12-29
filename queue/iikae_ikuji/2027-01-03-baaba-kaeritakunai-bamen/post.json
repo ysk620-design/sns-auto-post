@@ -1,0 +1,44 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "ばあばの家で「帰りたくない！」大泣きする前の返し方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "ばあばの家で「<span class=\"hl\">帰らない！</span>」<br>大泣きする前の返し方",
+      "place": "the same cozy entrance hall of a Japanese grandmother's house in warm daylight, with a wooden step, small shoes and a packed travel bag",
+      "ng": {
+        "kid": "かえりたくなーい！",
+        "say": "じゃあ、もう<br>置いてくよ！",
+        "why": "玄関に座りこんで大泣き",
+        "art": "the CHILD sits on the wooden step crying loudly with big tears and a wide open mouth, while the PARENT kneels right beside with a frowning angry face and one hand pointing toward the door"
+      },
+      "ok": [
+        {
+          "kid": "まだ、あそぶ！",
+          "say": "あと1回だけ、<br>なにして遊ぶ？",
+          "why": "終わりを自分で決めると動きやすい",
+          "art": "the PARENT kneels at the CHILD's eye level, smiling and holding up one index finger, while the CHILD looks up thinking with a hand on the chin"
+        },
+        {
+          "kid": "ばあばがいい！",
+          "say": "さみしいよね。<br>大好きだもんね",
+          "why": "気持ちを先に言葉にする",
+          "art": "the PARENT gently hugs the CHILD with a kind smile, the CHILD has slightly teary eyes but looks relieved, both faces visible"
+        },
+        {
+          "kid": "つぎ、いつ？",
+          "say": "次に来たら<br>なにするか決めよ",
+          "why": "「バイバイ」が「またね」になる",
+          "art": "the PARENT and the CHILD hook their little fingers together in a pinky promise, both smiling brightly"
+        }
+      ],
+      "ask": "おうちは、何て返してる？　保存して帰る日に"
+    }
+  ],
+  "caption": "帰省の最終日、玄関での「かえりたくなーい！」。\n急いでいるときほど「もう置いてくよ！」が出ますよね。\n\n返し方は3つ。\n\n① 「まだ、あそぶ！」→「あと1回だけ、なにして遊ぶ？」\n終わりを自分で決めると、動きやすくなると言われています\n② 「ばあばがいい！」→「さみしいよね。大好きだもんね」\nまず気持ちを言葉にする\n③ 「つぎ、いつ？」→「次に来たらなにするか決めよ」\n「バイバイ」が「またね」に変わります\n\n効かない日もあります。荷物を車にのせてから①を始めると、あわてずにすみます。\n\n📩 今日いっしょに帰る人に送ってね\n💬 玄関で動かなくなったとき、何て言ってる？\n📌 保存して、帰る日につかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": ["#子育て", "#声かけ", "#育児", "#帰省", "#3歳児"],
+  "review_notes": "【比べっこの1本目】12/29 本人が選んだ新しい形（1つの場面・子どものセリフ→親の返し）を、7時と20時の表で2週間試す。Uターンの日の朝。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}
