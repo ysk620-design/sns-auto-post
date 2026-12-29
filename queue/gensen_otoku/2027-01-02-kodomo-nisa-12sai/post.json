@@ -1,0 +1,75 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-02",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "1月スタートのこどもNISA、お年玉を入れたら12歳まで出せない",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "2027年からの新制度｜お年玉",
+      "bubble": "入れる前に\nこれだけ見て",
+      "title": "1月スタートのこどもNISA<br>お年玉を入れたら<br><span class=\"hl\">12歳まで</span>出せない",
+      "head": [
+        "こどもNISA",
+        "中身"
+      ],
+      "arrow": false,
+      "items": [
+        {
+          "left": "始まる日",
+          "left_sub": "申込は2026年10月から",
+          "right": "2027年1月",
+          "icon": "a calendar with january circled"
+        },
+        {
+          "left": "入れられる子",
+          "right": "0〜17歳",
+          "icon": "a happy family with two small children"
+        },
+        {
+          "left": "1年に入れられる額",
+          "left_sub": "月5万円まで",
+          "right": "60万円",
+          "icon": "small decorated envelopes with coins"
+        },
+        {
+          "left": "増えた分の税金",
+          "left_sub": "ふつうは約20%引かれる",
+          "right": "0円（期限なし）",
+          "icon": "a small plant growing from coins"
+        },
+        {
+          "left": "引き出せるのは",
+          "left_sub": "子どものため・本人の同意が条件",
+          "right": "原則12歳から",
+          "icon": "a small piggy bank and a notebook"
+        },
+        {
+          "left": "買えるもの",
+          "left_sub": "株は買えない",
+          "right": "投資信託だけ",
+          "icon": "a rising arrow on a small chart"
+        },
+        {
+          "left": "18歳になると",
+          "right": "大人のNISAへ自動で",
+          "icon": "a graduation cap on a stack of books"
+        }
+      ],
+      "note": "※投資なので元本割れすることがあります。合計の上限は600万円。くわしくは各証券会社で",
+      "bg": "a softly blurred Japanese New Year table with postcards and small red envelopes",
+      "ask": "入れる？入れない？",
+      "follow": "申請しないと0円のお金を毎日1枚"
+    }
+  ],
+  "caption": "2027年1月から「こどもNISA」が始まりました。お年玉を入れる前に、これだけは知っておいてね。\n\n✅ 0〜17歳の子どもが対象。1年に60万円まで、合計600万円まで\n✅ 増えた分にかかる税金（ふつうは約20%）が0円。期限なし\n✅ 引き出せるのは原則12歳から。子どものために使うこと・本人の同意が条件\n✅ 買えるのは投資信託だけ（株は買えない）\n✅ 18歳になると、大人のNISAに自動で移る\n\n「すぐ使うかもしれないお金」は入れないのがコツ。小学校の入学準備など、12歳より前に使うお金は別にしておこう。\n\n⚠️ 投資なので元本割れすることがあります。くわしい条件や手続きは、口座を作る証券会社・銀行で確かめてね。\n\n💬 お年玉、こどもNISAに入れる？入れない？「入れる」「入れない」だけコメントしてね\nお年玉の使い道に迷っているパパ・ママに送ってあげて\n\n📌 保存して、口座を作る前に見返してね\n👤 申請しないと0円のお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#お年玉",
+    "#こどもNISA",
+    "#NISA",
+    "#2027年",
+    "#申請しないと損するお金"
+  ],
+  "review_notes": "【休み中の追加・新しい制度・本人確認】お年玉の場面の12時の追加。方針では投資の回は届かなかったが、「2027年からの新制度」としての紹介にし、損の入り（12歳まで出せない）で作った。投資をすすめる言い方はしていない。【根拠】2027年1月開始・0〜17歳・年60万円・600万円・無期限・12歳以降に一定の条件で払い出し可（子どものため・本人の同意）・つみたて投資枠の対象の投資信託のみ・18歳の年に成人のNISAへ自動移行 https://media.rakuten-sec.net/articles/-/53724 （2026/10/11）・ https://www.smbc.co.jp/kojin/money-viva/toushi-ippo/0023/ ／申込受付2026年10月1日から・株は対象外 https://www.matsui.co.jp/news/2026/detail_0903_02.html 。金融庁の公式ページは開けていない（証券会社・銀行の解説で確認）。確認日 2026-12-29。税率20.315%を「約20%」に丸めた。ここに実体験を一言。 Geminiのレビュー（反応3・フォロー3）を受けて、問いかけを一言で答えられる形に変えた。順番に出す動画はプログラムの変更なので見送り。 （画像を作り直し）"
+}
