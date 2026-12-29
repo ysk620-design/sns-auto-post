@@ -9,10 +9,10 @@
       "layout": "pick",
       "title": "初詣デート<br><span class=\"hl\">一番落ちるのは？</span>",
       "tag": "元日の夜編",
-      "ask": "好きになるのは何番？",
+      "ask": "落ちるのは何番？",
       "items": [
         {
-          "label": "人混みで袖をつかむ",
+          "label": "「はぐれないでね」",
           "art": "close-up of a hand holding the sleeve of a winter coat in a crowded shrine approach with lanterns"
         },
         {
