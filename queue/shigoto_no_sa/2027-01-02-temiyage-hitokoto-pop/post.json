@@ -18,13 +18,13 @@
         {
           "left": "渡すとき",
           "right": "〇〇で人気のお菓子です。皆さんでどうぞ",
-          "ng": "「つまらないものですが」",
+          "ng": "「つまらない物で」",
           "right_sub": "選んだ理由を添える",
           "icon": "a wrapped Japanese sweets box"
         },
         {
           "left": "紙袋のまま",
-          "right": "（袋から出して）どうぞお納めください",
+          "right": "どうぞお納めください",
           "ng": "袋ごと渡す",
           "right_sub": "袋から出して渡す",
           "icon": "a paper shopping bag"
@@ -53,7 +53,7 @@
         {
           "left": "受付で渡す",
           "right": "〇〇様にお渡しいただけますか",
-          "ng": "「これ、置いときます」",
+          "ng": "「置いときます」",
           "right_sub": "だれ宛てか言う",
           "icon": "an office reception desk"
         },
