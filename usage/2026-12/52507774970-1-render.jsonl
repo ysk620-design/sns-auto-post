@@ -1,0 +1,1 @@
+{"ts": "2026-12-29T11:11:18+0000", "model": "gemini-flash-latest", "endpoint": "generateContent", "status": 200, "images": 0, "size": "", "tokens": {"in": 7111, "out": 1333, "think": 1198, "img": 0}, "workflow": "スライド画像を作る", "ref": "claude/project-thread-8wz9g6"}
