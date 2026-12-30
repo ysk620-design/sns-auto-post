@@ -3,13 +3,13 @@
   "date": "2027-01-05",
   "type": "reel_only",
   "post_hour_jst": 21,
-  "title": "この敬語、正しいのはどっち？全問正解できる？8問",
+  "title": "敬語、間違って覚えてない？正しいのはどっち？8問",
   "slides": [
     {
       "layout": "pop",
       "kicker": "AかB、選んでみて",
       "bubble": "答えは\nキャプションに",
-      "title": "<span class=\"hl\">正しい敬語</span>はどっち？<br>8問、全部わかる？",
+      "title": "敬語、<span class=\"hl\">間違って</span>覚えてない？<br>正しいのはどっち？8問",
       "head": [
         "場面",
         "AとB、どっち？"
@@ -51,7 +51,7 @@
       "note": "※文化庁の敬語の解説をもとにした問題です",
       "ask": "何問わかった？",
       "bg": "a calm modern Japanese office meeting room with soft light",
-      "follow": "フォローで、仕事で損しない言い方を毎日",
+      "follow": "フォローで、20代で差がつく立ち回りを毎日",
       "arrow": false
     }
   ],
