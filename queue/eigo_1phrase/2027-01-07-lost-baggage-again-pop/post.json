@@ -1,0 +1,82 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-07",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：ロストバゲージで伝わらない英語（もう一度）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜荷物が出てこない！",
+      "bubble": "海外へ行く\n友だちに送って",
+      "title": "それ、<span class=\"hl\">通じません</span><br>荷物が出てこない時の英語8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "荷物の窓口はどこ？",
+          "ng": "Where is baggage counter?",
+          "right": "Where's baggage services?",
+          "right_sub": "ウェアズ バゲッジ サーヴィスィズ"
+        },
+        {
+          "left": "必要な物の代金は？",
+          "ng": "Please pay my shopping.",
+          "right": "Do you cover essentials?",
+          "right_sub": "ドゥ ユー カヴァー エセンシャルズ"
+        },
+        {
+          "left": "紛失届を出したい",
+          "ng": "I want to make lost paper.",
+          "right": "I'd like to file a report.",
+          "right_sub": "アイド ライク トゥ ファイル ア リポート"
+        },
+        {
+          "left": "これが荷物の控えです",
+          "ng": "This is baggage receipt.",
+          "right": "Here's my claim tag.",
+          "right_sub": "ヒアズ マイ クレイム タッグ"
+        },
+        {
+          "left": "受付番号をください",
+          "ng": "Give me the number.",
+          "right": "What's my reference number?",
+          "right_sub": "ワッツ マイ レファレンス ナンバー"
+        },
+        {
+          "left": "いつ戻ってくる？",
+          "ng": "When will it come?",
+          "right": "When will I get it back?",
+          "right_sub": "ウェン ウィル アイ ゲット イット バック"
+        },
+        {
+          "left": "ホテルに届けて",
+          "ng": "Please carry to my hotel.",
+          "right": "Can you send it to my hotel?",
+          "right_sub": "キャン ユー センディット トゥ マイ ホテル"
+        },
+        {
+          "left": "キャスターが取れた",
+          "ng": "The caster is broken.",
+          "right": "A wheel broke off.",
+          "right_sub": "ア ウィール ブロウク オフ"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "follow": "フォローで、海外で焦らない英語を毎日1枚",
+      "ask": "荷物なくした経験ある？",
+      "bg": "A bright airport departure hall with big windows and airplanes outside"
+    }
+  ],
+  "caption": "空港で荷物が出てこない…ロストバゲージのとき、英語で言えますか？\n海外旅行の前に、空港の窓口でそのまま使える言い方をまとめました。\n8つ、ぜんぶ言えた？\n\n✕ I want to make lost paper. → ○ I'd like to file a report.\n✕ When will it come? → ○ When will I get it back?\n✕ Please pay my shopping. → ○ Do you cover essentials?（必要な物の代金は出る？）\n\n荷物が届くまでに買った着替えや日用品の代金は、航空会社が負担してくれることがあります（会社・路線・条件で違います）。レシートは捨てずに、窓口でまず聞いてみてください。受付番号と控え（claim tag）は荷物が戻るまで大事に持っておきましょう。\n\n💬 いくつ言えたかコメントで\n📤 次に海外へ行く友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#ロストバゲージ",
+    "#海外旅行英語",
+    "#空港英語",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：伸びなかった題材の今までの形】12月に出した「1枚まとめ：ロストバゲージで伝わらない英語」を、同じ中身・今の表の形のまま、題の言葉だけ変えて出し直す。直した動画5本と、最初の3秒の離脱率を比べるため（1/7〜1/16の18時）。題材の重なりは検証のためで、わざと／Geminiのレビューを受けて、出し直しとわかる一言を外した。静止画を動画にする・題を変えるなどの指摘は、検証の条件が変わるので見送り"
+}

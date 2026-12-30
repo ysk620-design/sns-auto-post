@@ -1,0 +1,82 @@
+{
+  "account": "eigo_1phrase",
+  "date": "2027-01-11",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "1枚まとめ：自己紹介で恥ずかしい英語（もう一度）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "保存版｜自己紹介",
+      "bubble": "I'm boring. は\n「つまらない人」",
+      "title": "それ、<span class=\"hl\">誤解されます</span><br>自己紹介の英語8選",
+      "head": [
+        "日本語",
+        "自然な英語"
+      ],
+      "items": [
+        {
+          "left": "楽しもう！",
+          "ng": "Let's enjoy!",
+          "right": "Let's have fun!",
+          "right_sub": "レッツ ハヴ ファン"
+        },
+        {
+          "left": "退屈です",
+          "ng": "I'm boring.",
+          "right": "I'm bored.",
+          "right_sub": "アイム ボード"
+        },
+        {
+          "left": "ワクワクしてる",
+          "ng": "I'm exciting.",
+          "right": "I'm excited!",
+          "right_sub": "アイム イクサイティッド"
+        },
+        {
+          "left": "音楽に興味がある",
+          "ng": "I'm interesting in music.",
+          "right": "I'm into music.",
+          "right_sub": "アイム イントゥ ミュージック"
+        },
+        {
+          "left": "犬が好き",
+          "ng": "I like dog.",
+          "right": "I like dogs.",
+          "right_sub": "アイ ライク ドッグズ"
+        },
+        {
+          "left": "独身です",
+          "ng": "I'm free.",
+          "right": "I'm single.",
+          "right_sub": "アイム シングル"
+        },
+        {
+          "left": "アニメマニアです",
+          "ng": "I'm an anime mania.",
+          "right": "I'm a huge anime fan.",
+          "right_sub": "アイム ア ヒュージ アニメ ファン"
+        },
+        {
+          "left": "英語が苦手で…",
+          "ng": "I can't speak English.",
+          "right": "My English isn't great.",
+          "right_sub": "マイ イングリッシュ イズント グレイト"
+        }
+      ],
+      "note": "※読みは目安です。場面によって、ほかの言い方もあります",
+      "sub": "1文字ちがいで、意味がまるで別もの",
+      "bg": "A charming street in London with red double-decker buses and old brick buildings",
+      "ask": "言っちゃってた？"
+    }
+  ],
+  "caption": "自己紹介で I'm boring. と言っていませんか？\nboring は「（私は）つまらない人間です」、bored が「退屈している」です。\n8つ、ぜんぶ言えた？\n\n✕ I'm boring.（つまらない人間です）→ ○ I'm bored.\n✕ I like dog.（犬の肉が好き、とも聞こえる）→ ○ I like dogs.\n✕ I'm free.（ひまです・タダです）→ ○ I'm single.\n\nI can't speak English. を英語で言うと「話せてるじゃん！」とツッコまれがちです。\n\n💬 言っちゃってたのはどれ？番号でコメント\n📤 英語を勉強中の友だちに送ってあげて\n📌 保存して明日さっそく使おう\n👤 日本人が直訳しがちな英語を毎日1つ → @eigo_1phrase",
+  "hashtags": [
+    "#英会話",
+    "#自己紹介英語",
+    "#英会話初心者",
+    "#英語フレーズ",
+    "#それ通じません英語"
+  ],
+  "review_notes": "【検証：伸びなかった題材の今までの形】12月に出した「1枚まとめ：自己紹介で恥ずかしい英語」を、同じ中身・今の表の形のまま、題の言葉だけ変えて出し直す。直した動画5本と、最初の3秒の離脱率を比べるため（1/7〜1/16の18時）。題材の重なりは検証のためで、わざと／Geminiのレビューを受けて、出し直しとわかる一言を外した。静止画を動画にする・題を変えるなどの指摘は、検証の条件が変わるので見送り"
+}
