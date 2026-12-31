@@ -9,6 +9,8 @@ accounts/<アカウント>.json に "grid_cover": true があるアカウント�
 自動で決めた文字が合わないときは、post.json に次のように書いて上書きできる（false で表紙を作らない）:
   "grid_cover": {"kicker": "それ、<em>通じません</em>", "main": "飲み会<br>の言いかえ", "num": "9",
                  "ng": "Dry cup!", "ok": "Cheers!"}
+表紙だけ色を変えたいときは、accounts/<アカウント>.json の "grid_cover_theme"（base＝背景・ink＝文字・hot＝強調・
+kicker＝小見出しの背景・bar＝上下の線）に書く。ないときは theme と同じ色。
 プロフィールの一覧（3:4）では上下 240px が切れるので、中身は真ん中に置く。
 """
 from __future__ import annotations
@@ -103,9 +105,9 @@ CSS = """*{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1920px;font-family:'Noto Sans CJK JP',sans-serif}
 .c{width:1080px;height:1920px;background:var(--base);display:flex;flex-direction:column;align-items:center;
   justify-content:center;gap:44px;position:relative;padding:0 50px}
-.c::before,.c::after{content:"";position:absolute;left:0;right:0;height:22px;background:var(--ink)}
+.c::before,.c::after{content:"";position:absolute;left:0;right:0;height:22px;background:var(--bar)}
 .c::before{top:240px}.c::after{bottom:240px}
-.k{font-size:76px;font-weight:900;color:var(--ink);background:#fff;border:6px solid var(--ink);border-radius:999px;
+.k{font-size:76px;font-weight:900;color:var(--ink);background:var(--kick);border:6px solid var(--ink);border-radius:999px;
   padding:14px 50px;white-space:nowrap;max-width:none}
 .k em,.m em{font-style:normal;color:var(--hot)}
 .m{display:flex;flex-direction:column;align-items:center;font-weight:900;color:var(--ink);line-height:1.08;letter-spacing:-.04em}
@@ -140,7 +142,7 @@ FIT_JS = """
 
 def build_html(data: dict, cfg: dict) -> str:
     d = derive(data) or {}
-    t = cfg.get("theme", {})
+    t = {**cfg.get("theme", {}), **(cfg.get("grid_cover_theme") or {})}
     ink, hot, base = t.get("ink", t.get("main", "#1f2a44")), t.get("hot", "#e5322d"), t.get("base", "#fbf7f0")
     parts = []
     if d.get("kicker"):
@@ -152,7 +154,7 @@ def build_html(data: dict, cfg: dict) -> str:
     if d.get("ng") and d.get("ok"):
         parts.append(f'<div class="ex"><s>{d["ng"]}</s><b>→ {d["ok"]}</b></div>')
     return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head>'
-            f'<body><div class="c" style="--ink:{ink};--hot:{hot};--base:{base}">{"".join(parts)}</div></body></html>')
+            f'<body><div class="c" style="--ink:{ink};--hot:{hot};--base:{base};--kick:{t.get("kicker", "#fff")};--bar:{t.get("bar", ink)}">{"".join(parts)}</div></body></html>')
 
 
 async def render(page, folder, data: dict, cfg: dict) -> None:

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "research（他アカウント調査）・insights（自分のアカウントの分析）・hashtags（ハッシュタグの人気投稿）・videos（他アカウントのリールのコマ一覧）・looks（アイコンと投稿一覧の見た目）"
+        description: "research（他アカウント調査）・insights（自分のアカウントの分析）・hashtags（ハッシュタグの人気投稿）・videos（他アカウントのリールのコマ一覧）"
         required: false
         default: "research"
       targets:
