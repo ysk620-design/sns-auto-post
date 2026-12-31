@@ -1,0 +1,67 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2027-01-07",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第47弾 健康診断編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第47弾｜健康診断編",
+      "bubble": "ゲップも\n禁止!?",
+      "title": "白い液を飲んで<br><span class=\"hl\">ぐるぐる回される</span>!?",
+      "bg": "a softly blurred modern hospital corridor with soft light",
+      "tiles": [
+        {
+          "label": "バリウム",
+          "icon": "a patient character lying on a tilting medical table holding a cup of white liquid",
+          "a": "日本：台の上で回る",
+          "b": "海外：米国ではまずない"
+        },
+        {
+          "label": "ゲップ禁止",
+          "icon": "a cute character covering its mouth with both hands",
+          "a": "日本：出そうでもがまん",
+          "b": "海外：「いちばんつらい」"
+        },
+        {
+          "label": "検便を持って出勤",
+          "icon": "a small plastic sample tube with a green cap",
+          "a": "日本：家でとって提出",
+          "b": "海外：「かばんに入れて!?」"
+        },
+        {
+          "label": "検診バス",
+          "icon": "a white medical checkup bus, side view, plain body",
+          "a": "日本：会社の前に来る",
+          "b": "海外：「病院が走ってきた」"
+        },
+        {
+          "label": "おなかを測る",
+          "icon": "a round character measuring its waist with a yellow tape",
+          "a": "日本：基準は男85cm",
+          "b": "海外：「国が決めてるの!?」"
+        },
+        {
+          "label": "人間ドック",
+          "icon": "a cargo ship with containers",
+          "a": "日本：由来は船の点検",
+          "b": "海外：「人が船あつかい」"
+        }
+      ],
+      "note": "※検査の内容は会社・施設によって違います",
+      "ask": "バリウム派？胃カメラ派？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "白い液を飲んで、台の上でぐるぐる回される!? 日本の健康診断の当たり前が、海外の人には驚きです。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n「右を向いて、うつぶせになって、もう一回転」。バリウムを飲んだあとの、あの指示。アメリカの健診では、ほとんど行われていないそうです。\n会社の前に検診バスが来るのも、おなかのサイズを測られるのも、日本で働く人にはおなじみの光景。「人間ドック」の名前は、船を点検する「ドック」から来ています。\n\nお正月に食べすぎて、体重計に乗るのがこわい人に送ってあげてください。\n\n💬 バリウム派？胃カメラ派？\n\n※検査の内容は会社・施設によって違います\n\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本では当たり前シリーズ",
+    "#健康診断",
+    "#バリウム",
+    "#人間ドック"
+  ],
+  "review_notes": "【リールだけ・1/7 7時・日本では当たり前 第47弾 健康診断編】12/7 病院編の「会社の健康診断」（会社の義務）とは中身を分けた。米国ではバリウム検査はほとんど行われない https://gendai.media/articles/-/52709 。胃がん検診のバリウムとゲップ https://www.mrso.jp/mikata/361/ 。腹囲の男85cm・女90cmはメタボ健診の基準。検査の良し悪しには触れていない。「海外：〇〇」のかぎかっこは、よくある驚きを短くした合いの手で、特定の人の発言ではない。確認日 2026-12-31。"
+}

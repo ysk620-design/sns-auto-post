@@ -1,0 +1,67 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 22,
+  "title": "海外では当たり前 第15弾 飛行機編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "海外では当たり前 第15弾｜飛行機編",
+      "bubble": "何が\nあったの!?",
+      "title": "着陸した瞬間<br>機内で<span class=\"hl\">拍手</span>!?",
+      "bg": "A bright airplane cabin with window seats and soft morning light",
+      "tiles": [
+        {
+          "label": "着陸で拍手",
+          "icon": "a cute character clapping happily",
+          "a": "海外：中南米などの便で",
+          "b": "日本：静かに待つ"
+        },
+        {
+          "label": "呼び出し放送なし",
+          "icon": "an airport boarding gate",
+          "a": "海外：静かな空港がある",
+          "b": "日本：名前まで呼んでくれる"
+        },
+        {
+          "label": "紙の搭乗券がない",
+          "icon": "a smartphone showing a boarding pass",
+          "a": "海外：スマホが基本も",
+          "b": "日本：紙でも乗れる"
+        },
+        {
+          "label": "荷物が出てこない",
+          "icon": "an empty luggage carousel with a question mark",
+          "a": "海外：別の国に届く",
+          "b": "日本：きれいに並んで出る"
+        },
+        {
+          "label": "1時間の遅れ",
+          "icon": "an airport departure board with a small clock",
+          "a": "海外：「よくあること」",
+          "b": "日本：数分でもおわび"
+        },
+        {
+          "label": "隣の人と話す",
+          "icon": "two friends chatting over coffee",
+          "a": "海外：初対面でも話す",
+          "b": "日本：会釈だけして終わり"
+        }
+      ],
+      "note": "※国・航空会社・空港によって違います",
+      "ask": "機内で拍手、アリ？ナシ？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "着陸した瞬間、機内で拍手が起きる!? 海外の便で出会うことがある、日本ではあまり見ない光景です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\nメキシコやアルゼンチンなどの便で、着陸のときに拍手が起きたという話がよく聞かれます。「無事に着いた、ありがとう」の気持ちだそうです。\nヨーロッパの格安航空では水も有料。紙の搭乗券をやめて、アプリを基本にした会社もあります。放送で呼び出さない「静かな空港」では、うっかりすると乗り遅れることも。\n\nお正月の旅行から帰ってきた人、おかえりなさい。\n\n💬 機内で拍手、アリ？ナシ？\n\n※国・航空会社・空港によって違います\n\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外では当たり前シリーズ",
+    "#飛行機",
+    "#海外旅行",
+    "#空港"
+  ],
+  "review_notes": "【リールだけ・1/3 22時・海外では当たり前 第15弾 飛行機編】正月の旅行の帰り道に合わせた。着陸の拍手（読者の体験談の集まり。国の全部の便ではない）https://thepointsguy.com/news/where-people-clap-hands-after-landing 、紙の搭乗券の廃止（ライアンエア 2025/11/12〜）https://trafficnews.jp/post/589814 、放送をしない空港 https://blog.wego.com/silent-airports/ 。英語アカウントの機内の回とは、言い回しではなく習慣の話で分けた。確認日 2026-12-31。"
+}

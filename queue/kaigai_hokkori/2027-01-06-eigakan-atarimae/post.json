@@ -1,0 +1,67 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2027-01-06",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "日本では当たり前 第46弾 映画館編",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本では当たり前 第46弾｜映画館編",
+      "bubble": "米国は\nすぐ帰る人も",
+      "title": "エンドロールで<br>帰る人、<span class=\"hl\">許せる</span>？",
+      "bg": "a softly blurred dark movie theater with red seats and a glowing blank screen",
+      "tiles": [
+        {
+          "label": "最後まで座る",
+          "icon": "a movie theater with red seats",
+          "a": "日本：全部流れるまで",
+          "b": "海外：米国は帰る人多め"
+        },
+        {
+          "label": "まだ真っ暗",
+          "icon": "a dark movie theater seat lit only by a dim blank screen",
+          "a": "日本：最後まで暗い",
+          "b": "海外：途中で明るい所も"
+        },
+        {
+          "label": "おまけを待つ",
+          "icon": "a film reel and popcorn",
+          "a": "日本：続きがある作品も",
+          "b": "海外：「それなら待つ」"
+        },
+        {
+          "label": "おしゃべりもがまん",
+          "icon": "a cute character covering its mouth with both hands",
+          "a": "日本：まだ誰も話さない",
+          "b": "海外：「もう終わったよ？」"
+        },
+        {
+          "label": "出口でゴミを回収",
+          "icon": "a full trash bag",
+          "a": "日本：係の人が待つ",
+          "b": "海外：「席に置かないの!?」"
+        },
+        {
+          "label": "感想は外で",
+          "icon": "the same cute clay character chatting cheerfully with a speech bubble",
+          "a": "日本：ロビーで話しだす",
+          "b": "海外：「急ににぎやか」"
+        }
+      ],
+      "note": "※国・作品・映画館によって違います",
+      "ask": "最後まで座る？すぐ立つ？",
+      "cols": 3,
+      "follow": "フォローで、世界と日本のちがいを毎日"
+    }
+  ],
+  "caption": "エンドロールの途中で帰る人、許せる？ 海外の人が日本の映画館で驚く、あの時間の話です。\nこのシリーズ、毎日1本ずつ出しています。過去の回はプロフィールから。\n\n真っ暗な中、スタッフの名前が全部流れ終わるまで、みんなじっと座っている。アメリカでは、本編が終わるとすぐに帰る人が多く、途中で明かりがつく映画館もあるそうです。\n\n「余韻にひたりたい」「おまけ映像があるかも」「みんな座っているから立ちにくい」。あなたはどれですか？\n\n💬 最後まで座る？すぐ立つ？\n\n※国・作品・映画館によって違います\n\n👤 フォローすると、続きが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#日本では当たり前シリーズ",
+    "#映画館",
+    "#エンドロール",
+    "#映画好きな人と繋がりたい"
+  ],
+  "review_notes": "【当たり狙い】【リールだけ・1/6 7時・日本では当たり前 第46弾 映画館編】「座る派・立つ派」でコメントが割れる題。米国はすぐ帰る人が多い・途中で照明がつく劇場もある https://news.allabout.co.jp/articles/o/78449/ 、最後まで残る習慣 https://explore.com/1701991/unspoken-etiquette-rules-tourists-should-follow-movie-theaters-japan 。「海外：〇〇」のかぎかっこは、よくある驚きを短くした合いの手で、特定の人の発言ではない。確認日 2026-12-31。"
+}

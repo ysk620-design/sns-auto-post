@@ -1,0 +1,67 @@
+{
+  "account": "kaigai_hokkori",
+  "date": "2027-01-03",
+  "type": "reel_only",
+  "post_hour_jst": 18,
+  "title": "海外でやると罰金、この中にいくつある？",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "日本ではついやる｜海外旅行クイズ",
+      "bubble": "答えは\nキャプション",
+      "title": "海外でやると罰金<br>この中に<span class=\"hl\">いくつ</span>ある？",
+      "cols": 2,
+      "pic_side": true,
+      "tiles": [
+        {
+          "label": "電車で水を飲む",
+          "icon": "a passenger drinking from a water bottle on a subway train",
+          "a": "シンガポールで",
+          "b": "ひと口<br>だけでも？"
+        },
+        {
+          "label": "駅で居眠り",
+          "icon": "a tired traveler dozing on a subway station bench",
+          "a": "ドバイの地下鉄で",
+          "b": "疲れて<br>ウトウト"
+        },
+        {
+          "label": "ハトにエサ",
+          "icon": "a hand feeding bread crumbs to a pigeon",
+          "a": "ベネチアで",
+          "b": "パンくずを<br>ポイッ"
+        },
+        {
+          "label": "砂を持ち帰る",
+          "icon": "a small glass bottle filled with beach sand",
+          "a": "サルデーニャ島で",
+          "b": "旅の<br>思い出に"
+        },
+        {
+          "label": "歩きスマホ",
+          "icon": "a cute character walking with a smartphone",
+          "a": "ホノルルで",
+          "b": "横断歩道で<br>地図を見る"
+        },
+        {
+          "label": "トイレの流し忘れ",
+          "icon": "a white toilet with a question mark",
+          "a": "シンガポールで",
+          "b": "急いで<br>うっかり"
+        }
+      ],
+      "ask": "いくつ罰金だと思う？",
+      "follow": "フォローで、世界と日本のちがいを毎日",
+      "bg": "A busy famous tourist square in Europe with crowds and old buildings"
+    }
+  ],
+  "caption": "この6つのうち、海外でやると罰金になるものはいくつある？ 数をコメントしてから、下の答えを見てください👇\n\n・\n・\n・\n\n【答え】6つ、ぜんぶ罰金\n① 電車で水を飲む → シンガポールの電車は飲食禁止で、水も対象。最大500シンガポールドル\n② 駅で居眠り → ドバイの地下鉄は、禁止の場所で寝ると300ディルハム\n③ ハトにエサ → ベネチアでは25〜500ユーロ\n④ 砂を持ち帰る → イタリアのサルデーニャ島では500〜3,000ユーロ\n⑤ 歩きスマホ → ホノルルでは、道路を渡りながら画面を見ると15〜99ドル\n⑥ 流し忘れ → シンガポールの公衆トイレでは、流さないと最大1,000シンガポールドル\n\n日本ではついやってしまうことも、国が変わると話は別。海外に行く前に、この投稿を保存しておくと安心です。\n\n💬 「6つ」と当てた人はいますか？ いちばん驚いた番号も教えてください。\n次に海外へ行く人に、答えを言わずに送ってみてください。\n\n※金額は変わることがあります。行く前に現地の案内を確認してください\n\n👤 フォローすると、海外と日本のちがいが毎日とどきます → @kaigai_hokkori",
+  "hashtags": [
+    "#海外の反応",
+    "#海外旅行",
+    "#罰金",
+    "#シンガポール",
+    "#海外旅行準備"
+  ],
+  "review_notes": "【試作】【18時の試し枠】選ばせるクイズの、答えが1つではない版（答えは「ぜんぶ」）。いつものクイズは正解が1つなので、見せ方を裏切る形にした。予想：答えを確かめにキャプションを開く人と、数のコメントが、これまでのクイズより増える。金額は現地通貨のまま（円換算なし）。出典：①飲食・水 https://thesmartlocal.com/read/singapore-mrt-rules/ ②居眠り（禁止の場所） https://gulfnews.com/living-in-uae/transport/dubai-metro-fines-dh100-to-dh2000-penalties-for-rule-violations-1.1733321720180 ③ハト（市の公式） https://comune.venezia.it/en/node/7156 ④砂 https://www.cnn.co.jp/travel/35123883.html ⑤横断中のスマホ https://iphone-mania.jp/news-176635/ ⑥流し忘れ https://sso.agc.gov.sg/SL/EPHA1987-RG3 （法令）。確認日 2026-12-31。"
+}
