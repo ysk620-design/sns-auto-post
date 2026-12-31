@@ -1,0 +1,80 @@
+{
+  "account": "kabu_ko225",
+  "date": "2027-01-06",
+  "type": "reel_only",
+  "post_hour_jst": 21,
+  "title": "バブルの頂点で買った100万円 37年後の今いくら？",
+  "slides": [
+    {
+      "layout": "bars",
+      "kicker": "スナックかぶ子｜もしも編",
+      "title": "<span class=\"hl\">バブルの頂点</span>で<br>買った100万円<br>37年後の今は？",
+      "bubble": "最悪の年に\n買った人",
+      "big_label": "日経平均で計算 1989年の年末 → 2026年の年末",
+      "big": "157<small>万円</small>",
+      "items": [
+        {
+          "name": "2008年の年末",
+          "value": "689万円",
+          "num": 689,
+          "note": "リーマンショックの年",
+          "icon": "a character climbing stairs with a flag"
+        },
+        {
+          "name": "2012年の年末",
+          "value": "587万円",
+          "num": 587,
+          "note": "円高で苦しかったころ",
+          "icon": "a sunrise over the sea"
+        },
+        {
+          "name": "2016年の年末",
+          "value": "319万円",
+          "num": 319,
+          "note": "ちょうど10年前",
+          "icon": "a calendar with ten years marked"
+        },
+        {
+          "name": "2018年の年末",
+          "value": "305万円",
+          "num": 305,
+          "note": "8年前",
+          "icon": "a bar chart with an upward arrow"
+        },
+        {
+          "name": "2020年の年末",
+          "value": "222万円",
+          "num": 222,
+          "note": "コロナの年",
+          "icon": "a big city skyline with tall buildings"
+        },
+        {
+          "name": "1989年の年末",
+          "value": "157万円",
+          "num": 157,
+          "note": "バブルの頂点。37年前",
+          "icon": "a folded newspaper"
+        },
+        {
+          "name": "2024年の年末",
+          "value": "153万円",
+          "num": 153,
+          "note": "2年前",
+          "icon": "an hourglass"
+        }
+      ],
+      "note": "※年末の終値どうしの計算。税金・手数料・配当は入れていません。将来の約束ではありません",
+      "bg": "A clean Tokyo business district street with glass buildings at golden hour",
+      "ask": "どの年がいちばん意外？"
+    }
+  ],
+  "caption": "バブルのいちばん高いときに、100万円が日経平均と同じ動きをしていたら。37年後の2026年の年末には、約157万円になった計算です。ただし、元の値段に戻るまで34年かかりました。\n\n✅ 2008年の年末なら約689万円。みんなが怖がっていた年\n✅ ちょうど10年前の2016年の年末なら約319万円\n✅ 途中では、大きく下がった年もある\n\n過去の計算で、これからも上がるという約束ではありません。\n\n※株の仕組みの説明です。特定の銘柄や売買をすすめるものではありません。\n\n💬 どの年がいちばん意外？\n📌 保存して、来年の年末にもう一度くらべてね\n🍸 株の「なんで？」は、スナックかぶ子で → @kabu_ko225（架空のママ・声と絵はAI）",
+  "hashtags": [
+    "#株",
+    "#株初心者",
+    "#投資初心者",
+    "#お金の勉強",
+    "#経済ニュース"
+  ],
+  "review_notes": "年末終値：2026年 61,060.46・2024年 39,894.54・2020年 27,444.17（https://indexes.nikkei.co.jp/nkave/archives/data?list=annually ほか日経平均プロフィル）、2016年 19,114.37（https://indexes.nikkei.co.jp/atoz/2016/12/dec.html）、2018・2012・2008・1989年は macrotrends の年次表。100万円×61,060.46÷各年の終値を四捨五入（2020年は222.5で切り捨て）。 確認日 2026-12-31"
+}
