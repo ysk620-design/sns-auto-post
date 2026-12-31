@@ -18,7 +18,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from . import art, bamen, config, gridcover, pick, posts, story, templates
+from . import art, bamen, config, gridcover, motion, pick, posts, story, templates
 
 # 文字が多くて枠からはみ出すときは、少しずつ縮小して収める
 FIT_JS = """
@@ -132,7 +132,7 @@ async def render_posts(items: list[tuple[Path, dict, dict]]) -> list[str]:
             if posts.is_movie(data):
                 render_movie_cover(folder, data, cfg)
                 continue
-            custom = pick if pick.is_pick(data) else bamen if bamen.is_bamen(data) else None
+            custom = pick if pick.is_pick(data) else bamen if bamen.is_bamen(data) else motion if motion.is_motion(data) else None
             if custom:
                 over = await custom.render(page, folder, data, cfg)
                 problems += [f"{folder.name}: 「{text}」が枠に収まりません。短くしてください" for text in over]

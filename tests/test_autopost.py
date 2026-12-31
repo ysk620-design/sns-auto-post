@@ -112,6 +112,53 @@ class BamenTest(unittest.TestCase):
             posts.render_hash({"slides": [{"layout": "pop"}]}, self.cfg)
 
 
+class MotionTest(unittest.TestCase):
+    """動く図解（線が伸びて、結果が出るリール）"""
+
+    def setUp(self):
+        self.accounts = config.load_accounts()
+        self.samples = json.loads((config.ROOT / "tests" / "motion_samples.json").read_text(encoding="utf-8"))
+
+    def errors(self, slide):
+        from autopost import motion
+
+        out = []
+        motion.check("1枚目", slide, out)
+        return " ".join(out)
+
+    def test_samples_pass(self):
+        for data in self.samples:
+            self.assertEqual(validate.validate_post(data, self.accounts), [])
+
+    def test_numbers_are_calculated(self):
+        from autopost import motion
+
+        goal, shopping = (motion.tokens(d["slides"][0]) for d in self.samples)
+        self.assertEqual((goal["goal_a"], goal["goal_b"]), ("33年", "45年"))
+        # 複利の公式とも合う: 毎月額 × ((1+r)^n - 1) / r
+        r = 0.05 / 12
+        self.assertAlmostEqual(motion.amounts({"monthly": 5, "rate": 5}, 45)[-1], 5 * ((1 + r) ** 540 - 1) / r, places=3)
+        self.assertEqual(shopping["b"], "156万円")
+        self.assertEqual([motion.yen(v) for v in (10000, 10132.4, 0.5)], ["1億円", "1億132万円", "1万円"])
+
+    def test_catches_mistakes(self):
+        slide = self.samples[0]["slides"][0]
+        self.assertIn("直接書かず", self.errors({**slide, "result": {"top": "a", "big": "45年"}}))
+        self.assertIn("計算できません", self.errors({**slide, "years": 40}))  # 40年では月5万円が1億円に届かない
+        self.assertIn("note", self.errors({k: v for k, v in slide.items() if k != "note"}))
+
+    def test_html_escapes(self):
+        from autopost import motion
+
+        data = json.loads(json.dumps(self.samples[0]))
+        data["slides"][0]["lines"][0]["label"] = "</script>"
+        self.assertEqual(motion.build_html(data, self.accounts["gensen_otoku"]).count("</script>"), 1)
+
+    def test_other_layouts_keep_their_hash(self):
+        with unittest.mock.patch("autopost.motion.state", side_effect=AssertionError):
+            posts.render_hash({"slides": [{"layout": "pop"}]}, self.accounts["gensen_otoku"])
+
+
 class TemplateTest(unittest.TestCase):
     def test_escape_keeps_only_allowed_tags(self):
         out = templates.esc('<script>x</script>A<br>B<span class="hl">C</span>\nD')
