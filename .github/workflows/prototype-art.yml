@@ -1,0 +1,33 @@
+name: 試作の絵を作る
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["prototypes/shigoto-bird/make_art.py"]
+permissions:
+  contents: write
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.local/share/fonts
+          key: fonts-noto-cjk-jp-v2
+      - run: bash scripts/setup_fonts.sh && pip install -q -r requirements.txt
+      - name: 絵と見本を作る
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python prototypes/shigoto-bird/make_art.py
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A prototypes
+          git diff --cached --quiet && exit 0
+          git commit -m "試作の絵を作成"
+          git push
