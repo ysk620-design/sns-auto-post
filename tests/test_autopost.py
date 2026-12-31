@@ -520,6 +520,17 @@ class PopTest(unittest.TestCase):
         self.assertTrue(gridcover.wanted(self._post(pop), self.cfg))
         self.assertFalse(gridcover.wanted(self._post(pop), {**self.cfg, "grid_cover": False}))
 
+    def test_grid_cover_theme_and_validate(self):
+        from autopost import gridcover
+        post = {**self._post(self._pop()), "grid_cover": {"kicker": "会議で急に", "main": "「どう<br>思う？」", "num": "8"}}
+        self.assertEqual(validate.validate_post(post, self.accounts), [])
+        self.assertTrue(validate.validate_post({**post, "grid_cover": {"title": "x"}}, self.accounts))
+        self.assertIn("--kick:#fff", gridcover.build_html(post, self.cfg))
+        dark = {**self.cfg, "grid_cover_theme": {"base": "#4a1024", "ink": "#ffffff", "kicker": "transparent"}}
+        out = gridcover.build_html(post, dark)
+        self.assertIn("--ink:#ffffff", out)
+        self.assertIn("--base:#4a1024;--kick:transparent", out)
+
     def test_validate_pop_tiles_tier(self):
         self.assertEqual(validate.validate_post(self._post(self._pop()), self.accounts), [])
         tiles = {"layout": "tiles", "title": "日本では無料", "cols": 3, "summary": {"label": "合計", "big": "0円"},

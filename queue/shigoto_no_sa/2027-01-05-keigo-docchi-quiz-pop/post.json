@@ -63,5 +63,6 @@
     "#20代",
     "#シゴトの差"
   ],
-  "review_notes": "【試作】いつもの「NG→言いかえ」を出さず、AとBから選ばせるクイズにした（表の形は同じ、答えはキャプション）。予想：答えを考える間に見返すので、見ている時間とコメントがいつもの表より増える。保存は少なめになるはず。比べる相手は同じ週の21時の表。答えの根拠は全部、文化庁「敬語おもしろ相談室」第二話・第四話・第五話の解答と解説（2026-12-30確認）https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter2/detail.html https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter4/detail.html https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter5/detail.html 。画像では答えに見える色分けをしていない。"
+  "review_notes": "【試作】いつもの「NG→言いかえ」を出さず、AとBから選ばせるクイズにした（表の形は同じ、答えはキャプション）。予想：答えを考える間に見返すので、見ている時間とコメントがいつもの表より増える。保存は少なめになるはず。比べる相手は同じ週の21時の表。答えの根拠は全部、文化庁「敬語おもしろ相談室」第二話・第四話・第五話の解答と解説（2026-12-30確認）https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter2/detail.html https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter4/detail.html https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter5/detail.html 。画像では答えに見える色分けをしていない。",
+  "grid_cover": {"kicker": "AかB、どっち？", "main": "その敬語<br>合ってる？", "num": ""}
 }

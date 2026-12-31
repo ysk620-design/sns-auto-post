@@ -1,6 +1,6 @@
 {
   "handle": "shigoto_no_sa",
-  "name": "シゴトの差｜20代の働き方と年収",
+  "name": "仕事の言い方カンペ｜シゴトの差",
   "ig_user_id": "17841442415024463",
   "token_secret": "IG_TOKEN_SHIGOTO_NO_SA",
   "enabled": true,
@@ -15,13 +15,13 @@
     "share_to_feed": false
   },
   "theme": {
-    "main": "#14213d",
-    "base": "#f6f7fb",
-    "accent": "#ff6b35",
-    "accent_soft": "#ffd23f",
-    "muted": "#8a93a8",
-    "ink": "#14213d",
-    "hot": "#ff5a1f"
+    "main": "#4a1024",
+    "base": "#fff4ec",
+    "accent": "#c21f45",
+    "accent_soft": "#e9b9a6",
+    "muted": "#a58a8f",
+    "ink": "#4a1024",
+    "hot": "#c21f45"
   },
   "matome_follow": "フォローで、20代の差がつく考え方を毎日",
   "reel_follow": "仕事で差がつく考え方が毎日わかる",
@@ -36,5 +36,13 @@
   },
   "reel_only_seconds": [
     7
-  ]
+  ],
+  "grid_cover": true,
+  "grid_cover_theme": {
+    "base": "#4a1024",
+    "ink": "#ffffff",
+    "hot": "#ffc9a8",
+    "kicker": "transparent",
+    "bar": "transparent"
+  }
 }
