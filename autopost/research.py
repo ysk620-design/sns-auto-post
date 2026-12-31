@@ -18,6 +18,11 @@ Instagram の「ビジネス発見」の仕組みで、フォロワー数と、�
      python -m autopost.research decrypt /tmp/research-key <取り出したフォルダ>
      → 集めたデータ（JSON）を表示する
 
+プロフィールの見た目（アイコン・名前・自己紹介・投稿一覧の表紙）：
+  mode を "looks" にすると、enabled の自分のアカウント全部と targets のアカウントについて、公式APIが返す
+  アイコンと最近12件の表紙の画像を中身ごと集めて、同じように暗号化する。見比べるためだけに使い、
+  他アカウントの画像は投稿・リポジトリ・プルリクエストに載せない。
+
 結果をもとに書く投稿方針などには、ほかのアカウントの名前やキャプションを書き写さない。
 
 自分のアカウントの分析（週1回の報告用）：
@@ -334,6 +339,69 @@ def run_insights(days: int, end_offset_days: int = 0) -> dict:
     return out
 
 
+# ---------- プロフィールの見た目（アイコン・名前・自己紹介・投稿一覧の表紙） ----------
+
+LOOK_MEDIA = 12
+
+
+def _image_b64(url: str | None) -> str | None:
+    if not url:
+        return None
+    try:
+        with urllib.request.urlopen(url, timeout=60) as r:
+            return base64.b64encode(r.read(10 * 1024 * 1024)).decode()
+    except OSError:
+        return None
+
+
+def _with_images(profile: dict) -> dict:
+    """URL を画像の中身に置きかえる（一覧と同じ見え方を手元で再現するため。URL は残さない）。"""
+    media = profile.get("media") or {}
+    items = media.get("data") if isinstance(media, dict) else media
+    out = {k: v for k, v in profile.items() if k not in ("media", "profile_picture_url")}
+    out["icon"] = _image_b64(profile.get("profile_picture_url"))
+    out["media"] = []
+    for m in (items or [])[:LOOK_MEDIA]:
+        video = m.get("media_type") == "VIDEO"
+        url = m.pop("thumbnail_url", None) or (None if video else m.get("media_url"))
+        m.pop("media_url", None)
+        out["media"].append({**m, "image": _image_b64(url)})
+    return out
+
+
+def collect_looks(client: Client, ig_user_id: str, usernames: list[str]) -> dict:
+    """自分の enabled のアカウント全部と、targets のアカウントの見た目を集める。"""
+    accounts = []
+    fields = PROFILE_FIELDS + ",profile_picture_url"
+    media_fields = "timestamp,media_type,media_product_type,media_url,thumbnail_url,permalink"
+    for handle, cfg in config.load_accounts().items():
+        token = config.get_token(cfg)
+        if not cfg.get("enabled", True) or not token or not cfg.get("ig_user_id"):
+            continue
+        try:
+            p = Client(token, cfg["ig_user_id"])._call("GET", cfg["ig_user_id"], {
+                "fields": f"{fields},website,media.limit({LOOK_MEDIA}){{{media_fields}}}"})
+            accounts.append({"ok": True, "own": True, **_with_images(p)})
+        except InstagramError as e:
+            accounts.append({"ok": False, "own": True, "username": handle, "error": str(e)[:300]})
+    for name in usernames:
+        err = ""
+        for mf in (media_fields, media_fields.replace(",thumbnail_url", "")):
+            try:
+                q = f"business_discovery.username({name}){{{fields},website,media.limit({LOOK_MEDIA}){{{mf}}}}}"
+                p = client._call("GET", ig_user_id, {"fields": q})["business_discovery"]
+                accounts.append({"ok": True, "own": False, **_with_images(p)})
+                break
+            except InstagramError as e:
+                err = str(e)[:300]
+                if "thumbnail_url" not in err:
+                    accounts.append({"ok": False, "own": False, "username": name, "error": err})
+                    break
+        else:
+            accounts.append({"ok": False, "own": False, "username": name, "error": err})
+    return {"fetched_at": config.now_jst().isoformat(timespec="seconds"), "accounts": accounts}
+
+
 def _event_inputs() -> dict:
     path = os.environ.get("GITHUB_EVENT_PATH")
     if path and Path(path).exists():
@@ -385,6 +453,9 @@ def run_collect(out_dir: Path) -> int:
     if inputs.get("mode") == "videos":
         usernames = usernames[:MAX_VIDEO_TARGETS]
         result = collect_videos(client, cfg["ig_user_id"], usernames, limit)
+    elif inputs.get("mode") == "looks":
+        result = collect_looks(client, cfg["ig_user_id"], usernames)
+        usernames = [a["username"] for a in result["accounts"]]
     else:
         result = collect(client, cfg["ig_user_id"], usernames, limit)
     encrypt(gzip.compress(json.dumps(result, ensure_ascii=False).encode()), pub_pem, out_dir)
