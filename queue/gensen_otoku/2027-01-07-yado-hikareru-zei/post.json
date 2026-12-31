@@ -10,17 +10,21 @@
       "kicker": "旅行で引かれるお金｜春休みの予約前に",
       "bubble": "東京は4月から\n3倍に",
       "title": "泊まるだけで<br><span class=\"hl\">引かれる税金</span>",
-      "big_label": "京都に2人で1泊。いちばん高い区分だと",
-      "big": "2<small>万円</small>",
+      "big_label": "京都に2人で1泊すると",
+      "big": "最大2<small>万円</small>",
       "head": [
         "2万円の宿に2人で1泊",
         "別に引かれる税金"
       ],
       "items": [
         {
+          "left": "京都市の高級宿",
+          "right": "2万円",
+          "left_sub": "1人10万円以上の宿の場合"
+        },
+        {
           "left": "京都市",
-          "right": "2,000円",
-          "left_sub": "1人10万円以上の宿なら2万円"
+          "right": "2,000円"
         },
         {
           "left": "東京（4月から）",
@@ -43,15 +47,10 @@
         {
           "left": "札幌",
           "right": "800円"
-        },
-        {
-          "left": "おまけ：海外へ行く",
-          "right": "6,000円",
-          "left_sub": "日本を出るとき、1人3,000円"
         }
       ],
       "arrow": false,
-      "note": "※素泊まりの料金が1人1泊2万円の宿。温泉はさらに入湯税（1人150円が多い）",
+      "note": "※1人1泊2万円（素泊まり）の場合。東京は1万円未満（4月から1.3万円未満）、大阪は5,000円未満の宿なら0円",
       "bg": "a softly blurred Japanese ryokan room with tatami and a view of snowy hot spring steam",
       "ask": "次の旅行、どこ行く？",
       "follow": "知らないうちに引かれるお金を毎日1枚"
