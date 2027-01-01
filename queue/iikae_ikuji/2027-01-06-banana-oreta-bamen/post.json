@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-06",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "朝食で「バナナ折れた！」「同じでしょ」より効く返し方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "朝食で「<span class=\"hl\">バナナ折れた！</span>」<br>「同じでしょ」より効く返し方",
+      "place": "a bright Japanese dining table at breakfast with a plate, a cup of milk and bananas",
+      "ng": {
+        "kid": "おれちゃったー！",
+        "say": "味は同じ！<br>早く食べて",
+        "why": "床にひっくり返って大泣き",
+        "art": "the CHILD cries loudly with big tears holding two halves of a broken banana, while the PARENT sighs with an exasperated face"
+      },
+      "ok": [
+        {
+          "kid": "もとにもどして！",
+          "say": "長いまま<br>食べたかったね",
+          "why": "くやしい理由を言ってもらえる",
+          "art": "the PARENT leans in with a sympathetic kind face, while the CHILD nods with teary eyes holding a broken banana"
+        },
+        {
+          "kid": "もう、たべない！",
+          "say": "2本になった！<br>どっちから？",
+          "why": "「折れた」が「増えた」になる",
+          "art": "the PARENT cheerfully holds up two banana halves, one in each hand, while the CHILD looks at them with a surprised open mouth"
+        },
+        {
+          "kid": "ちがうのがいい！",
+          "say": "輪切りにして<br>コロコロにする？",
+          "why": "形を変えれば「折れた」が消える",
+          "art": "the PARENT shows a small plate of round banana slices with a playful smile, while the CHILD looks at it with a curious face and a small tear"
+        }
+      ],
+      "ask": "最近、何が折れて泣かれた？"
+    }
+  ],
+  "caption": "折れたバナナ。割れたせんべい。ちぎれたパン。\n朝から「もとにもどして！！」と泣かれたこと、ありませんか？\n（もどせません）\n\n返し方は3つ。\n\n① 「もとにもどして！」→「長いまま食べたかったね」\n折れて悲しいのは「味」ではなく「長いのを食べたかった」から\n② 「もう、たべない！」→「2本になった！どっちから？」\n必ず①のあとに。泣いてすぐ言うと、火に油です\n③ 「ちがうのがいい！」→「輪切りにしてコロコロにする？」\nどこで折れたか、もう分からなくする作戦\n\nそれでもダメな日は、だまって1本、親が食べましょう。\n\n📩 昨日も何かを折って怒られた人に送ってね\n💬 最近、何が折れて泣かれた？ コメントで教えてください\n📌 保存して、次の「バナナ折れた！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#イヤイヤ期",
+    "#2歳児"
+  ],
+  "review_notes": "【当たり狙い】小さな子の親なら分かる「折れたバナナ」で大泣きの場面。送りたくなる笑い。【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}

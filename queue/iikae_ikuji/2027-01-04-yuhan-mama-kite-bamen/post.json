@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 20,
+  "title": "夕飯づくり中に「ママ、きて！」「あとでね」で連呼される前に",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "夕飯づくり中に「<span class=\"hl\">ママ、きて！</span>」<br>「あとでね」で連呼される前に",
+      "place": "a warm Japanese home kitchen in the evening with a cutting board of vegetables and a pot on the stove in the background",
+      "ng": {
+        "kid": "ママ、きてきて！",
+        "say": "あとでね！<br>今ムリ！",
+        "why": "「ママ！」の連呼が始まる",
+        "art": "the PARENT turns around from the cutting board with an annoyed stressed face, while the CHILD shouts with tears in the eyes"
+      },
+      "ok": [
+        {
+          "kid": "ねえ、まだー？",
+          "say": "にんじん切る<br>まで待ってて",
+          "why": "「あとで」より終わりが見える",
+          "art": "the PARENT smiles and shows a whole carrot to the CHILD, who nods with wide curious eyes"
+        },
+        {
+          "kid": "みてみて！",
+          "say": "おお！そこ、<br>どうやったの？",
+          "why": "包丁を置いて、5秒だけ見る",
+          "art": "the CHILD proudly holds up a crayon drawing, while the PARENT looks at it with a delighted surprised face"
+        },
+        {
+          "kid": "ひまだよー",
+          "say": "レタスちぎる係<br>お願いできる？",
+          "why": "「待つ」が「お手伝い」になる",
+          "art": "the CHILD happily tears a lettuce leaf over a bowl, while the PARENT smiles beside"
+        }
+      ],
+      "ask": "夕飯づくり中、どうやって乗りきってる？"
+    }
+  ],
+  "caption": "火を使ってるときに限って「ママ、きてきて！」。\n「あとでね！」が1日に何回も出ますよね。\n\n返し方は3つ。\n\n① 「ねえ、まだー？」→「にんじん切るまで待ってて」\n「あとで」は、いつまで待てばいいか分からない言葉。終わりが見えるものに変える。切り終わったら、本当に行くのがコツ\n② 「みてみて！」→「おお！そこ、どうやったの？」\n包丁と火はいったん止めて、5秒だけ。見てもらえると落ちつくことがあります\n③ 「ひまだよー」→「レタスちぎる係お願いできる？」\nレタス・きのこ・のりは、小さい子にもちぎれます\n\n全部に答えなくて大丈夫。①だけでも、連呼がへる日があります。\n\n📩 夕方の台所で戦っている人に送ってね\n💬 夕飯づくり中、どうやって乗りきってる？ コメントで教えてください\n📌 保存して、次の「ママ、きて！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#ワンオペ",
+    "#夕飯づくり"
+  ],
+  "review_notes": "【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}
