@@ -1,0 +1,15 @@
+[
+ {"account":"gensen_otoku","date":"2027-01-10","type":"reel_only","post_hour_jst":18,"title":"億り人まで何年",
+  "slides":[{"layout":"motion","kicker":"積立シミュレーション","title":"毎月5万円で<br><span class=\"hl\">1億円</span>まで何年？","years":45,
+   "lines":[{"label":"月10万円","monthly":10,"rate":5},{"label":"月5万円","monthly":5,"rate":5}],
+   "goal":{"value":10000,"label":"1億円"},
+   "result":{"top":"月5万円だと","big":"{goal_b}","sub":"倍の月10万円でも {goal_a}"},
+   "note":"年5%で増え続けた場合の計算（税金・手数料は考えない）"}],
+  "caption":"見本","hashtags":["#見本"]},
+ {"account":"gensen_otoku","date":"2027-01-11","type":"reel_only","post_hour_jst":18,"title":"ちょい買い30年",
+  "slides":[{"layout":"motion","kicker":"毎日のちょい買い","title":"1日500円、<br>30年で<span class=\"hl\">いくら？</span>","years":30,
+   "lines":[{"label":"毎日","monthly":1.520833,"rate":0},{"label":"週2回だけ","monthly":0.433333,"rate":0}],
+   "result":{"top":"毎日買うと、30年で","big":"{a}","sub":"週2回にした人との差 {diff}"},
+   "note":"1回500円、1年365日・週2回は年104回で計算"}],
+  "caption":"見本","hashtags":["#見本"]}
+]

@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from . import art, bamen, config, pick, story
+from . import art, bamen, config, motion, pick, story
 
 PACKAGE_DIR = Path(__file__).resolve().parent
 
@@ -55,6 +55,8 @@ class Post:
         if self.render_info().get("hash") != render_hash(self.data, account_cfg):
             return True
         if quiz_reel_wanted(self.data, account_cfg) and not (self.folder / "reel.mp4").exists():
+            return True
+        if motion.is_motion(self.data) and not (self.folder / "reel.mp4").exists():
             return True
         if is_movie(self.data):
             return len(self.slide_files()) != 1
@@ -117,6 +119,8 @@ def render_hash(data: dict, account_cfg: dict) -> str:
         payload["pick"] = pick.state(data, account_cfg)
     if bamen.is_bamen(data):
         payload["bamen"] = bamen.state(data)
+    if motion.is_motion(data):
+        payload["motion"] = motion.state(data, account_cfg)
     if data.get("reel_style") == "quiz":
         payload["quiz_reel"] = {"style": "quiz", "questions": data.get("reel_questions"), "title": data.get("reel_title"),
                                 "on": quiz_reel_wanted(data, account_cfg), "code": quiz_fingerprint()}

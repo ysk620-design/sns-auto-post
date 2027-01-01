@@ -10,7 +10,7 @@ import subprocess
 import sys
 from datetime import date
 
-from . import config, posts
+from . import config, motion, posts
 
 WEEKDAYS = "月火水木金土日"
 
@@ -54,6 +54,8 @@ def build(sha: str, slug: str) -> str:
                 lines += [f"🎬 リールだけの投稿（クイズ）：{post.data.get('post_hour_jst')}時台に投稿", ""]
             elif posts.is_movie(post.data):
                 lines += [f"🎬 リールだけの投稿（完成した動画）：{post.data.get('post_hour_jst')}時台に投稿", ""]
+            elif motion.is_motion(post.data):
+                lines += [f"🎬 リールだけの投稿（動く図解・{motion.TOTAL:g}秒）：{post.data.get('post_hour_jst')}時台に投稿", ""]
             else:
                 from .reel import still_seconds
                 sec = still_seconds(cfg, d) if isinstance(d, date) else 7
@@ -65,6 +67,8 @@ def build(sha: str, slug: str) -> str:
             if post.data.get("reel_style") == "quiz":
                 lines += [f"🎬 [クイズリールを再生する](https://github.com/{slug}/blob/{sha}/{rel}/reel.mp4)"
                           "（問題と正解の表示が合っているか確認してください）", ""]
+            elif motion.is_motion(post.data):
+                lines += [f"🎬 [動く図解を再生する](https://github.com/{slug}/blob/{sha}/{rel}/reel.mp4)", ""]
             else:
                 lines += [f"🎬 [読み上げ付きリールを再生する](https://github.com/{slug}/blob/{sha}/{rel}/reel.mp4)"
                           "（読み方がおかしくないか、音を出して確認してください）", ""]
