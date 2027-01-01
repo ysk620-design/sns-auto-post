@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-05",
+  "type": "reel_only",
+  "post_hour_jst": 20,
+  "title": "絵本5冊目の「もう1回！」泣かせずに終わらせる言い方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "絵本5冊目の「<span class=\"hl\">もう1回！</span>」<br>泣かせずに終わらせる言い方",
+      "place": "a cozy Japanese kids bedroom at night with a warm bedside lamp, a futon and a few picture books without any text",
+      "ng": {
+        "kid": "もういっかい！",
+        "say": "おしまい！<br>もう寝るよ！",
+        "why": "絵本を抱えて大泣き",
+        "art": "the CHILD in pajamas hugs a picture book tightly and cries loudly, while the PARENT points at the futon with a tired frowning face"
+      },
+      "ok": [
+        {
+          "kid": "もっとよんで！",
+          "say": "最後の1回ね。<br>めくる係やる？",
+          "why": "終わりまで自分でめくれる",
+          "art": "the PARENT holds an open picture book smiling, while the CHILD in pajamas turns the page with an excited face"
+        },
+        {
+          "kid": "まだねむくない",
+          "say": "目をつぶって<br>続きを考えよう",
+          "why": "「寝なさい」と言わずにすむ",
+          "art": "the PARENT and the CHILD in pajamas lie side by side on pillows with closed eyes and dreamy smiles, both faces visible"
+        },
+        {
+          "kid": "つづきは？",
+          "say": "明日のお楽しみ。<br>枕の横に置こう",
+          "why": "明日の楽しみに変わる",
+          "art": "the CHILD in pajamas lies on the pillow smiling sleepily next to a picture book, while the PARENT strokes the CHILD's hair"
+        }
+      ],
+      "ask": "うちの「もう1回！」の絵本はどれ？"
+    }
+  ],
+  "caption": "やっと読み終わったのに「もう1回！」。\n3回目から、声に心がなくなってきませんか？\n\n返し方は3つ。\n\n① 「もっとよんで！」→「最後の1回ね。めくる係やる？」\n「もう1回」は、同じ本をもう1回。最後と決めて、めくる役をわたす\n② 「まだねむくない」→「目をつぶって続きを考えよう」\n電気を消してから、お話の続きを小さな声で\n③ 「つづきは？」→「明日のお楽しみ。枕の横に置こう」\n枕の横に置くと、終わりが「明日の楽しみ」に\n\n同じ本ばかりなのは、次に何が来るか分かるのがうれしいから、とも言われています。\n\n📩 今夜の読み聞かせ担当に送ってね\n💬 うちの「もう1回！」の絵本はどれ？ コメントで教えてください\n📌 保存して、次の「もう1回！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#寝かしつけ",
+    "#絵本"
+  ],
+  "review_notes": "【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}

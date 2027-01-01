@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-08",
+  "type": "reel_only",
+  "post_hour_jst": 20,
+  "title": "お風呂後に「かわかさない！」走って逃げる子への返し方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "お風呂後に「<span class=\"hl\">かわかさない！</span>」<br>走って逃げる子への返し方",
+      "place": "a warm Japanese washroom at night with a mirror, a shelf of towels and a hair dryer",
+      "ng": {
+        "kid": "ドライヤーやだ！",
+        "say": "風邪ひくよ！<br>じっとして",
+        "why": "ぬれた頭のまま逃げていく",
+        "art": "the CHILD in light-blue pajamas with wet hair covers both ears with an angry crying face, while the PARENT holds a hair dryer with a stressed frowning face"
+      },
+      "ok": [
+        {
+          "kid": "うるさいもん！",
+          "say": "音、短くするね。<br>先にタオルだ！",
+          "why": "よくふくほど、早く終わる",
+          "art": "the PARENT playfully drapes a white towel over the CHILD's head like a cute ghost, the CHILD in pajamas laughs with the face visible"
+        },
+        {
+          "kid": "あついよー",
+          "say": "手に当てるね<br>この風でいい？",
+          "why": "自分で決めた風なら安心",
+          "art": "the PARENT blows a hair dryer softly on the CHILD's open palm, smiling, while the CHILD in pajamas looks curious"
+        },
+        {
+          "kid": "まだー？",
+          "say": "2曲うたったら<br>おしまいね",
+          "why": "終わりが分かると待てる",
+          "art": "the PARENT dries the CHILD's hair, both singing happily with open mouths, the CHILD in pajamas"
+        }
+      ],
+      "ask": "ドライヤー中、何で気をそらしてる？"
+    }
+  ],
+  "caption": "やっとお風呂が終わったと思ったら、ぬれた頭で大逃走。\n床がびしょびしょになるところまでセットです。\n\n返し方は3つ。\n\n① 「うるさいもん！」→「音、短くするね。先にタオルだ！」\nタオルでしっかりふくだけで、ドライヤーはかなり短くなります\n② 「あついよー」→「手に当てるねこの風でいい？」\nいきなり頭ではなく、手のひらから\n③ 「まだー？」→「2曲うたったらおしまいね」\n髪の長さに合わせて曲数を決める。約束より長くしないのがコツ\n\n熱くなりすぎないよう、頭から離して、同じ場所に当て続けないでくださいね。\n\n📩 今夜も廊下を走って追いかける人に送ってね\n💬 ドライヤー中、何で気をそらしてる？ コメントで教えてください\n📌 保存して、次の「かわかさない！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#お風呂",
+    "#ドライヤー"
+  ],
+  "review_notes": "【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}

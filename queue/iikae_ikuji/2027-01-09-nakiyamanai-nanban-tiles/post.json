@@ -1,0 +1,61 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-09",
+  "type": "reel_only",
+  "post_hour_jst": 12,
+  "title": "子どもが泣きやまないとき、あなたは何番？",
+  "slides": [
+    {
+      "layout": "tiles",
+      "kicker": "送って「何番？」と聞いてみて",
+      "bubble": "番号別の\nコツは本文へ",
+      "title": "子どもが泣きやまない時<br>あなたは<span class=\"hl\">何番？</span>",
+      "cols": 2,
+      "tiles": [
+        {
+          "label": "①",
+          "b": "長い説明が<br>始まる",
+          "icon": "a parent and child talking calmly"
+        },
+        {
+          "label": "②",
+          "b": "こっちも<br>泣きそう",
+          "icon": "a parent hugging a small child gently"
+        },
+        {
+          "label": "③",
+          "b": "つい<br>「こら！」",
+          "icon": "a Japanese parent with short hair with a stern face pointing a finger, in a retro 1990s style room"
+        },
+        {
+          "label": "④",
+          "b": "おやつを<br>さっと出す",
+          "icon": "a pile of colorful wrapped candies"
+        },
+        {
+          "label": "⑤",
+          "b": "おもちゃで<br>笑わせる",
+          "icon": "a parent and child playing with a toy together on the floor"
+        },
+        {
+          "label": "⑥",
+          "b": "パートナー<br>を呼ぶ",
+          "icon": "a parent shouting with a speech bubble"
+        }
+      ],
+      "ask": "うちは何番と何番？",
+      "bg": "A bright cozy Japanese family living room with soft morning light and a few toys on the floor",
+      "follow": "フォローで、伝わる声かけを毎日",
+      "pic_side": true
+    }
+  ],
+  "caption": "三連休、泣きやまないわが子を前に…あなたは何番？\n先に番号を決めてから、下を見てください👇\n\n① 長い説明が始まる\n理由を話せるのが強み。先に「イヤだったね」を一言つけると、届きやすくなります\n② こっちも泣きそう\nいちばん気持ちが近い人。そのまま「ママも困っちゃった」と言ってぎゅーでOK\n③ つい「こら！」\nそれだけ必死な証拠。次は「〇〇してほしい」を言葉にしてみて\n④ おやつをさっと出す\n切りかえの達人。毎回だと「泣く＝おやつ」になりやすいので、ここぞの日に\n⑤ おもちゃで笑わせる\n空気を変える天才。笑う前に「悲しかったね」を一言だけ\n⑥ パートナーを呼ぶ\nチーム戦の人。呼ぶ前に30秒だけ、ぎゅーをためしてみて\n\nどれが正解、ではありません。2人で番号が違うほど、作戦が増えます。（番号は独断の分け方です）\n\n📩 パートナーに送って「何番？」って聞いてみて\n💬 うちは何番と何番？コメントで教えてください\n👤 子どもに伝わる言いかえを毎日1つ → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#夫婦で子育て",
+    "#子育てあるある"
+  ],
+  "review_notes": "【試作】【型の試し】「あなたは何番？＋パートナーに送って」型を育児で初めて試す。予想：いつもの12時の表より番号のコメントとシェアが増え、保存は少なめ。最初の3秒で離れる人も減るはず。絵は全部、手持ちの使い回し（新しい絵なし）。番号別のコツは独断と書いた。ここに実体験を一言（自分は何番か）。"
+}

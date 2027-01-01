@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-09",
+  "type": "reel_only",
+  "post_hour_jst": 20,
+  "title": "車で3分後に「おしっこ！」を防ぐ、出発前の言い方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "車で3分後に「<span class=\"hl\">おしっこ！</span>」<br>を防ぐ、出発前の言い方",
+      "place": "a bright Japanese home entrance hall with a closed plain wooden restroom door, small shoes and an outing bag",
+      "ng": {
+        "kid": "でないもん！",
+        "say": "行っといてよ<br>困るからね！",
+        "why": "車に乗った瞬間「おしっこ」",
+        "art": "the CHILD in a coat folds the arms and turns away with a stubborn pouting face, while the PARENT holding a bag points at the door with an irritated face"
+      },
+      "ok": [
+        {
+          "kid": "いまは、でない",
+          "say": "ママが先〜！<br>…先に行く人？",
+          "why": "命令より「順番」だと動ける",
+          "art": "the PARENT raises one hand cheerfully in front of the closed door, while the CHILD in a coat looks up with an interested face"
+        },
+        {
+          "kid": "でなかったら？",
+          "say": "座るだけでOK<br>10数えよう",
+          "why": "「出す」より「座る」は簡単",
+          "art": "the PARENT counts on fingers with a gentle smile, while the CHILD in a coat copies and counts on small fingers"
+        },
+        {
+          "kid": "やっぱりでない",
+          "say": "座れたね、OK！<br>着いたらまた行こ",
+          "why": "出なくても責めないと続く",
+          "art": "the PARENT gives a thumbs up with a warm smile, while the CHILD in a coat looks relieved and smiles back"
+        }
+      ],
+      "ask": "出発して何分で「おしっこ」だった？"
+    }
+  ],
+  "caption": "家を出る前「でない！」。\n車に乗って3分後「おしっこ」。…さっき聞いたよね？\n\n返し方は3つ。\n\n① 「いまは、でない」→「ママが先〜！…先に行く人？」\n聞くと「ない」と言うので、聞かずに順番にする\n② 「でなかったら？」→「座るだけでOK。10数えよう」\n出なくても、座れたらもうOK\n③ 「やっぱりでない」→「座れたね、OK！着いたらまた行こ」\nお出かけの前にみんなで行く、を毎回の流れにしてしまう\n\nそれでも出ない日はあります。着替えを1組、車かカバンに入れておけば、もう怒らなくてすみます。\n\n📩 明日いっしょに出かける人に送ってね\n💬 出発して何分で「おしっこ」だった？ コメントで教えてください\n📌 保存して、次の「おしっこ！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#トイトレ",
+    "#三連休"
+  ],
+  "review_notes": "【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}

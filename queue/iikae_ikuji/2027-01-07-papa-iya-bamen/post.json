@@ -1,0 +1,51 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-07",
+  "type": "reel_only",
+  "post_hour_jst": 20,
+  "title": "寝かしつけで「パパ、イヤ！」心が折れる前に言う3つ",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "寝かしつけで「<span class=\"hl\">パパ、イヤ！</span>」<br>心が折れる前に言う3つ",
+      "place": "a cozy Japanese kids bedroom at night with a warm bedside lamp and a fluffy futon",
+      "ng": {
+        "kid": "ママがいいー！",
+        "say": "じゃあ、ママ<br>呼んでくる…",
+        "why": "次の日も「ママがいい！」",
+        "art": "the CHILD in pajamas turns away pushing out both palms with an angry crying face, while the PARENT looks shocked and heartbroken"
+      },
+      "ok": [
+        {
+          "kid": "パパ、あっち！",
+          "say": "わかる。パパも<br>ママがいい",
+          "why": "言い返さず、まさかの同意",
+          "art": "the PARENT sits at eye level nodding with a soft kind smile, while the CHILD in pajamas looks back with a pouting but calmer face"
+        },
+        {
+          "kid": "ママはどこ？",
+          "say": "ママはお風呂。<br>寝たら見に来るよ",
+          "why": "居場所が分かると安心できる",
+          "art": "the PARENT points toward the door with a reassuring smile, while the CHILD in pajamas hugs a teddy bear and looks toward the door"
+        },
+        {
+          "kid": "…なにするの？",
+          "say": "パパだけの<br>ヘンな話、きく？",
+          "why": "「パパとだけ」の楽しみを作る",
+          "art": "the PARENT makes a funny face with puffed cheeks, while the CHILD in pajamas bursts out laughing"
+        }
+      ],
+      "ask": "パパの「鉄板ネタ」を教えて！",
+      "cast": "PARENT: a Japanese father in his thirties with short black hair, light stubble, a navy sweatshirt and gray pants. CHILD: a chubby-cheeked 3-year-old with short brown hair and light-blue pajamas"
+    }
+  ],
+  "caption": "やる気まんまんで寝室に行ったのに「パパ、イヤ！あっちいって！」。\n心が折れる音がしますよね。\n\n返し方は3つ。\n\n① 「パパ、あっち！」→「わかる。パパもママがいい」\n「なんでだよ〜」と言い返すより、まさかの同意で笑わせる\n② 「ママはどこ？」→「ママはお風呂。寝たら見に来るよ」\nウソでごまかさず、ママの居場所を伝える（約束どおり、あとで顔をのぞきに行ってあげてください）\n③ 「…なにするの？」→「パパだけのヘンな話、きく？」\n毎晩つづく、しょうもない話でOK。中身より「パパだけ」が大事\n\n嫌われたのではなく、眠いときは「いつもの人」がいい、というだけのことが多いと言われています。ママ役とパパ役が逆のおうちは、入れかえてつかってください。\n\n📩 今夜フラれた人に、そっと送ってね\n💬 パパの「鉄板ネタ」を教えて！ コメントで教えてください\n📌 保存して、次の「パパ、イヤ！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#パパ育児",
+    "#寝かしつけ"
+  ],
+  "review_notes": "【当たり狙い】パートナーに送りたくなる題材。登場人物をパパに変えた（cast）。【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}

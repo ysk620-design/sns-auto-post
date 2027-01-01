@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-06",
+  "type": "reel_only",
+  "post_hour_jst": 20,
+  "title": "お迎えの帰りに「わすれた！」「今日なにした？」より話す聞き方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "お迎えの帰りに「<span class=\"hl\">わすれた！</span>」<br>「今日なにした？」より話す聞き方",
+      "place": "a quiet Japanese residential street at dusk in winter with warm street lights, on the way home from nursery school",
+      "ng": {
+        "kid": "うーん、わすれた",
+        "say": "えー、なにか<br>あるでしょ？",
+        "why": "「ない！」で会話終了",
+        "art": "the CHILD turns the face away pouting, while the PARENT looks puzzled and disappointed with raised eyebrows"
+      },
+      "ok": [
+        {
+          "kid": "わすれちゃった",
+          "say": "給食おかわり<br>した人いた？",
+          "why": "1つだけ聞くと思い出しやすい",
+          "art": "the PARENT leans down with a curious smile, while the CHILD looks up thinking with a finger on the cheek"
+        },
+        {
+          "kid": "はるくん！",
+          "say": "はるくんと<br>何して笑った？",
+          "why": "出てきた名前を、そのまま聞く",
+          "art": "the CHILD talks excitedly with sparkling eyes and raised hands, while the PARENT listens with a delighted face"
+        },
+        {
+          "kid": "ひみつ！",
+          "say": "じゃあママの<br>失敗、聞く？",
+          "why": "親も話すと、会話が続く",
+          "art": "the PARENT laughs with a hand on the own head in a silly embarrassed way, while the CHILD laughs out loud with an open mouth"
+        }
+      ],
+      "ask": "うちの子は「わすれた」派？「ひみつ」派？"
+    }
+  ],
+  "caption": "「今日なにしたの？」「わすれた」。\n…10秒で終わる、お迎えの会話。\n\n返し方は3つ。\n\n① 「わすれちゃった」→「給食おかわりした人いた？」\n「今日」は広すぎて答えにくい。給食・歌・外遊びなど、小さく1つだけ\n② 「はるくん！」→「はるくんと何して笑った？」\n答えが出たら、そのことだけをもう1つ\n③ 「ひみつ！」→「じゃあママの失敗、聞く？」\n親の失敗話は、だいたいウケます\n\n本当に言いたくない日もあります。そんな日は、手をつないで帰るだけで十分。\n\n📩 今日お迎えに行く人に送ってね\n💬 うちの子は「わすれた」派？「ひみつ」派？ コメントで教えてください\n📌 保存して、次の「わすれた！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#保育園",
+    "#幼稚園"
+  ],
+  "review_notes": "「〇〇ちゃん」の代わりに作り物の名前（はるくん）。【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}

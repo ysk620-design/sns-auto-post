@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-08",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "登園の道で「だっこして！」「自分で歩いて」より効く返し方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "登園の道で「<span class=\"hl\">だっこして！</span>」<br>「自分で歩いて」より効く返し方",
+      "place": "a quiet safe Japanese residential sidewalk on a winter morning with low walls and a red post box in the distance",
+      "ng": {
+        "kid": "もう、あるけない",
+        "say": "お願いだから<br>歩いて！",
+        "why": "道のまんなかで座りこむ",
+        "art": "the CHILD squats down on the sidewalk crying with both arms stretched up, while the PARENT carrying big tote bags looks down with a tired frowning face"
+      },
+      "ok": [
+        {
+          "kid": "だっこがいい！",
+          "say": "ポストまで抱っこ<br>そこから歩こう",
+          "why": "どこまでか分かると納得しやすい",
+          "art": "the PARENT carries the CHILD in the arms and points ahead with a smile, while the CHILD looks forward with a satisfied face"
+        },
+        {
+          "kid": "つかれたー",
+          "say": "手をつないで<br>大股で何歩？",
+          "why": "歩くことが遊びに変わる",
+          "art": "the PARENT and the CHILD hold hands and take big playful steps, both smiling with open mouths"
+        },
+        {
+          "kid": "まだだっこ！",
+          "say": "次はママの番！<br>手、引っぱって〜",
+          "why": "助ける側になると歩き出す",
+          "art": "the CHILD proudly pulls the PARENT by the hand, and the PARENT pretends to be tired with a funny laughing face"
+        }
+      ],
+      "ask": "抱っこと荷物、最高で何キロ運んだ？"
+    }
+  ],
+  "caption": "荷物は3つ。時間はゼロ。そこで「だっこしてーー！」。\n登園の道って、なぜこんなに遠いんでしょう。\n\n返し方は3つ。\n\n① 「だっこがいい！」→「ポストまで抱っこ。そこから歩こう」\n「ずっと」でも「ダメ」でもなく、場所を決めて抱っこ\n② 「つかれたー」→「手をつないで大股で何歩？」\n「あの電柱まで何歩かな」。走り出さないよう、手はつないだまま\n③ 「まだだっこ！」→「次はママの番！手、引っぱって〜」\n「ママ、もう歩けないよ〜」と先に甘えるのがコツ\n\n朝からおつかれさまです。園に着いたら、もう今日の大仕事は終わりです。\n\n📩 今、片手に子ども・片手に荷物の人に送ってね\n💬 抱っこと荷物、最高で何キロ運んだ？ コメントで教えてください\n📌 保存して、次の「だっこして！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#登園",
+    "#保育園"
+  ],
+  "review_notes": "【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}
