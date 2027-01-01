@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-09",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "休みの朝6時に「あそぼ！」寝たまま乗り切る返し方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "休みの朝6時に「<span class=\"hl\">あそぼ！</span>」<br>寝たまま乗り切る返し方",
+      "place": "a Japanese bedroom at dawn on a holiday with a fluffy futon and pale light through the curtains",
+      "ng": {
+        "kid": "ママ、おきて！",
+        "say": "お願い、まだ<br>寝かせて…",
+        "why": "おなかの上に乗ってくる",
+        "art": "the PARENT in pajamas lies in the futon with a squashed exhausted face, while the CHILD in pajamas sits right beside shouting cheerfully with an open mouth"
+      },
+      "ok": [
+        {
+          "kid": "ねえ、あそぼ！",
+          "say": "ママに絵本、<br>読んでくれる？",
+          "why": "寝たまま一緒に遊べる",
+          "art": "the PARENT lies in the futon with a sleepy smile, while the CHILD in pajamas lies next to the PARENT proudly reading a picture book"
+        },
+        {
+          "kid": "もうよんだ！",
+          "say": "お医者さん役、<br>お願いします…",
+          "why": "患者さんは、寝ているだけ",
+          "art": "the PARENT lies in the futon pretending to be a patient with a playful smile, while the CHILD in pajamas holds a toy stethoscope seriously"
+        },
+        {
+          "kid": "もうおきて！",
+          "say": "ママを起こす係、<br>あと10数えて",
+          "why": "最後は子どもの手で起こす",
+          "art": "the CHILD in pajamas counts on fingers excitedly, while the PARENT peeks out from the futon laughing"
+        }
+      ],
+      "ask": "①②③どれで寝る？今朝は何時？"
+    }
+  ],
+  "caption": "平日はあんなに起きないのに。\nなぜか休みの日だけ、6時に元気いっぱい「あそぼ！」。\n\n返し方は3つ。\n\n① 「ねえ、あそぼ！」→「ママに絵本、読んでくれる？」\n読めなくてもOK。絵を見てお話を作ってくれます\n② 「もうよんだ！」→「お医者さん役、お願いします…」\n「熱がありますねぇ」。診察が長いほど助かります\n③ 「もうおきて！」→「ママを起こす係、あと10数えて」\n数え終わったら、ちゃんと起きる。約束です\n\n小さい子がひとりで起きている時間は、目の届く同じ部屋で。\n\n📩 今、となりで寝たふりをしている人に送ってね\n💬 ①②③どれで寝る？今朝は何時？ コメントで教えてください\n📌 保存して、次の「あそぼ！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#早起き",
+    "#三連休"
+  ],
+  "review_notes": "【当たり狙い】三連休の初日の朝7時に、その朝の場面。【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}

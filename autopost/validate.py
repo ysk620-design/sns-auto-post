@@ -43,7 +43,7 @@ TALL_LAYOUTS = ("matome", "pop", "tiles", "tier", "podium", "bars", "tree", "vs"
 POST_FIELDS = {
     "account", "date", "type", "no", "title", "slides", "caption", "hashtags", "pr", "review_notes",
     "reel", "reel_title", "reel_style", "reel_questions", "post_hour_jst", "quiz_end_title",
-    "collaborators", "cover_at",
+    "collaborators", "cover_at", "grid_cover",
 }
 STORY_FIELDS = {
     "account", "date", "type", "no", "title", "caption", "hashtags", "pr", "review_notes", "reel", "sources",
@@ -465,6 +465,10 @@ def validate_post(data, accounts: dict, folder: Path | None = None) -> list[str]
     unknown = set() if story.is_story(data) else set(data) - POST_FIELDS
     if unknown:
         errors.append(f"使えない項目があります: {', '.join(sorted(unknown))}")
+    gc = data.get("grid_cover")
+    if gc is not None and gc is not False and not (
+            isinstance(gc, dict) and gc.get("main") and set(gc) <= {"kicker", "main", "num", "ng", "ok"}):
+        errors.append("grid_cover は false か、main を入れた {kicker, main, num, ng, ok} の形で書いてください")
     collab = data.get("collaborators")
     if collab is not None and (not isinstance(collab, list) or not 1 <= len(collab) <= 3
                                or not all(isinstance(c, str) and c.strip("@") for c in collab)):

@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-05",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "寒い朝に「おふとん出ない！」「早く起きて」より効く返し方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "寒い朝に「<span class=\"hl\">おふとん出ない！</span>」<br>「早く起きて」より効く返し方",
+      "place": "a Japanese tatami bedroom on a cold winter morning with a fluffy futon and soft light through the curtains",
+      "ng": {
+        "kid": "まだねるー！",
+        "say": "早く起きて！<br>遅刻するよ",
+        "why": "布団にもぐって出てこない",
+        "art": "the CHILD in pajamas hides under the futon with only a grumpy pouting face showing, while the PARENT leans over with an impatient frowning face"
+      },
+      "ok": [
+        {
+          "kid": "さむいもん",
+          "say": "服も布団で<br>あっためたよ",
+          "why": "出たくない理由を先になくす",
+          "art": "the PARENT takes a warm folded sweater out of the futon, smiling, and the CHILD touches it with a happy surprised face"
+        },
+        {
+          "kid": "あとちょっと…",
+          "say": "ペンギンとカニ<br>どっちで行く？",
+          "why": "「起きる？」でなく「行き方」",
+          "art": "the PARENT waddles playfully like a penguin with arms at the sides, while the sleepy CHILD sits up on the futon giggling"
+        },
+        {
+          "kid": "だっこ！",
+          "say": "抱っこ電車、<br>出発しまーす！",
+          "why": "布団から出るのが遊びになる",
+          "art": "the PARENT carries the CHILD in the arms like a train, both laughing with open mouths"
+        }
+      ],
+      "ask": "①②③、うちの子に効くのは？"
+    }
+  ],
+  "caption": "寒い朝、布団から出てこない…。\n出たくないのは、大人も同じなんですけどね。\n\n返し方は3つ。\n\n① 「さむいもん」→「服も布団であっためたよ」\n着る服を、起こす前に布団の中へ入れておくだけ\n② 「あとちょっと…」→「ペンギンとカニどっちで行く？」\n「起きる？」と聞くと「イヤ」。行き方なら選べます\n③ 「だっこ！」→「抱っこ電車、出発しまーす！」\n行き先は、あったかい部屋\n\n①は今夜から準備できます。明日の服を枕元に置いて、朝いちばんに布団へポン。\n\n📩 朝の戦いをがんばる人に送ってね\n💬 ①②③、うちの子に効くのは？ コメントで教えてください\n📌 保存して、次の「おふとん出ない！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#朝の支度",
+    "#寒い朝"
+  ],
+  "review_notes": "【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}

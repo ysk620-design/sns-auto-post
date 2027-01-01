@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-07",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "昨日は着たのに「この服ヤダ！」「早く着て」より効く返し方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "昨日は着たのに「<span class=\"hl\">この服ヤダ！</span>」<br>「早く着て」より効く返し方",
+      "place": "a bright Japanese kids room in the morning with a small drawer and a few folded clothes",
+      "ng": {
+        "kid": "これ、きない！",
+        "say": "いいから<br>早く着て！",
+        "why": "脱いで、ふりだしにもどる",
+        "art": "the CHILD in pajamas folds the arms with an angry pouting face, while the PARENT holds up a small yellow shirt with an impatient frowning face"
+      },
+      "ok": [
+        {
+          "kid": "チクチクする！",
+          "say": "どこがチクチク？<br>首？おなか？",
+          "why": "ワガママか着心地かが分かる",
+          "art": "the PARENT checks the collar of a small shirt in the hands with a caring face, while the CHILD in pajamas points at the own neck"
+        },
+        {
+          "kid": "あおがいい！",
+          "say": "青はお洗濯中。<br>くつ下を青にする？",
+          "why": "なくても「青」はかなえられる",
+          "art": "the PARENT holds up a pair of small blue socks smiling, while the CHILD in pajamas points at them with a happy face"
+        },
+        {
+          "kid": "じぶんできる！",
+          "say": "じゃあママは<br>ボタン係ね",
+          "why": "「手伝う」より「係を分ける」",
+          "art": "the CHILD wearing a buttoned shirt stands proudly with hands on hips, while the PARENT fastens one small button laughing"
+        }
+      ],
+      "ask": "出発前に着替え直された最高記録は？"
+    }
+  ],
+  "caption": "あと5分で出るのに「この服ヤダ！」。\n昨日は気に入ってたのに…。\n\n返し方は3つ。\n\n① 「チクチクする！」→「どこがチクチク？首？おなか？」\n縫い目やタグがイヤなだけのことも。場所を聞くと分かります\n② 「あおがいい！」→「青はお洗濯中。くつ下を青にする？」\nない色を言われたら、くつ下・ハンカチ・ヘアゴムで\n③ 「じぶんできる！」→「じゃあママはボタン係ね」\n「手伝おうか？」は断られるけど「係」はOKなことが多い\n\n上下の色がケンカしていても、着てくれたらその日は勝ちです。\n\n📩 朝からタンスの前で戦う人に送ってね\n💬 出発前に着替え直された最高記録は？ コメントで教えてください\n📌 保存して、次の「この服ヤダ！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#イヤイヤ期",
+    "#朝の支度"
+  ],
+  "review_notes": "【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}

@@ -1,0 +1,50 @@
+{
+  "account": "iikae_ikuji",
+  "date": "2027-01-04",
+  "type": "reel_only",
+  "post_hour_jst": 7,
+  "title": "保育園の門で「ママがいい！」「すぐ来るから」より効く返し方",
+  "slides": [
+    {
+      "layout": "bamen",
+      "title": "保育園の門で「<span class=\"hl\">ママがいい！</span>」<br>「すぐ来るから」より効く返し方",
+      "place": "the front gate of a small Japanese nursery school on a bright winter morning, with a low fence and potted flowers",
+      "ng": {
+        "kid": "ママがいいー！",
+        "say": "すぐ来るから<br>泣かないの",
+        "why": "足にしがみついて離れない",
+        "art": "the CHILD clings to the PARENT's coat crying loudly with a wide open mouth, while the PARENT looks down troubled with worried eyebrows"
+      },
+      "ok": [
+        {
+          "kid": "いっちゃヤダ！",
+          "say": "おやつのあとに<br>迎えに来るね",
+          "why": "「すぐ」より、いつかが分かる",
+          "art": "the PARENT crouches at eye level counting on fingers with a smile, while the CHILD listens with teary but curious eyes"
+        },
+        {
+          "kid": "さみしいもん…",
+          "say": "ギュー10秒、<br>充電しよっか",
+          "why": "離れる前に、いっぱい補給",
+          "art": "the PARENT and the CHILD hug cheek to cheek, both faces visible, the CHILD with a relieved little smile"
+        },
+        {
+          "kid": "…いってくる",
+          "say": "門でタッチ！<br>いってきます！",
+          "why": "毎朝同じ合図で切りかえる",
+          "art": "the PARENT and the CHILD give each other a high five, both smiling brightly"
+        }
+      ],
+      "ask": "お別れのとき、いつもなんて言う？"
+    }
+  ],
+  "caption": "休み明けの朝、保育園の門で「ママがいいー！」。\n後ろ髪をひかれながら「すぐ来るから！」って言っちゃいますよね。\n\n返し方は3つ。\n\n① 「いっちゃヤダ！」→「おやつのあとに迎えに来るね」\n「すぐ」は子どもには長い。「おやつのあと」「お昼寝のあと」など、園の予定で伝える\n② 「さみしいもん…」→「ギュー10秒、充電しよっか」\n離れる前に、先にたっぷり\n③ 「…いってくる」→「門でタッチ！いってきます！」\n毎朝同じお別れの合図を決めておくと、切りかえやすいと言われています\n\n泣いて別れた朝も、そのあとケロッと遊んでいることはよくあります。それでも心が痛いですよね。今日もおつかれさまです。\n\n📩 今朝、送っていく人に送ってね\n💬 お別れのとき、いつもなんて言う？ コメントで教えてください\n📌 保存して、次の「ママがいい！」でつかってね\n👤 子どもに伝わる言いかえを毎日 → @iikae_ikuji",
+  "hashtags": [
+    "#子育て",
+    "#声かけ",
+    "#育児",
+    "#保育園",
+    "#登園しぶり"
+  ],
+  "review_notes": "【比べっこ】場面の表（7時と20時）。登場人物は作り話。数字・研究なし。ここに実体験を一言。"
+}
