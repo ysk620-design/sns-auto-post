@@ -23,6 +23,7 @@ Instagram の「ビジネス発見」の仕組みで、フォロワー数と、�
 自分のアカウントの分析（週1回の報告用）：
   ワークフローの入力 mode を "insights" にすると、targets は使わず、enabled のアカウントそれぞれの
   リーチ・保存数・シェア数などのインサイトを集めて、同じように暗号化する（days で集める日数を指定）。
+  公開中（24時間以内）のストーリーズの閲覧数なども stories に入る。消えたあとは取れない。
   インサイトの数字も、ファイル・ログ・プルリクエストには書かない。
 
 ハッシュタグの人気投稿（**今は使えない**。2026-12-22 に試したら、Meta の審査「Instagram Public Content Access」が必要というエラーになった）：
@@ -240,6 +241,8 @@ MEDIA_METRICS = ["reach", "saved", "shares", "views", "total_interactions", "lik
 FOLLOW_METRICS = ["follows", "profile_visits"]
 # reels_skip_rate：最初の3秒で飛ばされた割合。冒頭の強さを見る
 REEL_METRICS = ["ig_reels_avg_watch_time", "reels_skip_rate"]
+# ストーリーズ。見た人が少なすぎると API がエラーを返すことがある（その回は insight_errors に残る）
+STORY_METRICS = ["reach", "views", "follows", "profile_visits", "total_interactions"]
 ACCOUNT_METRICS = ["reach", "views", "profile_views", "accounts_engaged", "total_interactions",
                    "follows_and_unfollows", "profile_links_taps"]
 
@@ -278,6 +281,17 @@ def _metrics(client: Client, path: str, metrics: list[str], extra: dict | None =
     return vals, errs
 
 
+def collect_stories(client: Client, ig_user_id: str) -> list[dict]:
+    """公開中（24時間以内）のストーリーズと、その閲覧数など。"""
+    resp = client._call("GET", f"{ig_user_id}/stories", {"fields": "id,timestamp,media_type,permalink"})
+    stories = resp.get("data") or []
+    for s in stories:
+        s["insights"], errs = _metrics(client, f"{s['id']}/insights", STORY_METRICS)
+        if errs:
+            s["insight_errors"] = errs
+    return stories
+
+
 def collect_insights(client: Client, ig_user_id: str, days: int, now: datetime, end_offset_days: int = 0) -> dict:
     """end_offset_days：期間の終わりを何日前にするか（follower_count が確定していない直近の日を外すため）"""
     until = int(now.timestamp()) - end_offset_days * 86400
@@ -314,7 +328,12 @@ def collect_insights(client: Client, ig_user_id: str, days: int, now: datetime, 
         if errs:
             m["insight_errors"] = errs
         media.append(m)
-    return {**profile, "account": account, "account_errors": account_errors, "media": media}
+    try:  # ストーリーズが取れなくても、ほかの数字は返す
+        stories = collect_stories(client, ig_user_id)
+    except InstagramError as e:
+        stories = []
+        account_errors["stories"] = str(e)[:160]
+    return {**profile, "account": account, "account_errors": account_errors, "media": media, "stories": stories}
 
 
 def run_insights(days: int, end_offset_days: int = 0) -> dict:
