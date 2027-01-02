@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2027-01-05",
+ "type": "reel_only",
+ "post_hour_jst": 22,
+ "title": "行く前に知らないと困る 持ちこみ編",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "海外に行く前に知らないと困る｜持ちこみ編",
+   "bubble": "日本の味が\n消える!?",
+   "title": "そのカップめん、<br>空港で<span class=\"hl\">没収</span>かも",
+   "bg": "A bright airport security checkpoint with trays and big windows",
+   "tiles": [
+    {
+     "label": "インスタントめん",
+     "icon": "a steaming cup of instant noodles with a fork",
+     "a": "✕ 食べ慣れた味を持参",
+     "b": "◯ 米国は肉入りがNG"
+    },
+    {
+     "label": "ジャーキー",
+     "icon": "a few grilled sausages on a plate",
+     "a": "✕ 少しなら大丈夫",
+     "b": "◯ 肉は断る国が多い"
+    },
+    {
+     "label": "生の果物",
+     "icon": "a basket of round fruits like oranges and grapes",
+     "a": "✕ 機内の残りを持つ",
+     "b": "◯ 申告するか食べきる"
+    },
+    {
+     "label": "電子たばこ",
+     "icon": "a small gray electronic cigarette device with a red prohibition circle",
+     "a": "✕ 吸わなければOK",
+     "b": "◯ タイ・シンガポールは禁止"
+    },
+    {
+     "label": "かぜ薬",
+     "icon": "a small pouch with medicine and a prescription",
+     "a": "✕ 小分けにして持つ",
+     "b": "◯ 元の箱のまま持つ"
+    },
+    {
+     "label": "粉タイプの薬",
+     "icon": "a small paper packet of powdered medicine",
+     "a": "✕ 袋だけ持っていく",
+     "b": "◯ 説明できる紙もいっしょに"
+    }
+   ],
+   "note": "※決まりは国によって違い、変わります。行く前に公式で確認を",
+   "ask": "知らずに持って行った物、ある？",
+   "cols": 3,
+   "follow": "フォローで、海外のリアルを毎日"
+  }
+ ],
+ "caption": "「海外でも食べたい」と入れたカップめん、空港で没収されるかもしれません。\n保存して、荷づくりの前に見返してください。\n\nアメリカは、スープや具に肉の成分が入った食べものをほとんど持ちこめません。申告しないと罰金になることもあります。\n電子たばこは、シンガポールやタイでは持っているだけで罰金などの対象に。乗りつぎでもつかまった人がいるそうです。\n薬は、元の箱のまま。別の入れ物に移すと持ちこめないことがあります。\n\n海外旅行の予定がある人に、送ってあげてください。\n\n💬 知らずに持って行った物、ある？\n\n※決まりは国によって違い、変わります。行く前に公式で確認を\n\n👤 フォローすると、海外のリアルと、日本とのちがいが毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#海外旅行",
+  "#海外旅行準備",
+  "#カップ麺",
+  "#荷造り"
+ ],
+ "review_notes": "【フォロー比べ・行く前に困る型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：肉製品・申告 https://cbp.gov/travel/clearing-cbp/bringing-agricultural-products-united-states ／カップめん https://ddnavi.com/article/1273617/a/ ／電子たばこ 在シンガポール日本国大使館の資料（令和7年9月16日）、タイ https://www.canibringto.com/ja/blog/iqos-heated-tobacco-overseas-travel-guide-2026/ ／薬 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakubuturanyou/index_00005.html 。 確認日 2027-01-03。"
+}

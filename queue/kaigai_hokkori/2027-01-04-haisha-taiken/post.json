@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2027-01-04",
+ "type": "reel_only",
+ "post_hour_jst": 22,
+ "title": "海外の人が驚く日本の体験 歯医者編",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "海外の人が驚く日本の体験｜歯医者編",
+   "bubble": "何も\n見えない",
+   "title": "日本の歯医者で<br><span class=\"hl\">目かくし</span>された!?",
+   "bg": "a bright Japanese clinic waiting room with chairs and plants",
+   "tiles": [
+    {
+     "label": "目にタオル",
+     "icon": "a person lying on a dental chair with a small folded towel over the eyes",
+     "a": "日本：まぶしさよけ",
+     "b": "海外：「何をされるの!?」"
+    },
+    {
+     "label": "何回も通う",
+     "icon": "a calendar with a circled date",
+     "a": "日本：30分を何度も",
+     "b": "海外：「今日で終わらない？」"
+    },
+    {
+     "label": "となりも治療中",
+     "icon": "a fitting room with a curtain",
+     "a": "日本：カーテンで仕切る",
+     "b": "海外：「音が聞こえる…」"
+    },
+    {
+     "label": "保険がきく",
+     "icon": "a health insurance card with a small heart",
+     "a": "日本：3割負担が多い",
+     "b": "海外：「歯も入るの!?」"
+    },
+    {
+     "label": "歯みがき教室",
+     "icon": "a toothbrush with toothpaste",
+     "a": "日本：みがき方を教わる",
+     "b": "海外：「大人なのに？」"
+    },
+    {
+     "label": "次の予約",
+     "icon": "a desk telephone",
+     "a": "日本：帰りに次を決める",
+     "b": "海外：「もう次の話？」"
+    }
+   ],
+   "note": "※歯医者さんによって違います",
+   "ask": "歯医者のタオル、あり派？なし派？",
+   "cols": 3,
+   "follow": "フォローで、海外が驚く日本を毎日"
+  }
+ ],
+ "caption": "歯医者で横になったら、目の上にタオルをかけられた!? 日本ではよくあることが、海外の人には驚きです。\n\nタオルは、ライトがまぶしくないようにする気づかい。でも、先生の顔も道具も見えなくなるので、「何をされるの!?」とドキドキする人も。\n治療は1回20〜30分ほどで、何度か通うのがふつう。保険がきいて、大人は3割負担で受けられる治療が多いのも日本の特徴です。\n\n冬休みが終わって、歯医者の予約を思い出した人もいるのでは？\n\n💬 歯医者のタオル、あり派？なし派？\n\n※歯医者さんによって違います\n\n👤 フォローすると、海外の人が驚く日本の話が毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#海外の人が驚く日本",
+  "#日本の当たり前",
+  "#歯医者",
+  "#歯科"
+ ],
+ "review_notes": "【フォロー比べ・日本の体験型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：https://cotoacademy.com/guide-to-going-to-the-dentist-in-japan/ （目のタオル・カーテンの仕切り・1回20〜30分・保険70%）。美容院編の「顔に布」と似た入口だが、場面も中身も別。 確認日 2027-01-03。「海外：〇〇」のかぎかっこは、よくある驚きを短くした合いの手で、特定の人の発言ではない。"
+}

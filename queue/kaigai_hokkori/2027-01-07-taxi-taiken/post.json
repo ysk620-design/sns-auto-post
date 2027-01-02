@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2027-01-07",
+ "type": "reel_only",
+ "post_hour_jst": 18,
+ "title": "海外の人が驚く日本の体験 タクシー編",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "海外の人が驚く日本の体験｜タクシー編",
+   "bubble": "止まれの\n色だよ？",
+   "title": "<span class=\"hl\">赤</span>く光るタクシーに<br>乗っていい!?",
+   "bg": "a softly blurred busy Tokyo street with tourists",
+   "tiles": [
+    {
+     "label": "赤い「空車」",
+     "icon": "a taxi stopping at a street corner",
+     "a": "日本：赤い字が乗れる印",
+     "b": "海外：「赤は止まれでは？」"
+    },
+    {
+     "label": "白い手ぶくろ",
+     "icon": "a station staff member wearing white gloves",
+     "a": "日本：制服の人も多い",
+     "b": "海外：「映画の執事？」"
+    },
+    {
+     "label": "陣痛タクシー",
+     "icon": "a pregnant woman holding a calendar",
+     "a": "日本：先に登録しておく",
+     "b": "海外：「専用があるの!?」"
+    },
+    {
+     "label": "おつりきっちり",
+     "icon": "a shop clerk handing change politely with both hands",
+     "a": "日本：1円までもどる",
+     "b": "海外：「取っておいて！」"
+    },
+    {
+     "label": "レシートが命綱",
+     "icon": "a receipt with a magnifying glass",
+     "a": "日本：忘れ物をさがせる",
+     "b": "海外：「捨ててた…」"
+    },
+    {
+     "label": "車いすのまま",
+     "icon": "a wheelchair in a bright room",
+     "a": "日本：乗れる車も増えた",
+     "b": "海外：「背が高い車だ」"
+    }
+   ],
+   "note": "※会社や地域によって違います。急に具合が悪いときは病院か119へ",
+   "ask": "赤い空車、変だと思う？",
+   "cols": 3,
+   "follow": "フォローで、海外が驚く日本を毎日"
+  }
+ ],
+ "caption": "赤く光っているタクシー、乗っていいの!? 日本の赤い「空車」は「乗れますよ」の印。赤＝止まれだと思うと、反対に見えますよね。\n\n日本には、妊婦さんのための「陣痛タクシー」もあります。先に家と病院の場所を登録しておくと、24時間いつでも来てくれて、道の説明もいりません。登録は無料で、かかるのは運賃と迎えの料金など。\n運転手さんの白い手ぶくろ、1円まで返ってくるおつり。海外の人は、ふつうの1回の乗車でも驚くそうです。\n忘れ物をしたときは、レシートにある会社名や車の番号が手がかりに。\n\n出産をひかえた家族や友だちに、送ってあげてください。\n\n💬 赤い空車、変だと思う？\n\n※会社や地域によって違います。急に具合が悪いときは病院か119へ\n\n👤 フォローすると、海外の人が驚く日本の話が毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#海外の人が驚く日本",
+  "#日本の当たり前",
+  "#陣痛タクシー",
+  "#妊婦さんと繋がりたい"
+ ],
+ "review_notes": "【フォロー比べ・日本の体験型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：陣痛タクシー https://event.rakuten.co.jp/family/story/article/2024/labor-pains-taxi/ （登録無料・24時間・会社と地域による）／手ぶくろ・赤い空車・チップなし・レシート https://www.japanvisitor.com/node/668 ／車いす https://gendai.media/articles/-/127630 。自動ドアの話は 11/29 に出したので入れない。 確認日 2027-01-03。「海外：〇〇」のかぎかっこは、よくある驚きを短くした合いの手で、特定の人の発言ではない。"
+}

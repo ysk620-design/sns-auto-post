@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2027-01-06",
+ "type": "reel_only",
+ "post_hour_jst": 22,
+ "title": "海外の人が驚く日本の体験 カラオケ編",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "海外の人が驚く日本の体験｜カラオケ編",
+   "bubble": "だれに\n歌うの？",
+   "title": "日本のカラオケ、<br>お客さんが<span class=\"hl\">いない</span>!?",
+   "bg": "A colorful city street at night with neon lights and young people",
+   "tiles": [
+    {
+     "label": "ひとりで歌う",
+     "icon": "a karaoke microphone with music notes",
+     "a": "日本：ひとり専門の店も",
+     "b": "海外：「だれが聞くの？」"
+    },
+    {
+     "label": "友だちと個室",
+     "icon": "a small private karaoke room with a sofa and a glowing blank screen",
+     "a": "日本：部屋を借りて歌う",
+     "b": "海外：「知らない人の前で」"
+    },
+    {
+     "label": "点数が出る",
+     "icon": "a karaoke microphone and a small screen, no letters",
+     "a": "日本：機械が採点",
+     "b": "海外：「テストなの!?」"
+    },
+    {
+     "label": "部屋の電話",
+     "icon": "a phone receiver placed gently",
+     "a": "日本：料理も注文できる",
+     "b": "海外：「ホテルみたい」"
+    },
+    {
+     "label": "飲みもの自由",
+     "icon": "a big cup of soda with ice and a straw",
+     "a": "日本：飲み放題も多い",
+     "b": "海外：「歌わず飲みそう」"
+    },
+    {
+     "label": "終わりの電話",
+     "icon": "a wall clock in an office",
+     "a": "日本：そろそろ時間",
+     "b": "海外：「あと1曲だけ！」"
+    }
+   ],
+   "note": "※お店によって違います",
+   "ask": "ひとりカラオケ、行ける？ムリ？",
+   "cols": 3,
+   "follow": "フォローで、海外が驚く日本を毎日"
+  }
+ ],
+ "caption": "カラオケなのに、お客さんがひとりもいない!? 日本の「ひとりで歌う」が、海外の人には驚きです。\n\n海外では、バーのステージで知らない人の前で歌うカラオケもよくあります。日本は、友だちだけで部屋を借りるのが主流。ひとり専門のお店まであります。\n歌い終わると点数が出て、時間が近づくと部屋の電話が鳴る。あの「延長しますか？」も、日本らしい時間です。\n\n💡 はじめての人は、平日の昼が空いていて入りやすいです。\n\nいつもいっしょに歌う友だちに、送ってあげてください。\n\n💬 ひとりカラオケ、行ける？ムリ？\n\n※お店によって違います\n\n👤 フォローすると、海外の人が驚く日本の話が毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#海外の人が驚く日本",
+  "#日本の当たり前",
+  "#カラオケ",
+  "#ひとりカラオケ"
+ ],
+ "review_notes": "【フォロー比べ・日本の体験型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：個室・電話の注文・終わりの連絡・飲みもの https://tokyocheapo.com/entertainment/karaoke-japan-guide/ ／ひとり専門店 https://soranews24.com/2019/09/12/soranews24s-shy-singer-mai-checks-out-foreigner-friendly-one-person-karaoke-chain-one-kara/amp/ 。 確認日 2027-01-03。「海外：〇〇」のかぎかっこは、よくある驚きを短くした合いの手で、特定の人の発言ではない。"
+}
