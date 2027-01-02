@@ -8,7 +8,7 @@
   {
    "layout": "tiles",
    "kicker": "海外に行く前に知らないと困る｜もしもの時編",
-   "bubble": "通じる国が\n1つある",
+   "bubble": "通じる所も\nあります",
    "title": "海外で「119」は<br><span class=\"hl\">通じない</span>!?",
    "bg": "A European city street with a tram and old buildings",
    "tiles": [
@@ -26,7 +26,7 @@
     },
     {
      "label": "イギリス",
-     "icon": "an ambulance with lights",
+     "icon": "a small British flag on a short stick",
      "a": "✕ 119にかける",
      "b": "◯ 999か112"
     },
@@ -34,28 +34,28 @@
      "label": "韓国",
      "icon": "a white ambulance with a red light",
      "a": "✕ 日本とは別の番号",
-     "b": "◯ 救急は同じ119！"
+     "b": "◯ 救急は119のまま！"
     },
     {
-     "label": "いすのバッグ",
-     "icon": "an elegant leather handbag with a ribbon",
-     "a": "✕ 背もたれにかける",
-     "b": "◯ 体にふれる所に置く"
+     "label": "台湾",
+     "icon": "a small Taiwanese flag on a short stick",
+     "a": "✕ 日本とは別の番号",
+     "b": "◯ 119も110も同じ！"
     },
     {
-     "label": "道で持ち物検査",
-     "icon": "a friendly Japanese police officer saluting next to a red lamp post, plain background, no signs",
-     "a": "✕ すぐ財布を見せる",
-     "b": "◯ ニセ警官をうたがう"
+     "label": "オーストラリア",
+     "icon": "a small Australian flag on a short stick",
+     "a": "✕ 119にかける",
+     "b": "◯ 000（ゼロ3つ）"
     }
    ],
    "note": "※番号は変わることがあります。行く前に大使館のページで確認を",
-   "ask": "119が通じる国、知ってた？",
+   "ask": "119が通じる所、知ってた？",
    "cols": 3,
-   "follow": "フォローで、海外で困らないコツを毎日"
+   "follow": "フォローで、海外のリアルを毎日"
   }
  ],
- "caption": "海外で具合が悪くなっても、「119」はほとんどの国で通じません。でも、日本と同じ119で救急車が来る国が、すぐ近くにあります。\n保存して、旅行の前に見返してください。\n\n答えは韓国。火事と救急は119、警察は112です。\nヨーロッパ（EU）はどの国でも112で、警察・救急・消防につながります。アメリカは911、イギリスは999か112。\n道で「警察だ。財布を見せて」と言われたら、ニセ警官かもしれません。ふつう、警察官が道ばたで持ち物を調べることはほとんどないそうです。\n\n海外に行く家族に、送ってあげてください。\n\n💬 119が通じる国、知ってた？\n\n※番号は変わることがあります。行く前に大使館のページで確認を\n\n👤 フォローすると、海外で困らないコツと、日本とのちがいが毎日とどきます → @kaigai_hokkori",
+ "caption": "海外で具合が悪くなっても、「119」はほとんどの国で通じません。でも、日本と同じ119で救急車が来る所が、すぐ近くにあります。\n保存して、旅行の前に見返してください。\n\n答えは韓国と台湾。どちらも火事と救急は119です（警察は韓国が112、台湾が110）。\nヨーロッパ（EU）はどの国でも112で、警察・救急・消防につながります。アメリカは911、イギリスは999か112、オーストラリアは000。\n\n海外に行く家族に、送ってあげてください。\n\n💬 119が通じる所、知ってた？\n\n※番号は変わることがあります。行く前に大使館のページで確認を\n\n👤 フォローすると、海外のリアルと、日本とのちがいが毎日とどきます → @kaigai_hokkori",
  "hashtags": [
   "#海外の反応",
   "#海外旅行",
@@ -63,5 +63,5 @@
   "#緊急連絡先",
   "#海外安全"
  ],
- "review_notes": "【フォロー比べ・行く前に困る型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：112 https://europa.eu/youreurope/citizens/travel/safety/emergency/index_en.htm ／韓国 https://www.mfat.govt.nz/en/countries-and-regions/asia/republic-of-korea-south/new-zealand-embassy/emergency-numbers-in-korea ／置き引き・ニセ警官 https://www.anzen.mofa.go.jp/c_info/makio.html 。911・999 はそれぞれの国の緊急番号。 確認日 2027-01-03。"
+ "review_notes": "【フォロー比べ・行く前に困る型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：112 https://europa.eu/youreurope/citizens/travel/safety/emergency/index_en.htm ／韓国 https://www.mfat.govt.nz/en/countries-and-regions/asia/republic-of-korea-south/new-zealand-embassy/emergency-numbers-in-korea ／台湾 https://www.anzen.mofa.go.jp/info/pcsafetymeasure_008.html ／911 https://www.911.gov/ ／999 https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers ／000 https://www.triplezero.gov.au/ 。 確認日 2027-01-03。"
 }
