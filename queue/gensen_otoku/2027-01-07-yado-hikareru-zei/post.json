@@ -1,0 +1,68 @@
+{
+  "account": "gensen_otoku",
+  "date": "2027-01-07",
+  "type": "reel_only",
+  "post_hour_jst": 8,
+  "title": "泊まるだけで引かれる税金（宿泊税・京都は最高2人で2万円）",
+  "slides": [
+    {
+      "layout": "pop",
+      "kicker": "旅行で引かれるお金｜春休みの予約前に",
+      "bubble": "東京は4月から\n3倍に",
+      "title": "泊まるだけで<br><span class=\"hl\">引かれる税金</span>",
+      "big_label": "京都に2人で1泊すると",
+      "big": "最大2<small>万円</small>",
+      "head": [
+        "2万円の宿に2人で1泊",
+        "別に引かれる税金"
+      ],
+      "items": [
+        {
+          "left": "京都市の高級宿",
+          "right": "2万円",
+          "left_sub": "1人10万円以上の宿の場合"
+        },
+        {
+          "left": "京都市",
+          "right": "2,000円"
+        },
+        {
+          "left": "東京（4月から）",
+          "right": "1,200円",
+          "left_sub": "3月までは400円"
+        },
+        {
+          "left": "大阪",
+          "right": "1,000円"
+        },
+        {
+          "left": "福岡市",
+          "right": "1,000円"
+        },
+        {
+          "left": "沖縄（2月から）",
+          "right": "800円",
+          "left_sub": "1月までは0円"
+        },
+        {
+          "left": "札幌",
+          "right": "800円"
+        }
+      ],
+      "arrow": false,
+      "note": "※1人1泊2万円（素泊まり）の場合。東京は1万円未満（4月から1.3万円未満）、大阪は5,000円未満の宿なら0円",
+      "bg": "a softly blurred Japanese ryokan room with tatami and a view of snowy hot spring steam",
+      "ask": "次の旅行、どこ行く？",
+      "follow": "知らないうちに引かれるお金を毎日1枚"
+    }
+  ],
+  "caption": "旅行の宿代とは別に、泊まるだけで引かれる「宿泊税」。同じ1人2万円の宿でも、行き先で0円から2,000円まで変わります（2人で1泊の場合）。\n\n✅ 京都市：1人1泊200円〜1万円。10万円以上の宿だと2人で2万円\n✅ 東京：4月1日から宿代の3%に。1人2万円の宿なら200円→600円\n✅ 沖縄：2月1日から始まる。宿代の2%（上限2,000円）\n✅ 海外：日本を出るときに1人3,000円。航空券の代金に上乗せされていることが多い\n\n予約のときの値段に入っているか、現地で別に払うかは、宿や予約サイトによって違います。予約の前に「宿泊税 別」の文字を探してみてね。\n\n⚠️ 東京は1人1泊1万円未満（4月からは1万3,000円未満）、大阪は5,000円未満ならかかりません。沖縄は、前に予約していても2月1日以後の宿泊ならかかります。\n\n💬 次の旅行、どこ行く？コメントで教えてね\n一緒に行く人にも送ってあげて\n\n📌 保存して、宿を予約する前に見返してね\n👤 知らないと損するお金を毎日発信中 → @gensen_otoku",
+  "hashtags": [
+    "#宿泊税",
+    "#春休み旅行",
+    "#国内旅行",
+    "#旅行の準備",
+    "#知らないと損するお金"
+  ],
+  "review_notes": "【旅行の表 1本目】楽天トラベルを試す週1本の枠（2月末まで）。8時の枠を差し替え。リンクはまだ無いので pr は付けていない（紹介リンクへ誘導する回から pr とタイアップラベルを付ける）。新しい絵は作っていない（背景は手持ち）。【計算】1人1泊2万円（素泊まり）×2人。京都 1,000円×2（10万円以上は1万円×2）／東京 今200円×2、4/1から3%＝600円×2／大阪 500円×2／福岡市 市450円＋県50円＝500円×2／沖縄 2%＝400円×2／札幌 市200円＋道200円＝400円×2／出国の税 3,000円×2。【根拠】京都市 https://www.city.kyoto.lg.jp/gyozai/page/0000236942.html ／東京都 https://www.tax.metro.tokyo.lg.jp/ja/kazei/leisure/shuk/shukuhakusha ／大阪府 https://www.pref.osaka.lg.jp/o050040/zei/alacarte/osakafunoshukuhakushisetsunishukuhakusuruminasama.html ／福岡市 https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/syuku001.html ／沖縄県 https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1041134.html ／札幌市 https://www.city.sapporo.jp/citytax/shukuhakuzei/index.html ／国税庁 https://www.nta.go.jp/publication/pamph/kansetsu/kanko/index.htm ／入湯税 https://www.city.hiroshima.lg.jp/faq/zei/1002296/1028170/1006376.html 。確認日 2026-12-31"
+}
