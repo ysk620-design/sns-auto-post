@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2027-01-08",
+ "type": "reel_only",
+ "post_hour_jst": 18,
+ "title": "行く前に知らないと困る もしもの時編",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "海外に行く前に知らないと困る｜もしもの時編",
+   "bubble": "通じる国が\n1つある",
+   "title": "海外で「119」は<br><span class=\"hl\">通じない</span>!?",
+   "bg": "A European city street with a tram and old buildings",
+   "tiles": [
+    {
+     "label": "ヨーロッパ",
+     "icon": "the flag of the European Union waving",
+     "a": "✕ 119にかける",
+     "b": "◯ 112（警察も救急も）"
+    },
+    {
+     "label": "アメリカ",
+     "icon": "a small American flag on a short stick",
+     "a": "✕ 110にかける",
+     "b": "◯ 911（全部これ）"
+    },
+    {
+     "label": "イギリス",
+     "icon": "an ambulance with lights",
+     "a": "✕ 119にかける",
+     "b": "◯ 999か112"
+    },
+    {
+     "label": "韓国",
+     "icon": "a white ambulance with a red light",
+     "a": "✕ 日本とは別の番号",
+     "b": "◯ 救急は同じ119！"
+    },
+    {
+     "label": "いすのバッグ",
+     "icon": "an elegant leather handbag with a ribbon",
+     "a": "✕ 背もたれにかける",
+     "b": "◯ 体にふれる所に置く"
+    },
+    {
+     "label": "道で持ち物検査",
+     "icon": "a friendly Japanese police officer saluting next to a red lamp post, plain background, no signs",
+     "a": "✕ すぐ財布を見せる",
+     "b": "◯ ニセ警官をうたがう"
+    }
+   ],
+   "note": "※番号は変わることがあります。行く前に大使館のページで確認を",
+   "ask": "119が通じる国、知ってた？",
+   "cols": 3,
+   "follow": "フォローで、海外で困らないコツを毎日"
+  }
+ ],
+ "caption": "海外で具合が悪くなっても、「119」はほとんどの国で通じません。でも、日本と同じ119で救急車が来る国が、すぐ近くにあります。\n保存して、旅行の前に見返してください。\n\n答えは韓国。火事と救急は119、警察は112です。\nヨーロッパ（EU）はどの国でも112で、警察・救急・消防につながります。アメリカは911、イギリスは999か112。\n道で「警察だ。財布を見せて」と言われたら、ニセ警官かもしれません。ふつう、警察官が道ばたで持ち物を調べることはほとんどないそうです。\n\n海外に行く家族に、送ってあげてください。\n\n💬 119が通じる国、知ってた？\n\n※番号は変わることがあります。行く前に大使館のページで確認を\n\n👤 フォローすると、海外で困らないコツと、日本とのちがいが毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#海外旅行",
+  "#海外旅行準備",
+  "#緊急連絡先",
+  "#海外安全"
+ ],
+ "review_notes": "【フォロー比べ・行く前に困る型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：112 https://europa.eu/youreurope/citizens/travel/safety/emergency/index_en.htm ／韓国 https://www.mfat.govt.nz/en/countries-and-regions/asia/republic-of-korea-south/new-zealand-embassy/emergency-numbers-in-korea ／置き引き・ニセ警官 https://www.anzen.mofa.go.jp/c_info/makio.html 。911・999 はそれぞれの国の緊急番号。 確認日 2027-01-03。"
+}

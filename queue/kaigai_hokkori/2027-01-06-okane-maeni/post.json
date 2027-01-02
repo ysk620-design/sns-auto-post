@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2027-01-06",
+ "type": "reel_only",
+ "post_hour_jst": 18,
+ "title": "行く前に知らないと困る お金編",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "海外に行く前に知らないと困る｜お金編",
+   "bubble": "親切な\n画面なのに",
+   "title": "「日本円で払う？」<br><span class=\"hl\">「はい」</span>は損かも",
+   "bg": "A busy shopping street abroad with small shops and warm lights",
+   "tiles": [
+    {
+     "label": "円で払う",
+     "icon": "a card payment machine brought to a restaurant table",
+     "a": "✕ 円なら安心",
+     "b": "◯ 現地のお金を選ぶ"
+    },
+    {
+     "label": "暗証番号",
+     "icon": "a phone tapping a card reader with signal waves",
+     "a": "✕ サインで払える",
+     "b": "◯ 4けたを思い出しておく"
+    },
+    {
+     "label": "カードは1枚",
+     "icon": "two credit cards fanned out",
+     "a": "✕ 1枚で足りる",
+     "b": "◯ 予備を別の場所に"
+    },
+    {
+     "label": "チップの目安",
+     "icon": "a few dollar bills left on a restaurant table next to a receipt",
+     "a": "✕ おつりだけ置く",
+     "b": "◯ NYは税抜きの20%"
+    },
+    {
+     "label": "レシート",
+     "icon": "a receipt with a magnifying glass",
+     "a": "✕ 見ないでサイン",
+     "b": "◯ 1けた多いことも"
+    },
+    {
+     "label": "道で両替",
+     "icon": "a big stack of banknotes",
+     "a": "✕ 声をかけられて両替",
+     "b": "◯ 銀行か両替所で"
+    }
+   ],
+   "note": "※国・お店・カードによって違います",
+   "ask": "今まで、円で払ってた？",
+   "cols": 3,
+   "follow": "フォローで、海外で困らないコツを毎日"
+  }
+ ],
+ "caption": "海外のお店のカード払いで「日本円で払いますか？」と聞かれたら、「はい」は損かもしれません。\n保存して、旅行の前に見返してください。\n\n円を選ぶと、お店側が決めたレートで計算されます。カード会社のレートより割高なことが多いと言われています。迷ったら、現地のお金で。\n暗証番号は、サインの代わりに必ず聞かれるお店もあります。忘れていたら、出発前に確認を。\nニューヨークのレストランのチップは、税抜きの20%がふつうとされています。\n\n海外でカードを使う予定の家族に、送ってあげてください。\n\n💬 今まで、円で払ってた？\n\n※国・お店・カードによって違います\n\n👤 フォローすると、海外で困らないコツと、日本とのちがいが毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#海外旅行",
+  "#海外旅行準備",
+  "#クレジットカード",
+  "#チップ"
+ ],
+ "review_notes": "【フォロー比べ・行く前に困る型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：円払い（DCC） https://www.smbctb.co.jp/globalcompass/tips/dcc/ ／暗証番号 https://www.jcb.co.jp/travel/attention_abroad.html ／チップ https://www.nyctourism.com/plan-your-trip/basic-information/tipping-sales-tax ／請求の1けた違い・路上の両替とニセ警官 https://www.anzen.mofa.go.jp/c_info/makio.html 。お金の新しい制度の話ではなく、旅行先の支払い方の話。 確認日 2027-01-03。"
+}

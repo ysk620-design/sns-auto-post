@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2027-01-04",
+ "type": "reel_only",
+ "post_hour_jst": 18,
+ "title": "行く前に知らないと困る パスポート編",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "海外に行く前に知らないと困る｜パスポート編",
+   "bubble": "あと3か月\nじゃダメ？",
+   "title": "期限内のパスポートで<br><span class=\"hl\">乗れない</span>!?",
+   "bg": "A bright airport departure hall with big windows and airplanes outside",
+   "tiles": [
+    {
+     "label": "残りの期間",
+     "icon": "a passport with two stamps",
+     "a": "✕ 期限内なら安心",
+     "b": "◯ 残り6か月が要る国も"
+    },
+    {
+     "label": "アメリカ",
+     "icon": "the flag of the United States waving",
+     "a": "✕ ビザなしで行ける",
+     "b": "◯ ESTAの申請が要る"
+    },
+    {
+     "label": "イギリス",
+     "icon": "a small British flag on a short stick",
+     "a": "✕ 申請なしで行ける",
+     "b": "◯ 2025年からETAが要る"
+    },
+    {
+     "label": "カナダ",
+     "icon": "autumn maple leaves",
+     "a": "✕ 当日に空港でOK",
+     "b": "◯ 先にeTAを申請"
+    },
+    {
+     "label": "名前のつづり",
+     "icon": "an airplane ticket with a calendar",
+     "a": "✕ だいたい合ってる",
+     "b": "◯ パスポートと同じに"
+    },
+    {
+     "label": "予備バッテリー",
+     "icon": "a small portable phone charger with a cable",
+     "a": "✕ スーツケースに入れる",
+     "b": "◯ 手荷物で2個まで"
+    }
+   ],
+   "note": "※国や航空会社の決まりは変わります。行く前に公式で確認を",
+   "ask": "残りの期間、確認した？",
+   "cols": 3,
+   "follow": "フォローで、海外で困らないコツを毎日"
+  }
+ ],
+ "caption": "期限内のパスポートなのに、飛行機に乗れない!? 海外に行く前に知らないと困ることを集めました。\n保存して、予約の前に見返してください。\n\n国によっては、パスポートの残りが3〜6か月以上ないと入れません。外務省も「残り1年を切ったら更新を」とすすめています。\nアメリカのESTA、イギリスのETA、カナダのeTAは、観光だけでも出発前に申請が必要です。\n予備のバッテリーは預ける荷物に入れられず、機内に持ち込めるのは2個まで（2026年4月〜）。\n\n「春休みに海外」と言っている友だちに、送ってあげてください。\n\n💬 残りの期間、確認した？\n\n※国や航空会社の決まりは変わります。行く前に公式で確認を\n\n👤 フォローすると、海外で困らないコツと、日本とのちがいが毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#海外旅行",
+  "#海外旅行準備",
+  "#パスポート",
+  "#ESTA"
+ ],
+ "review_notes": "【フォロー比べ・行く前に困る型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：残存期間 https://www.mofa.go.jp/mofaj/ca/pss/page22_002273.html ／ESTA・ETA・eTA https://www.ana.co.jp/ja/id/travel-information/special-guidance-for-each-country/eta/ ／バッテリー https://www.gov-online.go.jp/media/commercials/202606/video-311027.html https://gadgicamp.com/mobile-battery-airplane/ 。 確認日 2027-01-03。"
+}

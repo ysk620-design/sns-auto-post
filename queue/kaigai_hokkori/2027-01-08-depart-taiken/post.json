@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2027-01-08",
+ "type": "reel_only",
+ "post_hour_jst": 22,
+ "title": "海外の人が驚く日本の体験 デパート編",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "海外の人が驚く日本の体験｜デパート編",
+   "bubble": "王様に\nなった気分",
+   "title": "開店と同時に、<br>全員が<span class=\"hl\">おじぎ</span>!?",
+   "bg": "A bright shopping mall decorated for New Year sales with shopping bags",
+   "tiles": [
+    {
+     "label": "開店のおじぎ",
+     "icon": "a shop clerk bowing at the entrance of a Japanese store",
+     "a": "日本：店員さんが並んで",
+     "b": "海外：「私を待ってた!?」"
+    },
+    {
+     "label": "売り場に一礼",
+     "icon": "a cute character bowing at a desk",
+     "a": "日本：裏に入る前にも",
+     "b": "海外：「だれに礼を？」"
+    },
+    {
+     "label": "屋上で遊べる",
+     "icon": "a colorful ferris wheel",
+     "a": "日本：庭や遊び場の店も",
+     "b": "海外：「屋上に上がれる!?」"
+    },
+    {
+     "label": "神わざの包装",
+     "icon": "a wrapped gift box with a ribbon",
+     "a": "日本：あっという間に",
+     "b": "海外：「折り紙みたい」"
+    },
+    {
+     "label": "食堂の階",
+     "icon": "realistic plastic food samples in a restaurant window",
+     "a": "日本：上の階が食べもの",
+     "b": "海外：「何階まで食事？」"
+    },
+    {
+     "label": "お化粧の部屋",
+     "icon": "a cute character looking in a hand mirror",
+     "a": "日本：大きな鏡といす",
+     "b": "海外：「ここで休める」"
+    }
+   ],
+   "note": "※お店によって違います",
+   "ask": "開店のおじぎ、見たことある？",
+   "cols": 3,
+   "follow": "フォローで、海外が驚く日本を毎日"
+  }
+ ],
+ "caption": "開店と同時に店に入ったら、店員さんが並んで全員おじぎ!? 日本のデパートで、海外の人が「王様になった気分」と驚く瞬間です。\n\n裏の部屋に入る前にも、売り場に向かって一礼。包装はあっという間で、屋上に庭や遊び場があるお店も。\n見たい人は、開店の10分前に入口へ。平日の朝なら、ゆっくり見られます。\n\n連休に出かける予定の人に、送ってあげてください。\n\n💬 開店のおじぎ、見たことある？\n\n※お店によって違います\n\n👤 フォローすると、海外の人が驚く日本の話が毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#海外の人が驚く日本",
+  "#日本の当たり前",
+  "#デパート",
+  "#百貨店"
+ ],
+ "review_notes": "【フォロー比べ・日本の体験型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：店員の礼・屋上・包装・レストランの階・化粧室 https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-tokyo_train_station/article-a0003551/ ／開店のおじぎ https://www.thetokyochapter.com/little-japan-moments-that-people-miss-department-stores-as-they-open/ 。 確認日 2027-01-03。「海外：〇〇」のかぎかっこは、よくある驚きを短くした合いの手で、特定の人の発言ではない。"
+}

@@ -1,0 +1,67 @@
+{
+ "account": "kaigai_hokkori",
+ "date": "2027-01-07",
+ "type": "reel_only",
+ "post_hour_jst": 22,
+ "title": "行く前に知らないと困る 電気とスマホ編",
+ "slides": [
+  {
+   "layout": "tiles",
+   "kicker": "海外に行く前に知らないと困る｜電気とスマホ編",
+   "bubble": "差しただけ\nなのに",
+   "title": "日本のドライヤー、<br>海外で使うと<span class=\"hl\">壊れる</span>!?",
+   "bg": "A cozy bedroom with morning light and an open suitcase",
+   "tiles": [
+    {
+     "label": "ドライヤー",
+     "icon": "a pink hair dryer",
+     "a": "✕ 差しこめば使える",
+     "b": "◯ 海外対応の物だけ"
+    },
+    {
+     "label": "ヘアアイロン",
+     "icon": "a hair straightening iron on a table",
+     "a": "✕ 小さいから平気",
+     "b": "◯ 「240V」の字を見る"
+    },
+    {
+     "label": "スマホの充電器",
+     "icon": "a smartphone plugged into a wall outlet",
+     "a": "✕ 変圧器が要る",
+     "b": "◯ 多くはそのまま使える"
+    },
+    {
+     "label": "差しこみ口",
+     "icon": "a white travel plug adapter",
+     "a": "✕ どこも同じ形",
+     "b": "◯ 国ごとに形がちがう"
+    },
+    {
+     "label": "変圧器",
+     "icon": "a small electric power converter box with a cord",
+     "a": "✕ あれば何でもOK",
+     "b": "◯ 強さが足りないことも"
+    },
+    {
+     "label": "データ通信",
+     "icon": "a smartphone with a red warning sign",
+     "a": "✕ そのまま電源オン",
+     "b": "◯ ローミングをオフに"
+    }
+   ],
+   "note": "※機種や国によって違います。本体の表示を確認してください",
+   "ask": "ドライヤー、持って行く派？",
+   "cols": 3,
+   "follow": "フォローで、海外で困らないコツを毎日"
+  }
+ ],
+ "caption": "日本のドライヤーを海外のコンセントに差すと、壊れるかもしれません。\n保存して、荷づくりの前に見返してください。\n\n日本の電気は100V。韓国は220V、イギリスやフランスは230Vと、2倍以上の国もあります。日本専用のドライヤーをそのまま使うと、ショートや故障のおそれがあります。\nスマホの充電器は「INPUT 100-240V」と書いてあれば、変圧器なしで使えます。差しこみ口の形だけ合わせればOK。\nスマホは「データローミング」をオフにしておけば、知らないうちに通信料がかかる心配がありません。\n\nいっしょに旅行する人に、送ってあげてください。\n\n💬 ドライヤー、持って行く派？\n\n※機種や国によって違います。本体の表示を確認してください\n\n👤 フォローすると、海外で困らないコツと、日本とのちがいが毎日とどきます → @kaigai_hokkori",
+ "hashtags": [
+  "#海外の反応",
+  "#海外旅行",
+  "#海外旅行準備",
+  "#ドライヤー",
+  "#旅行の持ち物"
+ ],
+ "review_notes": "【フォロー比べ・行く前に困る型】1/2 本人が選択。1/4〜1/8 の18時と22時に2つの型を1本ずつ、毎日時間を入れかえて出し、1/10にフォローで比べる。出典：ドライヤー https://panasonic.jp/life/travel/140001.html ／電圧とプラグ https://www.smbc-card.com/nyukai/magazine/tabisapo/prepare/transformert.jsp ／ローミング https://www.docomo.ne.jp/service/world/roaming/check/not_use/ 。 確認日 2027-01-03。"
+}
