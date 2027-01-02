@@ -8,7 +8,7 @@
     {
       "layout": "pop",
       "kicker": "保存版｜ホテルの朝食 第2弾",
-      "bubble": "ベーコンの焼き方\n言える？",
+      "bubble": "パンケーキ2枚\n言える？",
       "title": "それ、<span class=\"hl\">伝わってない</span><br>朝ごはんの頼み方9選",
       "head": [
         "日本語",
@@ -16,16 +16,22 @@
       ],
       "items": [
         {
-          "left": "ベーコンはカリカリで",
-          "ng": "Bacon hard.",
-          "right": "Crispy bacon, please.",
-          "right_sub": "クリスピー ベイコン プリーズ"
-        },
-        {
           "left": "パンケーキは2枚で",
           "ng": "Pancake two piece.",
           "right": "A short stack, please.",
           "right_sub": "ア ショート スタック プリーズ"
+        },
+        {
+          "left": "オレンジジュースは小さいので",
+          "ng": "Orange juice small size.",
+          "right": "A small OJ, please.",
+          "right_sub": "ア スモール オウジェイ プリーズ"
+        },
+        {
+          "left": "ベーコンはカリカリで",
+          "ng": "Bacon hard.",
+          "right": "Crispy bacon, please.",
+          "right_sub": "クリスピー ベイコン プリーズ"
         },
         {
           "left": "シロップは別にして",
@@ -46,33 +52,27 @@
           "right_sub": "ノウ バター プリーズ"
         },
         {
-          "left": "ゆで卵は半熟で",
-          "ng": "Half boil egg.",
-          "right": "Soft-boiled, please.",
-          "right_sub": "ソフト ボイルド プリーズ"
+          "left": "ジャムをもらえる？",
+          "ng": "Jam please give me.",
+          "right": "Could I get some jam?",
+          "right_sub": "クダイ ゲット サム ジャム"
         },
         {
-          "left": "オムレツにチーズを入れて",
-          "ng": "Omelet in cheese.",
-          "right": "Cheese omelet, please.",
-          "right_sub": "チーズ オムレット プリーズ"
+          "left": "ケチャップある？",
+          "ng": "Ketchup, have?",
+          "right": "Can I get some ketchup?",
+          "right_sub": "キャナイ ゲット サム ケチャップ"
         },
         {
           "left": "ポテトも付けて",
           "ng": "Potato set.",
           "right": "With hash browns, please.",
           "right_sub": "ウィズ ハッシュ ブラウンズ プリーズ"
-        },
-        {
-          "left": "オレンジジュースは小さいので",
-          "ng": "Orange juice small size.",
-          "right": "A small OJ, please.",
-          "right_sub": "ア スモール オウジェイ プリーズ"
         }
       ],
       "note": "※読みは目安です。お店によって、ほかの言い方もあります",
       "follow": "フォローで、海外で焦らない英語を毎日1枚",
-      "ask": "朝はパン派？ごはん派？",
+      "ask": "ベーコンはカリカリ派？",
       "bg": "A bright hotel breakfast buffet with croissants and fruit"
     }
   ],
@@ -84,5 +84,5 @@
     "#英語フレーズ",
     "#それ通じません英語"
   ],
-  "review_notes": "【続編】【当たり狙い】1/1 12時「朝食ビュッフェ（卵の焼き方）」が大きく届いたので、同じ朝食の場面で中身を変えた第2弾（卵以外：ベーコン・パンケーキ・トースト・ジュース）を1/3 12時（12時台の4本目の最後の日）に。もとの1/3 12時「ホームステイ」は1/6 21時へ。第1弾の卵の焼き方・席・おかわり・持ち帰りと、12/21 カフェの注文（砂糖なし・ミルク多め・オーツミルク）とは重ならない行だけ。short stack はパンケーキ2〜3枚のこと（店による）。OJ は米のメニューでよく使う略。背景は第1弾と同じ絵を使い回し（新しい絵なし）"
+  "review_notes": "【続編】【当たり狙い】1/1 12時「朝食ビュッフェ（卵の焼き方）」が大きく届いたので、同じ朝食の場面で中身を変えた第2弾（卵以外：ベーコン・パンケーキ・トースト・ジュース）を1/3 12時（12時台の4本目の最後の日）に。もとの1/3 12時「ホームステイ」は1/6 21時へ。第1弾の卵の焼き方・席・おかわり・持ち帰りと、12/21 カフェの注文（砂糖なし・ミルク多め・オーツミルク）とは重ならない行だけ。short stack はパンケーキ2〜3枚のこと（店による）。OJ は米のメニューでよく使う略。背景は第1弾と同じ絵を使い回し（新しい絵なし）。Geminiのレビューで直したこと：題の「卵以外」と合わないゆで卵・オムレツの行を、ジャム・ケチャップに差し替え（氷少なめ・デカフェは扱い済みなので使わない）。現地らしい short stack と OJ を上に。ふきだしを「パンケーキ2枚 言える？」、下の問いかけを「ベーコンはカリカリ派？」に"
 }
