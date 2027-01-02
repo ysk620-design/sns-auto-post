@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 
 from autopost import research
+from autopost.instagram import InstagramError
 
 
 class FakeClient:
@@ -86,6 +87,24 @@ class ResearchTest(unittest.TestCase):
             self.assertNotIn(b"hello", (tmp / "out" / "data.enc").read_bytes())
             back = research.decrypt(tmp / "key" / "priv.pem", tmp / "out")
             self.assertEqual(json.loads(gzip.decompress(back)), {"hello": "世界"})
+
+
+class StoriesTest(unittest.TestCase):
+    """ストーリーズの数字を集める。1件だめでも、ほかは返す"""
+
+    def test_collect_stories(self):
+        class Fake:
+            def _call(self, method, path, params):
+                if path == "9/stories":
+                    return {"data": [{"id": "1"}, {"id": "2"}]}
+                if path == "2/insights":
+                    raise InstagramError("見た人が少ない")
+                return {"data": [{"name": "reach", "values": [{"value": 3}]}]}
+
+        got = research.collect_stories(Fake(), "9")
+        self.assertEqual(got[0]["insights"], {"reach": 3})
+        self.assertEqual(got[1]["insights"], {})
+        self.assertIn("reach", got[1]["insight_errors"])
 
 
 if __name__ == "__main__":
